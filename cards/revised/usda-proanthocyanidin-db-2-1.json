@@ -1,0 +1,180 @@
+{
+ "key": "usda-proanthocyanidin-db-2-1",
+ "name": "USDA Database for the Proanthocyanidin Content of Selected Foods, Release 2.1",
+ "type": "Composition",
+ "year": "2018",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "FDC (NDB number; 213 of 285 resolve in SR Legacy, 71 are temporary 99 or 97 numbers, 1 retired SR number)",
+ "components": [
+  "polyphenols"
+ ],
+ "amounts": "quantified",
+ "units": "mg/100 g edible portion, fresh weight",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP 200 (2026-11-30, https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidin/); PA02-1.accdb HTTP 200, 917,504 bytes (2026-11-30)",
+ "formats": [
+  "Access (.accdb)"
+ ],
+ "licence": "CC0 1.0 Universal on the Ag Data Commons record of Release 2 (10.15482/USDA.ADC/1324621, Figshare API, 2026-11-30); no license statement on the ARS page or in the documentation PDF; no Ag Data Commons record found for Release 2.1",
+ "foods_n": "285",
+ "foods_how": "exact (FOOD_DES, distinct NDB_No, PA02-1.accdb, 2026-11-30; equals the stated 285; the Ag Data Commons copy of Release 2 holds 283)",
+ "cmp_n": "5",
+ "cmp_how": "exact (NUTR_DEF rows, PA02-1.accdb, 2026-11-30: dimers, trimers, 4-6mers, 7-10mers, polymers above 10 units; oligomer classes, not named compounds)",
+ "assoc_n": "1254",
+ "assoc_how": "exact (PA_DAT rows, each a distinct food x compound pair, PA02-1.accdb, 2026-11-30)",
+ "pub_n": "68",
+ "pub_how": "exact (DATA_SRC rows and distinct DataSrc_ID in DATSRCLN, PA02-1.accdb, 2026-11-30; the documentation states 67 studies)",
+ "confidence": "high",
+ "adopted_from": "revision inspection of the held files (one annotator)",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "packaged products",
+  "dishes"
+ ],
+ "version": "Release 2.1 (March 2018); Release 2 September 2015 revised December 2015; Release 1 August 2004",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:17:53Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/",
+   "status": "200",
+   "note": "MAFCL landing page"
+  },
+  {
+   "date": "2026-11-30T04:17:55Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/",
+   "status": "200",
+   "note": "MAFCL flavonoids page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:17:56Z",
+   "url": "https://fdc.nal.usda.gov/download-datasets",
+   "status": "200",
+   "note": "FDC download page"
+  },
+  {
+   "date": "2026-11-30T04:17:58Z",
+   "url": "https://data.nal.usda.gov/",
+   "status": "200",
+   "note": "Ag Data Commons old host -> final URL https://www.nal.usda.gov/services/agdatacommons"
+  },
+  {
+   "date": "2026-11-30T04:18:02Z",
+   "url": "https://agdatacommons.nal.usda.gov/",
+   "status": "202",
+   "note": "Ag Data Commons new host"
+  },
+  {
+   "date": "2026-11-30T04:18:56Z",
+   "url": "https://agdatacommons.nal.usda.gov/search?q=flavonoid%20content%20selected%20foods",
+   "status": "202",
+   "note": "ADC search page"
+  },
+  {
+   "date": "2026-11-30T04:20:15Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-resources/",
+   "status": "200",
+   "note": "MAFCL Database Resources page"
+  },
+  {
+   "date": "2026-11-30T04:20:17Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavones/",
+   "status": "404",
+   "note": "MAFCL isoflavones page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:19Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidins/",
+   "status": "404",
+   "note": "MAFCL proanthocyanidins page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:20Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/special-interest-databases/",
+   "status": "404",
+   "note": "MAFCL special-interest page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:22:31Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavone/",
+   "status": "200",
+   "note": "MAFCL Isoflavones page"
+  },
+  {
+   "date": "2026-11-30T04:22:32Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidin/",
+   "status": "200",
+   "note": "MAFCL Pro-anthocyanidins page"
+  },
+  {
+   "date": "2026-11-30T04:24:14Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/PA/PA02-1.pdf",
+   "status": "200",
+   "note": "Proanthocyanidin 2.1 documentation PDF"
+  },
+  {
+   "date": "2026-11-30T04:24:16Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/PA/PA02-1.accdb",
+   "status": "200",
+   "note": "Proanthocyanidin 2.1 Access database"
+  },
+  {
+   "date": "2026-11-30T04:29:09Z",
+   "url": "https://ndownloader.figshare.com/files/44291261",
+   "status": "200",
+   "note": "ADC copy: PA02.zip (Proanthocyanidin Release 2, 2015) -> final URL https://s3-us-east-2.amazonaws.com/figshare-production-eu-usda-storage1731-us-east-2/44291261/PA02.zip?X-Amz-Algorithm=A"
+  },
+  {
+   "date": "2026-11-30T04:29:15Z",
+   "url": "https://ndownloader.figshare.com/files/44291255",
+   "status": "200",
+   "note": "ADC copy: PA02.pdf (Release 2 documentation) -> final URL https://s3-us-east-2.amazonaws.com/figshare-production-eu-usda-storage1731-us-east-2/44291255/PA02.pdf?X-Amz-Algorithm=A"
+  },
+  {
+   "date": "2026-11-30T04:34:49Z",
+   "url": "https://data.nal.usda.gov/dataset/usda-database-isoflavone-content-selected-foods-release-21-november-2015",
+   "status": "202",
+   "note": "DataCite URL of the isoflavone 2.1 dataset DOI (old ADC host) -> final URL https://agdatacommons.nal.usda.gov/articles/USDA_Database_for_the_Isoflavone_Content_of_Selected_Foods_Release_2_0/25060"
+  },
+  {
+   "date": "2026-11-30T04:34:53Z",
+   "url": "https://agdatacommons.nal.usda.gov/articles/dataset/USDA_Database_for_the_Flavonoid_Content_of_Selected_Foods_Release_3_1_May_2014_/24659802",
+   "status": "202",
+   "note": "ADC landing page of the flavonoid 3.3 record"
+  },
+  {
+   "date": "2026-11-30T04:36:35Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/glucosinolates/",
+   "status": "200",
+   "note": "MAFCL Glucosinolates page (neighboring special-interest database, not among the resources suggested to us)"
+  }
+ ],
+ "dataset_doi": "Release 2 (2015): 10.15482/USDA.ADC/1324621 (DataCite verified 2026-11-30); 2004 release: 10.15482/USDA.ADC/1209666; none found for Release 2.1",
+ "describing_paper": "Release 2.1 has no describing paper; cite the documentation report (Haytowitz D, Wu X, Bhagwat S. USDA Database for the Proanthocyanidin Content of Selected Foods, Release 2.1. USDA ARS Nutrient Data Laboratory, March 2018, https://www.ars.usda.gov/ARSUserFiles/80400535/Data/PA/PA02-1.pdf, accessed 2026-11-30). The original 2004 release is described by Gu L et al. 2004, Concentrations of proanthocyanidins in common foods and estimations of normal consumption, J Nutr 134(3):613-617, 10.1093/jn/134.3.613 (Crossref verified 2026-11-30)",
+ "retrieval_20261010": "Retrieved but not carried forward. The Europe PMC query (TITLE:flavonoid AND TITLE:database) of the 2026-10-10 sweep returned Bhagwat et al. 2015 (10.1017/S0007114515001580) and Sebastian et al. 2015 (10.3945/jn.115.213025) on its first page (survey/search_2026-10-10/epmc_raw.json), and the OpenAlex sweep returned the 2024 review of the USDA and NIH-ODS special-interest databases (Heydorn et al., 10.1016/j.cdnut.2024.102872, oa_raw.json), but none of these titles entered the title-screening lists t1 to t3. The selected-foods releases themselves have no journal article, only documentation reports and Ag Data Commons dataset records whose titles carry the compound class and the word Database but none of the sweep's functional food, bioactive or phytochemical terms. Gu et al. 2004 carries neither database nor any of the sweep terms in its title and has no indexed abstract in OpenAlex.",
+ "description_sentence": "The USDA Database for the Proanthocyanidin Content of Selected Foods holds a weighted mean content of a proanthocyanidin oligomer class, from dimers to polymers above ten units, in a generic food, compiled from chromatographic studies scored for quality, and it is the only resource here whose component axis is a degree of polymerization rather than a named compound.",
+ "added_at_revision": true
+}

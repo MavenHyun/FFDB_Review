@@ -1,0 +1,39 @@
+# Probio-Ichnos — verified card
+
+- key: probio-ichnos (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Assertion store — audit prior was 'Microbiome'; the content is strain x in-vitro-property x PMID assertions scored Yes/No/None/Ambiguous — an assertion store about single strains, not a community/microbiome resource
+- scope stance: evidence-gated — a strain enters only through a PubMed article with in vitro probiotic tests; strains come from human, animal, plant, food and environmental sources — no food concept
+- food row granularity: strain — unit of record = one entry = strain x article (12,962 rows in the JSON); strains 11,165 species–strain pairs; 7 property columns per entry
+- food identifier: none — NCBI Taxonomy used for nomenclature and NCBI Assembly links on the site, but the JSON has no taxid column (01)
+- component classes: live strains
+- amounts: presence only
+- units: none — qualitative Yes / No / None (not tested) / Ambiguous (✔ ✗ ∅ ? on the site); N = number of citing articles per strain
+- compound identifiers: none
+- other entities: microbes, publications
+- associations: assertion – cited in – publication — strain –has in vitro property– (per article) is not one of the 7 form types
+- edge qualifiers: direction, citation — Yes/No is a direction; PMID per entry
+- source of records: curated from literature — 27,715 PubMed hits → 2,207 in vitro studies hand-curated; 02's 'wet-lab' rejected (the DB reports others' assays)
+- evidence-type field: no — all evidence is in vitro by design; no field
+- negative results recorded: yes — 'No' values present in every property column (01, JSON); 'None' (not tested) must not be read as No
+- access: GitHub (live probe 2026-11-05: HTTP/2 303 (Streamlit redirect; reachable)) — github.com/Mtsif/probio-ichnos probioIchnos.json (3.27 MB, 01); the paper says the full dataset is downloadable as JSON from the app's Help page
+- formats: JSON — 02 also ticked CSV/TSV (table export in the app) — unverified
+- licence: MIT (GitHub repository, 01); article CC BY
+- counts:
+  - foods: not applicable (not applicable) — not applicable — no food entity
+  - compounds/peptides/taxa: 11165 (exact) — 11,165 distinct species–strain pairs, 479 species, ~130 genera (01, JSON; genus by first word). Stated: 11,202 strains / 470 species / 143 genera (paper and app Data Statistics, 02); GitHub README 11,074 / 443 / 124. 10,447 of 11,202 strains appear in a single article (paper)
+  - associations: 12962 (exact) — 12,962 entries in the JSON (12,956 after exact-duplicate removal; 01); stated 12,993 (paper, app), 12,887 (README)
+  - publications: 2255 (exact) — distinct PMIDs in the JSON (01); stated 2,207 (paper, app)
+- disagreements resolved:
+  - access: 01=GitHub | 02=web search only → adopted GitHub (JSON exists; paper also documents Help-page JSON download)
+  - formats: 01=JSON | 02=CSV/TSV, JSON → adopted JSON
+  - licence: 01=MIT (repo) | 02=(blank) → adopted MIT
+  - amounts: 01=? | 02=presence only → adopted presence only
+  - edge: 01=citation | 02=direction, citation → adopted both
+  - source: 01=curated | 02=wet-lab, curated → adopted curated
+  - counts: 01=11,165 / 12,962 / 2,255 (exact, JSON) | 02=11,202 / 12,993 / 2,207 (stated, app) → adopted exact, stated recorded
+- confidence: medium
+- adopted from: 01 for exact counts and access; 02 for the app's stated totals
+- notes:
+  - Three different totals coexist (paper, app statistics page, GitHub README, JSON file); the JSON snapshot date is unknown, so 'exact' describes the file, not the live app.
+  - Host is a free Streamlit app (303 redirect on HEAD); 01 could not get the app to render content, 02 could.
+  - Only in vitro results; the paper itself warns most strains have a single supporting article.

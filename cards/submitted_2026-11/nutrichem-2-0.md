@@ -1,0 +1,29 @@
+# NutriChem 2.0 — verified card
+
+- type: Assertion store (text-mined food–compound and food–disease associations from 21 M MEDLINE abstracts, inherited from 1.0) with a predicted Interaction layer added in 2.0 (drug–food via shared protein targets); audit prior kept, mixed in practice
+- scope stance: includes plain foods (plant-based foods only: fruits, vegetables, herbs, plant beverages; no animal foods)
+- food row granularity: plant species (foods are NCBI Taxonomy taxa)
+- food identifier: NCBI taxon
+- component classes: polyphenols, carotenoids, terpenoids, alkaloids (KEGG BRITE br08003 phytochemical classes: flavonoids, carotenoids, terpenoids, alkaloids and others; 7,898 phytochemicals)
+- amounts: presence only (co-occurrence associations; no content values)
+- units: none for food content; Ki, Kd, IC50, EC50 as pChEMBL (compound–protein bioactivity from ChEMBL, drug–food layer only)
+- compound identifiers: ChEMBL (compound records), SMILES (export); PubChem claimed by inspector 01 but not in the paper
+- other entities: diseases (Disease Ontology DOID, 751), proteins (UniProt, 107 jointly targeted), drugs (DrugBank, 428 FDA-approved), publications (PubMed evidence per association), genes (via targets)
+- associations: food – contains – compound (text-mined, 1,772 × 7,898); food or compound – associated with – disease (text-mined, 1,066 × 751; plus predicted compound–disease); compound – targets – gene/protein (ChEMBL experimental); food – interacts with – drug (predicted, 14,662); assertion – cited in – publication (PubMed evidence view)
+- edge qualifiers: citation (PubMed IDs per text-mined association); shared-target count (user-settable 1–10) on drug–food edges; no dose, direction, effect size, p-value, evidence type or population. Predicted-vs-measured flag: yes by section — the interface separates text-mined associations, ChEMBL "experimental" compound–protein data and "predicted" compound–disease and drug–food interactions; no per-row confidence score (authors name scores as future work)
+- source of records: text-mined (MEDLINE co-occurrence, 1.0 pipeline); aggregated from other databases (DrugBank 4.5.0, TTD, ChEMBL, DO, KEGG, NCBI Taxonomy, UniProt); computationally predicted (shared-target drug–food inference)
+- evidence-type field (in vitro/animal/human stored as a field): no (text-mined abstracts; no design tier)
+- negative results recorded: no (co-occurrence mining cannot encode null findings; nothing described)
+- access: broken — web search only by design (query UI with table/SMILES/XGMML export; no bulk file, no API); live probe `http://sbb.hku.hk/services/NutriChem-2.0/` → no response within 30 s on 2026-11-05 (connection timeout). Also unreachable for both inspectors (2026-11-04) and for the earlier card (2026-11-04).
+- formats: none (when live: HTML table export, SMILES text, PDF/XGMML network; no documented dump)
+- licence: not stated (article CC BY 4.0)
+- counts (all stated, Ni et al. 2017; nothing held or measurable):
+  - foods: 1,772 plant-based foods with compound pairs (stated); 339 foods in the drug–food layer (stated). Adopt 1,772 as the food count; inspector 01's 339 is the DFI subset only, as 01 correctly notes.
+  - compounds: 7,898 phytochemicals (stated)
+  - associations: 14,662 predicted drug–food interactions (stated); food–compound and food–disease pair totals are not given numerically in the 2.0 paper. Adopt 14,662 with the predicted label; the text-mined totals are "?".
+  - publications: ? (21 million abstracts mined is the corpus, not the cited set; no figure stated)
+- disagreements resolved:
+  - access: 01=broken | 02=broken → adopted broken (confirmed by own probe)
+  - everything else: inspector 02 submitted access and a note only; inspector 01's form adopted after checking against the paper, with these corrections: assoc adds food–interacts–drug (the headline 2.0 content, omitted by 01); food_row ?→plant species; cmp_ids PubChem dropped (not in paper); ev_field ?→no; neg ?→no; foods 339→1,772 (339 is the DFI subset)
+- confidence: low (dead host; counts are authors' claims from a 2017 paper; no data ever obtained)
+- notes: Host has not answered on three independent single probes (2026-11-04 ×2, 2026-11-05); treat as unavailable, not merely slow. Our earlier measurements doc already classed it "not determinable without scraping". The 2.0 paper is an update note; text-mining method and any precision estimates are in Jensen et al. 2015 (1.0). Every drug–food edge is an inference from a shared ChEMBL target and the authors say so explicitly; no clinical or experimental interaction evidence is stored.

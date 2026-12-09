@@ -1,0 +1,139 @@
+{
+ "key": "japan-foods-with-function-claims-database",
+ "name": "Japan Foods with Function Claims notification database (Consumer Affairs Agency, 機能性表示食品の届出情報検索)",
+ "type": "Regulatory register",
+ "year": "2015",
+ "scope": "evidence-gated",
+ "food_row": "branded product",
+ "food_id": "none (register-assigned notification number only)",
+ "components": [
+  "polyphenols",
+  "fatty acids",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "live strains",
+  "postbiotics",
+  "glucosinolates",
+  "terpenoids"
+ ],
+ "amounts": "quantified",
+ "units": "? (file not obtained; 様式I carries 一日当たりの摂取目安量 and 一日あたりの摂取目安量当たりの機能性関与成分の含有量, i.e. the daily intake and the content of the functional substance per daily intake, per the search manual of 2026-03-09, items [6], [8], [9])",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "publications",
+  "microbes",
+  "plants"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "dose",
+  "amount",
+  "evidence type",
+  "citation"
+ ],
+ "source": [
+  "curated from literature",
+  "product labels"
+ ],
+ "ev_field": "yes",
+ "neg": "no",
+ "access": "web search only (the in-app CSV export needs a browser session)",
+ "live_status": "HTTP 200 for https://www.fld.caa.go.jp/caaks/cssc01/ (redirects to /caaks/s/cssc01/, a Salesforce Experience Cloud page) and for the CAA policy and search pages (2026-11-30); the CSV export could not be triggered with curl because the page is built by client-side script",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "? (the database application shows no terms to a script; the archived 2024 search page carried Copyright 2015 Consumer Affairs Agency, All Rights Reserved; caa.go.jp content is under PDL1.0 with attribution)",
+ "foods_n": "approx. 7000",
+ "foods_how": "stated (CAA report 機能性表示食品を巡る検討会報告書 of 2024-05-27, p. 2: about 7,000 notifications at the end of FY2023, i.e. 2024-03-31, of which about 55% supplement-form processed foods, 42% other processed foods and 3% fresh foods; Kamioka 2023 gives 6,606 notifications to 2023-01-01)",
+ "cmp_n": "?",
+ "cmp_how": "?",
+ "assoc_n": "approx. 7000",
+ "assoc_how": "stated (one notification is one product with its claim set and one scientific basis; same CAA report)",
+ "pub_n": "?",
+ "pub_how": "? (each notification attaches its systematic review or clinical trial report as 様式V files; no aggregate count is published)",
+ "confidence": "low",
+ "adopted_from": "revision inspection by one annotator (agent eu-japan-registers, 2026-11-30); no second inspector, no reconciliation",
+ "food_types": [
+  "supplements",
+  "packaged products",
+  "whole foods"
+ ],
+ "version": "database renewed in 2025 on a new platform (CAA notice 機能性表示食品制度届出データベースを更改しました); search manual version 2026-03-09; content is updated daily and the CSV export covers notifications to the previous day",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:20:00Z",
+   "url": "https://www.fld.caa.go.jp/caaks/cssc01/",
+   "status": "200",
+   "note": "CAA FFC notification database (Salesforce Experience site) (final URL https://www.fld.caa.go.jp/caaks/s/cssc01/)"
+  },
+  {
+   "date": "2026-11-30T04:20:01Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/",
+   "status": "200",
+   "note": "CAA FFC policy page"
+  },
+  {
+   "date": "2026-11-30T04:20:53Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/search",
+   "status": "200",
+   "note": "CAA FFC search / public information page"
+  },
+  {
+   "date": "2026-11-30T04:21:28Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/assets/food_labeling_cms205_260309_01.pdf",
+   "status": "200",
+   "note": "FFC database search manual PDF (2026-03-09)"
+  },
+  {
+   "date": "2026-11-30T04:22:46Z",
+   "url": "https://data.e-gov.go.jp/data/api/3/action/package_search?q=%E6%A9%9F%E8%83%BD%E6%80%A7%E8%A1%A8%E7%A4%BA%E9%A3%9F%E5%93%81&rows=10",
+   "status": "200",
+   "note": "e-Gov data portal CKAN search: 機能性表示食品"
+  },
+  {
+   "date": "2026-11-30T04:30:56Z",
+   "url": "https://www.fld.caa.go.jp/caaks/s/sfsites/l/%7B%22mode%22%3A%22PROD%22%2C%22dfs%22%3A%2241%22%2C%22app%22%3A%22siteforce%3AcommunityApp%22%2C%22fwuid%22%3A%22ZjkyMTR4bndvTWpXNFdfN1kxVEkxd2tVMjdnTGFERUU2S3FfSVdrcU92bkExNS4zLjE2MDEx%22%2C%22loaded%22%3A%7B%22APPLICATION%40markup%3A%2F%2Fsiteforce%3AcommunityApp%22%3A%221919_p_UNHwnUfNHtXRD9ejXneg%22%7D%2C%22apce%22%3A1%2C%22apck%22%3A%22JHt0aW1lc3RhbXB9MDAwMDAwMDAwMDBqYQ%22%2C%22mlr%22%3A1%2C%22pathPrefix%22%3A%22%2Fcaaks%22%2C%22dns%22%3A%22c%22%2C%22ls%22%3A1%2C%22lrmc%22%3A%22551347034%22%7D/bootstrap.js?aura.attributes=%7B%22ac%22%3A%22%22%2C%22authenticated%22%3A%22false%22%2C%22brandingSetId%22%3A%22a9a4f76c-b17b-4934-9794-b3e16f09d226%22%2C%22formFactor%22%3A%22LARGE%22%2C%22isHybrid%22%3A%22false%22%2C%22language%22%3A%22ja%22%2C%22pageId%22%3A%22b399feaf-b8bf-464a-99fa-bc100cf3926b%22%2C%22publishedChangelistNum%22%3A%2234%22%2C%22schema%22%3A%22Published%22%2C%22themeLayoutType%22%3A%22Inner%22%2C%22uds%22%3A%22true%22%2C%22viewType%22%3A%22Published%22%7D",
+   "status": "200",
+   "note": "FFC page bootstrap script (component tree of page cssc01)"
+  },
+  {
+   "date": "2026-11-30T04:34:03Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_with_function_claims/assets/food_labeling_cms205_251225_04.pdf",
+   "status": "200",
+   "note": "CAA leaflet on consulting FFC notification information (2025-12-25)"
+  },
+  {
+   "date": "2026-11-30T04:34:41Z",
+   "url": "https://www.caa.go.jp/notice/other/caution_001/review_meeting_001",
+   "status": "200",
+   "note": "CAA 2024 review meeting on FFC (機能性表示食品を巡る検討会)"
+  },
+  {
+   "date": "2026-11-30T04:36:19Z",
+   "url": "https://www.caa.go.jp/notice/other/caution_001/review_meeting_001/assets/consumer_safety_cms206_240527_01.pdf",
+   "status": "200",
+   "note": "CAA review meeting report on FFC, 2024-05-27"
+  },
+  {
+   "date": "2026-11-30T04:38:17Z",
+   "url": "https://data.e-gov.go.jp/data/api/3/action/package_search?q=title:%E6%A9%9F%E8%83%BD%E6%80%A7%E8%A1%A8%E7%A4%BA%E9%A3%9F%E5%93%81&rows=20",
+   "status": "200",
+   "note": "e-Gov CKAN title query 機能性表示食品"
+  }
+ ],
+ "evidence_type_share": "stated (Kamioka H. Yakugaku Zasshi 2023;143(11):931-940): of 6,606 notifications to 2023-01-01, 6,297 (95.3%) rest on systematic reviews and 309 (4.7%) on clinical trials; the database stores the method as three check boxes (final-product clinical trial, systematic review of the final product, systematic review of the functional substance)",
+ "describing_paper": "no describing paper for the database as a resource; cite the website (accessed 2026-11-30). Papers that describe or audit it, verified on Crossref: Kamioka H, Tsutani K, Origasa H, et al. Quality of systematic reviews of the Foods with Function Claims registered at the Consumer Affairs Agency Web site in Japan: a prospective systematic review. Nutr Res 2017;40:21-31, doi 10.1016/j.nutres.2017.02.008; Kamioka H. Current status and issues on the Foods with Function Claims system in Japan: evidence of functionality of the foods. Yakugaku Zasshi 2023;143(11):931-940, doi 10.1248/yakushi.23-00121; Maeda-Yamamoto M. Development of functional agricultural products and use of a new health claim system in Japan. Trends Food Sci Technol 2017;69:324-332, doi 10.1016/j.tifs.2017.08.011; Iwatani S, Yamamoto N. Food Sci Hum Wellness 2019;8(2):96-101, doi 10.1016/j.fshw.2019.03.011",
+ "not_retrieved_because": "none of the four verified DOIs is among the 2,199 raw records of the 2026-10-10 sweep. Kamioka 2017 names the resource a Web site, not a database, and has no indexed abstract; Kamioka 2023 has neither functional food nor a resource term in title or abstract; Maeda-Yamamoto 2017 has functional foods and one occurrence of database in the abstract but a title about agricultural products and a health claim system; Iwatani 2019 has functional food but no resource term",
+ "draft_sentence": "In the Foods with Function Claims database one record is a notified product with its functional substance, the amount of that substance in the daily intake, the claim, and a flag that says whether the scientific basis is a clinical trial of the final product or a systematic review of the product or of the substance, so that it is the one surveyed resource in which dose and evidence type sit on every record, although the agency checks a notification for completeness rather than for scientific merit.",
+ "added_at_revision": true
+}

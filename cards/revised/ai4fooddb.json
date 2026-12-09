@@ -1,0 +1,55 @@
+{
+ "key": "ai4fooddb",
+ "name": "AI4FoodDB",
+ "type": "Exposure",
+ "year": "2023",
+ "scope": "includes plain foods",
+ "food_row": "dish",
+ "food_id": "name only",
+ "components": [
+  "none"
+ ],
+ "amounts": "not applicable",
+ "units": "clinical units (10^3/µL, g/dL, %, mmol/mol, mg/dL, µmol/L, UI/mL, µg/mL); kcal; kg; cm",
+ "cmp_ids": [
+  "not applicable"
+ ],
+ "entities": [
+  "biomarkers",
+  "populations"
+ ],
+ "assoc": [
+  "none"
+ ],
+ "edge": [
+  "not applicable"
+ ],
+ "source": [
+  "wet-lab"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download; GitHub",
+ "live_status": "HTTP/2 200 https://github.com/AI4Food/AI4FoodDB (2026-11-05)",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "CC BY-NC-ND 4.0 (LICENSE.md; research-only clause in README)",
+ "foods_n": "?",
+ "foods_how": "? (food images with category labels; no food list)",
+ "cmp_n": "not applicable",
+ "cmp_how": "?",
+ "assoc_n": "not applicable",
+ "assoc_how": "?",
+ "pub_n": "not applicable",
+ "pub_how": "?",
+ "confidence": "medium",
+ "adopted_from": "01 (zip audit: 100 participants exact); repo sample holds 1",
+ "bioavail": "yes (inter-individual response)",
+ "food_types": "dishes / recipes",
+ "version": "master30d97a8 (2025-06-19); release v1.1.0 (2023-07-19);",
+ "tier": "B",
+ "route_cell": "Bulk, Repo",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: github-api 200]"
+}

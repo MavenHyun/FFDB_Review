@@ -1,0 +1,523 @@
+{
+ "key": "about-herbs",
+ "name": "About Herbs, Botanicals and Other Products (MSKCC)",
+ "type": "Supplement",
+ "year": "2002",
+ "scope": "mixed",
+ "food_row": "mixed",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "organosulfur",
+  "glucosinolates",
+  "fibre / β-glucan",
+  "peptides",
+  "live strains",
+  "vitamins / minerals"
+ ],
+ "amounts": "presence only",
+ "units": "none as fields (study doses and intake amounts appear in prose, e.g., mg per day or garlic cloves per week)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "diseases",
+  "drugs",
+  "publications",
+  "plants",
+  "biomarkers"
+ ],
+ "assoc": [
+  "food or compound – associated with – disease",
+  "food – interacts with – drug",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation",
+  "direction"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "partial",
+ "neg": "yes",
+ "access": "web search only",
+ "live_status": "HTTP 200 landing page and monograph search listing (2026-11-30 04:18 and 04:20 UTC); monographs 200 at /cancer-care/integrative-medicine/herbs/<slug> and 404 at the guessed /symptom-management/.../herbs/<slug>; robots.txt 200 with Crawl-delay 10 and no Disallow on the herbs paths; aboutherbs.com 301 to the landing page",
+ "formats": [
+  "none"
+ ],
+ "licence": "not stated as a licence; every page carries © 1996–2026 Memorial Sloan Kettering Cancer Center, all rights reserved, and a copyrightHolder field in its JSON-LD; the legal disclaimer page gives medical-use and linking statements only; iDISK2.0 reports crawling the monographs after approval",
+ "foods_n": "309",
+ "foods_how": "exact (31 pages of /integrative-medicine/herbs/search, page footers read of 309 results, 309 distinct monograph slugs, 2026-11-30; the herb sub-sitemap of the same day lists 308 monograph URLs, the listing adds metabolic-therapies)",
+ "cmp_n": "n/a",
+ "cmp_how": "not applicable (no compound records; constituents are named in the mechanism of action prose)",
+ "assoc_n": "1365",
+ "assoc_how": "exact (monograph x purported-use tag pairs read from the 31 listing pages, 413 distinct use terms, 1 to 17 tags per monograph, 2026-11-30; herb-drug interactions are prose paragraphs and were not counted)",
+ "pub_n": "?",
+ "pub_how": "? (no site total; the three monographs read in full carry 73, 90 and 30 numbered references for garlic, magnesium and chaga mushroom, 2026-11-30)",
+ "confidence": "medium",
+ "adopted_from": "revision inspection of the live website 2026-11-30 (listing pages, sitemap, three monographs, about and FAQ pages), Hou 2019 and Hou 2026 for stated figures, iDISK2.0 paper for the third-party extraction",
+ "food_types": [
+  "supplements",
+  "medicinal plants",
+  "whole foods",
+  "packaged products",
+  "algae or fungi",
+  "animal or marine",
+  "fermented"
+ ],
+ "version": "no release version; each monograph carries a Last Updated date (garlic 2023-09-26, magnesium 2025-05-23, chaga mushroom 2025-12-03) and a JSON-LD dateModified; sitemap lastmod of the 308 monographs runs from 2022-10-09 to 2026-10-22 with median 2025-05-23, 267 touched since 2025-01-01; the app page states weekly updates; online since November 2002 (Hou 2019)",
+ "bioavail": "partial (absorption and kinetic effects appear in prose only, e.g., garlic lowering saquinavir plasma levels or magnesium reducing itraconazole absorption; no metabolite, kinetic, retention or inter-individual fields)",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": {
+  "doi": "10.1097/PPO.0000000000000403",
+  "title": "Practical Application of \"About Herbs\" Website: Herbs and Dietary Supplement Use in Oncology Settings",
+  "venue": "Cancer J",
+  "year": 2019,
+  "volume": "25",
+  "issue": "5",
+  "pages": "357-366",
+  "first_author": "Hou YN",
+  "pmid": "31567464",
+  "pmcid": "PMC6777855",
+  "verified": "Crossref works/10.1097/PPO.0000000000000403 fetched 2026-11-30, title and authors match",
+  "note": "a review of the website by its maintainers (about 284 supplements, online since November 2002), not a database release paper; the database itself has no describing paper, so cite this review together with the website URL https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs and the access date 2026-11-30; Hou YN et al. 2026, JMIR Cancer 12:e86073, doi 10.2196/86073 (verified Crossref 2026-11-30) states 317 entries for the About Herbs database behind the app"
+ },
+ "stated_counts": {
+  "Hou 2019 Cancer J abstract": "about 284 dietary supplements",
+  "About Herbs app page, 2026-11-30": "290 entries, updated weekly",
+  "Hou 2026 JMIR Cancer": "317 entries including herbs, minerals and vitamins",
+  "iDISK2.0 paper 2025 (crawl of the website)": "279 ingredient, 270 drug, 231 disease and 425 symptom concepts extracted",
+  "herb sub-sitemap, 2026-11-30": "308 monograph URLs"
+ },
+ "retrieval_note": "not retrievable by the 2026-10-10 sweep: the only indexed paper about the resource (Hou 2019) calls it a website and never uses database, resource, knowledge base or atlas in its title or abstract, and its topic words are dietary supplements and herb-drug interactions rather than functional food, bioactive, phytochemical or food-drug interaction; grep of the sweep raw hits for About Herbs or the DOI gives 0",
+ "sentence": "About Herbs holds one clinician-written monograph per herb, botanical, vitamin, mineral or branded product, summarizing purported uses, mechanism of action, adverse reactions and herb-drug interactions from the literature with numbered references, and it is the only resource here whose assertions are reviewed prose rather than fields, so its content reaches other databases only after text extraction~\\cite{hou2019}.",
+ "probe": [
+  {
+   "date": "2026-11-30T04:20:53Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs",
+   "note": "About Herbs landing page"
+  },
+  {
+   "date": "2026-11-30T04:20:55Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search",
+   "note": "About Herbs monograph search listing"
+  },
+  {
+   "date": "2026-11-30T04:20:55Z",
+   "url": "https://www.mskcc.org/robots.txt",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/robots.txt",
+   "note": "mskcc robots.txt"
+  },
+  {
+   "date": "2026-11-30T04:20:56Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/turmeric",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/turmeric",
+   "note": "sample monograph (turmeric)"
+  },
+  {
+   "date": "2026-11-30T04:20:58Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=1",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=1",
+   "note": "search listing page=1 (guessed pagination)"
+  },
+  {
+   "date": "2026-11-30T04:27:16Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/about-herbs",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/about-herbs",
+   "note": "About Herbs: about page"
+  },
+  {
+   "date": "2026-11-30T04:27:28Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/herbs-botanicals-other-products-faqs",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/herbs-botanicals-other-products-faqs",
+   "note": "About Herbs: FAQ page"
+  },
+  {
+   "date": "2026-11-30T04:27:40Z",
+   "url": "https://www.mskcc.org/legal-disclaimer",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/legal-disclaimer",
+   "note": "MSKCC legal disclaimer (terms)"
+  },
+  {
+   "date": "2026-11-30T04:27:51Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/garlic",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/garlic",
+   "note": "monograph garlic"
+  },
+  {
+   "date": "2026-11-30T04:28:02Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/magnesium",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/magnesium",
+   "note": "monograph magnesium"
+  },
+  {
+   "date": "2026-11-30T04:28:13Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/chaga-mushroom",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/chaga-mushroom",
+   "note": "monograph chaga-mushroom"
+  },
+  {
+   "date": "2026-11-30T04:28:24Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=0",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=0",
+   "note": "search listing page=0"
+  },
+  {
+   "date": "2026-11-30T04:28:34Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=1",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=1",
+   "note": "search listing page=1"
+  },
+  {
+   "date": "2026-11-30T04:28:45Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=2",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=2",
+   "note": "search listing page=2"
+  },
+  {
+   "date": "2026-11-30T04:28:55Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=3",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=3",
+   "note": "search listing page=3"
+  },
+  {
+   "date": "2026-11-30T04:29:06Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=4",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=4",
+   "note": "search listing page=4"
+  },
+  {
+   "date": "2026-11-30T04:29:21Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=5",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=5",
+   "note": "search listing page=5"
+  },
+  {
+   "date": "2026-11-30T04:29:37Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=6",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=6",
+   "note": "search listing page=6"
+  },
+  {
+   "date": "2026-11-30T04:29:47Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=7",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=7",
+   "note": "search listing page=7"
+  },
+  {
+   "date": "2026-11-30T04:29:58Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=8",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=8",
+   "note": "search listing page=8"
+  },
+  {
+   "date": "2026-11-30T04:30:08Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=9",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=9",
+   "note": "search listing page=9"
+  },
+  {
+   "date": "2026-11-30T04:30:19Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=10",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=10",
+   "note": "search listing page=10"
+  },
+  {
+   "date": "2026-11-30T04:30:29Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=11",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=11",
+   "note": "search listing page=11"
+  },
+  {
+   "date": "2026-11-30T04:30:39Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=12",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=12",
+   "note": "search listing page=12"
+  },
+  {
+   "date": "2026-11-30T04:30:50Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=13",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=13",
+   "note": "search listing page=13"
+  },
+  {
+   "date": "2026-11-30T04:31:00Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=14",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=14",
+   "note": "search listing page=14"
+  },
+  {
+   "date": "2026-11-30T04:31:11Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=15",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=15",
+   "note": "search listing page=15"
+  },
+  {
+   "date": "2026-11-30T04:31:21Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=16",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=16",
+   "note": "search listing page=16"
+  },
+  {
+   "date": "2026-11-30T04:31:32Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=17",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=17",
+   "note": "search listing page=17"
+  },
+  {
+   "date": "2026-11-30T04:31:42Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=18",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=18",
+   "note": "search listing page=18"
+  },
+  {
+   "date": "2026-11-30T04:31:53Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=19",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=19",
+   "note": "search listing page=19"
+  },
+  {
+   "date": "2026-11-30T04:32:03Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=20",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=20",
+   "note": "search listing page=20"
+  },
+  {
+   "date": "2026-11-30T04:32:14Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=21",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=21",
+   "note": "search listing page=21"
+  },
+  {
+   "date": "2026-11-30T04:32:24Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=22",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=22",
+   "note": "search listing page=22"
+  },
+  {
+   "date": "2026-11-30T04:32:34Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=23",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=23",
+   "note": "search listing page=23"
+  },
+  {
+   "date": "2026-11-30T04:32:45Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=24",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=24",
+   "note": "search listing page=24"
+  },
+  {
+   "date": "2026-11-30T04:32:55Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=25",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=25",
+   "note": "search listing page=25"
+  },
+  {
+   "date": "2026-11-30T04:33:06Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=26",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=26",
+   "note": "search listing page=26"
+  },
+  {
+   "date": "2026-11-30T04:33:16Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=27",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=27",
+   "note": "search listing page=27"
+  },
+  {
+   "date": "2026-11-30T04:33:22Z",
+   "url": "https://www.aboutherbs.com/",
+   "status": "301",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs",
+   "note": null
+  },
+  {
+   "date": "2026-11-30T04:33:27Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=28",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=28",
+   "note": "search listing page=28"
+  },
+  {
+   "date": "2026-11-30T04:33:37Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=29",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=29",
+   "note": "search listing page=29"
+  },
+  {
+   "date": "2026-11-30T04:33:47Z",
+   "url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=30",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/diagnosis-treatment/symptom-management/integrative-medicine/herbs/search?page=30",
+   "note": "search listing page=30"
+  },
+  {
+   "date": "2026-11-30T04:39:44Z",
+   "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/garlic",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/garlic",
+   "note": "monograph garlic (real path)"
+  },
+  {
+   "date": "2026-11-30T04:39:54Z",
+   "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/magnesium",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/magnesium",
+   "note": "monograph magnesium (real path)"
+  },
+  {
+   "date": "2026-11-30T04:40:05Z",
+   "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom",
+   "note": "monograph chaga-mushroom (real path)"
+  },
+  {
+   "date": "2026-11-30T04:40:15Z",
+   "url": "https://www.mskcc.org/sitemap.xml",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/sitemap.xml",
+   "note": "sitemap index"
+  },
+  {
+   "date": "2026-11-30T04:40:27Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=custom",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=custom",
+   "note": "sub-sitemap 1"
+  },
+  {
+   "date": "2026-11-30T04:40:38Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=nomograms",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=nomograms",
+   "note": "sub-sitemap 2"
+  },
+  {
+   "date": "2026-11-30T04:40:49Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=association",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=association",
+   "note": "sub-sitemap 3"
+  },
+  {
+   "date": "2026-11-30T04:41:00Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=bio_clinical",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=bio_clinical",
+   "note": "sub-sitemap 4"
+  },
+  {
+   "date": "2026-11-30T04:41:11Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=bio_research",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=bio_research",
+   "note": "sub-sitemap 5"
+  },
+  {
+   "date": "2026-11-30T04:41:23Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=card",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=card",
+   "note": "sub-sitemap 6"
+  },
+  {
+   "date": "2026-11-30T04:41:34Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=course",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=course",
+   "note": "sub-sitemap 7"
+  },
+  {
+   "date": "2026-11-30T04:41:46Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=disease",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=disease",
+   "note": "sub-sitemap 8"
+  },
+  {
+   "date": "2026-11-30T04:41:57Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=doctor",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=doctor",
+   "note": "sub-sitemap 9"
+  },
+  {
+   "date": "2026-11-30T04:42:08Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=download",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=download",
+   "note": "sub-sitemap 10"
+  },
+  {
+   "date": "2026-11-30T04:42:19Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=elective_program",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=elective_program",
+   "note": "sub-sitemap 11"
+  },
+  {
+   "date": "2026-11-30T04:42:30Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=event",
+   "status": "404",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&amp;type=event",
+   "note": "sub-sitemap 12"
+  },
+  {
+   "date": "2026-11-30T04:44:38Z",
+   "url": "https://www.mskcc.org/sitemap.xml?entity_type=node&type=herb",
+   "status": "200",
+   "final_url": "https://www.mskcc.org/sitemap.xml?entity_type=node&type=herb",
+   "note": "herb sub-sitemap (node type herb)"
+  }
+ ],
+ "added_at_revision": true
+}

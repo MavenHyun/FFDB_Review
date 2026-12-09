@@ -1,0 +1,597 @@
+[
+ {
+  "title": "IRACEMA: A Database Management System for Bioactive Compounds",
+  "list": "t1",
+  "mapped_to": [
+   "IRACEMA"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1021/acsomega.5c11939"
+ },
+ {
+  "title": "Sanjeevani: A manually curated anti-cancerous phytochemical database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.64898/2026.06.15.732344"
+ },
+ {
+  "title": "A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1038/s41538-025-00680-9"
+ },
+ {
+  "title": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database",
+  "list": "t1",
+  "mapped_to": [
+   "Epi Food Chemical Database"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1021/acsomega.4c03321"
+ },
+ {
+  "title": "PFDB: Polyphenol Family Database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.21203/rs.3.rs-5665767/v1"
+ },
+ {
+  "title": "PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste",
+  "list": "t1",
+  "mapped_to": [
+   "PhInd"
+  ],
+  "status": "build34",
+  "verified_doi": "10.3390/antiox13010097"
+ },
+ {
+  "title": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties",
+  "list": "t1",
+  "mapped_to": [
+   "Probio-Ichnos"
+  ],
+  "status": "build34",
+  "verified_doi": "10.3390/microorganisms12101955"
+ },
+ {
+  "title": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.20517/mrr.2021.13"
+ },
+ {
+  "title": "FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data",
+  "list": "t1",
+  "mapped_to": [
+   "FooDrugs"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/database/baad075"
+ },
+ {
+  "title": "GENA: A knowledge graph for nutrition and mental health",
+  "list": "t1",
+  "mapped_to": [
+   "GENA"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.jbi.2023.104460"
+ },
+ {
+  "title": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health",
+  "list": "t1",
+  "mapped_to": [
+   "KG4NH"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1109/jbhi.2023.3338356"
+ },
+ {
+  "title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition",
+  "list": "t1",
+  "mapped_to": [
+   "ForestFoodKG"
+  ],
+  "status": "build34",
+  "verified_doi": "10.3390/foods14244186"
+ },
+ {
+  "title": "Data insights from a Moroccan phytochemical database (MPDB)",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.6026/973206300191217"
+ },
+ {
+  "title": "ChemFOnt: the chemical functional ontology resource",
+  "list": "t1",
+  "mapped_to": [
+   "ChemFOnt"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/nar/gkac919"
+ },
+ {
+  "title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": null
+ },
+ {
+  "title": "Bioactive milk peptides: an updated comprehensive overview and database",
+  "list": "t1",
+  "mapped_to": [
+   "MBPDB (Milk Bioactive Peptide Database)"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1080/10408398.2023.2240396"
+ },
+ {
+  "title": "BioPepDB: an integrated data platform for food-derived bioactive peptides",
+  "list": "t1",
+  "mapped_to": [
+   "BioPepDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1080/09637486.2018.1446916"
+ },
+ {
+  "title": "PlantPepDB: A manually curated plant peptide database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1038/s41598-020-59165-2"
+ },
+ {
+  "title": "MFPPDB: a comprehensive multi-functional plant peptide database",
+  "list": "t1",
+  "mapped_to": [
+   "MFPPDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.3389/fpls.2023.1224394"
+ },
+ {
+  "title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements",
+  "list": "t1",
+  "mapped_to": [
+   "ePlantLIBRA"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.foodchem.2015.03.126"
+ },
+ {
+  "title": "NutriGenomeDB: a nutrigenomics exploratory and analytical platform",
+  "list": "t1",
+  "mapped_to": [
+   "NutriGenomeDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/database/baz097"
+ },
+ {
+  "title": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds",
+  "list": "t1",
+  "mapped_to": [
+   "TBC2health"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/bib/bbw055"
+ },
+ {
+  "title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols",
+  "list": "t1",
+  "mapped_to": [
+   "ToxDP2"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.foodchem.2021.131350"
+ },
+ {
+  "title": "IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1021/acsomega.3c00156"
+ },
+ {
+  "title": "Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk",
+  "list": "t1",
+  "mapped_to": [
+   "Exposome-Explorer 2.0"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/nar/gkz1009"
+ },
+ {
+  "title": "Enriching the FIDEO ontology with food-drug interactions from online knowledge sources",
+  "list": "t1",
+  "mapped_to": [
+   "FIDEO"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1186/s13326-024-00302-5"
+ },
+ {
+  "title": "FoodOn: a harmonized food ontology to increase global food traceability",
+  "list": "t1",
+  "mapped_to": [
+   "FoodOn"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1038/s41538-018-0032-6"
+ },
+ {
+  "title": "The iLABdb: a web-based integrated lactic acid bacteria database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1016/j.scib.2023.09.016"
+ },
+ {
+  "title": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1021/acs.jcim.4c00995"
+ },
+ {
+  "title": "AICD: an integrated anti-inflammatory compounds database for drug discovery",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1038/s41598-019-44227-x"
+ },
+ {
+  "title": "KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding",
+  "list": "t1",
+  "mapped_to": [
+   "KG-DFI"
+  ],
+  "status": "build34",
+  "verified_doi": "10.34133/csbj.0205"
+ },
+ {
+  "title": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3389/fphar.2025.1569127"
+ },
+ {
+  "title": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1016/j.compbiomed.2025.110760"
+ },
+ {
+  "title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1016/j.foodchem.2025.146548"
+ },
+ {
+  "title": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1021/acs.jafc.1c04555"
+ },
+ {
+  "title": "sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1007/s11030-025-11215-5"
+ },
+ {
+  "title": "KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1093/pcp/pct176"
+ },
+ {
+  "title": "Modernization of the National Institutes of Health Dietary Supplement Label Database",
+  "list": "t1",
+  "mapped_to": [
+   "NIH Dietary Supplement Label Database (DSLD)"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.jfca.2021.104058"
+ },
+ {
+  "title": "Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1093/jn/nxy092"
+ },
+ {
+  "title": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3390/ijms19102955"
+ },
+ {
+  "title": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1093/nar/gkae1037"
+ },
+ {
+  "title": "FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3389/fdata.2020.00012"
+ },
+ {
+  "title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1093/database/bap024"
+ },
+ {
+  "title": "PhytoHub: a curated database of dietary phytochemicals and their human metabolites",
+  "list": "t1",
+  "mapped_to": [
+   "PhytoHub"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.tjnut.2026.101461"
+ },
+ {
+  "title": "Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.6026/97320630010592"
+ },
+ {
+  "title": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3390/foods10102496"
+ },
+ {
+  "title": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1093/nar/gku1141"
+ },
+ {
+  "title": "FooDB",
+  "list": "t1",
+  "mapped_to": [
+   "FooDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.mex.2025.103691"
+ },
+ {
+  "title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3390/foods13132144"
+ },
+ {
+  "title": "BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer",
+  "list": "t1",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1093/database/baad036"
+ },
+ {
+  "title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database",
+  "list": "t2",
+  "mapped_to": [
+   "Phenol-Explorer 3.0"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/database/bat070"
+ },
+ {
+  "title": "AODB: A comprehensive database for antioxidants including small molecules, peptides and proteins",
+  "list": "t2",
+  "mapped_to": [
+   "AODB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.foodchem.2023.135992"
+ },
+ {
+  "title": "FARFOOD: a database of potential interactions between food compounds and drugs",
+  "list": "t2",
+  "mapped_to": [
+   "FARFOOD"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1186/s13040-025-00493-2"
+ },
+ {
+  "title": "InterPAD is a database of drug-drug interaction between phytochemicals and anticancer drugs",
+  "list": "t2",
+  "mapped_to": [
+   "InterPAD"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1038/s41598-025-10240-6"
+ },
+ {
+  "title": "AI4FoodDB: a database for personalized e-Health nutrition and lifestyle through wearable devices and artificial intelligence",
+  "list": "t2",
+  "mapped_to": [
+   "AI4FoodDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1093/database/baad049"
+ },
+ {
+  "title": "Food4healthKG: Knowledge graphs for food recommendations based on gut microbiota and mental health",
+  "list": "t2",
+  "mapped_to": [
+   "Food4healthKG"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1016/j.artmed.2023.102677"
+ },
+ {
+  "title": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+  "list": "t2",
+  "mapped_to": [
+   "PepLab Platform"
+  ],
+  "status": "build34",
+  "verified_doi": null
+ },
+ {
+  "title": "FoodMicroDB: A microbiome database for composition and time-series research in food",
+  "list": "t2",
+  "mapped_to": [
+   "FoodMicroDB"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1002/imo2.40"
+ },
+ {
+  "title": "ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1093/bioadv/vbad153"
+ },
+ {
+  "title": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "also_see",
+  "verified_doi": "10.1093/bib/bbab477"
+ },
+ {
+  "title": "Herb-drug interaction resources: The PHYDGI database",
+  "list": "t2",
+  "mapped_to": [
+   "PHYDGI"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1039/d4sc04107k"
+ },
+ {
+  "title": "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food",
+  "list": "t2",
+  "mapped_to": [
+   "NICE-Food KG"
+  ],
+  "status": "build34",
+  "verified_doi": null
+ },
+ {
+  "title": "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": null
+ },
+ {
+  "title": "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+  "list": "t2",
+  "mapped_to": [
+   "IMPPAT 3.0"
+  ],
+  "status": "build34",
+  "verified_doi": "10.1007/s13659-026-00614-2"
+ },
+ {
+  "title": "GRAYU: graph-based database integrating Ayurvedic formulations, medicinal plants, phytochemicals and diseases",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3389/fphar.2025.1727224"
+ },
+ {
+  "title": "New developments for the database PhytoHub 2.0 on plant food bioactives",
+  "list": "t2",
+  "mapped_to": [
+   "PhytoHub"
+  ],
+  "status": "build34",
+  "verified_doi": null
+ },
+ {
+  "title": "From language models to large-scale food and biomedical knowledge graphs",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1038/s41598-023-34981-4"
+ },
+ {
+  "title": "ONMR: an orthopedic and nutritional Mendelian randomization database",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1038/s41538-025-00562-0"
+ },
+ {
+  "title": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3390/nu18101508"
+ },
+ {
+  "title": "PlantMolecularTasteDB: A Database of Taste Active Phytochemicals",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3389/fphar.2021.751712"
+ },
+ {
+  "title": "AVPCD: a plant-derived medicine database of antiviral phytochemicals",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1093/database/baad056"
+ },
+ {
+  "title": "Dietary supplement databases: Public health tools",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": null
+ },
+ {
+  "title": "A critical assessment of bioactive compounds databases",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.1080/17568919.2024.2342203"
+ },
+ {
+  "title": "Systematic review on phytochemicals structure and activity databases",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": "10.3390/ijms27177512"
+ },
+ {
+  "title": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+  "list": "t2",
+  "mapped_to": [],
+  "status": "dropped",
+  "verified_doi": null
+ }
+]

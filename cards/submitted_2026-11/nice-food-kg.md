@@ -1,0 +1,38 @@
+# NICE-Food KG — verified card
+
+- type: Knowledge graph (prior confirmed; RDF/Turtle graph in Apache Jena Fuseki, integrating four Dutch national datasets — LEDA branded foods, KAP contaminant monitoring, NEVO composition, LCA environmental impact; not held locally, paper not held — reconciled from the two inspections and the reading card bindt2026)
+- scope stance: compositional, no functional-food concept (nutrients, ingredients, contaminants and environmental indicators; no bioactive, health or disease layer; stated use cases are protein transition, sustainability, food safety)
+- food row granularity: generic food (NEVO and LCA `FoodItem`; 21 LEDA branded `FoodProduct` meat/fish-alternative products also present, with product names generalised for confidentiality)
+- food identifier: FoodOn (1,956 of 2,445 food items mapped to 1,222 FoodOn classes; KAP additionally keys foods by 339 literal FoodEx2 codes — a second scheme, per 02)
+- component classes: carotenoids, fibre / β-glucan, fatty acids, vitamins / minerals (NEVO nutrients, CDNO-annotated); contaminants (pesticides, heavy metals, mycotoxins; ChEBI-annotated) are not a form class
+- amounts: mixed (nutrient, contaminant and impact values are quantified with OM-2 units; LEDA ingredient edges are presence-only; 39,755 of 48,390 KAP samples below detection limit were imputed to half LOQ and averaged)
+- units: om:gramPerHectogram, om:milligramPerHectogram, kcal and kJ per 100 g, µg (NEVO/LEDA); mg/kg in paper and `PG/G` stored unit reached via Measure→Unit (KAP, per 02); kg CO2 eq, kg P eq, kg N eq, kg SO2 eq, m2a crop eq, m3 (LCA)
+- compound identifiers: ChEBI
+- other entities: nutrients, plants (organism of origin via FoodOn/NCBITaxon relations; 02 saw 25 taxon URIs in the derived CSV); environmental-impact indicators and sampling observations are not form types
+- associations: food – contains – compound (nutrient, ingredient, contaminant)
+- edge qualifiers: amount (with OM-2 unit; KAP values carry sample/observation structure). No citation, dose, evidence type, confidence score or PMID per edge.
+- source of records: aggregated from other databases (LEDA, KAP, NEVO 2021/2023, RIVM LCA 2024; upstream laboratory measurements are not re-expressed as wet-lab records)
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: ? (below-LOD contaminant samples are imputed rather than stored as non-detects; whether an imputation flag survives in the graph is not stated)
+- access: bulk download (Zenodo record 18450818, v3, published 2026-02-03, CC BY 4.0, per 02) plus GitHub pipeline and analysis code (`rivm-syso/nicekg_processing`, `nicekg_analysis`). Earlier records 15837271 (placeholder `to_be_uploaded.txt`) and 16369979 (restricted) explain inspector 01's failure to obtain files. Live probe `https://zenodo.org/records/18450818` → HTTP/1.1 200 OK on 2026-11-05.
+- formats: OWL/RDF (Turtle), CSV/TSV (derived query output in the analysis repo)
+- licence: Zenodo dataset v3 CC BY 4.0; code EUPL-1.2 (both inspectors); article CC BY 4.0; data licence not named in the paper
+- counts:
+  - foods: 1,956 FoodOn-mapped food items of 2,445 considered, 1,222 instantiated FoodOn classes (stated; paper Table 1 / §3.1 per 01 and reading card) | 656 typed food URIs in the four received v3 TTL files — FoodItem 635 (LEDA 270, NEVO23 16, LCA 349) + FoodProduct 21 — and 8,251 KAP features-of-interest keyed by FoodEx2 (exact per 02, received files only). Adopted 1,956 stated; the v3 files are a different, smaller cut (the NEVO file is named "NEVO23" and holds 16 FoodItem URIs).
+  - compounds: ? (paper: 232 KAP chemical variables; 02: 130 NEVO nutrient URIs, 8 LEDA; no merged chemical total)
+  - associations/triples: 1,828,928 RDF triples excluding FoodOn (stated; paper — the four listed subgraphs LEDA 3,195 + KAP 203,406 + NEVO 1,594,191 + LCA 27,936 sum to 1,828,728, a 200-triple gap, per 01) | per-file unique triples in received v3 TTLs: LEDA 3,172, NEVO23 17,388, LCA 27,936, KAP 262,815 = 311,311 (exact per 02, RDFLib). Adopted 1,828,928 stated for the published KG; the v3 deposit measured by 02 differs in every subgraph but LCA (27,936 exact match), so version drift is certain.
+  - publications: ? (not applicable — no publication entities)
+- disagreements resolved:
+  - access: 01=GitHub | 02=bulk download → adopted bulk download + GitHub (02 found the open v3 record; 01 saw only the placeholder and restricted records; the probe confirms the v3 record is live)
+  - formats: 01=(blank) | 02=CSV/TSV, OWL/RDF → adopted 02
+  - foods coverage: 01=whole foods, packaged | 02=seven categories → adopted whole foods, packaged (LEDA), with NEVO breadth as 02 says
+  - food_row: 01=? | 02=generic food → adopted generic food, branded 21 noted
+  - amounts: 01=quantified | 02=mixed → adopted mixed (LEDA ingredient edges carry no amount)
+  - units: 01=g/100 g, mg/kg, kg CO2 eq/kg | 02=OM-2 unit list incl. PG/G → merged; 02's list is from the files
+  - components: 01=vitamins/minerals, fibre | 02=adds carotenoids, fatty acids → adopted 02 (NEVO carries both)
+  - ev_field: 01=? | 02=no → adopted no
+  - s_foods: 01=1,956 stated | 02=656 exact (received files) → adopted 1,956 stated for the paper's KG; 02's figure retained as the v3 measurement
+  - s_assoc: 01=1,828,928 stated | 02=311,311 exact (received files) → adopted stated; drift recorded
+  - version: 01=Zenodo 2025-07, GitHub push 2026-02-08 | 02=Zenodo 18450818 v3 2026-02-03; analysis main 79fca6c → adopted 02
+- confidence: medium (paper well read via the reading card; deposit live; but the triple counts measured by 02 on v3 files do not match the paper and could not be re-measured here)
+- notes: Not a functional-food resource — no health or bioactivity layer; useful to the review only as the current frontier of multi-axis food KGs and for the FoodOn-alignment recipe (text-embedding-ada-002 candidate ranking with human selection). Exact FoodOn class overlap across the four subgraphs is five classes, the paper's own sparsity warning. KAP contaminant concentrations are partly imputed (half LOQ) and averaged, so they must not be cited as measured values. The Zenodo deposit history (placeholder → restricted → open v3) means inspections dated before 2026-02 will report it as unavailable.

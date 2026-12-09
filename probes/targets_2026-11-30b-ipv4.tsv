@@ -1,0 +1,4 @@
+resource	role	variant	url	source	nov_status
+S3 SciFoodNER model	data	primary-ipv4	https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	pass a: Network is unreachable; host has A and AAAA records and this machine has no IPv6 route, so the IPv4 path is tried alone	unreachable
+S3 SciFoodNER model	landing	host-root-ipv4	https://portal.ijs.si/	same, host root	unreachable
+TBC2health	landing	primary-ipv4	http://camellia.ahau.edu.cn/TBC2health	host has an AAAA record; IPv4-only control (pass a answered 503)	unreachable

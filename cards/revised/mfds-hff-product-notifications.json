@@ -1,0 +1,165 @@
+{
+ "key": "mfds-hff-product-notifications",
+ "name": "MFDS Health Functional Food product notification register (건강기능식품 품목제조신고)",
+ "type": "Regulatory register",
+ "year": "2004",
+ "scope": "modified or formulated only",
+ "food_row": "branded product",
+ "food_id": "none (register-assigned item report number only)",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "phytosterols",
+  "fatty acids",
+  "terpenoids",
+  "organosulfur",
+  "live strains",
+  "postbiotics",
+  "vitamins / minerals"
+ ],
+ "amounts": "mixed (marker compound content specification per product; ingredient lists without amounts, formulation ratios excluded)",
+ "units": "mg or g per labeled amount (표시량) with an 80 to 120 percent tolerance, CFU/g, mg/kg limits for contaminants; intake directions as free text",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "plants",
+  "microbes",
+  "populations",
+  "drugs"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "food – interacts with – drug"
+ ],
+ "edge": [
+  "dose",
+  "direction",
+  "population"
+ ],
+ "source": [
+  "product labels"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "API key required; web search only",
+ "live_status": "HTTP/1.1 200 https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHF.do (2026-11-30); POST searchHomeHFProc.do 200 with the body 크롤링 제한 (crawling restricted); API sample calls 200 (I0030, C003, I0310)",
+ "formats": [
+  "JSON",
+  "XML"
+ ],
+ "licence": "KOGL type not stated; data.go.kr license field reads 이용허락범위 제한 없음 (no restriction, free of charge); MFDS copyright policy allows free use of public works with source attribution (Copyright Act Articles 24-2 and 37)",
+ "foods_n": "46567",
+ "foods_how": "stated (total_count of API services I0030 and C003 on 2026-11-30, all notified items including export-only and production-ended ones; the MFDS 2025 production statistics state 46,208 products at the end of 2025, of which 3,790 of the individually recognized type, and 613 manufacturers)",
+ "cmp_n": "?",
+ "cmp_how": "? (functional, other and capsule raw materials are listed per product by name; distinct names not countable from five sample rows)",
+ "assoc_n": "?",
+ "assoc_how": "? (one claim text and one ingredient list per product; 316,747 product-year production report rows in service I0310, stated)",
+ "pub_n": "0",
+ "pub_how": "exact (no citation field)",
+ "confidence": "medium",
+ "adopted_from": "revision, one annotator, 2026-11-30 (API totals and five sample rows per service; the portal blocks scripted search)",
+ "food_types": [
+  "supplements",
+  "packaged products",
+  "fermented",
+  "medicinal plants",
+  "algae or fungi",
+  "animal or marine"
+ ],
+ "version": "API as of 2026-11-30 (service I0030 opened 2014-12-11, service page last modified 2021-07-23, sample records updated to 2026-07-21); data.go.kr metadata modified 2025-08-26",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:19:20Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHF.do",
+   "status": "200",
+   "note": "product search page, all notified items including export-only ones, Total shown after a JavaScript search"
+  },
+  {
+   "date": "2026-11-30T04:19:20Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFDetail.do",
+   "status": "200",
+   "note": "product detail template with functional, other and capsule raw materials and a 의약품 병용섭취 주의사항 (drug co-intake caution) lookup"
+  },
+  {
+   "date": "2026-11-30T04:30:47Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHFProc.do",
+   "status": "200",
+   "note": "POST empty search as the page's own call; body is a 'Basic Sample 크롤링 제한' page, no JSON; not worked around"
+  },
+  {
+   "date": "2026-11-30T04:24:35Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/selectDrugUsjntIntkInfo.do",
+   "status": "200",
+   "note": "GET returns 2 bytes; the endpoint expects a POST with a product ledger number; not inspected"
+  },
+  {
+   "date": "2026-11-30T04:27:10Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I0030/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 품목제조 신고사항 현황, total_count 46567, 25 fields including PRIMARY_FNCLTY, STDR_STND, RAWMTRL_NM, INDIV_RAWMTRL_NM, PRODUCTION"
+  },
+  {
+   "date": "2026-11-30T04:27:11Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/C003/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 품목제조신고(원재료), total_count 46567, full raw material list per product"
+  },
+  {
+   "date": "2026-11-30T04:43:25Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I0310/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 생산실적 보고 품목 현황, total_count 316747 (product by year production reports)"
+  },
+  {
+   "date": "2026-11-30T04:30:42Z",
+   "url": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I0030",
+   "status": "200",
+   "note": "service page: opened 2014-12-11, modified 2021-07-23, call limit 1000, update 상시"
+  },
+  {
+   "date": "2026-11-30T04:41:33Z",
+   "url": "https://www.foodsafetykorea.go.kr/api/searchDatasetList.do",
+   "status": "200",
+   "note": "POST dataset list; 16 health functional food services documented (I-0020, I-0040, I-0050, I0030, I0310, I0630, I0760, I0960, I1140, I1190, I1290, I2710, I2822, I2839, I2860, C003)"
+  },
+  {
+   "date": "2026-11-30T04:22:30Z",
+   "url": "https://www.data.go.kr/data/15061756/openapi.do",
+   "status": "200",
+   "note": "data.go.kr 건강기능식품 품목제조신고(원재료), API type LINK, free, 이용허락범위 제한 없음, modified 2025-08-26"
+  },
+  {
+   "date": "2026-11-30T04:22:31Z",
+   "url": "https://www.data.go.kr/data/15058865/openapi.do",
+   "status": "200",
+   "note": "data.go.kr 건강기능식품 품목제조 신고사항 현황 (same terms)"
+  },
+  {
+   "date": "2026-11-30T04:27:07Z",
+   "url": "https://www.data.go.kr/tcs/dss/selectDataSetList.do?dType=FILE&keyword=건강기능식품",
+   "status": "200",
+   "note": "file-type search, 396 results, none is the notification register (labeling standard, adverse events, local sales-business lists)"
+  },
+  {
+   "date": "2026-11-30T04:30:49Z",
+   "url": "https://data.mfds.go.kr/OPCAA01F01/search?taskDivsDtlCd=1",
+   "status": "200",
+   "note": "MFDS data portal, 22 health functional food datasets; downloads require login"
+  },
+  {
+   "date": "2026-11-30T04:35:32Z",
+   "url": "https://www.mfds.go.kr/brd/m_374/down.do?brd_id=stat0018&seq=30211&data_tp=A&file_seq=1",
+   "status": "200",
+   "note": "2025 production statistics PDF (799 pages), held; 46,208 products at end of 2025 (p. 667), 3,790 individually recognized type (p. 670), 613 manufacturers (p. 614)"
+  }
+ ],
+ "added_at_revision": true
+}

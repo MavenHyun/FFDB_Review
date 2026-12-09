@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite the article below and this deposit."
+type: dataset
+title: "Data deposit for the review \"Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications\" (Journal of Nutrition and Health, manuscript JNH-26-0046)"
+authors:
+  - family-names: Gim
+    given-names: Mogan
+    affiliation: "Department of Biomedical Engineering, Hankuk University of Foreign Studies, Yongin, Republic of Korea"
+    orcid: "https://orcid.org/0000-0002-6458-7723"
+  - family-names: Mo
+    given-names: Yesong
+    affiliation: "Department of Information Convergence Engineering, Pusan National University, Busan, Republic of Korea"
+    orcid: "https://orcid.org/0009-0000-1119-8719"
+  - family-names: Choi
+    given-names: Donghee
+    affiliation: "School of Computer Science and Engineering, Pusan National University, Busan, Republic of Korea"
+    orcid: "https://orcid.org/0000-0002-8857-9680"
+  - family-names: Park
+    given-names: Donghyeon
+    affiliation: "Department of Artificial Intelligence and Data Science, Sejong University, Seoul, Republic of Korea"
+    orcid: "https://orcid.org/0000-0002-9456-9366"
+repository-code: "https://github.com/MavenHyun/FFDB_Review"
+license: CC-BY-4.0
+keywords:
+  - functional food
+  - functional food database
+  - food composition database
+  - bioactive compounds
+  - precision nutrition
+  - knowledge graph
+  - database survey
+  - data deposit
+abstract: "Survey records behind the review of functional food databases submitted to the Journal of Nutrition and Health (manuscript JNH-26-0046): the reconciled card of each of the 60 surveyed resources with its per-field provenance, the two annotators' completed inspection forms for the 43 resources of the submitted set and their per-field agreement, every HTTP access probe of November 2026 with the Internet Archive, certificate and name-resolution checks, the literature search (150 queries with hit counts and the raw record lists) and the registry screens, the reference-list verification report, the eight-criterion scores and the cell coding of the schema-coverage heatmap (Figure 3 of the article), and the scripts that compute the figures quoted in the text and draw the heatmap. Our own files only; no third-party database export is included."
+preferred-citation:
+  type: article
+  title: "Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications"
+  authors:
+    - family-names: Gim
+      given-names: Mogan
+      orcid: "https://orcid.org/0000-0002-6458-7723"
+    - family-names: Mo
+      given-names: Yesong
+      orcid: "https://orcid.org/0009-0000-1119-8719"
+    - family-names: Choi
+      given-names: Donghee
+      orcid: "https://orcid.org/0000-0002-8857-9680"
+    - family-names: Park
+      given-names: Donghyeon
+      orcid: "https://orcid.org/0000-0002-9456-9366"
+  journal: "Journal of Nutrition and Health"
+  status: submitted
+  notes: "Manuscript JNH-26-0046, second revision under review (December 2026)."

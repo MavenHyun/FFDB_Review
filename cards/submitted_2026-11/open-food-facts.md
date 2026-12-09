@@ -1,0 +1,33 @@
+# Open Food Facts — verified card
+- type: Product label
+- scope stance: compositional, no functional-food concept (packaged products as sold, including plain staples; label tags such as en:organic exist but no functional-food class)
+- food row granularity: branded product (one row per GTIN/EAN barcode)
+- food identifier: none (barcode in `code`, 100 % filled; internal `en:` taxonomy tags; no FoodOn, FoodEx2 or FDC)
+- component classes: vitamins / minerals (vitamin-a … molybdenum, iodine columns), fibre / β-glucan (`fiber_100g`, `soluble-fiber_100g`, `beta-glucan_100g`), fatty acids (≈40 individual fatty-acid columns), carotenoids (`beta-carotene_100g`), alkaloids (`caffeine_100g`). No polyphenol, phytosterol, glucosinolate or strain column among the 123 `*_100g` fields.
+- amounts: mixed (nutrients quantified per 100 g/ml; ingredients mostly presence as tags, percent only sometimes)
+- units: g, mg, µg per 100 g or 100 ml; kJ/kcal per 100 g; `serving_size`/`serving_quantity` stored separately; alcohol % vol
+- compound identifiers: none (verified: no chemical, taxonomic or bibliographic identifier in the 211 columns)
+- other entities: nutrients (123 columns); brands, countries, packaging, NOVA/Nutri-Score are descriptors, not form entities
+- associations: food – contains – compound (declared nutrient per 100 g; ingredient tags)
+- edge qualifiers: amount
+- source of records: crowdsourced (contributor scans and photos), product labels (manufacturer-submitted data via the producers platform); Nutri-Score/NOVA/estimated fields are derived, not records
+- evidence-type field: no
+- negative results recorded: no
+- access: bulk download (CSV, JSONL, MongoDB dump, Parquet on Hugging Face) + API (rate-limited); live probe https://world.openfoodfacts.org/ → HTTP/2 200 (2026-11-05)
+- formats: CSV/TSV (held), JSON (JSONL dump, API), OWL/RDF (RDF export on the data page, per inspector 02), XLSX (search-result export, per inspector 02)
+- licence: ODbL 1.0 (database), DbCL 1.0 (contents), CC BY-SA 3.0 (images) — both students agree
+- counts:
+  - products: **4,535,553 rows** (exact; our measurement `zcat … | wc -l` minus header on the held export dated 2026-10-10; 211 columns). Live home counter 4,891,603 (stated, 02, 2026-11-03); Hugging Face food split ≈4.89 M (stated, 01). Adopted 4,535,553 for the held snapshot; the live figure is 356k higher three weeks later, which is more than growth — the CSV export and the live counter do not count the same set.
+  - compounds: 123 per-100 g nutrient columns (exact; header) — these are nutrient fields, not compounds; distinct ingredient tags not counted
+  - associations: ? (non-empty product × nutrient cells not counted; `zinc_100g` 3.7 % and `ingredients_text` 53.5 % filled on a 200k sample, our measurement)
+  - publications: 0 (exact; no citation column)
+- disagreements resolved:
+  - food_row: 01=? | 02=branded product → branded product
+  - foods list: 01=packaged | 02=+fermented, fortified, animal → packaged products (the others are subsets)
+  - components: 01=vit/min, fibre, polyphenols, carotenoids | 02=fibre, fatty acids, alkaloids, vit/min → vit/min, fibre, fatty acids, carotenoids, alkaloids (header-verified; polyphenols rejected — no column)
+  - formats: 01=CSV | 02=CSV, JSON, OWL/RDF, XLSX → 02's list (JSON verified by API use; RDF/XLSX per 02)
+  - source: 01=— | 02=crowdsourced, labels, aggregated, predicted → crowdsourced, product labels
+  - neg: 01=no | 02=? → no
+  - s_foods: 01=≈4,890,000 stated | 02=4,891,603 stated → 4,535,553 exact (held) with live figure noted
+- confidence: high
+- notes: Label-declared composition, not measured bioactive content — useful for market coverage, not compound analysis. Year left "?" in the row: no paper in the catalog (project launched 2012, not verified here). Inspector 02 closer (row unit, units, formats); inspector 01 left food_row blank and ticked polyphenols without a column.

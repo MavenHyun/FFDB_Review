@@ -1,0 +1,149 @@
+{
+ "key": "foodkg",
+ "name": "FoodKG",
+ "type": "Knowledge graph",
+ "year": "2019",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "mixed (recipe, ingredient name, USDA food item, FoodOn class)",
+ "food_id": "FoodOn, FDC",
+ "components": [
+  "vitamins / minerals",
+  "fatty acids",
+  "fibre / β-glucan",
+  "carotenoids"
+ ],
+ "amounts": "quantified",
+ "units": "USDA Standard Reference values per 100 g carried as g (uo:0000021), mg (uo:0000022), µg (uo:0000023), IU (uo:0000279) and kcal (dbr:Kcal) on the nutrient attribute classes; recipe ingredient quantities and units kept as free-text strings (ing_quantity, ing_unit)",
+ "cmp_ids": [
+  "ChEBI"
+ ],
+ "entities": [
+  "nutrients",
+  "recipes"
+ ],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "GitHub (construction scripts); the built graph is not distributed",
+ "live_status": "HTTP 200 (2026-11-30, https://foodkg.github.io/); GitHub API 200 (repository foodkg/foodkg.github.io, last push 2024-11-20); SPARQL endpoint https://inciteprojects.idea.rpi.edu/foodkg HTTP 502 Bad Gateway (2026-11-30, two time points); Google Drive sample usda.rdf HTTP 200 (478,068,470 bytes, obtained 2026-11-30); Recipe1M registration page HTTP 403 to the script",
+ "formats": [
+  "OWL/RDF",
+  "CSV/TSV"
+ ],
+ "licence": "Apache License 2.0 (repository LICENSE, GitHub API); Recipe1M-derived content falls under the Recipe1M terms (registration), which is why the built graph is not distributed; no data license stated in the paper or on the site",
+ "foods_n": "1029720",
+ "foods_how": "stated (paper Fig. 3: 1,029,720 Recipe1M recipes; 7,793 USDA foods of which 2,723 linked to an ingredient; 7,315 FoodOn classes; exact 8,618 USDA food rows with distinct NDB numbers in the held usda.rdf sample, count_foodkg_usda_rdf.py, 2026-11-30)",
+ "cmp_n": "46",
+ "cmp_how": "stated (paper Fig. 3, 46 nutrients measured; exact 45 nutrient attribute types in the held usda.rdf sample and 41 nutrient columns, 33 of them typed with a ChEBI IRI, in the repository files sdd/usda.csv and sdd/usdaDM.csv, 2026-11-30)",
+ "assoc_n": "approx. 67.0M",
+ "assoc_how": "stated (paper Fig. 3 and foodkg.html: 4,106,658 USDA + 62,886,410 Recipe1M + 29,797 FoodOn triples = 67,022,865, with 16,203 ingredient-to-USDA and 16,734 ingredient-to-FoodOn equivalence links; exact 331,114 nutrient value statements and approx. 4.06M triples in the held usda.rdf sample, 2026-11-30)",
+ "pub_n": "0",
+ "pub_how": "exact (no publication node type in the data model; nanopublication provenance graphs name the generating tool and the source dataset, not papers)",
+ "confidence": "medium",
+ "adopted_from": "revision inspection, one annotator: repository read through the GitHub API, the ISWC 2019 paper (author copy), the WhatToMake ontologies and the USDA nanopublication sample; the Recipe1M-derived core graph was not obtainable",
+ "food_types": [
+  "whole foods",
+  "dishes",
+  "fermented",
+  "fortified or enriched",
+  "packaged products",
+  "animal or marine",
+  "algae or fungi"
+ ],
+ "version": "ISWC 2019 release (paper); repository master last pushed 2024-11-20 with 143 commits, no tags or releases (GitHub API); USDA sample nanopublications generated 2019-01-14 (prov:generatedAtTime in usda.rdf); nutrient source USDA SR Release 27 (sdd/README.md) fetched as SR-Legacy by the build script",
+ "bioavail": "no",
+ "tier": "B",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": {
+  "doi": "10.1007/978-3-030-30796-7_10",
+  "title": "FoodKG: A Semantics-Driven Knowledge Graph for Food Recommendation",
+  "venue": "The Semantic Web – ISWC 2019, Lecture Notes in Computer Science, pp. 146-162",
+  "year": "2019",
+  "first_author": "Haussmann, Steven",
+  "verified": "Crossref api.crossref.org/works/10.1007/978-3-030-30796-7_10, 2026-11-30, title matches; bib key haussmann2019 already in references.bib"
+ },
+ "retrieval_2026_10_10": "retrieved by the OpenAlex sweep query 'food knowledge graph' (oa_raw.json record 370, W2980563481; reproduced 2026-11-30 at rank 7 of 50) and dropped at title screening (absent from t1, t2, t3, v1, v2); the Europe PMC name query TITLE:\"FoodKG\" OR ABSTRACT:\"FoodKG\" returned only the unrelated FoodKG of Rahman 2020 (Frontiers in Big Data), which did reach the title list",
+ "probe": [
+  {
+   "date": "2026-11-30T04:18:18Z",
+   "url": "https://foodkg.github.io/",
+   "status": "200",
+   "note": "landing page, 6,106 bytes, no redirect"
+  },
+  {
+   "date": "2026-11-30T04:18:18Z",
+   "url": "https://foodkg.github.io/foodkg.html",
+   "status": "200",
+   "note": "construction page; documents the pipeline, the Recipe1M inputs and the three output .trig files"
+  },
+  {
+   "date": "2026-11-30T04:19:00Z",
+   "url": "https://api.github.com/repos/foodkg/foodkg.github.io",
+   "status": "200",
+   "note": "Apache-2.0, default branch master, pushed_at 2024-11-20, 111 stars"
+  },
+  {
+   "date": "2026-11-30T04:22:15Z",
+   "url": "https://inciteprojects.idea.rpi.edu/foodkg",
+   "status": "502",
+   "note": "nginx 502 Bad Gateway (backend down); same for /foodkg/namespace/kb/sparql and /foodkg/sparql with a SELECT LIMIT 3 query"
+  },
+  {
+   "date": "2026-11-30T04:22:23Z",
+   "url": "https://drive.google.com/open?id=1hkitCcxnM_7R6OYuvC5zakWojlN2Xuog",
+   "status": "200",
+   "note": "Drive viewer for usda.rdf; uc?export=download answers a virus-scan interstitial for large files"
+  },
+  {
+   "date": "2026-11-30T04:27:10Z",
+   "url": "https://drive.usercontent.google.com/download?id=1hkitCcxnM_7R6OYuvC5zakWojlN2Xuog&export=download&confirm=t",
+   "status": "200",
+   "note": "HEAD: application/octet-stream, content-disposition usda.rdf, content-length 478,068,470"
+  },
+  {
+   "date": "2026-11-30T04:28:18Z",
+   "url": "https://drive.usercontent.google.com/download?id=1hkitCcxnM_7R6OYuvC5zakWojlN2Xuog&export=download&confirm=t",
+   "status": "200",
+   "note": "GET: full file obtained in 19 s, 478,068,470 bytes, TriG text, 6,916,352 lines"
+  },
+  {
+   "date": "2026-11-30T04:27:11Z",
+   "url": "http://im2recipe.csail.mit.edu/dataset/login/",
+   "status": "403",
+   "note": "Recipe1M registration page refuses the script client; final URL https"
+  },
+  {
+   "date": "2026-11-30T04:27:11Z",
+   "url": "http://data.csail.mit.edu/im2recipe/recipe1M_layers.tar.gz",
+   "status": "200",
+   "note": "HEAD only after 301 to https, content-length 399,115,593; det_ingrs.json 361,085,654; not downloaded (Recipe1M terms)"
+  },
+  {
+   "date": "2026-11-30T04:28:18Z",
+   "url": "https://www.cs.rpi.edu/~zaki/PaperDir/ISWC19.pdf",
+   "status": "200",
+   "note": "author copy of the ISWC paper, 385,035 bytes, 6 pages extracted with pdftotext"
+  },
+  {
+   "date": "2026-11-30T04:35:00Z",
+   "url": "http://purl.org/heals/food",
+   "status": "200",
+   "note": "resolves to raw.githubusercontent.com .../ontologies/WhatToMake.rdf; /ingredient and /foodon resolve to WhatToMake_Individuals.rdf and WhatToMake_FoodOn.rdf"
+  },
+  {
+   "date": "2026-11-30T04:24:00Z",
+   "url": "https://archive.org/wayback/available?url=foodkg.github.io/",
+   "status": "200",
+   "note": "Internet Archive snapshot available, 2026-07-12"
+  }
+ ],
+ "added_at_revision": true
+}

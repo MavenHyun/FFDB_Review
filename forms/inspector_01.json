@@ -1,0 +1,2235 @@
+{
+ "AI4FoodDB": {
+  "access": "bulk download",
+  "licence": "CC BY-NC-ND 4.0 (dataset repository; article: CC BY 4.0)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "dishes / recipes"
+  ],
+  "source": [
+   "wet-lab experiments"
+  ],
+  "version": "Version not stated; last data update unknown (published 2023)",
+  "date": "2026-10-30",
+  "confidence": "medium",
+  "notes": "AI4FoodDB는 과체중·비만 성인 100명을 대상으로 진행한 영양 중재 연구에서 수집한 식사 기록, 식품 이미지, 생체지표, 설문 및 웨어러블 측정 데이터를 통합한 개인 맞춤 영양 데이터베이스이다.\n\n공식 AI4FoodDB.zip의 CSV 1,502개를 모두 검사하여 고유 참가자 ID 100개를 확인하였다. DS3와 DS5는 주요 ZIP에서 별도로 배포된다.\n\nDS3는 GitHub 예시 데이터의 라벨 CSV를 분석하여 음식 사진 1장, 라벨 10행, 평가자 3명을 확인하였다. 음식 라벨에는 Fast Food, Vegetables and Fruits, Beverages, Oils and Fats의 4개 대분류가 포함되어 있었다. 단, 이는 전체 DS3 데이터가 아닌 예시 자료로 전체 식품 수를 의미하지 않는다.\n\nDS5는 ENA 프로젝트 PRJEB87701의 메타데이터를 조회하여 시퀀싱 run 183개와 고유 샘플 accession 183개를 확인하였다. WGS 방식과 Illumina 플랫폼이 사용되었으며, 원시 시퀀싱 파일은 다운로드하지 않았다. 해당 수치는 장내미생물 종 수가 아니다.\n\nAI4FoodDB는 식사·생활습관·생체지표를 통합하는 개인 맞춤 영양 연구 DB이며, 식품별 생리활성 화합물의 함량이나 명시적 식품–화합물 관계는 확인되지 않았다.\n\n데이터 라이선스는 CC BY-NC-ND 4.0이며, 원본 데이터와 문헌 및 별도 공개 메타데이터를 근거로 조사하였다. 식품의 고유 개체 수와 화합물 수 및 관계 수는 미확인으로 기록하였다.",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "?",
+  "entities": [
+   "biomarkers",
+   "populations"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "units": "Dietary energy: kcal; nutrient intake recorded, but food-specific bioactive compound concentrations and units not verified.",
+  "s_other": "100 participants (recruited)",
+  "s_other_h": "exact",
+  "inspector": "inspector_01",
+  "minutes": "65",
+  "cmd": "Romero-Tapiador et al. (2023), Abstract p.1, Figure 1 p.3, Methods p.4; AI4FoodDB.zip Python audit: 1,511 files, 1,502 CSVs inspected (1,406 complete; 96 row-limited), 100 unique participant IDs.",
+  "s_foods_h": "?",
+  "s_cmp_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?"
+ },
+ "AODB": {
+  "schema_doc": "?",
+  "access": "broken / no response",
+  "licence": "noncommercial use (not stated)",
+  "food_id": "none",
+  "food_row": "?",
+  "foods": [],
+  "components": [
+   "peptides",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "units": "",
+  "formats": [
+   "?"
+  ],
+  "cmp_ids": [
+   "PubChem",
+   "ChEMBL",
+   "SMILES"
+  ],
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "s_cmp": "56,666",
+  "s_cmp_h": "stated",
+  "s_other": "1,480 peptides; 998 proteins\t",
+  "s_other_h": "stated",
+  "cmd": "Deng et al. (2023), Abstract p.1, Results pp.3–4, Table 1 p.7, Supplementary Table S1. All counts are stated; original database records were not directly counted.",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "notes": "AODB는 항산화 소분자, 펩타이드, 단백질의 구조와 항산화 활성 실험 결과를 정리한 데이터베이스이다. PubChem, ChEMBL, DFBP, BIOPEP-UWM, MBPDB, UniProt 등의 데이터와 기존 연구 문헌을 수작업으로 수집·검증하여 구축하였다.\n\n논문 기준 항산화 소분자 56,666종, 펩타이드 1,480종, 단백질 998종으로 총 59,144종의 항산화 물질이 보고되어 있다. 해당 수치는 논문에 제시된 값(stated)이며, 원본 데이터의 직접 집계 결과는 아니다.\n\n항산화 물질의 구조, 실험 방법, 활성 측정 결과, 물리화학적 특성, ADMET 정보 및 문헌 출처를 제공한다. 다만 식품별 생리활성 화합물의 함량을 제공하는 데이터베이스는 아니며, 독립적인 식품 엔티티와 식품–화합물 관계는 확인되지 않았다.\n\n논문에는 비상업적 목적으로 데이터 다운로드가 가능하다고 설명되어 있으나, Data availability에는 요청 시 제공한다고 명시되어 있다. 현재 공식 사이트의 접속 오류로 실제 데이터 다운로드와 파일 형식은 확인하지 못하였다. 제공된 보충자료는 원본 데이터가 아닌 데이터 항목 및 사용 도구를 설명하는 표로 구성되어 있다.\n\n데이터의 최신 업데이트 날짜, 전체 관계 수, 고유 참고문헌 수, 음성 결과 기록 여부 및 세부적인 evidence type 필드는 추가 확인이 필요하다.",
+  "inspector": "inspector_01",
+  "version": "v1.0; Database Commons lists 2022; latest live update unverified",
+  "confidence": "medium",
+  "date": "2026-10-30",
+  "minutes": "100",
+  "s_foods_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?"
+ },
+ "BASIL DB": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV",
+   "JSON"
+  ],
+  "licence": "Data licence not specified (article: CC BY-NC-ND 4.0)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "packaged products",
+   "medicinal plants",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "units": "mg/100g, IU, RE, uM, NE, mg/kg 등",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "quantified",
+  "cmp_ids": [
+   "CAS",
+   "SMILES",
+   "InChIKey"
+  ],
+  "entities": [
+   "diseases",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "amount",
+   "citation",
+   "population",
+   "dose"
+  ],
+  "s_foods": "4,197",
+  "s_cmp": "433",
+  "s_other": "7,256 health effects",
+  "s_assoc": "?",
+  "s_pub": "40,296",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "s_other_h": "stated",
+  "s_assoc_h": "?",
+  "s_pub_h": "stated",
+  "source": [
+   "text-mined",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "yes",
+  "inspector": "inspector_01",
+  "date": "2026-10-30",
+  "version": "Archived version 1.1.0 (2025); latest live dataset update not verified",
+  "confidence": "medium",
+  "minutes": "100",
+  "cmd": "Jackson et al. (2025), Abstract (p. 1), Overview (p. 7). Paper-reported counts (stated). Cross-checked using Python: data_merged.json, BASIL_final.csv, weights_v1.json, and bioactives_single_condition_filtered_final.json. See BASIL_2_to_8_report.md for distinct-count methods.",
+  "notes": "BASIL DB는 식품–생리활성 화합물–건강 상태 간 관계를 제공하는 지식그래프 데이터베이스로, FooDB, Phenol-Explorer, ChEMBL 및 PubMed 임상시험 데이터를 통합하고 NLP 기반으로 건강 효과와 임상시험 근거를 추출한다.\n\n공개된 GitHub 데이터 7개 파일을 Python으로 분석하였다. 식품–화합물 조성 데이터는 총 41,574행이며, 고유 식품명 4,315개와 화합물–건강 상태 간 고유 관계 37,861개가 확인되었다. 다만 식품 ID와 식품명 기준의 고유 개수가 달라 전체 식품 수와 직접적으로 동일시하기는 어렵다.\n\n화합물 171개를 대상으로 화학 분류를 검토하여 폴리페놀, 카로티노이드, 지방산, 알칼로이드, 테르페노이드, 유기황 화합물 및 비타민 관련 성분을 확인하였다. CAS, InChI, InChIKey 형식의 식별자가 존재하며, SMILES는 RDKit으로 171개 모두 정상 해석되었다. 다만 일부 식별자 컬럼명이 실제 저장된 값의 형식과 일치하지 않으며, 일부 화합물은 분류 정보가 누락되어 있다.\n\n논문에 보고된 데이터 규모는 stated로 기록하였으며, 직접 계산한 수치는 분석 파일과 고유값 산정 기준에 따라 차이가 있다. 식품–건강 상태 간 관계는 화합물을 매개로 간접 추론되며, 통계적으로 유의하지 않은 임상시험 결과도 별도로 기록된다. 데이터 자체의 라이선스와 최신 업데이트 일자는 확인되지 않았다."
+ },
+ "BIOPEP-UWM": {
+  "schema_doc": "yes",
+  "access": "web search only",
+  "formats": [
+   "?"
+  ],
+  "licence": "Dataset licence not confirmed",
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "IC50 / EC50: µM (bioactivity potency, not food concentration)",
+  "cmp_ids": [
+   "InChIKey",
+   "SMILES"
+  ],
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "cmd": "Official BIOPEP-UWM HTML listing (peptide_data.php), collected 2026-11-02. Python v2+v3 audit: 393 pages, 5,890 rows, 5,890 distinct BIOPEP IDs, 4,639 distinct raw sequence strings, 143 records with nonstandard sequence notation. Zero duplicate IDs and zero short pages after repair. Values are exact for the captured listing, not for unique molecular structures. See BIOPEP_UWM_repaired_listing.csv and repair_evidence_v3.json",
+  "s_foods_h": "?",
+  "s_cmp_h": "?",
+  "s_other_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature"
+  ],
+  "date": "2026-10-30",
+  "minutes": "80",
+  "confidence": "medium",
+  "version": "2019 reference paper; site last updated 2026-10-27",
+  "inspector": "inspector_01",
+  "notes": "BIOPEP-UWM은 생리활성 펩타이드의 아미노산 서열, 생물학적 활성, 관련 단백질·효소, 화학 구조 식별자 및 근거 문헌을 제공하는 문헌 큐레이션 데이터베이스이다. 식품 유래 펩타이드를 다루지만 식품별 화합물 함량을 제공하는 식품 조성 DB는 아니다.\n\n2019년 Minkiewicz et al. 논문(Table 1, p.3)에서 펩타이드 ID, 서열, 생리활성, IC50, InChIKey, SMILES 및 출처 문헌 정보를 확인하였다. 동일한 GHS 서열이 ACE 억제 및 renin 억제 활성으로 각각 ID 9473과 9472에 등록되어 있어 BIOPEP ID 수와 고유 펩타이드 서열 수는 구분해야 한다.\n\nBIOPEP-UWM 공식 웹사이트의 HTML 목록 393페이지를 Python으로 수집하였다. 초기 v2에서 5,747개 레코드를 확보했고, v3에서 누락된 143개를 복구하였다. 최종적으로 공식 사이트 표기 수와 일치하는 5,890개 레코드 및 고유 BIOPEP ID 5,890개를 확보하였으며, 중복 ID와 수량이 부족한 페이지는 없었다. 고유 원문 서열 문자열은 4,639개로 집계되었으나 화학적으로 구별되는 분자 수와 동일하다고 볼 수 없다.\n\n143개 레코드에는 특수·변형 아미노산 표기가 존재하여 별도 구조 검증이 필요하다. 모든 목록 행은 확보했지만 구조 해석이 완료되지 않아 코드의 엄격한 완전성 판정은 False로 남았다.\n\n데이터는 공식 CSV/FASTA 벌크 다운로드 파일이 아니라 웹에 공개된 HTML 목록을 직접 추출하여 CSV로 변환한 것이다. 개별 펩타이드 상세 페이지는 전수 분석하지 않았으므로 식품 출처, 고유 화합물 수, 전체 펩타이드–효소 관계 수 및 고유 참고문헌 수는 미확인으로 기록하였다.\n\nIC50/EC50는 생리활성 효력값이며 식품별 함량과 구분하였다. 0.00으로 표시된 값은 실제 측정 농도 0으로 해석하지 않았다. 본 조사는 실험·문헌 기반의 메인 BIOPEP-UWM을 대상으로 하며, in silico 예측 기반 BIOPEP-UWM Virtual은 제외하였다.\n\n2019년 논문과 2026년 공식 웹사이트 수집 결과를 근거로 조사하였으며, 사이트 표시 최종 업데이트 날짜는 2026-10-27이다. 데이터베이스 자체의 재사용 라이선스는 확인되지 않았다.",
+  "ev_field": "?",
+  "neg": "?"
+ },
+ "BioPepDB": {
+  "access": "bulk download",
+  "formats": [
+   "?"
+  ],
+  "licence": "Dataset licence not confirmed",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "No food-specific peptide concentration verified",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "3371",
+  "s_cmp_h": "stated",
+  "s_foods_h": "?",
+  "s_other_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?",
+  "cmd": "BioPepDB official Browse → Functions and Browse → Sources pages (accessed 2026-11-03). The 10 functional category counts sum to 4,807 entries. Qin et al. (2022), Bioinformatics, Table 1, p.3278, reported 4,807 entries and 3,371 unique peptide sequences (retrieved 2022-03-29; stated). Python analysis downloaded 12 official source-specific FASTA files and counted 2,633 distinct BioPepDB IDs and 2,549 nonempty unique sequence strings. Only 100 detail pages were collected, yielding 50 distinct PMIDs and 184 unique peptide–PMID pairs. These direct counts are exact only within the downloaded subset. Complete food, molecular structure, association, and publication totals remain unverified.",
+  "ev_field": "?",
+  "neg": "?",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "inspector": "inspector_01",
+  "date": "2026-10-30",
+  "minutes": "55",
+  "version": "Database Commons: last update 2018; version not specified",
+  "confidence": "low",
+  "notes": "BioPepDB는 생리활성 펩타이드의 아미노산 서열, 기능, 생물학적 출처, 전구체 단백질 및 관련 문헌을 제공하는 데이터베이스이다. Li et al. (2018) 논문과 공식 홈페이지의 Browse, Document, Prediction 메뉴를 조사하였다.\n\n공식 사이트의 Browse → Sources 메뉴에서 출처별 FASTA 파일 12개를 일괄 다운로드하는 데 성공하였으므로 Access route는 bulk download로 분류하였다. 다만 다운로드 가능한 데이터는 출처별 펩타이드 서열이며, 이름·활성·전구체 단백질·참고문헌 등 전체 상세 메타데이터를 포함하는 공식 CSV/SQL 일괄 다운로드는 확인되지 않았다. 조사표의 형식 선택지에 FASTA가 없어 Formats offered는 ?로 기록하였다.\n\nPython으로 공식 FASTA 파일 12개와 개별 상세 페이지 100개를 분석하였다. FASTA에서는 고유 BioPepDB ID 2,633개와 고유 서열 문자열 2,549개를 확인하였으며, 3개 ID의 서열은 추가 검토가 필요하다. 상세 페이지 100개에서는 고유 PMID 50개와 펩타이드–PMID 연결 184개를 계산하였다. 이 수치들은 확보한 데이터 범위 내의 직접 집계값(exact)이며 전체 DB 통계는 아니다.\n\n공식 사이트의 10개 기능 분류별 등록 수 합계는 4,807건이다. Qin et al. (2022)의 DFBP 논문 Table 1에서도 BioPepDB의 등록 기록 4,807건과 고유 펩타이드 서열 3,371개를 보고하였다. 해당 수치는 문헌 보고값(stated)으로 구분하였으며, 화학 구조 기준의 고유 펩타이드 분자 수는 확인되지 않았다.\n\nBioPepDB에는 cereal, legume, milk, egg, fish 등 식품 관련 출처뿐 아니라 amphibian 등 비식품 유래 펩타이드도 포함된다. 따라서 출처 분류를 고유 식품 수로 해석하지 않았으며, 식품별 펩타이드 정량 함량도 확인되지 않았다.\n\n개별 상세 페이지에서 전구체 단백질과 PubMed ID 정보를 확인하였으나, 전체 펩타이드–단백질 관계 수와 고유 참고문헌 수는 미확인으로 기록하였다. 주요 데이터 출처는 발표 논문과 AHTPDB, CancerPPD, APD, BIOPEP 등 기존 데이터베이스이다. Prediction 메뉴는 별도 분석 기능이므로 실제 수록된 실험 근거와 구분하였다.\n\n데이터 재사용 라이선스, 정식 데이터 사전, 실험 근거 유형 필드 및 음성 결과 기록 여부는 확인되지 않았다."
+ },
+ "ChemFOnt": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "SQL",
+   "OWL/RDF",
+   "SDF"
+  ],
+  "licence": "CC BY-NC 4.0",
+  "schema_doc": "yes",
+  "food_row": "?",
+  "food_id": "?",
+  "foods": [
+   "whole foods",
+   "animal or marine"
+  ],
+  "amounts": "?",
+  "units": "No food-specific concentration verified",
+  "cmp_ids": [
+   "CAS",
+   "SMILES"
+  ],
+  "entities": [
+   "publications",
+   "proteins",
+   "pathways",
+   "diseases"
+  ],
+  "assoc": [
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_foods_h": "?",
+  "s_cmp": "341627",
+  "s_cmp_h": "exact",
+  "s_other": "173705 functional terms (paper)",
+  "s_other_h": "stated",
+  "s_assoc_h": "?",
+  "s_pub_h": "?",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "date": "2026-10-30",
+  "inspector": "inspector_01",
+  "minutes": "65",
+  "confidence": "medium",
+  "version": "Version 1.0",
+  "notes": "ChemFOnt는 화학물질의 생리적 효과(Physiological Effect), 출처·위치(Disposition), 생화학적 과정(Process), 기능·역할(Role)을 계층적으로 연결한 화학 기능 온톨로지이다. 식품 관련 용어와 화학물질 출처 정보가 포함되어 있으나, 식품별 성분 함량을 제공하는 식품 조성 DB는 아니다.\n\n공식 웹사이트와 Wishart et al. (2023) 논문을 검토하고, Python으로 공식 chemical_definitions.zip과 category_definitions.zip을 다운로드하여 CSV 파일 11개를 분석하였다. chemical_descriptions.csv에서 341,627개 행과 341,627개의 고유 ChemFOnt ID를 확인하였으며, 중복·결측 ID는 없었다.\n\nfood_descriptions.csv에서는 1,349개의 식품 관련 온톨로지 용어 행이 확인되었으나, 이를 고유 식품 개수로 해석하지 않았다. 식품별 화학물질 농도나 함량 단위는 확인되지 않았다.\n\n논문 Table 1에는 기능 용어 173,705개, 단백질 23,819개, 경로 111,429개, metabolite–protein 관계 3,974,409개 등이 보고되어 있다. 그러나 공식 Statistics 페이지에는 기능 용어 173,305개, 단백질 19,391개, 경로 69,972개 등 서로 다른 수치가 기재되어 있어 출처와 집계 기준을 구분하였다.\n\n전체 SQL·OWL 관계 데이터는 이번 코드에서 전수 분석하지 않았으므로 통합 association 수와 고유 publication 수는 미확인으로 기록하였다. 각 화합물의 기능 정보에는 출처 문헌이 연결되지만, 표준 evidence type 필드 및 negative result 기록 여부는 확인하지 못했다.\n\n공식 벌크 다운로드 형식은 SQL, OWL, SDF, CSV이며 데이터 라이선스는 CC BY-NC 4.0이다. 주요 데이터 출처는 FooDB, HMDB, DrugBank 등 기존 큐레이션 데이터베이스와 온톨로지이다."
+ },
+ "DFBP": {
+  "access": "broken / no response",
+  "formats": [
+   "?"
+  ],
+  "licence": "Dataset licence not verified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "cmp_ids": [
+   "SMILES"
+  ],
+  "units": "IC50, µM",
+  "entities": [
+   "proteins",
+   "pathways",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "3,997",
+  "s_cmp_h": "stated",
+  "s_other": "21,249 proteins",
+  "s_other_h": "stated",
+  "s_pub": "1,063 source references\t",
+  "s_pub_h": "stated",
+  "s_assoc_h": "?",
+  "s_foods_h": "?",
+  "source": [
+   "curated from literature",
+   "wet-lab experiments",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-10-30",
+  "version": "v1.0 — Database Commons  2022-05-13 — 등록 정보 기준",
+  "confidence": "medium",
+  "notes": "식품 유래 생리활성 펩타이드의 서열-활성 정보와 전구체 단백질, 표적 단백질, 질병 연관성, 출처 문헌을 수록한 DB다. 공식 웹사이트 http://www.cqudfbp.net/ 접근을 시도했으나 timeout으로 사이트 운영 및 전체 레코드 bulk 다운로드를 검증하지 못했다. 논문은 Download 메뉴와 공개 웹 서비스를 설명하지만 현재 실제 데이터 export 다운로드 가능 여부와 제공 형식은 미확인이다. Oxford Academic에서 제공한 supplementary DOCX(Table S1-S11, Note S1-S2)는 확보 및 검사했으며 개별 펩타이드 6,276건의 전체 원본 테이블은 포함되지 않았다. Supplementary Table S1의 분류별 레코드 합계는 6,276건이며, 논문에는 고유 아미노산 서열 3,997개와 31개 활성 분류가 보고되어 있다. Table S5의 60개 생물종별 단백질 수 합계는 21,249개이고 UniProt에서 수집된 단백질이다. 문헌 출처 1,063건은 논문 보고값으로 전체 고유 인용 논문 수를 전수 직접 확인한 것은 아니다. 이 값들은 원본 DB 전체 수집의 exact 통계가 아니라 논문 보고값(stated) 및 보충표 집계 검증으로 구분한다. Supplementary Note S1은 일부 합성 펩타이드/비식품 유래 펩타이드의 포함을 명시하며 동일 서열이 출처별로 별도 entry일 수 있다고 설명한다. 따라서 기록 수는 고유 화합물 수나 식품 수와 다르다. Table S3에는 DFBP ID, peptide sequence, organism/source, precursor protein, functional bioactivity, IC50, SMILES, target protein/gene/pathway/disease, DOI/PMID 등이 기술되어 있다. 그러나 SMILES는 PepSMI가 계산한 구조 표기이고 IC50는 생리활성 효력값이며 식품 함량이 아니다. 데이터는 문헌 수작업 큐레이션, UniProt 기반 단백질 수집 및 일부 계산/예측 보조주석으로 구성된다. DB 자체 데이터 이용 라이선스, 완전한 식품 엔티티/ID, 전체 관계 edge의 고유 수, 표준 evidence-type 필드, negative results는 미확인이다. Database Commons의 v1.0, last updated 2022-05-13은 등록정보 기준이며 공식 사이트의 현재 갱신일은 확인되지 않았다. ",
+  "minutes": "55",
+  "inspector": "inspector_01",
+  "cmd": "Qin et al. (2022), Bioinformatics, DOI: 10.1093/bioinformatics/btac323. Methods Section 2.1 (p.3276), Results Section 3.1 (p.3276), Supplementary Tables S1 and S5. The paper reports 6,276 peptide entries, 3,997 unique peptide sequences, 21,249 food-derived proteins from 60 species, and 1,063 references. Supplementary Table S1 and S5 totals were cross-checked. All values are stated, not directly counted from the full database. The official website was inaccessible; unique food and association counts remain unverified"
+ },
+ "DiaNat-DB-v2": {
+  "access": "?",
+  "formats": [
+   "?"
+  ],
+  "licence": "Dataset licence not independently verified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine",
+   "medicinal plants"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "?",
+  "components": [
+   "polyphenols",
+   "alkaloids",
+   "terpenoids"
+  ],
+  "units": "No food-specific concentration verified",
+  "cmp_ids": [
+   "SMILES"
+  ],
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "654\t",
+  "s_cmp_h": "stated",
+  "cmd": "De Jesús-Reyes et al. (2025), ACS Omega, 10, 59782–59791. DOI: 10.1021/acsomega.5c09685. Results, p.59784: 654 total compounds, including 318 newly added compounds and 30 newly added food-derived compounds (stated). Python audit attempted to download official supplementary material via Europe PMC and PMC, but did not verify a complete machine-readable compound table. Therefore, unique food, association, and reference counts remain unknown.",
+  "source": [
+   "curated from literature",
+   "wet-lab experiments",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "date": "2026-10-31",
+  "minutes": "45",
+  "version": "v2; published 2025-11-24; dataset last update unknown",
+  "confidence": "low",
+  "notes": "DiaNat-DB-v2는 약용식물 및 기능성 식품에서 유래한 항당뇨 활성 화합물의 구조, 생물학적 활성, 식품·식물 출처 및 참고문헌을 제공하는 문헌 큐레이션 기반 분자 데이터베이스이다.\n\nDe Jesús-Reyes et al. (2025), ACS Omega, DOI: 10.1021/acsomega.5c09685 논문과 공식 Supporting Information, Python 수집 결과를 근거로 조사하였다.\n\n논문 p.59784에 따르면 전체 654개 화합물 중 318개가 신규 추가되었으며, 그중 30개는 식품 유래 화합물이다. 해당 수치는 논문 보고값(stated)이다.\n\n논문 p.59783의 Data Curation and Annotation에서는 SMILES, 화합물명, 항당뇨 활성 종류, 식품 출처 또는 식물명, 식물과, 지리적 출처, DOI 및 일부 FooDB ID를 기록한다고 설명한다. 따라서 화합물–식품 출처와 화합물–문헌 연결이 확인된다.\n\n식품 관련 출처로는 우유, 브로콜리, 감귤류, 포도, 계란, 생선 및 약용 허브 등이 소개되지만, 독립적인 식품 엔티티 수와 표준 식품 식별자는 확인되지 않았다. 식품별 화합물 함량(mg/100g 등)도 확인되지 않아 정량 함량 제공 여부는 미확인으로 기록하였다.\n\n데이터는 PubMed, SciFinder, Scopus, ScienceDirect 및 ChEMBL 등의 자료를 활용하여 구축되었다. 등록 대상은 in vitro 또는 in vivo 항당뇨 활성의 실험적 근거가 있는 순수 화합물이며, 추출물이나 혼합물 상태에서만 평가된 물질은 제외하였다.\n\n논문은 DiaNat-DB-v2가 Supporting Information을 통해 공개된다고 설명하지만, 이번 Python 조사에서는 Europe PMC 보충자료 ZIP 다운로드가 시간 초과로 실패하였고 PMC 보충 PDF 요청에서는 유효한 PDF 대신 HTML 응답을 수신하였다. 따라서 654개 화합물의 전체 원본 테이블을 직접 확보·검증하지 못하였다.\n\n공식 Supporting Information에는 화학 공간, 구조 다양성 및 물리화학적 특성 분석 자료가 소개되어 있지만, 전체 화합물 목록의 기계 판독 가능 원본 파일은 확인되지 않았다. 따라서 전체 고유 식품 수, 관계 수 및 참고문헌 수는 미확인으로 기록하였다.\n\n논문 자체는 CC BY 4.0으로 공개되어 있으나 별도의 데이터셋 재사용 라이선스는 확인되지 않았다. Evidence type 필드 및 negative result 기록 여부도 미확인이다."
+ },
+ "eBASIS": {
+  "access": "login required",
+  "formats": [
+   "?"
+  ],
+  "licence": "Membership-controlled access; dataset reuse licence unverified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine",
+   "supplements"
+  ],
+  "food_id": "?",
+  "food_row": "?",
+  "components": [
+   "polyphenols",
+   "peptides"
+  ],
+  "amounts": "quantified",
+  "units": "mg/kg (식품 내 함량)",
+  "entities": [
+   "plants",
+   "biomarkers",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "dose",
+   "citation"
+  ],
+  "s_foods": "267",
+  "s_cmp": "794",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "cmd": "Plumb et al. (2017), Nutrients 9(4):320, DOI: 10.3390/nu9040320, Results Section 3.1, Tables 2 and 4 (pp. 8–9). Table 2 reports 267 foods, 794 compounds, 39,756 composition records, and 1,117 bioeffect records, citing 1,147 and 567 references respectively. Table 4 reports 608 meat composition records, treated as a subset of the composition total. All figures are stated, not directly counted from the complete database. Unique association and deduplicated publication totals remain unverified. The current database contents may differ from the 2017 publication.",
+  "source": [
+   "curated from literature",
+   "wet-lab experiments"
+  ],
+  "version": "2017 publication; BACCHUS update 2012–2016; current DB update date unverified",
+  "minutes": "45",
+  "inspector": "inspector_01",
+  "date": "2026-10-31",
+  "confidence": "medium",
+  "notes": "eBASIS는 식품에 포함된 생리활성 화합물의 정량 함량과 인체 유익 효과를 문헌 기반으로 수집·검증한 데이터베이스이다. Plumb et al. (2017), Nutrients 9(4):320 논문과 EuroFIR 공식 사이트를 근거로 조사하였다.\n\n공식 사이트의 홈페이지는 접속 가능하나, EuroFIR는 실제 데이터 접근에 개별 사용자 로그인이 필요하다고 안내하고 있다. 로그인 후 검색 결과를 스프레드시트로 내보낼 수 있으나 실제 다운로드 파일의 확장자와 전체 DB 일괄 다운로드 여부는 확인하지 못했다. 데이터 재사용 라이선스도 미확인이다.\n\n2017년 논문 Table 2에는 식품·식물 267개, 화합물 794종, 함량 기록 39,756건, 인체 생리활성 효과 기록 1,117건이 보고되어 있다. 함량 근거 문헌 1,147편과 효과 근거 문헌 567편도 제시되지만, 두 문헌 집합의 중복 여부를 확인하지 못해 고유 참고문헌 총수는 미확인으로 기록하였다. Table 4의 육류 함량 기록 608건은 전체 함량 기록의 일부로 보고 별도 합산하지 않았다. 본문 일부에서 식품 수를 266개로 표기하여 Table 2의 267개와 불일치한다.\n\n식품별 생리활성 성분 농도(mg/kg), 식품–화합물 관계, 인체 연구의 건강 효과 및 참고문헌 정보를 확인하였다. BACCHUS 프로젝트에서 생성한 HPLC 분석 데이터와 문헌 큐레이션 자료가 포함된다. 다만 고유 관계 수, 표준 화학식별자, 명시적 evidence type 필드 및 음성 결과 저장 여부는 확인하지 못했다.\n\n전체 데이터는 직접 다운로드하지 못했으며, 통계값은 논문에 보고된 2017년 기준 수치(stated)이다. EuroFIR의 현재 소개 페이지는 300개 이상의 식품을 언급하므로 최신 DB 규모는 다를 수 있다.."
+ },
+ "Epi Food Chemical Database": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Dataset licence not confirmed",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "presence only",
+  "cmp_ids": [
+   "InChIKey",
+   "SMILES"
+  ],
+  "units": "No food-specific concentration units",
+  "entities": [
+   "proteins",
+   "genes",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "187",
+  "s_other": "46",
+  "s_assoc": "405",
+  "s_pub": "435",
+  "s_foods_h": "?",
+  "s_cmp_h": "exact",
+  "s_other_h": "exact",
+  "s_assoc_h": "exact",
+  "s_pub_h": "exact",
+  "cmd": "Juárez-Mercado et al. (2024), ACS Omega, DOI: 10.1021/acsomega.4c03321, Methods Section 2.2 and Results Section 3.2. Three public GitHub CSV files were analyzed using Python: EpiFoodChemicalDatabase.csv (187 compound rows, 59 columns, 46 specifically named targets), TableS1_Diseasesandgenes.csv (230 rows), and TableS2_Researchpapers.csv (436 rows, 435 distinct DOI strings). A total of 405 reported activity flags were counted (338 specific-target flags + 67 general-target flags). All direct counts are exact for the downloaded CSV snapshot. The 174 distinct Source strings were not interpreted as unique foods.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-10-31",
+  "inspector": "inspector_01",
+  "confidence": "medium",
+  "version": "Version unspecified; core CSV last commit 2024-04-10; paper published 2024-05-29",
+  "notes": "Epi Food Chemical Database는 식품 및 천연물 유래 화합물의 화학 구조, 식품 출처, 후성유전학적 표적 활성 및 근거 문헌을 제공하는 문헌 큐레이션 기반 화합물 데이터베이스이다.\n\nJuárez-Mercado et al. (2024), ACS Omega, DOI: 10.1021/acsomega.4c03321 논문과 공식 GitHub 저장소를 근거로 조사하였다. 공개 CSV 3개(EpiFoodChemicalDatabase.csv, TableS1_Diseasesandgenes.csv, TableS2_Researchpapers.csv)를 직접 다운로드하고 Python으로 분석하였다. 따라서 Access route는 bulk download, Formats offered는 CSV/TSV로 분류하였다. 논문 자체는 CC BY 4.0으로 공개되어 있으나, GitHub 데이터셋의 별도 재사용 라이선스는 확인되지 않았다.\n\n메인 CSV는 187행 × 59열이며, 서로 다른 화합물명 187개와 고유 비결측 InChIKey 182개를 확인하였다. 일부 화합물은 서로 다른 이름으로 중복 등록되어 있으므로 등록 행 수와 화학 구조 기준 고유 수를 구분하였다. SMILES, InChI, InChIKey, FooDB ID, COCONUT ID 등의 구조 및 외부 식별자 정보가 존재한다.\n\n식품 출처는 Source 컬럼의 자유 텍스트로 기록되어 있으며, 서로 다른 원문 문자열 174개가 확인되었다. 하나의 문자열에 여러 식품이 포함될 수 있고 별도 식품 식별자가 없어 고유 식품 수는 미확인으로 기록하였다. FooDB ID는 식품이 아니라 화합물 식별자이다. 식품별 화합물 정량 함량과 단위는 확인되지 않았다.\n\n후성유전학 표적은 구체적으로 명명된 46개와 일반·불명확 표적 4개 컬럼으로 구분된다. 활성 보고를 나타내는 값 1은 특정 표적에서 338개, 일반·불명확 표적에서 67개로 총 405개였다. 이는 활성 보고 표시값의 개수이며, 중복 제거된 고유 실험 관계 수나 정량 활성 측정 건수로 해석하지 않았다. 값 0은 실험적으로 비활성이라고 확인된 결과가 아니라 해당 표적에 대한 활성 보고가 없다는 의미이다.\n\nTable S1에는 표적·유전자·질병·문헌 주석 230행과 고유 질병명 문자열 62개가 존재한다. 그러나 유전자와 질병은 별도 표준 식별자로 정규화되어 있지 않아 정확한 고유 개체 수를 확정하지 않았다. Table S2는 436행이며 고유 DOI 문자열은 435개였다. 논문에서는 데이터 구축에 사용한 연구 논문을 436편으로 보고하므로 논문 보고값과 직접 중복 제거한 값을 구분하였다.\n\n데이터는 2017년 1월부터 2023년 3월까지 PubMed 및 Web of Science에서 검색한 문헌을 기반으로 수작업 큐레이션하였다. 새로운 실험 결과를 직접 생산한 DB가 아니며, 개별 실험의 정량 효과, 용량, p-value 및 표준 evidence type 필드는 확인되지 않았다. 음성 실험 결과의 체계적 수록 여부도 미확인이다.",
+  "minutes": "55"
+ },
+ "ePlantLIBRA": {
+  "access": "login required",
+  "formats": [
+   "?"
+  ],
+  "licence": "Dataset reuse licence not verified",
+  "schema_doc": "?",
+  "food_id": "?",
+  "food_row": "?",
+  "foods": [
+   "whole foods",
+   "supplements",
+   "medicinal plants"
+  ],
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "quantified",
+  "entities": [
+   "plants",
+   "biomarkers",
+   "populations",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "dose",
+   "population",
+   "citation"
+  ],
+  "s_cmp": "620",
+  "s_cmp_h": "stated",
+  "cmd": "EuroFIR official ePlantLIBRA Data and Structure page: https://www.eurofir.org/plantlibra/sub-page/eplantlibra-data-structure/. The official page reports 258 plants, 35 plant food supplements, 620 bioactive compounds, approximately 30,000 composition datapoints, over 700 composition references, 931 beneficial-effect references, and 243 adverse-event cases. Plumb et al. (2016), Food Chemistry 193:121–127, DOI: 10.1016/j.foodchem.2015.03.126, Table 3, provides historical statistics with different figures. All counts are stated, not directly counted from the full database. Unique food, association, and publication totals remain unverified because authenticated full data access was not obtained.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "neg": "yes",
+  "ev_field": "?",
+  "version": "Formal version and last DB update not verified; paper published 2016 (online 2015)",
+  "minutes": "45",
+  "inspector": "inspector_01",
+  "date": "2026-10-31",
+  "confidence": "medium",
+  "notes": "ePlantLIBRA는 식물성 식품 및 식물성 식품보충제(Plant Food Supplements, PFS)의 생리활성 화합물 조성, 인체 유익 효과, 유해 사례, 오염물질 및 근거 문헌을 통합한 데이터베이스이다.\n\nPlumb et al. (2016), Food Chemistry 193:121–127, DOI: 10.1016/j.foodchem.2015.03.126 논문과 EuroFIR 공식 사이트, Python 접속 점검 결과를 바탕으로 조사하였다.\n\n공식 안내 페이지는 공개적으로 접근 가능하지만 실제 DB 이용은 개별 사용자 로그인이 필요하다. 따라서 Access route는 login required로 분류하였다. 로그인 사용자는 검색 보고서를 Excel로, 참고문헌을 EndNote 형식으로 내보낼 수 있으나 전체 DB의 공식 일괄 다운로드, 파일 확장자 및 데이터 재사용 라이선스는 확인하지 못했다.\n\nEuroFIR 공식 Data and Structure 페이지에는 식물 258개, 식물성 식품보충제 35개, 생리활성 화합물 620종, 약 30,000개의 정량 조성 데이터포인트가 보고되어 있다. 또한 유익 효과 참고문헌 931편, 유해 사례 243건 및 관련 문헌 210편이 제시되어 있다. 이 수치들은 공식 보고값(stated)이며 전체 DB를 직접 집계한 값은 아니다.\n\nPlumb et al. (2016)의 Table 3에는 eBASIS 자료를 포함한 화합물 600종, 조성 데이터포인트 31,500건 등 일부 다른 통계가 기재되어 있어 출처별 수치를 구분하였다. 식물·PFS·참고문헌은 서로 다른 데이터 영역에서 중복될 수 있으므로 고유 식품 수, 전체 관계 수 및 중복 제거된 참고문헌 총수는 미확인으로 기록하였다.\n\n식물명, 식물 부위, PFS 제품명, 가공 방식 및 LanguaL 기반 식품 기술 정보가 확인된다. 주요 화합물에는 폴리페놀 등 식물성 생리활성 물질이 포함되고, 성분의 정량 측정 정보도 제공된다. 그러나 개별 화합물의 표준 구조 식별자와 전체 조성 데이터의 측정 단위는 전수 확인하지 못했다.\n\n주요 관계는 식물·PFS–화합물 조성, 식물·PFS–인체 건강 효과, 식물·PFS–유해 사례 및 각 기록의 문헌 인용 관계이다. 인체 연구에서는 투여량, 실험 설계, 연구 대상자 특성, 바이오마커와 효과의 유의성 여부 등을 기록한다. 유해 사례에는 인과성 평가 정보가 포함된다.\n\nePlantLIBRA는 문헌 큐레이션과 기존 eBASIS, MoniQA, HorizonScan 데이터의 통합을 통해 구축되었다. 논문 Table 1에는 비효과 수준과 통계적으로 유의하지 않은 바이오마커 결과도 기록할 수 있다고 명시되어 있으므로 비유의 결과 수록이 확인된다. 다만 모든 음성 실험 결과를 전수 수록하는 것은 검증되지 않았다. 공통 evidence type 필드의 존재 역시 미확인이다."
+ },
+ "Exposome-Explorer 2.0": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Dataset-specific licence not verified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "?",
+  "units": "Human biospecimen concentrations, e.g. nmol/L; not food mg/100g",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "InChIKey",
+   "SMILES",
+   "CAS"
+  ],
+  "entities": [
+   "biomarkers",
+   "diseases",
+   "populations",
+   "publications"
+  ],
+  "assoc": [
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation",
+   "population",
+   "p-value",
+   "effect size"
+  ],
+  "s_other": "908 biomarkers",
+  "s_other_h": "stated",
+  "s_pub": "812",
+  "s_pub_h": "stated",
+  "cmd": "Neveu et al. (2020), Nucleic Acids Research 48(D1):D908-D912, DOI: 10.1093/nar/gkz1009; Exposome-Explorer official About and Database Releases pages. Release 2.0 (September 2019) reported 908 biomarkers, 812 publications, 403 candidate dietary intake associations, and 1,356 cancer-risk associations (stated). Python downloaded all 10 official CSV ZIP files dated 2025-10-26 and verified their row counts and unique IDs. These downloads correspond to release 4.0, not the historical 2.0 release. Unique food, chemical-structure, and combined association counts for 2.0 remain unverified.",
+  "s_assoc_h": "?",
+  "s_cmp_h": "?",
+  "s_foods_h": "?",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "yes",
+  "neg": "yes",
+  "inspector": "inspector_01",
+  "date": "2026-10-31",
+  "minutes": "55",
+  "version": "Target: v2.0 (September 2019); downloaded current v4.0 CSVs (2025-10-26)",
+  "confidence": "medium",
+  "notes": "Exposome-Explorer는 식이 및 환경 노출 바이오마커의 화학 정보, 인체 검체 농도, 식품 섭취와의 상관관계, 암 위험 연관성 및 근거 문헌을 제공하는 문헌 큐레이션 기반 데이터베이스이다.\n\nNeveu et al. (2020), Nucleic Acids Research, DOI: 10.1093/nar/gkz1009 논문과 공식 Exposome-Explorer 웹사이트, Python 수집 결과를 바탕으로 조사하였다.\n\n공식 다운로드 페이지에서 CSV ZIP 10개를 모두 다운로드하는 데 성공하였으므로 Access route는 bulk download, Formats offered는 CSV/TSV로 분류하였다. 다만 다운로드 파일은 2025년 10월 공개된 Version 4.0이며, 조사 대상인 Version 2.0의 전체 원본 스냅샷은 확보하지 못하였다. 데이터셋 자체의 별도 재사용 라이선스도 확인되지 않았다.\n\nVersion 2.0의 논문·공식 자료에 따르면 바이오마커 908개, 참고문헌 812편, 후보 식이 바이오마커 185개, 신규 식이 섭취 연관성 403건, 암 위험 연관성 1,356건이 보고되어 있다. 이 수치들은 원본 전수 집계가 아닌 문헌 보고값(stated)이다.\n\n이번 Python 분석에서는 Version 4.0의 biomarker 1,841개, 농도 기록 13,676건, 식이·노출 상관관계 8,898건, 암 위험 연관성 1,356건, 참고문헌 1,113개 등을 직접 확인하였다. 이러한 값은 4.0 파일에 한정된 정확한 집계값(exact)이며 2.0의 통계와 혼합하지 않았다.\n\n식품 정보는 별도의 controlled vocabulary와 분류 체계로 제공되지만 고유 식품 수와 표준 식품 식별자는 확인하지 못했다. 화합물 정보에는 polyphenols, lipids, vitamins 등의 분류가 포함되며, 현재 공개 CSV에서 CAS, PubChem, ChEBI, SMILES, InChIKey 등의 식별자 열이 확인되었다.\n\n농도 정보는 혈액·소변 등 인체 생체시료에 존재하는 바이오마커의 측정값이며, 식품 자체의 화합물 함량(mg/100g 등)이 아니다. 따라서 식품별 정량 성분 함량을 제공하는 DB로 분류하지 않았다.\n\n주요 관계는 식이 섭취–바이오마커 상관관계와 바이오마커–암 위험 연관성이며, 연구 대상자, 코호트, 효과 크기, p-value, 연구 설계 및 근거 문헌 정보를 포함한다. 암 위험 관계에는 통계적으로 유의한 결과뿐 아니라 비유의 결과도 포함된다. 다만 각 관계 유형의 전체 고유 관계 수는 합산하지 않았다."
+ },
+ "FARFOOD": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "schema_doc": "no",
+  "licence": "Dataset licence not verified",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "mixed",
+  "cmp_ids": [
+   "SMILES",
+   "ChEMBL"
+  ],
+  "components": [
+   "polyphenols",
+   "peptides"
+  ],
+  "units": "Relative concentration if known; no universal unit verified",
+  "entities": [
+   "drugs",
+   "proteins"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_cmp": "70477",
+  "s_cmp_h": "exact",
+  "s_other": "10650",
+  "s_other_h": "stated",
+  "s_assoc": "657219",
+  "s_assoc_h": "stated",
+  "s_pub_h": "?",
+  "s_foods_h": "?",
+  "cmd": "Nevado-Bulnes et al. (2025), BioData Mining 18:82, DOI: 10.1186/s13040-025-00493-2, Results p.5 and Figure 1A. The official GitHub FARFOOD v1.0 compound_smiles.txt was downloaded and parsed as a tab-delimited file using Python csv.reader. Direct inspection verified 70,477 data rows and 70,477 unique FooDB compound IDs, with zero duplicate IDs; 70,413 rows had a non-empty third field. The paper reports 10,650 ChEMBL drugs and 657,219 predicted compound–drug similarity pairs at Tanimoto >= 0.7 (stated, not independently recalculated). Unique food counts and in-database publication totals remain unverified.",
+  "source": [
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "FARFOOD v1.0 (FooDB 1.0, ChEMBL 35); dataset last updated date not verified",
+  "minutes": "45",
+  "date": "2026-10-31",
+  "confidence": "medium",
+  "inspector": "inspector_01",
+  "notes": "FARFOOD는 식품 유래 화합물과 약물 간의 잠재적 상호작용을 분자 구조 유사도를 기반으로 예측하는 데이터베이스이다. Nevado-Bulnes et al. (2025), BioData Mining, DOI: 10.1186/s13040-025-00493-2 논문과 공식 GitHub 저장소, Python v2 분석 결과를 바탕으로 조사하였다.\n\n공식 GitHub에서 README, MATLAB 앱(.mlapp), FooDB 화합물 목록(compound_smiles.txt), ChEMBL FastSearch 인덱스(.fs), Perl 분석 스크립트 등 5개 파일을 직접 다운로드하였다. 따라서 Access route는 bulk download로 분류하였다. 다만 전체 657,219개 예측 관계가 저장된 사전 계산 테이블은 확보하지 못하였고, 공식 README에서 앱 실행에 필요하다고 안내한 data_tesis8.mat 파일도 공개 저장소 루트에서 확인되지 않았다.\n\nPython v2 분석 결과, compound_smiles.txt에는 70,477개 데이터 행과 70,477개 고유 FooDB ID가 존재하며 중복 ID는 0개였다. 세 번째 필드에 값이 있는 행은 70,413개로, 64개 행은 해당 필드가 비어 있었다. 해당 필드의 실제 내용은 SMILES 형태이나, 헤더가 cas_number로 기록되어 있어 필드 의미에 불일치가 존재한다. 전체 화학 구조의 유효성은 전수 검증하지 않았다.\n\n논문 p.5 Figure 1A에 따르면 FooDB v1.0 화합물 70,477개와 ChEMBL v35 약물 10,650개를 비교하여 Tanimoto 유사도 0.7 이상인 잠재적 상호작용 후보 657,219건을 생성하였다. 화합물 ID 수는 직접 집계값(exact)이며, 약물 및 관계 수는 논문 보고값(stated)이다. 특히 657,219건은 구조 유사도에 기반한 후보 관계이지, 실제 임상적 식품–약물 상호작용이 확인된 건수가 아니다.\n\n식품 출처로 과일, 채소, 곡류, 콩류, 발효식품 및 동물성 식품 등이 등장한다. 그러나 다운로드한 원본의 중심 단위는 식품이 아닌 화합물이며, 독립적인 식품 테이블과 표준 식품 식별자는 확인하지 못하였다. 식품에 포함된 화합물의 상대 농도는 알려진 경우에만 제공되므로 Amounts는 mixed로 분류하였다.\n\n주요 관계는 식품–화합물 함유 정보와 구조 유사도에 기반한 잠재적 식품–약물 상호작용이다. Tanimoto 점수는 분자 구조 유사도이지 실험적 효과 크기가 아니며, 일부 사례에서 보고된 도킹 점수와 환자 설문의 p-value를 전체 예측 관계의 속성으로 사용하지 않았다.\n\n데이터 출처는 FooDB 및 ChEMBL이며, Open Babel FP2 분자 지문과 Tanimoto 유사도를 사용하여 후보를 생성하였다. 논문에서는 두 약물에 대한 분자 도킹과 세 약물에 대한 소규모 환자 설문을 수행했지만 전체 예측 관계가 실험적으로 검증된 것은 아니다. 근거 유형 필드, 음성 결과의 체계적 저장 및 데이터베이스 내부의 고유 참고문헌 수는 확인되지 않았다.\n\n논문 자체는 CC BY-NC-ND 4.0으로 공개되어 있으나, GitHub 데이터셋의 독립적인 재사용 라이선스는 확인하지 못하였다."
+ },
+ "FermFooDb": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "schema_doc": "yes",
+  "licence": "Conflicting licence statements — verification required",
+  "foods": [
+   "fermented",
+   "whole foods",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "IC50: µM (activity potency, not food concentration)",
+  "entities": [
+   "proteins",
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "s_cmp": "1025",
+  "s_cmp_h": "exact",
+  "s_pub": "86",
+  "s_pub_h": "exact",
+  "cmd": "Official GitHub source: https://github.com/raghavagps/FermFooDb ; file: fermfoodb/main_table.csv. Python analysis of the downloaded CSV (2,205 rows × 22 columns) verified 2,205 unique FMDB entry IDs, 1,025 distinct non-empty peptide sequence strings, 110 distinct food-matrix label strings, 50 activity label strings, and 86 distinct PMID strings. Deduplicated pairs: peptide sequence–food matrix = 1,404; peptide sequence–activity label = 710; entry ID–PMID = 1,861. These are exact counts within the downloaded CSV only. The 2021 paper reports 2,205 entries in the abstract and 2,203 entries / 1,032 unique peptides in Figure 1; the official homepage displays 2,325 entries. Those values are stated. Normalized unique foods, total distinct other entities, and total heterogeneous association counts remain unverified.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "version": "FermFooDb v1.0 (2021 paper); GitHub CSV snapshot; current website last update not verified",
+  "date": "2026-10-31",
+  "inspector": "inspector_01",
+  "minutes": "55",
+  "confidence": "medium",
+  "notes": "FermFooDb는 발효식품에서 유래한 생리활성 펩타이드의 아미노산 서열, 생물학적 활성, 식품 출처, 전구체 단백질, 발효 미생물, 실험 조건 및 참고문헌을 제공하는 데이터베이스이다.\n\nChaudhary et al. (2021), Heliyon 7(4), DOI: 10.1016/j.heliyon.2021.e06668 논문과 FermFooDb 공식 홈페이지, 공식 연구진 GitHub CSV 파일 및 Python 조사 결과를 근거로 분석하였다.\n\n공개 GitHub에서 main_table.csv, fermdb.csv, sample_foodb.csv 등 데이터 파일의 다운로드에 성공하였다. main_table.csv는 2,205행 × 22열로 확인되어 Access route를 bulk download, 제공 형식을 CSV/TSV로 분류하였다. 논문과 CSV 헤더에 주요 데이터 필드가 설명되어 있어 documented schema는 yes로 판단하였다.\n\n데이터 재사용 라이선스는 출처 간 표기 차이가 존재한다. GitHub LICENSE 및 Zenodo에는 CC0 1.0이 기재되어 있지만 GitHub README에는 CC BY-NC-ND 4.0이 기재되어 있다. 논문 자체에도 CC BY-NC-ND 4.0이 적용되어 있으므로 데이터셋의 최종 적용 라이선스는 추가 확인이 필요하다.\n\nPython 직접 분석 결과, GitHub main_table.csv에는 고유 FMDB 기록 ID 2,205개, 고유 펩타이드 서열 문자열 1,025개, 식품 출처 문자열 110개, 활성 라벨 문자열 50개, 고유 PMID 문자열 86개가 존재하였다. 또한 서열–식품 출처 문자열 쌍 1,404개, 서열–활성 라벨 문자열 쌍 710개, 기록 ID–PMID 쌍 1,861개를 직접 계산하였다.\n\n논문 Abstract에는 등록 기록 2,205개, Figure 1에는 등록 기록 2,203개 및 고유 펩타이드 1,032개가 보고되어 있다. 현재 홈페이지에는 2,325개 기록이 표시되어 있어 데이터 출처와 집계 시점에 따른 차이가 존재한다. 차이의 정확한 원인은 확인되지 않았다. 직접 집계값은 확보한 GitHub CSV에 대해서만 exact로 기록하였다.\n\nFermFooDb에는 발효유, 치즈, 요구르트, 곡류, 발효 콩, 새우 등 다양한 식품 출처가 포함된다. 하지만 CSV의 한 행은 식품이 아니라 펩타이드 기록이며, 식품 출처는 fm 열에 자유 텍스트로 저장되어 있다. 따라서 110개 식품 출처 문자열을 고유 식품 수로 해석하지 않았으며, 표준 식품 식별자도 확인되지 않았다.\n\n주요 성분은 생리활성 펩타이드이며 아미노산 서열, 내부 FMDB ID, 분자량 및 일부 IC50 값이 제공된다. IC50 값이 존재하는 기록은 679개이다. IC50는 생물학적 활성의 억제 농도이므로 식품 내 펩타이드 함량으로 간주하지 않았다. SMILES, InChIKey 등 외부 구조 식별자는 이번 CSV에서 확인되지 않았다.\n\n주요 개체 간 관계는 식품 출처–펩타이드, 펩타이드–생물학적 활성, 펩타이드 기록–참고문헌이다. 전구체 단백질과 발효 스타터 미생물 정보도 포함된다. 실험 유형 및 모델 필드가 존재하며 일부 기록에는 in vitro 또는 in vivo 근거가 제공된다.\n\n데이터는 문헌 큐레이션과 기존 생리활성 펩타이드 데이터베이스의 통합으로 구축되었다. 논문에서는 약 2,300편의 문헌을 검색하고 134편을 선별했다고 보고하지만, 직접 집계된 고유 PMID는 GitHub CSV 내 86개이다. 두 값은 서로 다른 범위와 정의의 통계이다. 체계적으로 저장된 음성 실험 결과의 존재 여부는 확인되지 않았다."
+ },
+ "FIDEO": {
+  "access": "GitHub",
+  "notes": "FIDEO(Food Interactions with Drugs Evidence Ontology)는 식품·약용식물과 의약품 사이의 상호작용을 OWL 기반 온톨로지로 구조화하여 제공하는 데이터베이스이다. 일반적인 식품 성분 함량 DB가 아니라 식품–약물 상호작용 및 근거 출처의 표현에 중점을 둔다.\n\nAzzi et al. (2024), Journal of Biomedical Semantics 15:1, DOI: 10.1186/s13326-024-00302-5 논문과 공식 GitLab, OBO Foundry, BioPortal 및 Python 조사 결과를 근거로 분석하였다.\n\n공식 GitLab 저장소는 접속 시간 초과로 원본 다운로드에 실패하였고, OBO Foundry의 OWL 주소 역시 해당 GitLab로 연결되어 다운로드하지 못하였다. 대신 공개 GitHub에서 과거 FIDEO v1.0.0 OWL 파일을 다운로드하여 정상 파싱하였다. 따라서 공개 OWL 파일의 bulk download 가능성은 확인하였으나, 2024년 논문에 해당하는 전체 버전의 원본은 직접 확보하지 못하였다. OBO Foundry에는 FIDEO 온톨로지의 CC0 1.0 라이선스가 명시되어 있으며, 논문 자체는 CC BY 4.0이다.\n\n2024년 논문 Results에 따르면 FIDEO는 약물 721개, 식품 및 허브 합계 138개, 식품–약물 상호작용 개념 1,702개, 상호작용 정보 출처 개념 885개를 포함한다. 정보 출처 885개는 DrugBank 기반 662개와 Hedrine 기반 223개로 구성되며 고유 학술 논문 885편을 의미하지 않는다. 해당 수치들은 논문 보고값(stated)이다.\n\nPython으로 다운로드한 구버전 OWL에서는 RDF 트리플 549개, 명시적 OWL 클래스 118개, FIDEO 네임스페이스 클래스 32개를 확인하였다. 그러나 이는 과거 v1.0.0 데이터에 대한 직접 집계값(exact)으로, 2024년 버전의 1,702개 상호작용을 검증한 결과가 아니다. BioPortal에는 2023-12-18 버전이 별도로 등록되어 있다.\n\n식품에는 자몽, 마늘, 알코올성 음료, 약용식물 및 허브 추출물이 포함된다. 식품 용어는 FoodOn, 일부 허브는 DrOn, 약물은 ChEBI 및 DrOn과 연결된다. 식품·허브 138개를 일반 식품만의 고유 개수로 해석하지 않았으며, 식품 성분의 정량 함량과 단위는 확인되지 않았다.\n\n주요 관계는 food–interacts with–drug이다. 각 상호작용은 OWL 클래스로 표현되며, has_participant를 통해 식품, has_input을 통해 약물과 연결된다. 정보 출처는 is_about 관계로 상호작용과 연결된다. DrugBank에서 매핑된 관계 1,245개와 Hedrine에서 매핑된 관계 654개는 일부 중복되므로 최종 1,702개 상호작용 개념과 구분하였다.\n\n데이터는 DrugBank 5.0 및 Hedrine의 기존 상호작용 정보를 통합하고 수동 주석과 온톨로지 매핑을 수행하여 구축되었다. 개별 관계의 임상적 중요성, 효과 크기, 실험 유형 및 상호작용 메커니즘은 2024년 온톨로지에 체계적으로 모두 표현되어 있지 않다. 또한 식품이 약물에 영향을 미치지 않는다는 비상호작용 문장은 수록 대상에서 제외되었으므로 Negative results recorded는 no로 분류하였다.",
+  "confidence": "medium",
+  "version": "FIDEO v2.0, ontology release 2023-12-18; paper published 2024-03-04; downloaded file v1.0.0",
+  "date": "2026-10-31",
+  "minutes": "55",
+  "inspector": "inspector_01",
+  "formats": [
+   "OWL/RDF"
+  ],
+  "licence": "CC0 1.0 (FIDEO 온톨로지)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "medicinal plants",
+   "supplements"
+  ],
+  "food_row": "?",
+  "food_id": "FoodOn",
+  "amounts": "?",
+  "units": "No food composition units verified",
+  "entities": [
+   "drugs"
+  ],
+  "assoc": [
+   "food – interacts with – drug"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_other": "721",
+  "s_other_h": "stated",
+  "s_assoc": "1702",
+  "s_assoc_h": "stated",
+  "cmd": "Azzi et al. (2024), Journal of Biomedical Semantics 15:1, DOI: 10.1186/s13326-024-00302-5, Results p.9 and Table 2. The 2024 paper reports 1,702 food-drug interaction concepts, 721 drugs, 138 combined foods/herbs, and 885 information-source concepts (662 DrugBank + 223 Hedrine); all are stated counts. Python downloaded and parsed historical FIDEO v1.0.0 OWL from GitHub, yielding 549 RDF triples and 118 explicitly declared OWL classes. This old snapshot is not the enriched 2023-12-18 ontology, so the 2024 interaction count was not independently verified. The number of distinct conventional foods, food compounds, and research publications remains unknown.",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "no",
+  "s_foods_h": "?",
+  "s_cmp_h": "?",
+  "s_pub_h": "?"
+ },
+ "Food4healthKG": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "not stated (dataset-specific licence not confirmed)",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "packaged products"
+  ],
+  "food_id": "FDC",
+  "food_row": "?",
+  "components": [
+   "vitamins / minerals"
+  ],
+  "amounts": "quantified",
+  "units": "nutrient_unit (e.g., KCAL; paper examples: mg/100 g)",
+  "entities": [
+   "microbes",
+   "diseases"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "34250",
+  "s_cmp": "23212",
+  "s_other": "984031(microbes)",
+  "s_assoc": "13346991",
+  "s_assoc_h": "stated",
+  "s_other_h": "stated",
+  "s_cmp_h": "stated",
+  "s_foods_h": "stated",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "2023 publication; dataset version/last update not verified",
+  "date": "2026-11-01",
+  "minutes": "55",
+  "confidence": "medium",
+  "inspector": "inspector_01",
+  "cmd": "Fu et al. (2023), Artificial Intelligence in Medicine 145:102677, DOI: 10.1016/j.artmed.2023.102677, Section 3.1, Section 3.2 및 p.4 Table 1. 논문에서 식품 샘플 34,250개, 정규화 화합물 23,212개, 미생물 엔티티 984,031개, 전체 KG 트리플 13,346,991개를 확인하였다(stated). 공식 GitHub(https://github.com/ccszbd/Food4healthKG)에서 foodkg_triply.zip과 food_nutrient.csv.zip을 다운로드하였다. Python으로 food_nutrient.csv를 분석하여 1,048,575행, 고유 FDC ID 80,305개, 고유 nutrient ID 212개를 확인하였다(exact, 다운로드한 CSV 범위). 전체 KG의 트리플과 고유 참고문헌 수는 직접 전수 집계하지 않았다.",
+  "notes": "Food4healthKG는 식품, 영양성분, 장내 미생물, 미생물 대사산물 및 정신질환 사이의 관계를 통합한 지식그래프 데이터베이스이다.\n\nFu et al. (2023), Artificial Intelligence in Medicine 145:102677, DOI: 10.1016/j.artmed.2023.102677 논문과 공식 GitHub 저장소, Python 분석 결과를 바탕으로 조사하였다.\n\n공식 GitHub에서 foodkg_triply.zip(약 24MB)과 food_nutrient.csv.zip(약 10.6MB)을 로그인 없이 다운로드하였다. 압축파일에는 CSV, JSON-LD, RDF/TriG 데이터가 포함되어 있어 Access route는 GitHub로 분류하였다. 논문에는 데이터 구조와 관계 유형이 설명되어 있지만 데이터셋 자체의 별도 재사용 라이선스는 확인하지 못했다.\n\n논문에 따르면 FoodData Central에서 식품 샘플 34,250개를 활용하였으며, 정규화 화합물 23,212개, NCBI 미생물 엔티티 984,031개, 전체 KG 엔티티 1,637,915개, 관계 유형 140종, 전체 트리플 13,346,991개를 보고하였다. 이 중 4,741,023개는 추론된 트리플이다. 해당 수치들은 논문 보고값(stated)이다. 논문 Table 1에는 FDC 관련 엔티티 1,220,480개도 별도로 제시되어 있어 식품 샘플 수와 KG 엔티티 수를 구분하였다.\n\nPython으로 다운로드한 food_nutrient.csv를 분석한 결과, 1,048,575개 행, 고유 FDC ID 80,305개, 고유 nutrient ID 212개가 확인되었다. 이는 확보한 CSV에 대한 직접 집계값(exact)이며 KG 전체 식품 및 화합물 수를 의미하지 않는다. 논문과 CSV 사이의 식품 수 차이는 해소되지 않았으며, CSV 행 수가 Excel 행 제한과 일치하는 점도 추가 확인이 필요하다.\n\n데이터의 주요 관계는 식품–영양성분 함량, 미생물–대사산물, 미생물–정신질환 및 온톨로지 계층 관계이다. 식품 영양성분에는 amount와 nutrient_unit 필드가 존재하여 정량 정보가 제공된다. 다만 전체 KG 관계에 동일한 측정값과 근거 정보가 저장된 것은 아니다.\n\n데이터는 FDC, FoodOn, KEGG, NCBI Taxonomy, MENDA, MiKG 등 기존 데이터베이스 및 온톨로지의 통합과 지식 추론으로 구축되었다. 관계별 공통 실험 근거 유형, 음성 실험 결과 및 고유 참고문헌 총수는 확인하지 못하였다."
+ },
+ "FoodAtlas": {
+  "access": "API key required",
+  "formats": [
+   "?"
+  ],
+  "licence": "CC BY-NC 4.0 (data); MIT (code)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "medicinal plants"
+  ],
+  "food_id": "FoodOn",
+  "food_row": "?",
+  "units": "mg/100 g; relative abundance (some records)",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI"
+  ],
+  "amounts": "quantified",
+  "components": [
+   "polyphenols",
+   "vitamins / minerals"
+  ],
+  "entities": [
+   "diseases",
+   "publications"
+  ],
+  "edge": [
+   "amount",
+   "evidence type",
+   "citation"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "s_foods": "1779",
+  "s_cmp": "5433",
+  "s_other": "2006",
+  "s_assoc": "357800",
+  "s_pub": "60004",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "s_other_h": "stated",
+  "s_assoc_h": "stated",
+  "s_pub_h": "stated",
+  "cmd": "FoodAtlas homepage (https://www.foodatlas.ai/), v4.15, accessed 2026-11-03. All values are website-stated, not independently counted. Associations displayed as rounded 357.8k. Cross-checked with Downloads page and audit_evidence.json.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases",
+   "computationally predicted"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "date": "2026-11-01",
+  "minutes": "55",
+  "version": "v4.15 — 2026-10-30",
+  "confidence": "medium",
+  "inspector": "inspector_01",
+  "notes": "FoodAtlas는 식품에 포함된 화합물, 화합물과 질병의 연관성, 생리활성 및 관련 참고문헌을 통합한 근거 기반 지식그래프 데이터베이스이다.\n\nYoun et al. (2024), Computers in Biology and Medicine 181:109072, DOI: 10.1016/j.compbiomed.2024.109072 논문과 FoodAtlas 공식 홈페이지, GitHub 저장소 및 Python 조사 결과를 근거로 분석하였다.\n\n2024년 논문에서 소개한 초기 FoodAtlas와 현재 운영 중인 FoodAtlas v4.15는 데이터 범위와 구조가 다르므로 통계를 구분하였다.\n\n현재 FoodAtlas는 REST API를 통한 JSON 응답과 버전별 Parquet ZIP 데이터 다운로드를 지원한다. 실제 운영 데이터 접근에는 API 키가 필요하므로 Access route는 API key required로 분류하였다. 공식 GitHub에는 소스코드와 데이터베이스 스키마가 공개되어 있으나, GitHub 코드 다운로드가 운영 데이터 전체 다운로드를 의미하지는 않는다. 현재 데이터 라이선스는 CC BY-NC 4.0이며 소스코드 라이선스는 MIT이다.\n\n2024년 논문에서는 식품 536개, 식품 부위 4,608개, 화합물 15,462개, 전체 지식그래프 트리플 285,077개를 보고하였다. 이 중 식품–화합물 함유 관계는 142,253개이다. 또한 155,260편의 논문을 분석하였지만 이는 KG 내부의 고유 인용 문헌 수를 의미하지 않는다.\n\n공식 홈페이지 v4.15에서는 식품 1,779개, 화합물 5,433개, 질병 2,006개, 생리활성 21개, 약 357,800개의 관계 및 참고문헌 60,004개를 표시하였다. 이 값들은 공식 사이트 보고값(stated)이며, 관계 수는 반올림된 수치이다. 서로 다른 버전의 통계를 합산하지 않았다.\n\n식품은 FoodAtlas ID와 FoodOn 등의 외부 식별자로 관리되며, 화합물에는 PubChem, ChEBI, MeSH 등의 식별 정보가 연결된다. 주요 관계는 식품–화합물 함유, 화합물–질병 연관성, 생리활성 및 근거 문헌 연결이다. 현재 버전은 일부 관계에 mg/100g 등의 정량 측정값을 제공하지만 모든 식품–화합물 관계에 함량 정보가 존재하는 것은 아니다.\n\n데이터는 PubMed·PMC 문헌에서의 자동 정보 추출, 전문가 검토, 외부 데이터베이스 통합 및 계산적 관계 예측을 통해 구축되었다. 관계별 출처와 근거 정보가 기록되지만, 실험적으로 검증된 음성 결과의 체계적인 저장 여부는 확인하지 못하였다.\n\nPython 조사에서는 2024년 원본 ZIP의 용량이 설정된 550MB 제한을 초과하여 다운로드가 중단되었다. 현재 v4.15 데이터 역시 API 키가 없어 다운로드 및 전수 분석하지 못하였다. 따라서 본 조사에서 제시한 엔티티·관계 수는 직접 계산한 값이 아니라 공식 논문과 홈페이지의 보고값이다."
+ },
+ "FooDB": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "SQL"
+  ],
+  "licence": "\tCC BY-NC 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine",
+   "packaged products",
+   "medicinal plants"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "fatty acids",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "mg/100 g, µmol 등 (성분·출처별 상이)",
+  "cmp_ids": [
+   "PubChem",
+   "InChIKey",
+   "SMILES",
+   "CAS",
+   "ChEBI"
+  ],
+  "entities": [
+   "nutrients",
+   "proteins",
+   "publications",
+   "pathways"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication",
+   "compound – targets – gene / protein"
+  ],
+  "s_foods": "9461",
+  "s_cmp": "10898",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "cmd": "Vos et al. (2025), MethodsX 15:103691, DOI: 10.1016/j.mex.2025.103691, p.3, \"Selection of valid food–compound records\". 논문에서 2020년 FooDB 추출물의 식품 9,461개와 화합물 10,898개를 확인하여 stated로 기록하였다. 공식 다운로드 페이지(https://foodb.ca/downloads)에서 2020-04-07 CSV 아카이브가 제공되는 것을 확인했으나, Python 다운로드 요청이 HTTP 403으로 실패하였다. 따라서 원본 파일을 전수 분석하지 못했고, 고유 기타 개체 수, 전체 관계 수 및 고유 참고문헌 수는 미확인으로 기록하였다.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "version": "FooDB Pre-release 1.0; data archive dated 2020-04-07",
+  "confidence": "medium",
+  "date": "2026-11-01",
+  "minutes": "55",
+  "notes": "FooDB는 식품의 영양성분과 생리활성 화합물에 대한 화학 구조, 정량 함량, 식품 출처, 생물학적 특성 및 참고문헌 정보를 제공하는 식품 조성 데이터베이스이다.\n\nVos et al. (2025), MethodsX 15:103691, DOI: 10.1016/j.mex.2025.103691 논문과 FooDB 공식 홈페이지, Downloads 및 Database Schema 페이지, Python 조사 결과를 근거로 분석하였다.\n\nFooDB 공식 홈페이지에서는 CSV, XML, JSON, MySQL Dump 형식의 일괄 다운로드를 제공한다. 주요 데이터 아카이브의 등록일은 2020년 4월 7일이며, CSV 압축파일 크기는 약 952.52MB이다. 그러나 이번 Python 조사에서는 공식 CSV 다운로드 요청이 HTTP 403 Forbidden으로 실패하여 실제 원본 파일을 확보하지 못했다. 따라서 이번 조사의 실제 접근은 웹사이트 열람 중심이며, 전체 원본 다운로드 및 전수 집계는 미완료 상태이다.\n\nFooDB의 공식 데이터 및 메타데이터 라이선스는 CC BY-NC 4.0으로 명시되어 있다. 상업적 이용과 재배포에는 별도 허가가 요구될 수 있다. 2025년 MethodsX 논문의 CC BY-NC-ND 4.0 라이선스는 FooDB 데이터 라이선스와 구분하였다.\n\n공식 데이터 스키마에는 foods, contents, compounds, nutrients 등의 테이블과 주요 필드가 문서화되어 있다. 식품에는 공개 FooDB 식별자인 public_id가 존재하며, contents 테이블의 food_id는 내부 foods.id를 참조한다. contents의 source_type과 source_id를 이용하여 식품–화합물 또는 식품–영양성분 관계를 표현한다.\n\n논문에 따르면 2020년 FooDB 추출물에는 식품 9,461개와 화합물 10,898개가 포함되어 있었다. 해당 값들은 원본을 직접 집계한 값이 아니라 논문 보고값(stated)이다. 논문에서는 정량 분석에 필요한 정보가 부족한 식품 775개와 화합물 8,423개를 제거했다고 설명하며, 이는 정제 후 남은 개수가 아닌 제거된 개수이다.\n\nFooDB에는 일반 식품, 동물성 식품, 가공식품, 음료, 식물 및 일부 식물 부위 정보가 포함된다. 성분에는 비타민, 무기질, 지방산, 아미노산, 폴리페놀 등의 물질이 존재한다. 모든 화합물에 정량 함량이 제공되는 것은 아니며, 정량·검출·예상·예측 상태가 구분되어 있다. 일부 성분에는 mg/100g 등 정량값이 제공되지만 단위가 서로 달라 전체 데이터의 단위 표준화 여부는 확인하지 못하였다.\n\n주요 관계는 식품–화합물 함유, 식품–영양성분 함량 및 근거 문헌 연결이다. 관계별로 함량값, 최소·최대값, 측정 단위, 인용 출처 등을 저장할 수 있다. 다만 동일 식품–성분 조합에 여러 측정 기록이 존재할 수 있으므로 contents 레코드 수를 고유 관계 수로 간주하지 않았다.\n\nFooDB는 USDA, DTU/Frida, Phenol-Explorer, DUKE 등 식품 조성 데이터베이스와 과학 문헌을 통합하여 구축되었다. 일부 원본은 실험적으로 측정된 데이터를 포함하지만 FooDB 자체를 새로운 실험 결과 생성 데이터베이스로 분류하지 않았다. 전체 관계에 대한 공통 실험 근거 유형과 음성 결과의 체계적 수록 여부는 미확인이다.",
+  "s_other_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?"
+ },
+ "FoodMicrobionet v4": {
+  "access": "GitHub",
+  "formats": [
+   "XLSX"
+  ],
+  "licence": "MIT",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "amounts": "quantified",
+  "cmp_ids": [
+   "none"
+  ],
+  "units": "Relative abundance (%)",
+  "entities": [
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "food – hosts – microbe"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "s_foods": "163",
+  "s_other": "9098",
+  "s_assoc": "886712",
+  "s_pub": "179",
+  "s_foods_h": "exact",
+  "s_other_h": "exact",
+  "s_assoc_h": "exact",
+  "s_pub_h": "exact",
+  "cmd": "Parente et al. (2022), International Journal of Food Microbiology 372:109696, DOI: 10.1016/j.ijfoodmicro.2022.109696, Abstract 및 §3.1. 공식 GitHub의 the_real_thing/FMBN_4_1/Excel_files_4_1에서 XLSX 6개를 다운로드하여 Python으로 전체 행을 분석하였다. Studies.xlsx 180행, Samples.xlsx 10,151행(식품 8,467, 환경 1,684), Taxa.xlsx 9,098행, Edges.xlsx 886,712행을 직접 확인하였다. 식품 시료의 foodId 고유값은 163개이며, Studies.xlsx의 고유 DOI 문자열은 179개였다. 해당 값은 v4.1.2 공개 원본 기준 exact이며 현재 v5.1.2의 전체 통계와 구분하였다.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "neg": "?",
+  "ev_field": "?",
+  "date": "2026-11-01",
+  "minutes": "45",
+  "version": "FoodMicrobionet v4.1.2 (2022 paper; GitHub FMBN_4_1); current website v5.1.2",
+  "confidence": "medium",
+  "inspector": "inspector_01",
+  "notes": "FoodMicrobionet은 식품 및 식품 제조 환경에서 관찰되는 미생물 군집의 구성과 상대 풍부도를 제공하는 메타분류학(metataxonomic) 데이터베이스이다.\n\nParente et al. (2022), International Journal of Food Microbiology 372:109696, DOI: 10.1016/j.ijfoodmicro.2022.109696 논문과 공식 홈페이지, GitHub 저장소 및 Python 조사 결과를 바탕으로 분석하였다.\n\n공식 GitHub의 FMBN_4_1 디렉터리에서 Studies, Samples, Taxa, Edges, FoodEx2exp, Primers의 XLSX 파일 6개를 모두 다운로드하고 전체 데이터를 분석하였다. 따라서 접근 경로는 GitHub, 파일 형식은 XLSX로 분류하였다. 논문과 GitHub에 MIT 라이선스가 명시되어 있으며, 공식 테이블 명세와 논문 Figure 3에서 데이터 구조가 문서화되어 있어 documented schema는 yes로 판단하였다.\n\n2022년 논문 및 다운로드한 v4.1.2 자료에서는 180개 연구와 10,151개 시료를 확인하였다. 시료는 식품 시료 8,467개와 식품 환경 시료 1,684개로 구성된다. Python 직접 집계 결과 미생물 taxa 레코드 9,098개, 시료–미생물 관계 886,712행, 식품 시료의 고유 FoodEx2 foodId 코드 163개, 고유 DOI 문자열 179개를 확인하였다. 해당 수치들은 확보한 v4 Excel 파일에 대한 직접 집계값(exact)이다.\n\n식품에는 유제품, 육류, 채소, 곡류, 수산물 및 발효식품 등이 포함된다. 그러나 데이터의 기본 분석 단위는 식품 항목 자체가 아니라 개별 식품 또는 환경 시료이다. 따라서 163개 foodId를 개별 식품 제품 수로 간주하지 않았으며, sampleId와 FoodEx2 식품 유형 코드를 구분하였다.\n\nFoodMicrobionet의 주요 성분은 화학물질이 아닌 미생물 분류군이다. Taxa 테이블에는 문·강·목·과·속·종 등의 분류 정보가 존재하며, Edges 테이블에는 sampleId, taxonId, weight를 통해 시료별 미생물 상대 풍부도가 기록된다. 해당 weight는 미생물 군집의 풍부도 정보이며 식품 성분 함량(mg/100g), 살아 있는 균의 CFU/g 또는 화학물질 농도를 의미하지 않는다. 9,098개 taxa 레코드를 서로 다른 미생물 종이나 살아 있는 균주 9,098개로 해석하지 않았다.\n\n주요 관계는 시료–미생물 분류군 연결과 연구–시료–문헌 연결이다. 시료–미생물 관계 886,712건은 Edges 테이블의 레코드 수로, 식품 유형별로 중복 제거한 미생물 관계 수와 다르다. DOI는 개별 Edge에 직접 입력된 것이 아니라 Study 테이블을 통해 연결된다.\n\n데이터는 NCBI SRA의 기존 시퀀싱 연구 데이터를 DADA2 등의 분석 파이프라인으로 재처리하고, 연구 논문과 시료 메타데이터를 수동으로 정리하여 통합하였다. 미생물 동정의 정확도는 시퀀싱 영역과 서열 품질에 영향을 받을 수 있으며, 일부 미생물은 종 수준까지 신뢰성 있게 동정되지 않을 수 있다. 관계별 공통 실험 근거 유형과 체계적인 음성 결과 기록 여부는 확인되지 않았다.\n\n조사 대상은 2022년 논문에서 설명한 FoodMicrobionet v4.1.2이며, 현재 공식 홈페이지에는 v5.1.2(302개 연구, 세균 관련 시료 17,174개, 진균 관련 시료 3,175개)가 별도로 소개되어 있다. 두 버전의 통계를 혼합하지 않았다. 이번 조사에서 확보한 XLSX 데이터는 v4이므로 Python 보고서 일부에 표시된 2026 latest repo snapshot 문구는 버전 기준에 맞게 해석하였다."
+ },
+ "FoodMicroDB": {
+  "formats": [
+   "CSV/TSV"
+  ],
+  "access": "?",
+  "schema_doc": "?",
+  "licence": "Dataset licence not verified",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "amounts": "quantified",
+  "cmp_ids": [
+   "none"
+  ],
+  "units": "Relative abundance (fraction; 0–1)",
+  "entities": [
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "food – hosts – microbe"
+  ],
+  "s_foods": "62",
+  "s_foods_h": "stated",
+  "s_other": "4710",
+  "s_other_h": "stated",
+  "s_cmp_h": "?",
+  "s_assoc_h": "?",
+  "s_pub_h": "?",
+  "cmd": "Li et al. (2024), iMetaOmics 1(2):e40, DOI: 10.1002/imo2.40, Abstract 및 Results §2.1, §2.4. 논문에서 식품 62개, 연구 프로젝트 108개, Amplicon 데이터 6,358건 및 미생물 분류군 4,710개를 확인하여 stated로 기록하였다. 공식 FoodMicroDB 홈페이지의 Average Composition of Taxa – Pit mud 화면에서 Download Data 기능으로 탭 구분 TXT 파일을 직접 내려받았다. Python으로 파일의 74행, 고유 Genus 문자열 74개, 평균·중앙값 상대 풍부도 컬럼을 확인하였다(exact, 해당 시료군 한정). 전체 DB의 고유 시료–미생물 관계 및 참고문헌 수는 확인하지 못하였다.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "date": "2026-11-01",
+  "minutes": "45",
+  "version": "2024 publication; dataset version and last update not verified",
+  "confidence": "medium",
+  "notes": "FoodMicroDB는 식품 및 식품 관련 환경에서 관찰되는 미생물 군집 구성, 상대 풍부도, 발효 과정과 시간에 따른 미생물 변화를 제공하는 데이터베이스이다.\n\nLi et al. (2024), iMetaOmics 1(2), DOI: 10.1002/imo2.40 논문과 공식 홈페이지, GitHub 및 Python 조사 결과를 근거로 분석하였다.\n\n공식 홈페이지의 Average Composition of Taxa – Pit mud 화면에서 Download Data 기능을 이용하여 실제 미생물 상대 풍부도 데이터를 다운로드하는 데 성공하였다. 확보한 TXT 파일은 탭으로 구분된 TSV 형식이며, Genus 74개와 각 Genus의 평균 및 중앙값 상대 풍부도를 포함한다. 따라서 프로젝트·시료군별 데이터 다운로드 가능성과 CSV/TSV 형식은 직접 검증하였다. 다만 전체 FoodMicroDB의 통합 원본 파일을 한 번에 다운로드하는 경로는 확인하지 못하여 Access route는 ?로 보류하였다.\n\nGitHub에서는 16S, ITS 및 final_check 폴더의 분석 스크립트, 프로젝트 목록 및 보조 통계 자료를 확인하였다. 그러나 GitHub에 있는 보조자료가 전체 DB 원본에 해당하는 것은 아니다. 논문은 CC BY 4.0으로 공개되었지만 데이터베이스 자체의 독립적인 재사용 라이선스와 완전한 데이터 사전은 확인되지 않았다.\n\n2024년 논문에 따르면 FoodMicroDB는 식품 62개, 메타분류학 프로젝트 108개, Amplicon 데이터 6,358건 및 미생물 분류군 4,710개를 포함한다. 미생물은 세균 3,182개, 고세균 123개, 진균 1,405개로 구성된다. 이 수치들은 논문 보고값(stated)이다.\n\n식품 62개는 식물성 식품 35개, 동물성 식품 25개, 기타 2개로 구성되며, 발효식품 29개는 전체 식품의 부분집합이다. 식품은 PTFI 기반 분류 체계를 활용하고, 시료별 Food, Food part, Group, Time 등의 메타데이터를 관리한다. 식품별 고유 식별자와 전체 원본 테이블 구조는 확인하지 못하였다.\n\nFoodMicroDB의 핵심 성분은 화학물질이 아닌 미생물 분류군이다. 이번에 다운로드한 파일에는 74개 Genus의 평균·중앙값 상대 풍부도 수치가 포함되어 있으며, 이는 해당 Pit mud 시료군에 한정된 직접 집계 결과(exact)이다. 상대 풍부도는 식품 속 화학 성분 함량(mg/100g)이나 생균 수(CFU/g)가 아니다. 전체 4,710개 미생물 분류군을 직접 집계한 값도 아니다.\n\n주요 관계는 식품 관련 시료–미생물 분류군 연결, 프로젝트–시료 연결 및 식품 부위·시점·실험군 메타데이터 관계이다. 개별 시료의 미생물 상대 풍부도를 이용하여 관계의 정량 정보를 제공하지만, 전체 식품–미생물 관계 수는 확인하지 못하였다.\n\n데이터는 PubMed 문헌 검색과 NCBI SRA, ENA, CNCB GSA의 공개 시퀀싱 자료를 활용하여 구축되었다. 원시 시퀀싱 데이터는 EasyAmplicon 파이프라인으로 재분석되었으며 식품 및 시료 메타데이터는 수동으로 큐레이션되었다. 관계별 공통 실험 근거 유형과 음성 실험 결과의 체계적 수록 여부는 확인되지 않았다."
+ },
+ "FoodOn": {
+  "access": "GitHub",
+  "formats": [
+   "OWL/RDF",
+   "CSV/TSV"
+  ],
+  "licence": "CC BY 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "supplements",
+   "dishes / recipes",
+   "algae / fungi",
+   "animal or marine",
+   "packaged products"
+  ],
+  "food_row": "ontology class",
+  "food_id": "FoodOn",
+  "amounts": "?",
+  "cmp_ids": [
+   "ChEBI"
+  ],
+  "units": "none — no measured concentration data",
+  "entities": [
+   "nutrients",
+   "plants",
+   "microbes"
+  ],
+  "assoc": [],
+  "edge": [
+   "nothing"
+  ],
+  "s_foods": "12361",
+  "s_assoc": "34510",
+  "s_foods_h": "exact",
+  "s_assoc_h": "exact",
+  "s_cmp_h": "?",
+  "s_other_h": "?",
+  "s_pub_h": "?",
+  "cmd": "Python rdflib; foodon.owl (RDF/XML); 12,361 active asserted food-product descendants; 34,510 named subclass edges; 9,215 simple OWL restrictions.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "no",
+  "inspector": "inspector_01",
+  "minutes": "50",
+  "confidence": "medium",
+  "version": "2026-09-20 (version IRI; versionInfo also 2026-02-02)",
+  "date": "2026-11-01",
+  "notes": "FoodOn은 식품의 성분 함량을 직접 측정하여 제공하는 데이터베이스가 아니라, 식품 명칭·분류·원재료·가공 과정 등을 표준화하고 이들 사이의 관계를 정의한 온톨로지이다.\n\n공식 GitHub에서 로그인 및 별도 인증 없이 foodon.owl 파일을 직접 다운로드할 수 있으며, OBO Foundry에서도 공식 OWL 배포 링크를 제공한다. GitHub 저장소 전체 ZIP 다운로드도 가능하고, 동의어 정보는 별도의 TSV 파일로 제공된다. 라이선스는 CC BY 4.0이다.\n\n2026-09-20 버전의 OWL 파일을 Python으로 분석한 결과, FoodOn 자체 활성 클래스 28,684개, 직접 선언된 식품 제품 하위 클래스 12,361개, 상하위 분류 관계 34,510개, 단순 OWL 관계 제약 9,215개를 확인하였다.\n\n단, 해당 수치는 온톨로지 클래스 및 구조적 관계의 개수이며, 실제 식품 샘플 수나 실험적으로 측정된 식품–성분 관계 수를 의미하지 않는다. ChEBI와 같은 외부 화합물 식별자 및 일부 원재료 관계는 존재하지만, 식품별 정량 성분 함량을 제공하는 데이터는 확인되지 않았다. 또한 외부 참조는 존재하나 이를 문헌 개수로 직접 해석할 수 없다."
+ },
+ "FooDrugs": {
+  "access": "bulk download",
+  "formats": [
+   "SQL"
+  ],
+  "licence": "CC BY 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "supplements"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "polyphenols",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "units": "none confirmed for food composition",
+  "cmp_ids": [],
+  "entities": [
+   "drugs",
+   "genes",
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "food – interacts with – drug",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_assoc": "3430062",
+  "s_assoc_h": "stated",
+  "s_foods_h": "?",
+  "s_cmp_h": "?",
+  "s_other_h": "?",
+  "s_pub_h": "?",
+  "cmd": "Lacruz-Pleguezuelos et al. (2023), Database, Abstract and Results, pp. 1, 7–8; DOI: 10.1093/database/baad075. Zenodo v4 SQL prefix (8 MiB) inspected; full-file counts not verified.",
+  "source": [
+   "text-mined",
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "neg": "?",
+  "ev_field": "?",
+  "inspector": "inspector_01",
+  "minutes": "50",
+  "version": "v4.0.0 / 2023-07-28",
+  "date": "2026-11-01",
+  "notes": "FooDrugs는 식품 및 식품 유래 생리활성물질과 약물 사이의 잠재적 상호작용 정보를 제공하는 데이터베이스이다. PubMed, ClinicalTrials.gov 등의 문헌에서 NLP를 통해 추출한 관계와 GEO 및 CMap의 유전자 발현 데이터를 비교하여 추론한 분자 기반 관계를 함께 제공한다.\n\n전체 데이터는 Zenodo에서 로그인이나 별도 승인 없이 다운로드할 수 있다. V2, V3, V4 버전이 각각 MySQL SQL 덤프 파일로 제공되며, 최신 공개 버전인 V4 파일은 약 1.6 GB이다. 공식 연구진 웹사이트에서도 버전별 다운로드 경로를 안내한다. 라이선스는 CC BY 4.0이며, 논문에 10개 테이블로 구성된 관계형 스키마가 제시되어 있다.\n\n2023년 논문에서는 총 3,430,062건의 잠재적 상호작용을 보고하였으며, 이 중 1,108,429건은 문헌 기반, 2,321,633건은 분자 기반 관계이다. 해당 수치는 논문에 명시된 값으로, SQL 전체 파일을 직접 분석해 검증한 수치는 아니다. 이번 조사에서는 V4 SQL 파일의 앞부분 8 MiB를 다운로드하여 TM_interactions 테이블 구조와 일부 데이터를 확인하였다.\n\nFooDrugs는 식품별 성분 함량을 제공하는 데이터베이스가 아니며, 일부 실험 처리 농도와 유전자 발현 통계량을 포함한다. 또한 수록된 상호작용은 문헌에서 자동 추출하거나 유전자 발현 유사성을 통해 추론한 잠재적 관계이므로, 모두 임상적으로 검증된 상호작용으로 해석해서는 안 된다. 문헌에서 보고된 고유 관계 수와 일반 식품·화합물의 정확한 고유 개수는 추가 검증이 필요하다.\n\nZenodo 화면의 최초 공개일은 2022년 6월 13일로 표시되지만, V4 버전의 변경 기록은 2023년 7월 28일을 가리킨다.",
+  "confidence": "medium"
+ },
+ "ForestFoodKG": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV",
+   "XLSX"
+  ],
+  "licence": "Dataset licence not specified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "medicinal plants",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "amounts": "mixed",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "cmp_ids": [
+   "none"
+  ],
+  "units": "%, mg, µg/mcg",
+  "entities": [
+   "nutrients",
+   "plants"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "nothing"
+  ],
+  "s_foods": "1073",
+  "s_cmp": "",
+  "s_other": "",
+  "s_assoc": "15264",
+  "s_pub": "",
+  "s_foods_h": "exact",
+  "s_cmp_h": "?",
+  "s_other_h": "?",
+  "s_assoc_h": "exact",
+  "s_pub_h": "?",
+  "cmd": "Python pandas: forest_foods.csv (name.nunique(), len); forest_foods_contains.csv (EntityB.nunique()); forest_foods_relations.csv (drop_duplicates). Paper: Yan et al. (2025), DOI 10.3390/foods14244186, pp. 1, 7.",
+  "source": [
+   "curated from literature",
+   "text-mined",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "no",
+  "inspector": "inspector_01",
+  "date": "2026-11-02",
+  "version": "2025 publication; dataset update date not verified",
+  "confidence": "medium",
+  "minutes": "60",
+  "notes": "ForestFoodKG는 산림 식품의 생물학적 분류 정보와 영양성분 정보를 통합한 데이터셋 및 지식그래프이다. 식물·동물·균류에서 유래한 산림 식품을 포함하며, 식품–영양성분 포함 관계와 식품–생물학적 분류 관계를 제공한다.\n\n공식 GitHub에서 로그인 없이 전체 저장소를 ZIP으로 다운로드하거나 개별 CSV 파일을 직접 다운로드할 수 있다. 영어 및 중국어 데이터가 제공되며, 중국어 자료에는 XLSX 파일도 포함되어 있다. README와 논문에서 데이터 구조를 설명하고 있으나, GitHub에서 데이터셋에 적용되는 별도의 라이선스는 확인되지 않았다. 논문 자체는 CC BY 4.0으로 공개되어 있다.\n\nPython으로 영문 CSV를 분석한 결과, 식품 레코드는 1,191개이며 고유 식품명은 1,073개였다. 전체 관계는 15,264개로, 식품–성분 포함 관계 7,776개와 식품–분류체계 관계 7,488개로 구성되어 있다. 성분·영양소 레이블 2,978개와 식품명 외 그래프 레이블 4,208개도 확인되었으나, 이를 검증된 고유 화합물 수나 기타 개체 수로 직접 해석하기는 어렵다.\n\n영양성분 정보는 주로 정성적인 텍스트 형태로 제공되며, 일부 설명에서 %, mg, µg 등의 정량 표현이 확인되었다. 전체 1,191개 레코드 중 76개에서 수치와 단위 패턴이 검출되었지만, 성분 함량을 일관된 수치·단위 컬럼으로 제공하지는 않는다. 관계 파일에도 함량, 용량, 통계적 유의성, 출처 문헌 등의 별도 속성은 확인되지 않았다.\n\n논문에서는 지식그래프의 개체 4,492개와 관계 14,130개를 보고하였으나, GitHub 영문 CSV에서는 5,281개의 고유 그래프 레이블과 15,264개의 관계가 계산되었다. 두 수치의 집계 기준이 완전히 일치하는지 확인되지 않았으므로 직접 계산값과 논문 보고값을 구분하였다. 또한 영어·중국어 데이터는 중복된 표현일 수 있으므로 단순 합산하지 않았다.\n\n논문 발표일은 2025년 12월 5일이며, 데이터셋 자체의 정확한 마지막 업데이트 날짜와 별도 버전 번호는 확인되지 않았다."
+ },
+ "GENA": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Dataset licence not specified; article CC BY-NC 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "fatty acids",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "units": "none — no structured food composition units",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "nutrients",
+   "diseases",
+   "drugs",
+   "publications"
+  ],
+  "assoc": [
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_assoc": "43367",
+  "s_assoc_h": "exact",
+  "s_other_h": "?",
+  "s_cmp_h": "?",
+  "s_foods_h": "?",
+  "s_pub_h": "?",
+  "cmd": "Python pandas: len(gena_data_final.csv)=43,367. Dang et al. (2023), Table 10, p.7: 28,598 entities and 43,367 relations. Section 3.1, p.6: 44,366 PubMed abstracts.",
+  "source": [
+   "text-mined",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "no",
+  "version": "2023 publication; dataset update date not verified",
+  "notes": "GENA는 식품·영양소·화학물질과 정신건강 및 질병 사이의 관계를 통합한 지식그래프이다. PubMed 논문 초록에서 개체명 인식과 문장 구조 기반 관계 추출을 수행하고, DOID 및 BC5CDR 등의 기존 자료를 추가하여 구축하였다.\n\n공식 GitHub에서 로그인 없이 전체 데이터를 다운로드할 수 있으며, gena_data_final.zip 파일에 전체 개체 및 관계 정보가 CSV 형식으로 제공된다. Neo4j AuraDB를 통한 그래프 조회 방법도 안내되어 있으나, 이번 조사는 공개 CSV를 기준으로 수행하였다. 논문은 CC BY-NC 4.0으로 공개되어 있지만 데이터셋 자체의 별도 라이선스는 확인되지 않았다.\n\n논문에 따르면 전체 지식그래프는 28,598개 개체와 43,367개 관계로 구성되어 있다. Nutrition 개체는 1,149개이지만 일반 식품뿐 아니라 영양소 등의 개념이 포함되어 있으므로 식품 개수로 직접 해석할 수 없다. 업로드된 Python 조사 결과에서도 CSV의 관계 레코드 43,367개가 확인되었다.\n\n개체는 Nutrition, Chemical, Biochemical, Disease, Mental Health의 다섯 범주로 구성된다. 각 관계에는 개체 식별자, 개체명, 관계 표현 및 출처 PMID 등이 저장되어 있다. 다만 식품별 성분 함량을 체계적으로 제공하는 데이터베이스는 아니며, 관계별 투여량, 효과 크기, 실험 유형 등의 표준화된 속성도 확인되지 않았다.\n\n논문에서는 44,366개의 PubMed 초록을 수집했다고 보고했으나, 이는 최종 데이터베이스에 연결된 고유 문헌 개수와 반드시 일치하지 않는다. 일부 관계는 자동 추출 과정에서 오류가 발생할 수 있으며, 부정 표현과 관계의 불확실성도 충분히 처리되지 않았다. 따라서 모든 관계를 검증된 생물학적 인과관계로 해석해서는 안 된다.\n\n논문은 2023년에 발표되었으나 데이터셋의 별도 버전 번호와 정확한 마지막 갱신일은 확인되지 않았다.",
+  "inspector": "inspector_01",
+  "minutes": "40",
+  "date": "2026-11-02",
+  "confidence": "medium"
+ },
+ "iDISK2.0": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Apache-2.0 (GitHub repository); third-party source terms require review",
+  "schema_doc": "yes",
+  "foods": [
+   "supplements",
+   "packaged products"
+  ],
+  "food_row": "branded product",
+  "food_id": "?",
+  "components": [
+   "vitamins / minerals",
+   "fatty acids"
+  ],
+  "amounts": "presence only",
+  "units": "none confirmed in structured ingredient relations",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "nutrients",
+   "diseases",
+   "drugs"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "food – interacts with – drug"
+  ],
+  "s_foods": "163,806",
+  "s_cmp": "7,876",
+  "s_other": "810",
+  "s_assoc": "319,766",
+  "s_foods_h": "exact",
+  "s_cmp_h": "exact",
+  "s_other_h": "exact",
+  "s_assoc_h": "exact",
+  "cmd": "Python pandas: 5 entity CSVs (iDISK_ID.nunique()) and 4 relation CSVs (len); 172,492 entity rows and 319,766 relation rows. Hou et al. (2025), Table 1, p.6: 174,317 entities and 334,265 relationships (stated).",
+  "source": [
+   "aggregated from other databases",
+   "product labels",
+   "text-mined"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "version": "2.0; 2025 publication; dataset update date not verified",
+  "date": "2026-11-02",
+  "inspector": "inspector_01",
+  "minutes": "45",
+  "notes": "iDISK2.0은 식이보충제 제품(DSP), 보충제 성분(DSI), 약물, 질병, 증상 등의 정보를 통합한 지식그래프이다. DSLD, LNHPD, MSKCC 및 기존 iDISK의 자료를 활용하여 구축되었으며, 제품–성분, 성분–질병, 성분–약물, 성분–증상 등의 관계를 제공한다.\n\n공식 GitHub의 Data 폴더에서 Google Drive 다운로드 링크를 제공하며, 개체 데이터와 관계 데이터를 각각 CSV 형식으로 다운로드할 수 있다. 공개 자료는 개체 CSV 5개와 관계 CSV 4개로 구성된다. GitHub 저장소의 라이선스는 Apache-2.0이지만 외부 원천 데이터의 이용 조건은 별도 확인이 필요하다.\n\nPython으로 공개 CSV를 분석한 결과, 보충제 제품 163,806개, 보충제 성분 개념 7,876개, 약물 214개, 질병 172개, 증상 424개로 총 172,492개의 개체 행이 확인되었다. 관계는 제품–성분 317,062건, 성분–질병 827건, 성분–약물 535건, 성분–증상 1,342건으로 총 319,766건이었다.\n\n논문에서는 전체 지식그래프에 개체 174,317개와 관계 334,265개가 포함된다고 보고했으나, 현재 공개 CSV 분석 결과와 차이가 있다. 또한 GitHub README에 명시된 개체 172,460개 및 관계 319,700개도 실제 CSV 계산값과 일치하지 않았다. 따라서 조사표에는 직접 분석한 파일 기준 수치를 사용하고, 논문 및 README의 보고값은 별도로 구분하였다.\n\n보충제 성분에는 비타민, 무기질, 식물성 원료 및 추출물 등이 포함될 수 있으므로 DSI 개수를 고유 화학물질 개수와 동일하게 해석해서는 안 된다. 제품–성분 관계는 주로 성분 포함 여부를 나타내며, 성분별 정량 함량은 확인되지 않았다. 일부 관계에는 출처 데이터베이스, 설명, 상호작용 등급 또는 효능 등급이 포함되지만, 개별 논문 인용이나 실험 유형을 나타내는 표준 필드는 확인되지 않았다.\n\n개체 식별자로는 iDISK_ID와 UMLS CUI가 사용된다. PubChem, ChEBI, CAS, SMILES 등의 화합물 식별자는 확인되지 않았다. 논문은 2025년 3월 19일에 발표되었으나 데이터셋의 정확한 마지막 업데이트 날짜는 확인되지 않았다.",
+  "confidence": "medium"
+ },
+ "IMPPAT 3.0": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "CC BY-NC-ND 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "medicinal plants"
+  ],
+  "food_row": "plant part",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur"
+  ],
+  "amounts": "presence only",
+  "units": "none — no standardized plant-phytochemical concentration units",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "ChEMBL",
+   "InChIKey",
+   "SMILES",
+   "ZINC"
+  ],
+  "entities": [
+   "plants",
+   "genes",
+   "proteins",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_foods": "4154",
+  "s_cmp": "18314",
+  "s_other": "5045",
+  "s_assoc": "252463",
+  "s_assoc_h": "stated",
+  "s_other_h": "stated",
+  "s_cmp_h": "stated",
+  "s_foods_h": "stated",
+  "s_pub_h": "?",
+  "cmd": "Baskaran et al. (2026), IMPPAT 3.0 manuscript, Table 1 (pp. 10–11), Section 3.2 (p. 12); official Statistics page: https://cb.imsc.res.in/imppat/statistics. Counts are stated, not directly verified from TSV files.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "version": "3.0 / 2026-09-30",
+  "confidence": "medium",
+  "date": "2026-11-02",
+  "minutes": "45",
+  "notes": "IMPPAT 3.0은 인도 약용식물, 식물 부위, 파이토케미컬, 전통적인 치료 용도, 아유르베다 처방 및 인간 단백질 표적 정보를 통합한 수작업 큐레이션 데이터베이스이다. 100권 이상의 전통의학 서적, 7,000편 이상의 연구 논문 및 기존 데이터베이스를 활용하여 구축되었다.\n\n공식 홈페이지의 DOWNLOAD 탭에서 로그인이나 별도 승인 없이 TSV 및 SDF 형식의 데이터 파일 10종을 일괄 다운로드할 수 있다. 약용식물 정보, 화합물 정보, 2D·3D 화학 구조, 단백질 표적, 생물활성, 식물–화합물 관계, 식물–치료 용도 관계, 단일 및 복합 약용식물 처방 정보가 제공된다. 지식그래프 검색 화면에서는 선택한 서브그래프를 TSV·JSON 등으로 내보낼 수도 있다. 데이터베이스 라이선스는 CC BY-NC-ND 4.0이다.\n\n공식 홈페이지와 논문에 따르면 IMPPAT 3.0은 약용식물 4,154종, 파이토케미컬 18,314종, 치료 용도 1,544개, 전통 처방 1,576개를 포함한다. IMPPAT-KG는 식물, 화합물, 치료 용도, 단백질 표적, 처방의 5개 노드 유형으로 구성되며, 총 27,513개 노드와 252,463개 고유 관계를 포함한다. KG에 포함된 처방 노드는 1,558개로, 전체 데이터베이스의 처방 1,576개와 차이가 있다.\n\n식물–부위–화합물 조합 196,220건, 식물–부위–치료 용도 조합 94,261건, 화합물–단백질 표적 관계 38,842건 등의 세부 통계가 보고되어 있으나, 각 집계 단위가 달라 KG의 전체 관계 수와 직접 합산할 수 없다.\n\n식물과 화합물에는 IMPPAT 자체 식별자가 부여되어 있으며, 화합물에 대해서는 PubChem, ChEBI, ChEMBL, SMILES, InChIKey, ZINC 등의 외부 식별자 및 구조 정보가 제공된다. 식물–화합물 관계는 주로 성분 존재 여부를 나타내며, 식물 100g당 성분 함량을 표준화된 정량값으로 제공하지는 않는다. 일부 관계에는 DOI 또는 ISBN 형태의 문헌 출처가 기록되어 있다.\n\n이번 조사에서 공식 다운로드 페이지의 10개 데이터 파일 링크는 확인되었으나, Python 실행 과정에서 파일 저장 경로 오류가 발생하여 실제 TSV의 전체 행 수와 컬럼을 검증하지 못했다. 따라서 통계는 논문 및 공식 홈페이지에 명시된 stated 값으로 기록하였다. 정확한 고유 인용문헌 수, 실험 유형 필드 및 음성 결과 저장 여부는 추가 검증이 필요하다.\n\n공식 홈페이지와 다운로드 페이지에는 2026년 9월 30일을 최신 버전 날짜로 표시하지만, STATISTICS 페이지 본문에는 2026년 9월 5일로 표기된 부분이 있어 날짜 불일치가 존재한다."
+ },
+ "InterPAD": {
+  "access": "?",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "?",
+  "foods": [
+   "medicinal plants"
+  ],
+  "food_row": "plant species",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "alkaloids",
+   "terpenoids"
+  ],
+  "amounts": "presence only",
+  "units": "No standardized food composition units confirmed",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "ChEMBL",
+   "SMILES",
+   "InChIKey",
+   "CAS"
+  ],
+  "entities": [
+   "plants",
+   "drugs",
+   "diseases",
+   "genes",
+   "proteins",
+   "pathways",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food – interacts with – drug",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "direction",
+   "evidence type",
+   "citation"
+  ],
+  "s_foods": "680",
+  "s_cmp": "331",
+  "s_assoc": "1055",
+  "s_pub": "1020",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "s_other_h": "?",
+  "s_assoc_h": "stated",
+  "s_pub_h": "stated",
+  "cmd": "Zhang et al. (2025), Scientific Reports 15:24616, Abstract (p.1), Methods (pp.3–5), Results (pp.5–7), DOI: 10.1038/s41598-025-10240-6. All counts stated; official site timed out and no source data files were downloaded.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "version": "2025 publication; database update date not verified",
+  "date": "2026-11-02",
+  "inspector": "inspector_01",
+  "minutes": "55",
+  "confidence": "medium",
+  "notes": "InterPAD는 약용식물 유래 파이토케미컬과 항암제 사이의 상승작용 및 길항작용을 수집한 데이터베이스이다. 기존 천연물 데이터베이스와 PubMed 문헌, 임상시험 자료 등을 활용하였으며, 연구자 9명이 관련 문헌을 수동 검토하고 상호작용 정보를 큐레이션하였다.\n\n공식 홈페이지(https://bddg.hznu.edu.cn/interpad/)에서 화합물, 항암제, 상호작용, 암 종류 및 조절 분자 등을 검색할 수 있도록 구축되었다. 논문에는 개별 화합물의 2D·3D 구조 파일 다운로드 기능이 명시되어 있으나, 전체 데이터베이스의 CSV·ZIP 등 일괄 다운로드 경로는 확인되지 않았다. 이번 Python 조사에서는 공식 홈페이지 접속 시 연결 시간 초과 오류가 발생하였고, 실제 데이터 파일을 다운로드하지 못하였다. 따라서 통계는 논문 보고값(stated)을 기준으로 입력하였다.\n\n2025년 논문에 따르면 약용식물 680종, 파이토케미컬 331개, 항암제 244개, 조절 분자 619개, 암 유형 74개 및 총 1,055건의 파이토케미컬–항암제 상호작용이 수록되어 있다. 관련 자료로 신호전달경로 613개, 세포주 479개 및 최종 채택 문헌 1,020편도 보고되었다.\n\n상호작용은 항암제 효능 증가, 약물 내성 역전, 독성 감소 등의 상승작용과 항암제 효능 감소, 독성 증가 등의 길항작용으로 구분된다. 각 관계에는 효과 방향, 관련 암 유형, 분자 조절, 세포 및 동물 실험 모델, 실험 결과, 참고문헌 등이 포함될 수 있다.\n\n화합물 정보에는 PubChem, ChEBI, ChEMBL, SMILES, InChIKey, CAS 등의 식별자와 화학 구조 정보가 제공된다. 약용식물에 대한 분류 및 원천 정보도 제공되지만, 식물별 화합물 함량을 표준화된 정량값으로 제공하는지는 확인되지 않았다. 일부 상호작용에 투여 농도나 용량이 제시되더라도 이는 식품 성분 함량과 구분해야 한다.\n\n길항작용이 존재한다는 사실을 효과가 없거나 유의하지 않은 음성 실험 결과의 체계적인 수록으로 해석해서는 안 된다. 또한 논문은 CC BY-NC-ND 4.0으로 공개되어 있으나 데이터베이스 자체의 별도 라이선스는 확인되지 않았다. 공식 홈페이지의 정확한 마지막 업데이트 날짜와 버전 번호 역시 확인되지 않았다."
+ },
+ "IRACEMA": {
+  "access": "?",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "none",
+  "amounts": "?",
+  "units": "No food composition units; bioactivity values and assay-specific units are provided.",
+  "cmp_ids": [
+   "SMILES",
+   "InChIKey",
+   "CAS"
+  ],
+  "entities": [
+   "genes",
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "cmd": "Lourenço et al. (2026), ACS Omega 11:22807–22815, Sections 2.1, 3.2 and 3.4. DOI: 10.1021/acsomega.5c11939. Full CSV download unavailable during inspection; exact counts not verified.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-02",
+  "version": "2026 publication; DB update date not verified",
+  "confidence": "low",
+  "minutes": "45",
+  "inspector": "inspector_01",
+  "notes": "IRACEMA는 브라질 연구진이 합성하고 생물활성을 실험적으로 측정한 화합물의 구조, 물리화학적 특성 및 생물활성 정보를 제공하는 데이터베이스이다. 식품이나 식품–화합물 관계를 수집하는 데이터베이스가 아니므로 식품 관련 조사 항목은 해당 없음으로 처리하였다.\n\n2026년 ACS Omega 논문에 따르면 공식 홈페이지(https://iracema.fcf.usp.br/)에서 전체 데이터베이스를 두 개의 CSV 파일로 다운로드할 수 있다. 하나는 전체 화합물 목록과 관련 정보, 다른 하나는 개별 생물활성 실험 레코드를 포함한다. 또한 검색 결과를 CSV 또는 2D·3D SDF 형식으로 내보낼 수 있다. 그러나 이번 Python 조사 및 웹 접근 검사에서는 공식 홈페이지 연결 시간 초과가 발생하여 실제 파일명, 다운로드 URL 및 전체 데이터 수를 검증하지 못하였다.\n\nIRACEMA의 생물활성 정보는 브라질 연구진이 발표한 학술논문에서 수작업으로 수집·정리되었다. 개별 레코드는 화합물, 실험 표적, 생물종, 평가 방법 및 측정 결과를 중심으로 구성되며, 생물활성 측정값과 단위, 원천 논문 DOI 등의 정보를 포함한다. 화합물에는 자체 IRACEMA ID와 SMILES, InChIKey, CAS 등의 식별자가 사용된다.\n\n실험적으로 측정된 생물활성 정보 외에 RDKit 및 SwissADME를 활용하여 계산하거나 예측한 분자 물리화학적 특성과 ADME 정보도 제공한다. 따라서 실측 생물활성 수치와 계산·예측된 분자 특성은 구분하여 해석해야 한다.\n\n논문에는 전체 고유 화합물 수, 생물활성 레코드 수 및 고유 출처 문헌 수가 확정적으로 제시되어 있지 않아 통계 항목을 확인 불가로 기록하였다. 또한 데이터 큐레이션 과정에서 생물활성이 없는 분자를 제외했다고 설명하지만, 음성 실험 결과의 체계적인 수록 여부는 검증되지 않았다.\n\n논문은 CC BY 4.0으로 공개되어 있으나 데이터베이스 자체의 별도 라이선스는 확인하지 못하였다. 논문 온라인 발표일은 2026년 4월 6일이며, 데이터베이스의 별도 버전 번호 및 마지막 업데이트 날짜는 확인되지 않았다."
+ },
+ "K-FIND / 식품영양성분 통합 DB (MFDS)": {
+  "licence": "공공데이터포털 이용조건 적용; 개별 이용허락 범위 확인 필요",
+  "access": "bulk download",
+  "formats": [
+   "XLSX",
+   "JSON",
+   "CSV/TSV"
+  ],
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "packaged products",
+   "dishes / recipes",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "vitamins / minerals",
+   "fatty acids",
+   "fibre / β-glucan",
+   "carotenoids"
+  ],
+  "amounts": "quantified",
+  "units": "kcal, g, mg, µg, µg RAE, 100 g (reference amount)",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "nutrients"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "cmd": "K-FIND official statistics: https://various.foodsafetykorea.go.kr/nutrient/intro/chart/dbChart.do (345,511 foods in broader K-FIND DB; stated). Standard integrated dataset: https://www.data.go.kr/data/15100064/standard.do. Full standardized data file not analyzed; exact counts unavailable.",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "no",
+  "inspector": "inspector_01",
+  "minutes": "60",
+  "confidence": "medium",
+  "version": "\t2026-11-02 (표준데이터 수정일)",
+  "notes": "식품영양성분통합데이터베이스는 식품의약품안전처, 농촌진흥청, 해양수산부 등 관계기관에서 생산·관리하는 식품영양성분 정보를 공통 제공표준에 따라 통합한 데이터베이스이다. 원재료성식품(농·축·수산물), 가공식품, 음식의 영양성분 정보를 제공하며, 일반 식품과 제조사별 가공식품이 함께 포함되어 있다.\n\n식품안전나라 K-FIND 홈페이지에서 데이터 검색과 Excel 다운로드를 제공하고, 공공데이터포털에서 통합 표준데이터를 CSV, XLS, XML, JSON, RDF 등의 형식으로 내려받을 수 있다. 또한 Open API를 통해 데이터를 수집할 수 있다. 공공데이터포털의 그리드 파일 다운로드는 5만 건으로 제한되므로 전체 데이터가 필요한 경우 API 활용이 필요하다. 데이터는 무료로 공개되어 있으나 구체적인 이용허락 조건은 개별 데이터셋에서 추가 확인이 필요하다.\n\n통합DB는 식품별로 17자리 식품코드와 식품명, 분류, 24개 영양성분 함량, 기준량, 제조사 및 출처 등의 정보를 제공한다. 영양성분에는 에너지, 탄수화물, 단백질, 지방, 식이섬유, 지방산, 비타민, 무기질 등이 포함된다. 각 영양성분은 kcal, g, mg, µg 등의 단위로 정량화되어 있으나, PubChem이나 ChEBI와 같은 개별 화합물 식별자는 제공하지 않는다.\n\n데이터는 식품별 영양성분 함량을 컬럼으로 저장하는 표 형태로 구성되어 있다. 따라서 식품–영양성분 관계를 논리적으로 표현할 수는 있지만, 별도의 지식그래프 관계 테이블이 존재하는 것은 아니다. 영양성분의 값이 기록된 셀 수를 독립적인 관계 수로 해석해서는 안 된다.\n\nK-FIND 공식 통계 페이지에서는 전체 식품 345,511개와 제공 성분 종류 141개를 보고하고 있다. 다만 이는 건강기능식품 등을 포함하는 전체 영양성분 DB 기준으로, 표준 24개 영양성분만 제공하는 통합DB의 고유 식품 수와 동일하다고 단정할 수 없다. 공식 자료원 페이지에는 별도 기준의 식품수 351,715개도 보고되어 있어 통계의 집계 범위와 시점을 구분해야 한다.\n\n이번 Python 조사에서는 공공데이터포털 표준 메타데이터는 확인하였으나 실제 전체 통합 CSV 또는 API 데이터 수집에는 성공하지 못했다. 따라서 통합 표준데이터의 고유 식품코드 수, 개별 성분 수, 유효 영양값 수, 고유 출처 문헌 수 등은 직접 계산하지 못해 확인 불가로 기록하였다. 결측 영양성분 값은 음성 실험 결과나 함량 0을 의미하지 않는다.\n\n공공데이터포털의 표준데이터 수정일은 2026년 11월 2일이며, K-FIND에도 같은 날짜의 제76차 업데이트 공지가 게시되어 있다. 다만 개별 원천 데이터의 갱신일은 서로 다를 수 있다.",
+  "date": "2026-11-02"
+ },
+ "KG-DFI": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "JSON"
+  ],
+  "licence": "CC BY 4.0 (Zenodo 데이터셋)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "amounts": "presence only",
+  "units": "none — food-compound concentrations not provided",
+  "cmp_ids": [
+   "PubChem",
+   "ChEMBL"
+  ],
+  "entities": [
+   "genes",
+   "proteins",
+   "diseases",
+   "drugs"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food – interacts with – drug"
+  ],
+  "edge": [
+   "direction"
+  ],
+  "s_foods": "894",
+  "s_cmp": "16713",
+  "s_other": "24091",
+  "s_assoc": "1,447,967",
+  "s_assoc_h": "stated",
+  "s_other_h": "exact",
+  "s_cmp_h": "exact",
+  "s_foods_h": "exact",
+  "s_pub_h": "?",
+  "cmd": "Kang et al. (2026), DOI: 10.34133/csbj.0205, Methods pp.2–3; Zenodo record 21275098. Direct Python count of mappings.json (node_to_id prefixes) and fdi_multi_class_dataset.csv.csv. KG triples from paper (stated); CSV row counts and node counts verified (exact).",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "version": "Zenodo: 2026-07-09 / 논문: 2026-08-18",
+  "confidence": "medium",
+  "date": "2026-11-03",
+  "inspector": "inspector_01",
+  "minutes": "45",
+  "notes": "KG-DFI는 FooDB, DRKG, CTD를 통합하여 구축한 식품–약물 상호작용 예측용 이종 지식그래프이다. 식품을 개별 화합물로 분해하여 직접 예측하는 대신, 식품 자체를 독립적인 Food 노드로 표현하고 식품–화합물–유전자–약물 등의 연결 관계를 이용해 상호작용을 예측한다.\n\n공식 GitHub에서는 모델 코드와 데이터 구조 및 지식그래프 구축 방법을 제공하며, 실제 처리된 KG 데이터와 학습·평가용 CSV, 식별자 매핑 파일, 모델 가중치는 Zenodo(DOI: 10.5281/zenodo.21275098)에서 로그인 없이 일괄 다운로드할 수 있다. 제공 형식은 CSV, JSON, DGL 그래프 및 PyTorch 모델 파일(.pt)이다. Zenodo에 표시된 데이터셋 라이선스는 CC BY 4.0이다.\n\n논문에 따르면 FooDB의 일반 식품 범주에서 약용 허브를 제외한 894개 식품과 11,580개 식품 구성 화합물을 사용하였으며, 98,603개의 식품–화합물 관계를 수집하였다. DRKG와 CTD의 생의학적 관계를 통합한 최종 KG는 41,698개 개체, 71개 의미적 관계 유형, 1,447,967개 원본 트리플로 구성된다.\n\n실제 mappings.json 분석 결과 Food 노드 894개, Compound 노드 16,713개, Gene 노드 13,266개, Disease 노드 3,284개, Side Effect 노드 5,330개, ATC 노드 1,922개, Pharmacologic Class 노드 289개로 총 41,698개 노드가 확인되었다. 전체 Compound 노드 16,713개에는 식품 구성 화합물뿐 아니라 약물 관련 화합물이 포함되므로, 논문에서 보고한 식품 구성 화합물 11,580개와 구분해야 한다.\n\n식품–화합물 관계는 포함 여부를 나타내는 이진 관계이며 화합물 농도나 식품별 정량 함량, 약물 용량–반응 정보는 제공하지 않는다. FooDB·DRKG·CTD를 연결하는 데 PubChem CID, ChEMBL ID, DrugBank ID 등의 표준 식별자가 활용되었고, 최종 KG에서는 Compound와 Gene 등의 개체를 연결한다.\n\n식품–약물 상호작용 레이블은 별도 원천 DB인 DDID에서 가져왔으며, 1,642개의 상호작용이 Possible 1,209건, Positive 309건, Negative 84건, Harmful 40건으로 구분된다. 이 레이블은 배경 KG의 직접 엣지에서 제거되어 별도 모델 학습·평가에 사용된다. 실제 다중분류 CSV의 1,642개 레코드와 효과 유형별 개수는 논문 수치와 일치하였다.\n\n다만 공개된 이진분류 CSV의 총 행 수는 3,528개로 논문에 보고된 3,284개와 다르다. 실제 파일에는 No Effect 122건이 label=1로 포함되어 있으며, 정확한 포함 기준은 추가 검증이 필요하다. 또한 랜덤으로 생성한 No_Interaction 샘플은 실험적으로 상호작용 없음이 검증된 음성 결과가 아니다. 최종 데이터의 고유 인용 문헌 수와 관계별 표준 실험 근거 필드도 확인되지 않았다.\n\n논문과 GitHub 구축 문서의 CTD 필터 기준, 관계 유형 수 및 공개 이진분류 데이터 분할 비율 사이에 일부 차이가 확인되었다. 원본 DGL 그래프 파일 자체는 이번 조사에서 직접 로드하지 않았으므로 전체 원본 트리플 수는 논문 보고값(stated)으로 기록하였다.\n\nZenodo 데이터 메타데이터의 등록·수정일은 2026년 7월 9일이며, 정식 논문 발표일은 2026년 8월 18일이다."
+ },
+ "KG4NH": {
+  "access": "GitHub",
+  "formats": [
+   "OWL/RDF",
+   "CSV/TSV",
+   "JSON",
+   "XLSX"
+  ],
+  "schema_doc": "?",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "?",
+  "food_id": "FoodOn",
+  "components": [
+   "vitamins / minerals",
+   "fibre / β-glucan",
+   "carotenoids"
+  ],
+  "amounts": "mixed",
+  "units": "g / 100 g food (FDC-based nutrient weights); other original units not fully verified",
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "microbes",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_assoc": "255,017,496",
+  "s_assoc_h": "stated",
+  "cmd": "Fu et al. (2025), IEEE JBHI 29(3):1793–1804, Section III (KG construction), DOI: 10.1109/JBHI.2023.3338356. GitHub: foodkg_triply.zip, RE-results/results-whole.nt, benchmark data.xlsx. KG statistics stated; ZIP members and RDF line counts directly inspected.",
+  "source": [
+   "text-mined",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "2025 publication; database update date not verified",
+  "confidence": "medium",
+  "date": "2026-11-03",
+  "notes": "KG4NH는 식품, 영양성분, 장내미생물, 대사물질 및 인간 질병 사이의 관계를 통합한 RDF 기반 지식그래프이다. FoodData Central(FDC), FoodOn, KEGG, MENDA, DMDA, SNOMED-CT 등의 외부 데이터베이스를 통합하고 PubMed 문헌을 텍스트마이닝하여 영양성분–질병 관계를 추가하였다.\n\n공식 GitHub(https://github.com/ccszbd/KG4NH)에서 별도 로그인이나 승인 없이 실제 데이터를 다운로드할 수 있다. foodkg_triply.zip에는 GraphDB에서 내보낸 RDF 데이터가 저장되어 있으며, RE-results 폴더에는 관계추출 결과 CSV·NT 파일, data 폴더에는 학습·평가용 JSON 파일, 루트에는 질문응답 평가용 Excel 파일이 제공된다.\n\n이번 Python 실행에서 foodkg_triply.zip(약 23.97MB), results-whole.nt, textmining_mapping.nt, train.json, test.json 및 benchmark data.xlsx의 다운로드가 성공하였다. ZIP에는 실제 RDF 데이터 파일 11개(JSON-LD 9개, TriG 2개)가 포함되며, 별도로 macOS에서 생성된 메타데이터 파일 12개와 .DS_Store가 존재한다. __MACOSX 폴더의 ._ 접두사 파일은 실제 데이터가 아니므로 분석에서 제외해야 한다. GitHub의 dev.json은 원본 자체가 0바이트인 빈 파일이다.\n\n2025년 논문에서는 전체 지식그래프가 약 7,437,819개 개체, 255,017,496개 RDF 트리플 및 154개 관계 유형으로 구성된다고 보고한다. 그러나 이번 조사에서는 다운로드한 RDF 전체를 파싱하여 개체·관계 수를 계산하지 않았으므로 해당 통계는 논문 보고값(stated)으로 기록하였다. 전체 개체 수에는 식품 외에도 영양성분, 질병, 미생물 및 온톨로지 개체가 포함되어 있어 식품 수로 해석할 수 없다.\n\n식품–영양성분 관계에는 FDC에서 유래한 정량 함량 정보가 존재하지만, 영양성분–질병 및 장내미생물 관련 관계는 정성적 연관성이 중심이다. 따라서 성분 함량 제공 형태는 mixed로 분류하였다. 식품에는 FoodOn 분류와 FDC 원천 식별자가 사용되며, 화합물·대사물질에는 KEGG 식별자가 사용된다.\n\n2012~2022년 PubMed 문헌 230,573편의 제목·초록을 수집해 영양성분과 질병 사이의 관계를 추출하였다. 논문에서 보고한 자동 추출 관계는 약 27,873건이다. 다만 문헌에서 연관성이 기술되었다는 사실은 인과관계나 임상적으로 검증된 효과를 의미하지 않는다.\n\n학습 코퍼스에는 related 513건과 unrelated 705건이 존재하지만, unrelated는 문장에서 명확한 관계가 확인되지 않는다는 분류 레이블이므로 실제 음성 실험 결과와 구분해야 한다. 관계별로 실험 유형이나 효과 크기 등이 표준 필드로 제공되는지는 확인되지 않았다.\n\n실제 다운로드한 results-whole.nt는 31,988줄, textmining_mapping.nt는 388줄로 조사되었으나 이는 줄 수 기반 결과이며 RDF 유효성 검증이나 전체 KG 관계 수 계산 결과가 아니다. 또한 학습용 train.json과 test.json은 JSON Lines 구조이므로 일반 JSON 파일처럼 전체를 한 번에 파싱하면 오류가 발생할 수 있다.\n\nGitHub에 별도의 LICENSE 파일이나 전체 관계 유형에 대한 상세 데이터 사전은 확인되지 않았다. 공개 논문의 저작권 조건과 데이터셋 이용허락 조건은 구분해야 한다. 따라서 데이터 라이선스는 확인 불가로 기록하였다. 논문은 2025년 정식 출판되었으며 데이터베이스의 정확한 버전 및 마지막 업데이트 날짜는 확인되지 않았다.",
+  "minutes": "65",
+  "inspector": "inspector_01"
+ },
+ "MBPDB (Milk Bioactive Peptide Database)": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "schema_doc": "yes",
+  "foods": [
+   "animal or marine",
+   "fermented"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "IC50 (µM; bioactivity measurement, not food concentration)",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "729",
+  "s_assoc": "914",
+  "s_pub": "335\t",
+  "s_cmp_h": "exact",
+  "s_assoc_h": "exact",
+  "s_pub_h": "exact",
+  "s_other_h": "?",
+  "s_foods_h": "?",
+  "cmd": "GitHub SQLite db.sqlite3; SQL: COUNT(DISTINCT peptide) from peptide_peptideinfo = 729; COUNT(*) from peptide_function = 914; COUNT(DISTINCT normalized non-empty doi) from peptide_reference = 335. Nielsen et al. (2017), DOI 10.1016/j.foodchem.2017.04.056; Nielsen et al. (2023), DOI 10.1080/10408398.2023.2240396.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "no",
+  "inspector": "inspector_01",
+  "minutes": "50",
+  "date": "2026-11-03",
+  "version": "2026-09-22 (website)",
+  "confidence": "medium",
+  "notes": "MBPDB(Milk Bioactive Peptide Database)는 소, 사람, 염소, 양 등 포유류의 젖과 유제품에 포함되거나 우유 단백질의 가공·발효·소화 과정에서 생성될 수 있는 생리활성 펩타이드를 수집한 데이터베이스이다. 각 펩타이드의 아미노산 서열, 원천 단백질, UniProt 식별자, 원천 종, 생물학적 기능 및 관련 문헌 정보를 제공한다.\n\n공식 홈페이지(https://mbpdb.nws.oregonstate.edu/)에서는 펩타이드 서열·원천 단백질·생리활성 기능·종을 기준으로 검색할 수 있으며, 검색 결과를 TSV 형식으로 다운로드할 수 있다. 별도로 공식 GitHub(https://github.com/mbpdb/mbpdb)의 include/peptide/db.sqlite3에서 전체 관계형 데이터베이스의 공개 스냅샷을 로그인 없이 직접 다운로드할 수 있다. 이번 Python 조사에서 약 2.04MB의 SQLite 파일 다운로드 및 무결성 검사(PRAGMA quick_check=ok)에 성공하였다.\n\nSQLite 데이터는 ProteinInfo, PeptideInfo, Function, Reference 테이블을 중심으로 구성된다. 직접 분석한 결과 고유 펩타이드 서열 729개, 펩타이드–기능 연결 914건, 생리활성 기능 33종, 원천 단백질 레코드 47개, 원천 포유류 종 10종, Reference 레코드 1,096개 및 고유 비공란 DOI 335개가 확인되었다. 하나의 펩타이드가 여러 기능과 여러 원논문에 연결될 수 있으므로 각 테이블의 행 수를 합산하여 고유 펩타이드 개수로 사용해서는 안 된다.\n\nMBPDB는 식품별 영양성분 함량 데이터베이스가 아니라 생리활성 펩타이드 중심 데이터베이스이다. 일부 펩타이드에는 IC50(µM) 등의 정량적 활성 측정값이 제공되지만 이는 실험적 억제 활성의 강도를 나타내며, 우유 100g당 펩타이드 함량이나 섭취량을 뜻하지 않는다. 따라서 식품 성분 함량의 정량 제공 여부는 확인 불가로 분류하였다. 또한 UniProt ID는 원천 단백질의 식별자로, 식품 식별자나 일반 화합물 식별자와 구분해야 한다.\n\n2017년 원논문은 944개의 펩타이드 엔트리와 고유 펩타이드 서열 606개, 원천 포유류 10종, 원저 논문 258편을 보고한다. 2023년 업데이트 논문에서는 고유 펩타이드 서열 691개를 보고했으며, 2026년 1월 GitHub README에서는 펩타이드 712개를 안내한다. 이번 공개 SQLite 스냅샷의 고유 서열 수는 729개로, 각 수치의 집계 기준과 시점이 다르므로 혼용해서는 안 된다.\n\n원천 데이터는 주로 학술논문에서 수작업으로 선별·검증되었으며 BIOPEP, AHTPDB, MilkAMP 등 기존 데이터베이스도 참고하였다. 정확한 펩타이드 서열, 원출처 문헌 및 생리활성 근거가 있는 레코드가 중심이며, 단순 컴퓨터 예측 결과나 혼합 가수분해물만 보고된 자료는 포함 기준에서 제외하였다. 다만 실험 유형(in vitro, animal, human)을 각 관계에 기록한 표준 필드는 확인되지 않았고, 음성 실험 결과의 체계적 수록도 확인되지 않았다.\n\n공개 GitHub에는 데이터베이스에 적용되는 명시적인 재배포 라이선스가 확인되지 않았다. 테이블 구조와 필드 정의는 SQLite 및 Django 모델 코드로 확인 가능하므로 스키마 문서 제공 여부는 yes로 분류하였다. 공식 웹사이트에는 2026년 9월 22일 업데이트 날짜가 표시되어 있지만, GitHub SQLite 파일과 현재 운영 웹 DB의 완전한 일치 여부 및 SQLite 스냅샷 생성일은 검증되지 않았다."
+ },
+ "MFPPDB": {
+  "access": "broken / no response",
+  "formats": [
+   "XLSX"
+  ],
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "Molecular weight, sequence length (aa), pI, GRAVY, instability index; no food-content units",
+  "cmp_ids": [
+   "none"
+  ],
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "edge": [
+   "nothing"
+  ],
+  "s_cmp": "1,482,409",
+  "s_cmp_h": "stated",
+  "cmd": "Yang et al. (2023), Frontiers in Plant Science 14:1224394, DOI: 10.3389/fpls.2023.1224394, Sections 2.1, 2.4 and 4.2; Tables 1 and Figure 1. All scale statistics stated. Official server ConnectTimeout; 0 data files downloaded, so exact counts unavailable.",
+  "source": [
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "neg": "?",
+  "ev_field": "?",
+  "confidence": "low",
+  "version": "v1.0 (2023); last updated not verified",
+  "minutes": "40",
+  "notes": "MFPPDB(Multi-functional Plant Peptide Database)는 식물 유래 펩타이드의 치료 관련 기능을 계산적으로 예측하고 물리화학적 특성을 제공하는 데이터베이스이다. 2023년 논문에 따르면 121종의 식물에서 유래한 1,482,409개 예측 펩타이드를 수록하고 있으며, 항균·항진균·항바이러스·항염증·항암 등 21개 기본 기능과 복합 기능을 포함한 41개 기능 범주를 제공한다.\n\n논문 Section 2.4에서는 공식 홈페이지의 Download 페이지에서 식물 종별 펩타이드 데이터를 Excel 형식으로 내려받을 수 있다고 설명한다. 파일에는 MFPPDBID, 아미노산 서열, 서열 길이, 예측 기능, 식물 학명 등의 정보가 포함된다. 그러나 이번 Python 조사에서는 공식 홈페이지(http://124.223.195.214:9188/mfppdb/index) 접속 시 ConnectTimeout이 발생하였으며, 실제 Excel 파일 및 직접 다운로드 URL을 확보하지 못했다. Database Commons는 DB 소개 정보를 제공하지만 전체 데이터의 대체 다운로드 경로는 확인되지 않았다. 따라서 현재 데이터 접근 상태는 broken/no response로 기록하였다.\n\n논문에서 보고한 121종과 1,482,409개 펩타이드는 직접 계산한 값이 아닌 stated 통계이다. 수록된 121종에는 밀, 벼, 옥수수, 차나무 등 식용 식물뿐 아니라 애기장대 등의 비식용 연구 모델 식물도 포함되어 있으므로 이를 모두 고유 식품 수로 해석해서는 안 된다. 데이터는 일반 식품 영양성분 함량이 아닌 식물 종·펩타이드 서열 및 예측 기능 중심으로 구성되어 있다.\n\n펩타이드에는 분자량, 서열 길이, 등전점, 소수성(GRAVY), 불안정성 지표, 방향족성, 원자 조성 등의 계산된 물리화학적 특성이 제공된다. 하지만 이는 식품 100g당 펩타이드 농도나 섭취량을 의미하지 않는다. 펩타이드 자체의 MFPPDBID는 확인되었으나 FoodOn, FDC, PubChem, ChEBI 등의 식품·화합물 외부 식별자는 확인되지 않았다.\n\n원천 서열은 TPIA, TAIR, RGAP, SGN, SpudDB, IWGSC, Phytozome 등의 기존 식물 데이터베이스에서 확보하였으며, 서열 정제 후 PrMFTP 기반 모델을 적용하여 치료 기능을 예측하였다. 각 펩타이드는 최대 3개의 기능을 가질 수 있으므로 펩타이드 수와 펩타이드–기능 관계 수를 동일하게 해석해서는 안 된다.\n\n연구진은 예측 결과를 기존 9개 기능성 펩타이드 데이터베이스와 BLASTP로 비교하여 293,408건의 매칭과 75,718개 고유 매칭 펩타이드를 확인하였다. 그러나 이는 서열 유사성에 기반한 간접 근거이며, 해당 펩타이드들의 치료 효능이 실험적으로 검증되었다는 의미는 아니다. 따라서 1,482,409개 예측 펩타이드 전체를 실험 검증된 활성 성분으로 취급해서는 안 된다.\n\n원본 데이터를 확보하지 못했으므로 식물별 고유 펩타이드 수, 전체 기능 연결 수, 표준 실험 근거 필드, 음성 결과 수록 여부 및 실제 전체 데이터의 문헌 수는 확인되지 않았다. 또한 논문의 CC BY 라이선스와 데이터베이스 자체의 재배포 라이선스는 구분해야 하며 데이터셋 라이선스는 확인되지 않았다.\n\nDatabase Commons에는 MFPPDB의 버전이 v1.0, 설립 연도가 2023년으로 표시되어 있으나 마지막 업데이트 날짜는 제공되지 않는다. 원본 데이터 직접 검증이 불가능했으므로 조사 신뢰도는 low로 기록하였다.",
+  "date": "2026-11-03",
+  "inspector": "inspector_01"
+ },
+ "NICE-Food KG": {
+  "access": "GitHub",
+  "licence": "CC BY 4.0 (Zenodo 데이터 기록) / EUPL-1.2 (GitHub 코드)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "packaged products"
+  ],
+  "food_row": "?",
+  "food_id": "FoodOn",
+  "components": [
+   "vitamins / minerals",
+   "fibre / β-glucan"
+  ],
+  "amounts": "quantified",
+  "units": "g/100 g, mg/kg, kg CO₂ eq/kg",
+  "cmp_ids": [
+   "ChEBI"
+  ],
+  "entities": [
+   "nutrients",
+   "plants"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "1,956 (FoodOn에 연결된 식품 항목)",
+  "s_assoc": "1,828,928 (RDF triples)",
+  "s_foods_h": "stated",
+  "s_assoc_h": "stated",
+  "cmd": "Bindt et al. (2026), Future Foods 13:100935, DOI: 10.1016/j.fufo.2026.100935, Table 1 and Sections 3.1–3.2. Food items considered = 2,445; FoodOn-mapped items = 1,956; instantiated FoodOn classes = 1,222. Total RDF triples stated = 1,828,928; sum of listed subgraphs = 1,828,728. Original RDF file not directly parsed.",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "2026 publication; Zenodo versions dated 2025-07; GitHub last push 2026-02-08",
+  "confidence": "medium",
+  "date": "2026-11-03",
+  "minutes": "45",
+  "inspector": "inspector_01",
+  "notes": "NICE-Food KG는 네덜란드의 식품 영양성분(NEVO), 브랜드 식품 원재료(LEDA), 화학적 오염물질(KAP), 환경영향(LCA) 자료를 통합한 RDF 기반 지식그래프이다. FoodOn을 활용해 식품을 표준화하고 ChEBI, CDNO, NCIT, OM-2 등의 온톨로지로 화학물질·영양성분·측정 단위를 연결한다.\n\n공식 GitHub(https://github.com/rivm-syso/nicekg_processing)에서는 NEVO, LEDA, KAP, LCA 데이터 처리 및 RDF 변환을 위한 Jupyter Notebook과 Python 코드를 로그인 없이 다운로드할 수 있다. 그러나 GitHub는 완성된 지식그래프 원본 저장소가 아니라 데이터 처리 파이프라인 저장소이다. 논문과 README는 실제 KG를 Zenodo(https://zenodo.org/records/15837270)에 제공한다고 설명한다.\n\n첨부된 Zenodo API 조사 결과에서는 초기 기록 15837271이 Open으로 표시되지만 실제 파일은 14바이트의 to_be_uploaded.txt만 확인되었다. 후속 기록 16369979는 Restricted 상태로 표시되며 공개 파일 목록이 비어 있다. 따라서 이번 조사에서는 전체 RDF 파일의 직접 다운로드와 파싱에 성공하지 못했으며, 최신 버전에서 완성된 KG를 공개적으로 내려받을 수 있는지는 추가 검증이 필요하다. 데이터 접근 여부와 GitHub 코드 접근 여부는 별도로 구분하여 기록하였다.\n\n논문에 따르면 총 2,445개 식품 항목을 대상으로 검토했으며, 이 중 1,956개 항목이 1,222개의 FoodOn 클래스에 매핑되었다. 전체 KG에는 FoodOn 온톨로지를 제외하고 1,828,928개의 RDF 트리플이 존재한다고 보고하였다. 다만 논문에 기재된 LEDA 3,195개, KAP 203,406개, NEVO 1,594,191개, LCA 27,936개 트리플의 합계는 1,828,728개로 전체 보고값과 200개 차이가 있다. 차이의 원인은 확인되지 않았으며 원본 RDF 전체를 직접 분석한 수치가 아니므로 stated로 기록하였다.\n\n원천 데이터에는 일반 식품과 브랜드 식품, 식물성 육류·생선 대체품이 포함된다. LEDA에서는 21개 대체식품과 132개 원재료를 사용하였지만 일부 제품명과 고유 식별자는 기밀성 문제로 제거하거나 일반화하였다. 따라서 공개 KG가 브랜드 제품의 모든 원래 식별정보를 포함한다고 가정해서는 안 된다.\n\n영양성분 함량(g/100g), 오염물질 농도(mg/kg), 온실가스 배출량(kg CO2 eq/kg) 등 정량 데이터가 포함되지만 모든 관계에 정량값이 존재하는 것은 아니다. KAP에서는 검출한계 미만인 39,755개 샘플에 대해 정량한계의 절반을 대체값으로 사용한 후 식품–오염물질 단위의 평균값을 계산하였다. 따라서 일부 농도는 직접 측정된 원시값이 아니라 가공된 추정값이다.\n\n데이터는 RDF의 subject–predicate–object 트리플로 구성되므로 CSV의 한 행이 식품 하나를 의미하는 일반적인 식품성분 데이터베이스와 구조가 다르다. 각 식품은 영양성분, 원재료, 화학적 오염물질, 환경영향 지표 등 다양한 개체와 연결된다. 원천 데이터는 기존 정부·식품 데이터베이스의 측정값 및 관리 자료를 통합한 것이며, 질병 효능을 예측한 데이터베이스가 아니다.\n\n라이선스는 GitHub 처리 코드 EUPL-1.2, Zenodo KG 데이터 기록 CC BY 4.0, 논문 CC BY로 구분된다. 다만 Zenodo 기록에 데이터 라이선스가 명시되어 있어도 실제 파일이 공개 다운로드 가능한 상태임을 의미하지는 않는다. 재현에는 원천 데이터뿐 아니라 일부 OpenAI API 및 OntoPortal API 설정도 필요할 수 있으며, 모든 원시 데이터가 공개되었다고 가정해서는 안 된다.\n\nNICE-Food KG는 다양한 데이터의 통합 탐색 및 가설 형성을 지원하는 연구용 자원이다. 논문에서도 동일한 FoodOn 클래스로 연결되었다고 해서 서로 다른 식품의 영양성분이나 오염물질 농도를 그대로 대체 적용할 수 있는 것은 아니라고 지적한다. 특히 가공 과정, 원료 형태, 측정 조건에 따른 차이를 고려해야 하므로 확인적 분석보다 탐색적 분석에 적합하다.\n\n공식 논문은 2026년에 출판되었으며 조사한 Zenodo 기록은 2025년 7월 수정 이력을 가진다. 최신 전체 데이터 파일의 공개 상태와 직접 계산한 트리플 수를 확인하지 못했으므로 조사 신뢰도는 medium으로 분류하였다."
+ },
+ "NIH Dietary Supplement Label Database (DSLD)": {
+  "access": "API",
+  "formats": [
+   "JSON",
+   "CSV/TSV",
+   "XLSX"
+  ],
+  "schema_doc": "yes",
+  "licence": "CC0 1.0 Universal",
+  "foods": [
+   "packaged products"
+  ],
+  "components": [
+   "vitamins / minerals",
+   "fibre / β-glucan",
+   "polyphenols",
+   "carotenoids"
+  ],
+  "amounts": "mixed",
+  "units": "mg, mcg (µg), g, IU; amount per serving",
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount",
+   "dose"
+  ],
+  "s_foods": "200,000+ 제품 라벨",
+  "s_foods_h": "stated",
+  "cmd": "NIH ODS official DSLD page (accessed 2026-11-04): 200,000+ product labels (stated). Saldanha et al. (2021), DOI 10.1016/j.jfca.2021.104058: 125,000+ historical/current labels. API: GET /dsld/version (v9.5.0), GET /dsld/v9/label/82118, GET /dsld/v9/browse-products and /ingredient-groups. Full bulk file not downloaded; exact total and unique ingredient counts not computed.",
+  "ev_field": "no",
+  "neg": "no",
+  "confidence": "medium",
+  "version": "API v9.5.0 (May 2026)",
+  "date": "2026-11-04",
+  "inspector": "inspector_01",
+  "minutes": "50",
+  "notes": "NIH Dietary Supplement Label Database(DSLD)는 미국 국립보건원(NIH) Office of Dietary Supplements(ODS)가 운영하는 건강기능식품·영양보충제 제품 라벨 데이터베이스이다. 미국에서 현재 판매되거나 과거에 판매된 보충제 제품의 브랜드, 성분명, 표시 함량, 권장 섭취량, 제품 형태, 라벨 문구, 주의사항 및 판매 상태를 제공한다.\n\n공식 홈페이지(https://dsld.od.nih.gov/)에서는 제품명·브랜드·성분별 검색이 가능하다. 검색 결과 및 개별 제품 정보는 CSV, Excel, JSON으로 내보낼 수 있으며, 공식 API Guide(https://dsld.od.nih.gov/api-guide)에서는 전체 데이터베이스 다운로드 기능도 안내한다. 전체 DB 파일은 현재·과거 제품 라벨 정보를 포함한다고 설명되어 있으나, 이번 조사에서는 전체 파일의 직접 다운로드 URL을 확보하거나 전체 원본 다운로드를 완료하지 못했다.\n\n한편 공개 REST API를 통한 실제 데이터 접근은 검증하였다. 이번 Python 조사에서 GET /dsld/version, GET /dsld/v9/label/82118, GET /dsld/v9/browse-products, GET /dsld/v9/ingredient-groups 및 API Guide 페이지가 모두 HTTP 200으로 응답하였다. 개별 제품 라벨의 원본 JSON을 정상적으로 확보했으므로 API 접근은 성공으로 판단할 수 있다. 기본 API 사용에는 인증이 필요하지 않으며 1 IP당 시간당 1,000회 요청할 수 있다. 별도 data.gov API Key 사용 시 시간당 10,000회까지 요청할 수 있다.\n\n실제 다운로드한 라벨 ID 82118의 JSON에서는 제품명 Strontium, 브랜드 EuroMedica, DSLD ID, UPC/SKU, 섭취량, 표시 성분, UNII 식별자, 건강 관련 라벨 문구 및 판매 상태가 확인되었다. Strontium의 표시 함량은 2캡슐당 680mg이며, 이 값은 제조사 라벨 신고량이지 독립적인 실험실 분석값이 아니다.\n\nDSLD는 일반 식품의 영양성분 함량 데이터베이스가 아니라 보충제 제품 라벨 중심 DB이다. 비타민, 미네랄, 식물성 원료, 단백질·아미노산, 식이섬유, 복합 성분 등 다양한 원료를 포함한다. 일부 성분에는 mg, mcg, g, IU 단위의 정량 정보가 있지만, Proprietary Blend 등에서는 개별 성분 함량이 공개되지 않을 수 있다. 따라서 Amounts given은 mixed로 분류하였다.\n\n식별자로는 개별 제품 라벨의 DSLD ID, 상품 바코드 또는 UPC/SKU, 성분별 ingredientId와 UNII를 사용한다. 제품 분류에는 LanguaL 코드가 사용된다. 한 라벨 레코드는 하나의 고유 제품과 반드시 일대일로 대응하지 않으며, 동일 제품의 라벨·이미지 변경으로 여러 DSLD ID가 존재할 수 있다.\n\nNIH 공식 안내에서는 현재 200,000개 이상의 제품 라벨을 수록한다고 설명한다. 2021년 논문은 125,000개 이상의 라벨을 보고하므로 이를 현재 수치와 혼용해서는 안 된다. 이번 조사의 API 검색에서는 Vitamin D 관련 제품명 일치 1,161건과 성분 그룹 일치 5건을 확인했으나 이는 검색 조건에 해당하는 수치이며 전체 DB 통계가 아니다. 전체 원본을 다운로드하지 않았으므로 고유 성분 수, 제품–성분 관계 총수, 고유 제조사 수 등은 확인 불가로 기록하였다.\n\nDSLD는 제조사·판매업체가 제출한 제품 라벨과 NHANES 등의 국가 조사 자료를 중심으로 구축된 정부 관리 데이터베이스이다. 라벨에 적힌 건강 관련 주장은 임상적으로 검증된 효능을 뜻하지 않으며, 각 성분의 실험 근거나 효과 크기를 체계적으로 제공하지 않는다. 또한 Off Market 상태는 제품이 현재 판매되지 않는다는 의미이며 음성 실험 결과와 구분해야 한다.\n\n공식 API는 OpenAPI 명세를 제공하고 JSON 필드 구조를 확인할 수 있으므로 Documented schema는 yes로 분류하였다. 공개 데이터는 CC0 1.0 Universal로 제공된다. 이번 실제 API 응답에서 버전 9.5.0(May 2026)이 확인되었다. 단, API 배포일과 개별 제품 라벨 업데이트 날짜는 서로 다른 개념이다."
+ },
+ "NutriChem 2.0": {
+  "access": "broken / no response",
+  "schema_doc": "?",
+  "formats": [
+   "?"
+  ],
+  "foods": [
+   "whole foods",
+   "medicinal plants"
+  ],
+  "food_row": "?",
+  "food_id": "NCBI taxon",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "terpenoids"
+  ],
+  "amounts": "presence only",
+  "units": "Ki, Kd, IC50, EC50 (bioactivity); pChEMBL (unitless normalized value); no food-content units verified",
+  "cmp_ids": [
+   "ChEMBL",
+   "PubChem",
+   "SMILES"
+  ],
+  "entities": [
+   "drugs",
+   "genes",
+   "proteins",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_foods": "339 (약물–식품 상호작용에 포함된 식품)",
+  "s_cmp": "7,898 (1.0에서 계승된 화합물)",
+  "s_assoc": "14,662 (예측 약물–식품 관계)",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "s_assoc_h": "stated",
+  "s_other_h": "?",
+  "s_pub_h": "?",
+  "cmd": "Ni et al. (2017), Database bax044, DOI: 10.1093/database/bax044, pp. 2–3, Implementation and Database description. Statistics stated in publication; HTTP/HTTPS ConnectTimeout in access_log(5).csv. No original NutriChem 2.0 data files downloaded; exact counts unavailable.",
+  "source": [
+   "text-mined",
+   "aggregated from other databases",
+   "computationally predicted"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "minutes": "50",
+  "confidence": "low",
+  "date": "2026-11-04",
+  "version": "NutriChem 2.0 (2017); last updated not verified",
+  "notes": "NutriChem 2.0은 식물성 식품에 포함된 식물화학물질과 약물의 공통 단백질 표적을 바탕으로 약물–식품 간 잠재적 상호작용을 추론하는 데이터베이스이다. NutriChem 1.0의 식품–화합물 및 식품–질병 관계를 계승하면서 DrugBank, Therapeutic Target Database(TTD), ChEMBL 등의 약물·단백질·생물활성 정보를 통합하였다.\n\n공식 홈페이지(http://sbb.hku.hk/services/NutriChem-2.0/)는 이번 조사에서 HTTP와 HTTPS 모두 ConnectTimeout이 발생하여 접속에 실패하였다. 논문에는 식품·질병·약물별 검색, 검색 결과 표 내보내기, 화합물 SMILES 내보내기, PDF 및 XGMML 네트워크 내보내기 기능이 설명되어 있으나, 현재 해당 기능의 정상 작동 여부는 확인할 수 없다. 또한 전체 원본 DB를 일괄 다운로드할 수 있는 별도 공개 URL이나 API는 확인되지 않았다. 따라서 데이터 접근 상태를 broken/no response로 기록하였다.\n\n2017년 논문에 따르면 NutriChem 2.0의 약물–식품 상호작용 분석에는 식품 339개, FDA 승인 약물 428개, 공통 단백질 표적 107개가 포함되며, 총 14,662개의 잠재적 약물–식품 상호작용이 도출되었다. 이 상호작용은 59개 질병 및 19개 질병 범주와 연결된다. 다만 NutriChem 1.0은 이미 식물성 식품 1,772개와 식물화학물질 7,898개를 포함하고 있었으며, 2.0은 기존 식품–화합물 관계를 활용한다. 따라서 339개는 2.0의 약물–식품 상호작용에 포함된 식품 수이지 전체 식품 수와 동일하지 않다.\n\n식품은 주로 과일, 채소, 식물성 음료, 허브 및 약용식물이며 NCBI Taxonomy ID로 식별할 수 있다. 화합물에는 ChEMBL ID, PubChem CID 등의 식별자가 사용되고 SMILES 구조를 제공한다. 식물화학물질은 KEGG의 계층적 분류에 따라 플라보노이드, 카로티노이드, 테르페노이드 등의 범주로 구분된다.\n\n식품–화합물 관계는 성분의 존재 및 문헌 기반 연관성 중심이며, 식품 100g당 화합물 함량은 확인되지 않았다. 반면 ChEMBL에서 수집한 Ki, Kd, IC50, EC50 등의 단백질 생물활성 측정값과 pChEMBL 정규화 지표가 사용된다. 이 값들은 식품 내 성분 함량이나 약물–식품 상호작용의 임상적 효과 크기를 의미하지 않는다.\n\n약물–식품 상호작용은 식품 화합물과 약물이 동일한 단백질을 표적으로 하는지에 근거하여 계산적으로 추론되었다. 따라서 14,662개의 관계가 임상시험에서 검증된 약물 상호작용이라는 뜻은 아니다. 원논문에서도 공통 단백질 표적은 실제 임상 상호작용의 증거가 아니며, 추가적인 실험과 임상 검증이 필요하다고 명시하였다.\n\nNutriChem의 구축에는 약 2,100만 개 MEDLINE 초록이 텍스트마이닝 원천 자료로 활용되었지만, 이는 최종 DB에 연결된 고유 인용 논문 수가 아니다. 실제 출처 문헌 수, 개별 관계의 표준 실험 근거 유형 및 음성 결과의 체계적 수록 여부는 확인되지 않았다.\n\n논문은 CC BY 4.0으로 공개되어 있으나 데이터베이스 원본의 별도 이용허락 조건은 확인되지 않았다. 실제 DB 원본 파일을 다운로드하거나 분석하지 못했으므로 모든 규모 통계는 논문 보고값(stated)으로 기록하였으며, 데이터베이스의 마지막 업데이트 날짜도 확인되지 않았다."
+ },
+ "NutriGenomeDB": {
+  "access": "broken / no response",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "none",
+  "units": "nM, µM, µg",
+  "cmp_ids": [
+   "none"
+  ],
+  "amounts": "?",
+  "entities": [
+   "genes"
+  ],
+  "s_assoc": "568,463",
+  "s_assoc_h": "stated",
+  "cmd": "61 and 231 refer to GEO studies and differential-expression experiments, not to unique foods or compounds. 568,463 refers to stored gene-expression rows, not food–compound associations.",
+  "ev_field": "?",
+  "neg": "?",
+  "version": "2019 publication; portal last updated not verified",
+  "minutes": "25",
+  "date": "2026-11-04",
+  "inspector": "inspector_01",
+  "notes": "NutriGenomeDB는 식품 또는 영양성분 함량 데이터베이스라기보다, GEO에 공개된 인간 세포 기반 nutrigenomics 마이크로어레이 실험을 수집·재분석한 유전자 발현 데이터베이스이다. 데이터 단위는 식품 자체가 아니라 GEO 연구, 처리 조건, 유전자 발현 레코드이며, 처리 물질은 영양소, 식이 생리활성물질, 천연물 추출물 등으로 구성된다. 원논문에 따르면 총 61개 GEO 연구에서 231개의 differential expression experiment를 정의하였고, 568,463개의 저장 행 중 156,374개(27.51%)가 adjusted p≤0.05를 만족한다. 또한 19개의 서로 다른 microarray platform에서 생성된 데이터를 포함한다.\n\n공식 포털은 https에서는 인증서 문제로 접근이 불안정하고, 전체 데이터베이스 덤프를 내려받는 공식 bulk download 경로는 확인되지 않았다. 논문에서는 웹 결과를 Excel/PDF로 내려받을 수 있고, phenotype-centered analysis 결과를 제공한다고 설명하지만, 현재 그 기능을 전부 재검증하지는 못했다. Supplementary Table 1 XLS와 GEO 원천 파일은 별도로 접근 가능하지만, 이는 원 저자가 수동 큐레이션하고 LIMMA로 재분석한 최종 MySQL DB 전체 덤프와 동일하지 않다.\n\n이 데이터베이스에서 중요한 관계는 treatment(compound/extract)가 특정 gene expression 변화를 유도한다는 점이며, phenotype-centered analysis에서는 외부 gene signature와 NutriGenomeDB 내부 gene set 사이의 연결을 NES와 overlapping genes 수로 제시한다. 따라서 이 DB는 food–compound 함량 DB가 아니라 nutrigenomics gene-expression experiment DB로 분류하는 것이 적절하다. 고유 food 수, 고유 compound 수, 고유 publication 수는 논문에서 명시적으로 제공되지 않으므로 ?로 두는 것이 안전하다.",
+  "confidence": "low"
+ },
+ "Open Food Facts": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "ODbL 1.0 / DbCL 1.0 / CC BY-SA 3.0 (이미지)",
+  "schema_doc": "yes",
+  "foods": [
+   "packaged products"
+  ],
+  "food_row": "?",
+  "components": [
+   "vitamins / minerals",
+   "fibre / β-glucan",
+   "polyphenols",
+   "carotenoids"
+  ],
+  "amounts": "mixed",
+  "units": "g/100g, mg/100g, kcal/100g, kJ/100g, g/100mL, per serving",
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "약 4,890,000 (제품 레코드)",
+  "s_foods_h": "stated",
+  "cmd": "Open Food Facts official Hugging Face product-database (food split ≈4.89M rows, stated; accessed 2026-11-04). API GET /api/v2/product/3017620422003.json (1 product parsed, 7 ingredient tags, sample). Full CSV/JSONL/Parquet not parsed locally; exact unique products, ingredients and relationship counts unavailable.",
+  "ev_field": "no",
+  "neg": "no",
+  "version": "Continuously updated; export snapshot date varies",
+  "confidence": "medium",
+  "date": "2026-11-04",
+  "inspector": "inspector_01",
+  "minutes": "45",
+  "notes": "Open Food Facts는 전 세계에서 판매되는 포장 식품 및 음료 제품의 바코드, 제품명, 브랜드, 원재료, 영양성분, 알레르기 유발 성분, 식품첨가물 및 포장 정보를 제공하는 개방형 식품 데이터베이스이다. 일반 사용자들이 바코드를 스캔하고 제품 라벨 사진과 정보를 등록하며, 제조사 제공 자료와 자동 정보 추출 및 수작업 검토를 통해 데이터가 보완된다.\n\n공식 홈페이지(https://world.openfoodfacts.org/)에서 제품명·바코드·브랜드·국가별 검색이 가능하며, 검색 결과를 다운로드할 수 있다. 별도의 전체 데이터 배포 페이지(https://world.openfoodfacts.org/data)에서는 CSV, JSONL 등의 대용량 데이터 파일을 제공하고, 공식 Hugging Face(https://huggingface.co/datasets/openfoodfacts/product-database)에서는 분석용 Parquet 데이터를 제공한다. 공개 REST API를 통해 개별 제품의 JSON 원본을 조회할 수도 있다.\n\n이번 Python 조사에서 바코드 3017620422003(Nutella)의 제품 JSON을 정상적으로 조회·파싱하였으며, 해당 제품에서 원재료 태그 7개가 확인되었다. 그러나 전체 CSV, JSONL 및 Parquet 파일의 다운로드와 전체 레코드 파싱은 수행하지 않았다. 따라서 전체 식품 수와 고유 성분·관계 수를 직접 계산한 상태는 아니다.\n\n공식 Hugging Face 데이터셋에는 약 489만 개 식품 레코드가 표시되어 있으나, 이는 조회 시점에 공개된 특정 배포본의 제품 행 수이며 실시간 DB의 고유 식품 종류 수와 동일하지 않다. 또한 제품의 기본 식별자는 바코드(GTIN/EAN/UPC 등)이며, 동일한 식품 종류가 브랜드나 제품·포장에 따라 여러 레코드로 존재할 수 있다.\n\nOpen Food Facts는 일반적인 화합물 분석 DB가 아니라 제품 라벨 중심 DB이다. 단백질, 지방, 당류, 식이섬유, 비타민, 미네랄 등 일부 영양성분은 100g 또는 100mL당 정량값으로 제공되지만, 원재료와 식품첨가물은 대체로 이름과 포함 여부를 중심으로 저장된다. 일부 원재료에는 비율 정보가 존재하지만 모든 제품에서 제공되는 것은 아니므로 Amounts given은 mixed로 분류하였다.\n\n원재료는 ingredients_text, ingredients_tags 및 구조화된 ingredients 필드로 표현될 수 있으며 식품첨가물과 알레르기 유발 성분도 별도 태그를 활용한다. 그러나 이들 태그를 PubChem CID, ChEBI, InChIKey 같은 표준 화합물 식별자로 간주할 수는 없다. 따라서 고유 화합물 수는 확인 불가로 기록하였다.\n\n데이터는 사용자 기여 제품 정보와 라벨 사진에 기반하므로 일부 레코드에는 정보 누락, 잘못된 수치, 다국어 표현 차이, 자동 추출 및 분류 오류가 존재할 수 있다. 또한 영양성분 수치는 주로 제품 표시 정보를 바탕으로 하므로 독립적인 실험실 측정값이라고 단정할 수 없다. 원재료 필드가 누락되었다고 해서 해당 성분이 제품에 존재하지 않는다고 판단해서도 안 된다.\n\n공식 API 문서는 현재 권장 버전이 v3.6이며 v2 제품 조회는 하위 호환으로 제공된다고 설명한다. API 읽기 요청에는 분당 15회, 검색 요청에는 분당 10회의 IP별 제한이 있으므로 대규모 분석 시 API 반복 호출보다 전체 데이터 다운로드를 권장한다. 이번 조사에서는 수정 사항의 실제 배포와 최신 CSV 생성 여부를 직접 검증하지 않았으므로 다운로드 파일의 내부 수정 시각과 데이터 범위를 추가로 확인할 필요가 있다.\n\n전체 데이터베이스에는 ODbL 1.0, 개별 데이터 내용에는 DbCL 1.0, 기여된 제품 이미지에는 CC BY-SA 3.0 및 경우에 따라 별도 권리 조건이 적용된다. 데이터 필드와 API 구조에 대한 문서가 제공되므로 Documented schema는 yes로 분류하였다.\n\nOpen Food Facts는 지속적으로 갱신되므로 고정된 전체 DB 버전 대신 분석에 사용한 데이터 배포본의 날짜와 파일 형식을 기록해야 한다."
+ },
+ "Phenol-Explorer 3.0": {
+  "access": "bulk download",
+  "formats": [
+   "XLSX",
+   "CSV/TSV"
+  ],
+  "schema_doc": "yes",
+  "licence": "Dataset licence not verified; article CC BY 3.0",
+  "foods": [
+   "whole foods"
+  ],
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "quantified",
+  "units": "mg/100 g, mg/100 mL; retention factor (dimensionless)",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "CAS",
+   "SMILES"
+  ],
+  "entities": [
+   "publications",
+   "metabolites"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "s_cmp": "508 (다운로드된 함량표의 고유 성분명)",
+  "s_foods": "458 (다운로드된 함량표의 고유 식품명)",
+  "s_foods_h": "exact",
+  "s_cmp_h": "exact",
+  "s_assoc": "",
+  "s_assoc_h": "",
+  "cmd": "Rothwell et al. (2013), Database bat070, DOI: 10.1093/database/bat070, Abstract, Figure 1, Figure 4. Processing module: >100 foods, 161 compounds/groups, 129 publications, 4,626 original RF, 1,253 aggregated RF (stated). HTTP download composition-data.xlsx: 7,486 rows, 458 unique food labels, 508 unique compound labels, 293 unique numeric PMID (exact, downloaded snapshot of unverified version).",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "3.0 (2013); current export version/date unverified",
+  "minutes": "40",
+  "inspector": "inspector_01",
+  "date": "2026-11-04",
+  "confidence": "medium",
+  "notes": "Phenol-Explorer는 식품에 포함된 폴리페놀의 종류, 함량, 관련 측정 문헌 및 대사 정보를 제공하는 관계형 데이터베이스이다. 2009년 최초 구축되었으며, 2013년 공개된 3.0에서는 식품의 조리·가공·저장에 따른 폴리페놀 함량 변화를 나타내는 Retention Factor(보존계수) 모듈이 추가되었다.\n\n공식 홈페이지(http://phenol-explorer.eu/)는 이번 조사에서 HTTPS 인증서 오류가 발생하였고, 일부 현재 웹페이지에서는 다른 데이터베이스(LMDB)의 내용이 확인되어 정상적인 웹 검색 기능을 검증하지 못하였다. 그러나 과거 HTTP 직접 다운로드 경로에서는 composition-data.xlsx.zip, compounds.csv.zip, compounds-structures.csv.zip, metabolites.csv.zip, metabolites-structures.csv.zip 파일을 실제 다운로드하는 데 성공하였다. ZIP 내부 파일의 유효성을 확인하고 Excel 및 CSV 데이터를 분석했으므로 전체 사이트가 완전히 접근 불가능한 것은 아니다. 다만 이 파일들이 2013년의 Phenol-Explorer 3.0 원본과 완전히 동일한 버전인지는 확인되지 않았다.\n\n다운로드한 composition-data.xlsx에는 7,486개의 식품–폴리페놀 함량 레코드와 17개의 컬럼이 존재하였다. 직접 분석한 결과 고유 식품명 458개, 고유 폴리페놀·그룹명 508개, 고유 숫자형 PubMed ID 293개가 확인되었다. 별도 compounds.csv에는 화합물 레코드 501개, compounds-structures.csv에는 구조 레코드 492개, metabolites.csv에는 대사체 레코드 372개가 존재하였다. 이 값들은 다운로드한 파일 기준의 exact 통계이며, 2013년 3.0의 역사적 전체 통계와는 구분해야 한다.\n\n2013년 3.0 원논문에서는 100종 이상의 식품과 161개 폴리페놀 또는 폴리페놀 그룹에 관한 가공 전후 자료를 129편의 학술논문에서 수집했다고 보고하였다. 총 4,626개의 개별 문헌 기반 보존계수를 정리해 1,253개의 집계 보존계수를 생성했으며, 35개의 가공 방법 및 조합이 포함되었다. 이 수치는 모두 논문 보고값(stated)이다. 1,253개는 식품–가공법–폴리페놀–분석 방법별 집계 보존계수이지 전체 식품–화합물 함량 관계 수가 아니다.\n\nRetention Factor는 가공 후 폴리페놀 농도를 가공 전 농도로 나눈 값에 Yield Factor(가공 후 식품 무게/가공 전 식품 무게)를 곱하여 계산한다. 이는 수분 함량과 중량 변화의 영향을 보정한 값이다. RF가 1보다 크더라도 실제 건강 효능이 향상되었다는 의미는 아니며, 화합물 형태 변화, 분석 방법, 수율계수 적용 등에 따라 결과가 달라질 수 있다.\n\n데이터베이스는 Foods, Compounds, Publications, Methods, Food Composition 테이블을 기반으로 하고, 3.0에서는 Retention Factors, Published Yield Factors, Yield Factors, Processes 테이블이 추가되었다. 원논문 Figure 1에 각 테이블의 주요 컬럼과 관계가 설명되어 있으므로 스키마는 확인 가능하다. 식품은 내부 food ID, 식품군, 학명 등으로 구분되며, 화합물은 내부 compound ID와 함께 CAS, ChEBI, PubChem CID, SMILES 등의 외부 식별자가 일부 제공된다.\n\n폴리페놀 함량은 mg/100g 또는 mg/100mL 단위로 제공되고, 평균·최솟값·최댓값·표준편차·시료 수·문헌 출처 등이 연결된다. 주요 분석법은 HPLC이며, 일부 총 폴리페놀 또는 총 안토시아닌 측정에는 별도의 분석법이 사용되었다. 분석법 및 가수분해 여부에 따라 수치가 달라질 수 있고, 일부 Yield Factor는 정확히 일치하는 식품·가공 조건의 측정값 대신 유사한 조건에서 얻은 값을 적용하였으므로 해석 시 주의가 필요하다.\n\n추가로 제3자 GitHub(SWi1/FooDB_polyphenol_analysis)에서 Phenol-Explorer 후속 버전 유래의 Retention Factor Excel 파일을 확보하였다. 해당 파일에는 1,213개의 레코드가 존재하였지만, 이는 2013년 3.0 원본이 아닌 후속 버전 파생 자료이므로 원논문의 1,253개 보존계수와 동일한 범위의 통계로 취급하지 않았다.\n\n데이터는 주로 학술문헌에서 수작업으로 추출·정제한 실험 측정값으로 구축되었으며, 모든 측정값을 원천 논문과 연결할 수 있도록 설계되었다. 다만 식품의 폴리페놀 함량이나 보존계수는 임상적 효능을 나타내는 수치가 아니며, 개별 관계의 임상시험 유형이나 음성 효능 결과를 체계적으로 기록하는 표준 필드는 확인되지 않았다.\n\n원논문은 CC BY 3.0으로 공개되어 있지만 데이터베이스 전체의 별도 재사용·재배포 라이선스는 확인되지 않았다. 또한 현재 공식 웹사이트의 정상 운영 여부와 다운로드 파일의 정확한 버전 및 마지막 갱신일도 검증되지 않았다. 원본 파일 일부의 실제 다운로드와 통계 계산에는 성공했으나 역사적 3.0 전체 원본의 완전한 확보는 확인되지 않았다."
+ },
+ "PhInd": {
+  "access": "web search only",
+  "formats": [
+   "XLSX"
+  ],
+  "licence": "Database-specific licence not verified; publication licensed CC BY 4.0.",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "plant part",
+  "food_id": "name only",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "quantified",
+  "units": "mg/100 g DM; source-dependent units",
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "s_assoc": ">6000",
+  "s_pub": ">450",
+  "s_assoc_h": "stated",
+  "s_pub_h": "stated",
+  "cmd": "Teslic et al. (2024), Antioxidants 13(1):97, DOI 10.3390/antiox13010097; >450 publications, 690 entries, >6000 composition records (stated). One individual Excel export ID 2016-077 downloaded and parsed; no full-database count.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "date": "2026-11-04",
+  "version": "2024 publication; DB version and last update not verified",
+  "confidence": "medium",
+  "minutes": "45",
+  "notes": "PhInd는 농식품 부산물 및 폐기물에서 측정된 폴리페놀의 종류와 정량 함량을 수집한 데이터베이스이다. 과일, 채소, 곡물 등 식물성 원료에서 발생하는 껍질, 씨앗, 착즙박 등의 부산물을 다루며, 추출 용매, 전처리, 산업 공정 및 분석 방법 등의 정보도 제공한다.\n\n공식 웹사이트에서 검색과 개별 Excel(.xlsx) 다운로드가 가능하다. 이번 조사에서는 홈페이지·검색 페이지·상세 페이지의 접근에 성공했으며, 레코드 2016-077의 Excel 파일(9,400 bytes)을 실제 다운로드하고 분석하였다. 다만 전체 DB 일괄 다운로드는 검증되지 않았다. 조사표에 웹 검색 + 개별 Excel Export 선택지가 없으므로 Route는 web search only로 선택하되, 실제 데이터 다운로드에 성공했다는 점을 구분하여 기록하였다.\n\n2024년 논문에서는 690개 엔트리, 6,000건 이상의 폴리페놀 조성 데이터, 450편 이상의 원천 논문을 보고하였다. 이 수치는 논문 보고값(stated)이며, 690개 엔트리를 고유 식품 수 또는 6,000건의 조성 데이터를 고유 화합물 수로 해석해서는 안 된다.\n\n폴리페놀 함량은 HPLC/UHPLC 기반 정량 또는 반정량 측정값으로 제공되며, 원문헌에 따라 단위와 측정 조건이 다를 수 있다. 개별 화합물명과 원문헌 DOI는 확인되지만 PubChem, ChEBI, InChIKey 등의 표준 화합물 식별자 제공 여부는 검증되지 않았다. 데이터베이스 전체의 별도 라이선스, 완전한 데이터 사전, 최종 갱신일은 미확인이다. 논문은 CC BY 4.0으로 공개되어 있으나 이를 DB 전체 라이선스와 동일하게 취급하지 않았다."
+ },
+ "PhytoFooD": {
+  "access": "?",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "?",
+  "licence": "Not stated; data available upon reasonable request to authors",
+  "foods": [
+   "whole foods",
+   "dishes / recipes"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "amounts": "quantified",
+  "units": "mg/100 g food; mg/day (derived intake)",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "glucosinolates",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur"
+  ],
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "1410",
+  "s_cmp": "1067",
+  "s_assoc": "",
+  "s_pub": ">330",
+  "s_foods_h": "stated",
+  "s_cmp_h": "stated",
+  "s_assoc_h": "",
+  "s_pub_h": "stated",
+  "s_other_h": "?",
+  "cmd": "Michelini et al. (2026), medRxiv DOI 10.64898/2026.03.10.26348068, Results 3.1, p.9: 1,410 foods; 1,067 phytochemicals; 41,130 mean concentrations; >330 original articles; 13 source databases. All stated; no full original DB downloaded.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "version": "2026-03-11 medRxiv v1; DB release/last update not verified",
+  "confidence": "medium",
+  "date": "2026-11-04",
+  "inspector": "inspector_01",
+  "minutes": "35",
+  "notes": "PhytoFooD는 식물성 식품에 포함된 생리활성 화합물의 정성·정량 정보를 통합한 식품 조성 데이터베이스이다. 15개 식품군의 식품 1,410개와 식물화학물질 1,067개를 포함하며, 총 41,130개의 평균 농도값을 제공한다고 보고되었다. 폴리페놀, 카로티노이드, 테르페노이드, 알칼로이드, 글루코시놀레이트 등 다양한 화합물 계열을 포함한다.\n\n데이터는 Phenol-Explorer, eBASIS, USDA FoodData Central 등 13개 식품 성분 데이터베이스와 330편 이상의 학술논문에서 수집하였다. 원자료는 수작업으로 통합·표준화되었으며, 농도는 기본적으로 mg/100g 단위로 정리되었다. 평균, 표준편차, 최솟값, 최댓값, 중앙값, 변동계수 및 데이터 수에 따른 강건성 지수(robustness index)를 제공한다.\n\n논문에서는 여러 Excel workbook과 overview table로 데이터베이스를 구성했다고 설명하지만, 전체 원본 파일의 공개 다운로드 URL이나 API는 확인되지 않았다. 이번 Python 조사에서는 medRxiv 논문 HTML 2건에 접근하는 데 성공하였으나 실제 데이터 파일 다운로드는 0건이었다. Data Availability에는 연구 데이터가 합리적인 요청에 따라 저자에게 제공된다고 명시되어 있다. 따라서 Route는 조사표의 제한된 선택지 중 '?'로 분류하고, 저자 요청 제공 방식이라는 점을 별도로 기록하였다.\n\n식품 목록은 이탈리아 BDA를 참조하여 구축하였고, EFSA의 FoodEx2 분류를 활용한 유럽 식이 섭취량 분석도 수행하였다. 다만 FoodEx2 또는 BDA의 식별자가 원본 전체 식품 레코드에 공식 ID로 저장되는지는 확인되지 않았다. 화합물 분류는 PhytoHub를 참고하였지만 PubChem, ChEBI 등 표준 화합물 식별자가 개별 레코드에 제공되는지도 확인되지 않았다.\n\n연구진은 원자료의 이상치를 통계적으로 판별·제외한 뒤 농도 요약값을 산출하였다. 그러나 강건성 지수 1에 해당하는 자료가 약 68%로 보고되어 다수의 식품–화합물 조합은 제한된 측정값을 바탕으로 집계되었다. 이는 수치의 신뢰성과 식품 간 농도 비교 시 중요한 제한점이다.\n\n41,130개는 논문에서 보고한 평균 농도값 수이며 원본 데이터의 고유 식품–화합물 쌍 또는 전체 개별 실험 측정값 수와 동일하다고 확정할 수 없다. 또한 논문에서 보고한 유럽 22개국의 섭취량 분석은 PhytoFooD를 이용한 응용 연구 결과이며, 전체 데이터베이스가 인구집단별 관계 정보를 직접 저장한다는 뜻은 아니다.\n\n본 논문은 2026년 3월 11일 medRxiv에 공개된 동료심사 전 원고이다. 논문의 공개 열람과 데이터베이스 자체의 자유로운 다운로드·재배포는 별개이며, 데이터베이스 라이선스·실제 컬럼 구조·최종 갱신일은 확인되지 않았다. 따라서 통계는 모두 stated로 기입하고 조사 신뢰도는 medium으로 분류하였다."
+ },
+ "Probio-Ichnos": {
+  "access": "GitHub",
+  "formats": [
+   "JSON"
+  ],
+  "licence": "MIT (GitHub repository); dataset-specific scope not explicitly verified",
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "none",
+  "components": [
+   "live strains"
+  ],
+  "amounts": "?",
+  "cmp_ids": [
+   "none"
+  ],
+  "units": "N/A — qualitative Yes/No/None/Ambiguous",
+  "entities": [
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_other": "11165 species-strain pairs; 479 species; 130 genera",
+  "s_assoc": "12962",
+  "s_pub": "2255",
+  "s_other_h": "exact",
+  "s_assoc_h": "exact",
+  "s_pub_h": "exact",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "inspector": "inspector_01",
+  "minutes": "40",
+  "version": "2024 publication; GitHub JSON snapshot date/version not verified",
+  "confidence": "medium",
+  "notes": "Probio-Ichnos는 프로바이오틱스 후보 미생물 균주의 시험관 내(in vitro) 기능적 특성을 수집·정리한 문헌 기반 데이터베이스이다. 발효식품뿐 아니라 사람, 동물, 식물 및 환경에서 분리된 세균과 진균 균주를 대상으로 하며, 내산성, 내담즙성, 상피세포 부착능, 항균 활성, 면역조절 활성, 항증식 활성, 항산화 활성의 7개 특성을 제공한다. 따라서 식품별 화합물 함량 데이터베이스가 아니라 미생물 균주별 기능성 실험 근거 데이터베이스로 분류하는 것이 적절하다.\n\n원논문은 공식 Streamlit 웹사이트의 Browse 및 Expand 기능으로 균주와 문헌 정보를 조회하고 Help 페이지에서 전체 데이터를 JSON 형식으로 다운로드할 수 있다고 설명한다. 이번 조사에서는 공식 Streamlit 웹페이지의 정상적인 DB 콘텐츠 표시를 검증하지 못했으나, 공개 GitHub 저장소(https://github.com/Mtsif/probio-ichnos)에 정상 접근하였고 probioIchnos.json 파일을 실제 다운로드하는 데 성공하였다. 다운로드 파일 크기는 3,265,140 bytes였으며 전체 데이터 파싱에도 성공했다. 따라서 조사표의 Route는 실제 검증된 GitHub로 선택하였다.\n\n실제 JSON에는 12,962개 행과 10개 컬럼이 존재하였다. 주요 컬럼은 PMID, Species, Strain 및 7개의 in vitro 기능 평가 결과이다. 직접 분석한 결과 고유 Species 479개, Species–Strain 명칭 조합 11,165개, Species 첫 단어 기준 Genus 130개, 고유 PMID 2,255개가 확인되었다. Strain 명칭만으로 계산한 고유값은 10,173개이며, 완전히 동일한 행 6개가 확인되어 전 컬럼 기준 고유 행은 12,956개이다. 이 통계는 다운로드한 파일 기준 exact 값이며, 정규화된 고유 생물학적 균주 수와 반드시 일치하지는 않는다.\n\n2024년 원논문에서는 12,993개 엔트리, 11,202개 균주, 470개 종, 143개 속, 2,207편의 논문을 보고하였다. 한편 GitHub README에는 12,887개 엔트리, 11,074개 균주, 443개 종, 124개 속이 기재되어 있다. 세 자료의 통계에 차이가 있으나 원인은 확인되지 않았으므로 논문 및 README의 수치는 stated, 다운로드 JSON에서 직접 계산한 수치는 exact로 구분하였다. 12,962개 행은 PMID와 균주 및 기능 평가가 포함된 레코드 수로서, 고유 균주–기능 관계 수와 동일하게 해석하지 않았다.\n\n원자료는 PubMed에서 probiotic 관련 문헌 27,715편을 검색한 뒤, 리뷰·임상시험·복합 균주 연구 등을 제외하고 최종 2,207편의 in vitro 연구를 수작업으로 검토하여 구축되었다. 균주의 기능 평가값은 연구 저자의 결론에 따라 Yes(기능 확인), No(기능 미확인), None(미실험·기록 없음)으로 구분되며, 동일 균주에 대한 연구 결과가 상충하는 경우 Ambiguous 판정을 사용할 수 있다. 따라서 None을 No로 처리해서는 안 된다.\n\n실제 JSON에는 각 특성의 No 값이 존재하므로 Negative results recorded는 yes로 분류하였다. 다만 이러한 음성 결과는 시험관 내 특정 기능이 확인되지 않았다는 뜻이지 임상적 효과가 없다는 뜻은 아니다. JSON에는 별도의 in vitro/animal/human 근거 유형 컬럼이 없으므로 Evidence type stored as a field는 no로 분류하였다. 또한 Adhesion/Attachment 컬럼에 비표준 값 A가 1건 확인되어 데이터 정제 시 별도 검토가 필요하다.\n\n데이터베이스에는 미생물 균주의 Species와 Strain 명칭, PMID에 연결된 출처 문헌 정보가 존재하며, 웹 인터페이스에서는 일부 균주의 NCBI Assembly 유전체 정보로 이동할 수 있다. 그러나 실제 공개 JSON에는 식품별 미생물 함량(CFU/g), 화합물 농도, 표준 화합물 식별자, 개별 실험의 정량적 효과 크기, p-value 또는 WGS 서열 자체가 제공되지 않는다. 또한 in vitro 기능성이 확인되었다고 하더라도 사람에게서 프로바이오틱스의 임상적 효능이나 안전성이 검증되었다는 의미는 아니다.\n\nGitHub 저장소에는 MIT 라이선스가 표시되어 있고 원논문은 CC BY 4.0으로 공개되어 있으나, 데이터셋 자체의 별도 재배포 조건 적용 범위는 추가 확인이 필요하다. 실제 JSON 다운로드와 데이터 구조·통계 검증에는 성공했지만, 공식 웹 인터페이스의 정상 작동, 서로 다른 통계의 원인 및 JSON 스냅샷의 정확한 갱신일은 확인되지 않았으므로 Confidence는 medium으로 분류하였다.",
+  "date": "2026-11-04"
+ },
+ "TBC2health": {
+  "access": "broken / no response",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "none",
+  "amounts": "?",
+  "cmp_ids": [
+   "PubChem",
+   "CAS"
+  ],
+  "components": [
+   "polyphenols",
+   "alkaloids",
+   "terpenoids"
+  ],
+  "entities": [
+   "diseases",
+   "genes",
+   "pathways",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "497",
+  "s_other": "206 diseases/phenotypes",
+  "s_assoc": "1,338",
+  "s_pub": ">300",
+  "s_cmp_h": "stated",
+  "s_other_h": "stated",
+  "s_assoc_h": "stated",
+  "s_pub_h": "stated",
+  "cmd": "Zhang et al. (2017), Briefings in Bioinformatics 18(5):830–836, DOI: 10.1093/bib/bbw055, Abstract and Results / Data organization and statistics, Figure 2. Paper-stated: 497 compounds, 206 diseases/phenotypes, 1,338 associations, >300 publications. Exact count unavailable: official database HTTP 503; no primary dataset downloaded.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "inspector": "inspector_01",
+  "confidence": "low",
+  "version": "2016 online publication; 2017 journal issue; database update unverified",
+  "minutes": "35",
+  "notes": "TBC2health는 차(Camellia sinensis) 유래 생리활성 화합물과 질병 또는 표현형 사이의 실험적 관계를 문헌 기반으로 수집·정리한 데이터베이스이다. 녹차, 백차, 우롱차, 홍차, 후발효차 등 차 종류와 차나무의 식물 부위 정보를 제공하며, 카테킨, 플라보노이드, 페놀산, 알칼로이드, 사포닌 등의 화합물을 대상으로 한다. 식품별 화합물 함량을 제공하는 일반적인 식품 성분 데이터베이스가 아니라 화합물–질병/표현형 사이의 생리활성 관계 및 실험 근거를 제공하는 데이터베이스이다.\n\n논문에서는 화합물, 질병 및 표현형 검색, 분류별 탐색, 전체 데이터 다운로드, 조건별 다운로드, 분자구조 다운로드, 네트워크 시각화 기능을 제공한다고 설명하였다. 그러나 2026년 11월 4일 조사에서 공식 사이트의 HTTP와 HTTPS 주소가 모두 HTTP 503 Service Unavailable 오류를 반환하였다. 따라서 실제 데이터베이스 접속 및 전체 관계 테이블 다운로드에 실패하였으며, 논문에서 설명된 다운로드 기능의 현재 작동 여부를 확인하지 못하였다. 데이터에 대한 실제 접근이 검증되지 않았으므로 Access는 broken / no response로 분류하였다.\n\n논문에서는 화합물의 분자구조를 MOL2, SDF, PDB 형식으로 제공한다고 명시하였으나, 이들은 화합물 구조 파일 형식이며 1,338개 관계가 포함된 전체 데이터 파일의 형식과는 구분해야 한다. 원본 관계 데이터의 CSV, Excel 등의 제공 여부는 확인되지 않았다. 학술논문은 CC BY-NC 4.0으로 공개되어 있지만 데이터베이스 자체의 별도 라이선스는 검증하지 못하였다. 논문 Figure 1과 본문에서 주요 데이터 필드와 DB 구조를 확인할 수 있으나 정식 데이터 사전 또는 실제 테이블 스키마는 확보하지 못하였다.\n\n2016년 온라인 공개·2017년 권호 출판 논문에 따르면 TBC2health에는 497개 차 생리활성 화합물, 206개 질병 또는 표현형, 1,338개 화합물–질병/표현형 관계가 포함되어 있으며, 300편이 넘는 원저 논문을 수작업으로 검토하여 구축되었다. Figure 2에서 1,338개 관계는 질병 관련 918건과 표현형 관련 420건으로 구분된다. 이 수치들은 모두 논문 보고값(stated)이며 실제 원본 파일에서 직접 계산한 exact 값은 아니다. 차 종류 5개는 식품 엔티티 수와 동일하지 않으므로 고유 식품 개수는 미확인으로 처리하였다.\n\n주요 데이터 항목은 화합물명, CAS 번호, PubChem CID, 화합물 유형, 차 종류 및 식물 부위, 질병·표현형 정보, DO ID, UMLS CUI, ICD-9-CM 코드, 표적 유전자, 관련 신호전달경로, 실험 근거 및 출처 문헌이다. 실험 결과의 근거는 존재하지만 in vitro, animal, human 등의 연구 유형이 별도 표준 필드로 저장되어 있는지는 확인하지 못하였다. 또한 음성 실험 결과가 체계적으로 수록되어 있는지도 확인되지 않아 두 항목은 ?로 분류하였다.\n\n논문은 2016년 7월 5일 온라인으로 공개되었으며 2017년 9월 Briefings in Bioinformatics 18권 5호에 수록되었다. 이는 논문 출판 정보이지 데이터베이스의 최종 갱신일을 의미하지 않는다. 원본 데이터의 최신 버전 및 업데이트 이력은 확인되지 않았다. 현재 공식 사이트에 접근할 수 없고 실제 DB 파일도 확보하지 못했으므로 Confidence는 low로 분류하였다. 향후 연구진에게 원본 데이터 제공을 요청하거나 정식 배포 파일을 확보한 뒤 실제 스키마, 데이터 규모, 라이선스 및 근거 필드를 재검증할 필요가 있다.",
+  "date": "2026-11-04"
+ }
+}

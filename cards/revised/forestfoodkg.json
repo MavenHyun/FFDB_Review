@@ -1,0 +1,71 @@
+{
+ "key": "forestfoodkg",
+ "name": "ForestFoodKG",
+ "type": "Knowledge graph",
+ "year": "2025",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "phytosterols",
+  "glucosinolates",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "organosulfur",
+  "vitamins / minerals"
+ ],
+ "amounts": "presence only",
+ "units": "none structured; %, g, mg, µg per 100 g in free text",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "plants"
+ ],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "nothing"
+ ],
+ "source": [
+  "text-mined",
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "GitHub",
+ "live_status": "HTTP/2 200 on https://github.com/dadadaray/FTAND (2026-11-05)",
+ "formats": [
+  "CSV/TSV",
+  "XLSX"
+ ],
+ "licence": "not stated",
+ "foods_n": "1191",
+ "foods_how": "exact (records in forest_foods.csv; 1,073 distinct names)",
+ "cmp_n": "2978",
+ "cmp_how": "exact (distinct EntityB mention strings in forest_foods_contains.csv; noisy, not compounds)",
+ "assoc_n": "15264",
+ "assoc_how": "exact (unique triples in forest_foods_relations.csv = 7,776 contains + 7,488 belongs to; paper states 14,130)",
+ "pub_n": "none",
+ "pub_how": "exact (no publication entity or per-record citation in the data)",
+ "confidence": "high",
+ "adopted_from": "our recount of held CSVs; both inspectors reproduced; inspector 01 closer on qualitative fields",
+ "validation_20261109": [
+  "counts kept by author decision 2026-11-09 with Table 3 footnotes 1 and 2; of the 2,978 compound strings about half are clause fragments or nutrient words (checked 2026-11-09), so footnote 1 says many, not a few",
+  "footnotes 1 and 2 worded as in the validator's sheet (prose changes 19 and 20), author decision 2026-11-09 (\"Prioritize the student's excel files\"); supersedes the note above"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; medicinal plants; animal or marine; algae / fungi",
+ "version": "README/main f3335e0; data files fef34eb —2025-10-14, current UI rechecked2026-11-03",
+ "tier": "A",
+ "route_cell": "Repo",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: github-api 200]"
+}

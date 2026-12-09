@@ -1,0 +1,16 @@
+resource	role	variant	url	source	nov_status
+ChemFOnt	data	candidate-path	https://www.chemfont.ca/download	/downloads answered 404 in pass a; singular path tried as a candidate	reached
+AI4FoodDB	data	documented-bulk-http	http://bidalab.eps.uam.es/static/AI4FoodDB/AI4FoodDB.zip	https gave tls_error (unable to get local issuer certificate) in pass a; plain-http alternative	reached
+AODB	landing	parent-host-http	http://idruglab.cn/	https gave tls_error (certificate has expired) in pass a; plain-http alternative	unreachable
+FIDEO	data	purl-https	https://purl.obolibrary.org/obo/fideo.owl	https variant of the OBO PURL (http PURL redirected to gitub.u-bordeaux.fr, which timed out)	reached
+FIDEO	landing	obofoundry-page	https://obofoundry.org/ontology/fideo.html	OBO Foundry registry page of the ontology (alternative deposit information)	reached
+FIDEO	landing	bioportal-page	https://bioportal.bioontology.org/ontologies/FIDEO	BioPortal page (card: held file equals the BioPortal submission)	reached
+IRACEMA	data	homepage-links	https://iracema.fcf.usp.br/	card: documented route is a two-CSV full download from the homepage footer; role data makes probe.py list the data links on the page	unreachable
+NutriGenomeDB	data	homepage-links-http	http://nutrigenomedb.org	plain http answered 200 in pass a; role data lists download links on the page	unreachable
+S3 NutriBench	api	hf-dataset-api	https://huggingface.co/api/datasets/dongx1997/NutriBench	Hugging Face dataset API record of the candidate relocation found in pass a	unreachable
+NICE-Food KG	api	github-api-retry	https://api.github.com/repos/rivm-syso/nicekg_processing	rate limited (403) in pass a; retried after the hourly window	reached
+NutriGenomeDB	api	github-api-retry	https://api.github.com/repos/rmartin84/NutriGenomeDB	rate limited (403) in pass a; retried after the hourly window	unreachable
+Probio-Ichnos	api	github-api-retry	https://api.github.com/repos/Mtsif/probio-ichnos	rate limited (403) in pass a; retried after the hourly window	reached
+S3 FoodIE evaluation data	api	github-api-retry	https://api.github.com/repos/GorjanP/FOM_mapper_client	rate limited (403) in pass a; retried after the hourly window	unreachable
+S3 FoodNER web interface	api	github-api-retry	https://api.github.com/repos/ds4food/FoodNer	rate limited (403) in pass a; retried after the hourly window	unreachable
+S3 SciFoodNER model	api	github-api-retry	https://api.github.com/repos/gjorgjinac/SciFoodNER	rate limited (403) in pass a; retried after the hourly window	unreachable

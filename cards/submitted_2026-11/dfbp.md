@@ -1,0 +1,40 @@
+# DFBP — verified card
+
+- key: dfbp (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide
+- scope stance: evidence-gated — peptides with literature-reported activity; the paper (Supplementary Note S1) admits some synthetic / non-food peptides are included
+- food row granularity: peptide sequence — unit of record = DFBP entry = peptide sequence x source x activity: 6,276 entries vs 3,997 unique sequences (paper); the same sequence appears as separate entries per source
+- food identifier: name only — organism/source free text (Table S3 columns, 01; S-tables, 02)
+- component classes: peptides
+- amounts: presence only — no food concentration; IC50 per activity record
+- units: IC50 µM (potency); in vivo rows (Table S11) carry mM, mmHg, mg/kg, % — none are food-content units
+- compound identifiers: SMILES — SMILES computed by PepSMI (01, Table S3); not a registry identifier
+- other entities: plants, proteins, pathways, diseases, publications — 'plants' stands for the 60 source species (plant, animal, microbial) in Table S5; precursor proteins from UniProt
+- associations: food – contains – compound; compound – targets – gene / protein; food or compound – associated with – disease; assertion – cited in – publication
+- edge qualifiers: effect size, citation — IC50 as effect size; 02 reports dose (mg/kg) in an in vivo sub-table — unverifiable with the host down, not adopted
+- source of records: curated from literature, aggregated from other databases — manual literature curation; precursor proteins pulled from UniProt; 01's 'wet-lab' rejected (the DB runs no experiments)
+- evidence-type field: ?
+- negative results recorded: ?
+- access: broken (live probe 2026-11-05: no response within 30 s (same on 2026-10-10 by our sweep, both schemes))
+- formats: ? — paper describes a Download menu; cannot be verified while the host is down
+- licence: not stated (unverifiable; closed-access paper, dead host)
+- counts:
+  - foods: ? (?) — 60 source species (stated, Table S5) is an organism count, not a food count
+  - compounds/peptides/taxa: 6276 (stated) — 6,276 peptide entries and 3,997 unique sequences across 31 activity classes (stated: Qin et al. 2022 §3.1 and Supplementary Table S1 totals cross-checked by 01); 21,249 precursor proteins from 60 species (stated, Table S5). 02's figures (645 IDs in 'Table S10', 21 rows in 'S11', '4 MBP ID groups') describe a supplementary subset and do not match the DFBP paper's own totals; not adopted
+  - associations: ? (?)
+  - publications: 1063 (stated) — 1,063 source references (paper)
+- disagreements resolved:
+  - access: 01=broken | 02=bulk download → adopted broken (host unreachable in three independent probes; 02 counted the paper's supplementary DOCX, not the database)
+  - foods: 01=whole foods, animal/marine | 02=+algae/fungi → adopted 01 + algae/fungi unverified
+  - food_id: 01=? | 02=name only → adopted name only (source organism column)
+  - entities: 01=proteins, pathways, diseases, publications | 02=plants, microbes, proteins, pathways, diseases, publications → adopted 01 + plants (source species)
+  - assoc: 01=targets, disease, citation | 02=citation only → adopted 01 + food–contains–compound (source organism → peptide)
+  - edge: 01=citation | 02=dose, effect size, citation → adopted effect size + citation
+  - source: 01=curated, wet-lab, aggregated | 02=curated → adopted curated + aggregated (UniProt)
+  - cmp count: 01=3,997 unique / 6,276 entries (stated) | 02=645 (exact, subset table) → adopted 01 (whole-database figure from the paper)
+- confidence: low
+- adopted from: 01
+- notes:
+  - Dead host: www.cqudfbp.net did not answer on 2026-10-10 (our sweep), 2026-10-30 (01) or 2026-11-05 (this probe). Report as an unavailable resource; all counts are the authors' claims.
+  - 02's supplementary-table counts (S10/S11, 'MBP ID groups') look like they came from a different paper's supplement; they could not be reconciled with DFBP's S1–S11 as described by 01.
+  - Database Commons lists v1.0, last update 2022-05-13.

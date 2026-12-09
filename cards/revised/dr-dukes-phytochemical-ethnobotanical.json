@@ -1,0 +1,166 @@
+{
+ "key": "dr-dukes-phytochemical-ethnobotanical",
+ "name": "Dr. Duke's Phytochemical and Ethnobotanical Databases",
+ "type": "Composition",
+ "year": "2016",
+ "scope": "includes plain foods",
+ "food_row": "plant species",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "terpenoids",
+  "alkaloids",
+  "fatty acids",
+  "phytosterols",
+  "glucosinolates",
+  "organosulfur",
+  "vitamins / minerals",
+  "fibre / β-glucan",
+  "peptides"
+ ],
+ "amounts": "mixed",
+ "units": "ppm, low and high per plant part (site columns Low Parts Per Million, High Parts Per Million, Standard Deviation); 179 rows carry another unit in QUANT_UNIT (nmol/g, µmol/g, percent, g/16 g N); activity doses as free text (IC50, ED50, MIC, LD50 with µM, µg/ml, mg/kg)",
+ "cmp_ids": [
+  "CAS"
+ ],
+ "entities": [
+  "plants",
+  "publications",
+  "diseases"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "dose",
+  "assay potency or activity label",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download (Ag Data Commons zip); web search with CSV/XLSX export per report",
+ "live_status": "HTTP 200 (https://phytochem.nal.usda.gov/, 2026-11-30 04:17 UTC); Ag Data Commons file 200 through api.figshare.com and ndownloader.figshare.com (2026-11-30 04:24 UTC)",
+ "formats": [
+  "CSV/TSV",
+  "XLSX"
+ ],
+ "licence": "CC0 1.0 Universal (site About page; Ag Data Commons record)",
+ "foods_n": "2376",
+ "foods_how": "exact (FNFTAX.csv rows = distinct TAXON = live site Plant total on 2026-11-30; 2,315 of them have at least one chemical row; the separate ethnobotanical table holds 13,079 distinct taxa, 13,010 on the site)",
+ "cmp_n": "29585",
+ "cmp_how": "exact (CHEMICALS.csv rows = distinct CHEM = live site Chemical total on 2026-11-30; 24,771 occur in plant x chemical rows and 7,546 have an activity row)",
+ "assoc_n": "85511",
+ "assoc_how": "exact (distinct (FNFNUM, CHEM) pairs over 104,388 rows of FARMACY_NEW.csv, 41,688 of the pairs with an amount; counted separately: 28,929 chemical x activity rows (28,303 distinct pairs) in AGGREGAC.csv and 82,873 plant x use rows (68,210 distinct pairs) in ETHNOBOT.csv)",
+ "pub_n": "2043",
+ "pub_how": "exact (REFERENCES.csv rows; 13,774 distinct reference strings occur in the data rows and 1,265 of them resolve to a REFERENCES code, the rest being abbreviations such as WOI or blank for the default Duke 1992; ETHNOBOT.csv carries 931 distinct reference strings of its own)",
+ "confidence": "high",
+ "adopted_from": "revision inspection: held Ag Data Commons Duke-Source-CSV.zip (md5 45ae44a0544586b8ac22a232beaac344) counted with work/dsid-duke/count_duke.py, plus the live site",
+ "food_types": [
+  "whole foods",
+  "medicinal plants"
+ ],
+ "version": "Ag Data Commons dataset issued 2016 (DOI registered 2016-02-25), CSV tables dated 2015-12-06 to 2016-01-18, Figshare record modified 2025-11-21; the site cites itself as 1992-2016 and states no last-updated date; sitemap lastmod 2025-09-18",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:17:38Z",
+   "url": "https://phytochem.nal.usda.gov/",
+   "status": "200",
+   "note": "landing page, 35,677 B, Drupal search of 49,788 entities"
+  },
+  {
+   "date": "2026-11-30T04:17:40Z",
+   "url": "https://phytochem.nal.usda.gov/phytochem/search",
+   "status": "200",
+   "note": "the Ag Data Commons link; redirects to the landing page"
+  },
+  {
+   "date": "2026-11-30T04:20:25Z",
+   "url": "https://phytochem.nal.usda.gov/about",
+   "status": "200",
+   "note": "citation 1992-2016, CC0, link to the Ag Data Commons record for metadata and data dictionary"
+  },
+  {
+   "date": "2026-11-30T04:20:26Z",
+   "url": "https://phytochem.nal.usda.gov/help",
+   "status": "200",
+   "note": "documents CSV and Excel export of every report"
+  },
+  {
+   "date": "2026-11-30T04:20:28Z",
+   "url": "https://phytochem.nal.usda.gov/phytochem/download",
+   "status": "404",
+   "note": "guessed path; no site-wide download page exists"
+  },
+  {
+   "date": "2026-11-30T04:20:42Z",
+   "url": "https://data.nal.usda.gov/dataset/dr-dukes-phytochemical-and-ethnobotanical-databases",
+   "status": "202",
+   "note": "redirects to https://agdatacommons.nal.usda.gov/articles/Dr_Duke_s_Phytochemical_and_Ethnobotanical_Databases/24660351 (JavaScript page, 0 B)"
+  },
+  {
+   "date": "2026-11-30T04:20:42Z",
+   "url": "https://doi.org/10.15482/usda.adc/1239279",
+   "status": "202",
+   "note": "same final URL as above"
+  },
+  {
+   "date": "2026-11-30T04:22:01Z",
+   "url": "https://api.figshare.com/v2/articles/24660351",
+   "status": "200",
+   "note": "record metadata: CC0, published 2023-11-30, modified 2025-11-21, two files"
+  },
+  {
+   "date": "2026-11-30T04:24:24Z",
+   "url": "https://ndownloader.figshare.com/files/43363335",
+   "status": "200",
+   "note": "Duke-Source-CSV.zip, 6,033,990 B, md5 matches the record"
+  },
+  {
+   "date": "2026-11-30T04:24:29Z",
+   "url": "https://ndownloader.figshare.com/files/43363338",
+   "status": "200",
+   "note": "DrDukesDatabaseDataDictionary-prelim.csv, 20,719 B, md5 matches the record"
+  },
+  {
+   "date": "2026-11-30T04:24:30Z",
+   "url": "https://phytochem.nal.usda.gov/biological-activities-chemicals-csv-export/22/all?page&_format=csv",
+   "status": "200",
+   "note": "text/csv, 119 data rows (ACE-Inhibitor chemicals)"
+  },
+  {
+   "date": "2026-11-30T04:26:38Z",
+   "url": "https://phytochem.nal.usda.gov/search?type=All&keyword=",
+   "status": "200",
+   "note": "Displaying 1 - 25 of 49788; per type 2,432 activities, 29,585 chemicals, 2,376 plants, 153 syndromes, 2,232 ethnobotanical uses, 13,010 ethnobotanical plants (seven requests 04:26:38 to 04:26:49)"
+  },
+  {
+   "date": "2026-11-30T04:32:07Z",
+   "url": "https://phytochem.nal.usda.gov/biological-activities-chemicals-excel-export/22/all?page&_format=xlsx",
+   "status": "200",
+   "note": "application/vnd.openxmlformats, 11,255 B"
+  },
+  {
+   "date": "2026-11-30T04:34:54Z",
+   "url": "https://phytochem.nal.usda.gov/plant-camellia-sinensis",
+   "status": "200",
+   "note": "plant report with columns Chemical Name, Activity Count, Plant Part, Low Parts Per Million, High Parts Per Million, Standard Deviation, Reference"
+  },
+  {
+   "date": "2026-11-30T04:18:52Z",
+   "url": "https://archive.org/wayback/available?url=phytochem.nal.usda.gov/",
+   "status": "200",
+   "note": "closest snapshot 2026-11-21 14:47:17, status 200"
+  }
+ ],
+ "added_at_revision": true
+}

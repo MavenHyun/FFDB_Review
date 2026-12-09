@@ -1,0 +1,66 @@
+{
+ "key": "ebasis",
+ "name": "eBASIS",
+ "type": "Composition",
+ "year": "2017",
+ "scope": "includes plain foods",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "phytosterols",
+  "glucosinolates"
+ ],
+ "amounts": "quantified",
+ "units": "mg/kg (paper); others not inspectable behind login",
+ "cmp_ids": [
+  "?"
+ ],
+ "entities": [
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "curated from literature",
+  "wet-lab"
+ ],
+ "ev_field": "partial",
+ "neg": "no",
+ "access": "login required",
+ "live_status": "HTTP/1.1 302 (2026-11-09, https://quadram.ac.uk/UKfoodcomposition/auth/validate-login?source=fbdb, redirect to /login-register/; landing page https://fnnbri.quadram.ac.uk/data/bioactives/ answers 200)",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "not stated",
+ "foods_n": "170",
+ "foods_how": "stated (FoodBioactivesDB, \"170 distinct types of food\", read inside the registered site; the public landing page still gives the eBASIS figures, 794 compounds in 267 foods, more than 40,000 records)",
+ "cmp_n": "approx. 300",
+ "cmp_how": "exact (about 295 individual compounds in the FoodBioactivesDB class hierarchy; 794 was the 2017 eBASIS paper)",
+ "assoc_n": ">12000",
+ "assoc_how": "stated (FoodBioactivesDB, \"over 12,000 unique records\"; the 2017 paper gives 39,756 composition records)",
+ "pub_n": "1147",
+ "pub_how": "stated (composition references, Table 2; plus 567 bioeffects references, overlap unknown)",
+ "confidence": "medium",
+ "adopted_from": "paper",
+ "validation_20261109": [
+  "row re-based on FoodBioactivesDB by author decision 2026-11-09 (name, classes, ids, entities, associations, qualifiers, negatives, formats, counts); validator 2026-11-08 (Table2_3_최종_20261109.xlsx)",
+  "evidence type partial -> no: partial rested on the human-intervention bioeffects module, which the FoodBioactivesDB export lacks (decided 2026-11-09, not in the validator sheet)",
+  "access stays Login: FoodBioactivesDB requires registration (site check 2026-11-09)",
+  "evidence type restored to partial as in the validator's final sheet, author decision 2026-11-09 (\"Prioritize the student's excel files\"); supersedes the note above"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; supplements; animal or marine",
+ "version": "2017 publication; BACCHUS update 2012–2016; current DB update date unverified",
+ "tier": "A",
+ "route_cell": "Login",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200)"
+}

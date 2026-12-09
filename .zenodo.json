@@ -1,0 +1,41 @@
+{
+  "title": "Data deposit for the review \"Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications\" (Journal of Nutrition and Health, manuscript JNH-26-0046)",
+  "upload_type": "dataset",
+  "description": "<p>Survey records behind the review of functional food databases submitted to the Journal of Nutrition and Health (manuscript JNH-26-0046): the reconciled card of each of the 60 surveyed resources with its per-field provenance, the two annotators' completed inspection forms for the 43 resources of the submitted set and their per-field agreement, every HTTP access probe of November 2026 with the Internet Archive, certificate and name-resolution checks, the literature search (150 queries with hit counts and the raw record lists) and the registry screens, the reference-list verification report, the eight-criterion scores and the cell coding of the schema-coverage heatmap (Figure 3 of the article), and the scripts that compute the figures quoted in the text and draw the heatmap. Our own files only; no third-party database export is included.</p>",
+  "creators": [
+    {
+      "name": "Gim, Mogan",
+      "affiliation": "Department of Biomedical Engineering, Hankuk University of Foreign Studies, Yongin, Republic of Korea",
+      "orcid": "0000-0002-6458-7723"
+    },
+    {
+      "name": "Mo, Yesong",
+      "affiliation": "Department of Information Convergence Engineering, Pusan National University, Busan, Republic of Korea",
+      "orcid": "0009-0000-1119-8719"
+    },
+    {
+      "name": "Choi, Donghee",
+      "affiliation": "School of Computer Science and Engineering, Pusan National University, Busan, Republic of Korea",
+      "orcid": "0000-0002-8857-9680"
+    },
+    {
+      "name": "Park, Donghyeon",
+      "affiliation": "Department of Artificial Intelligence and Data Science, Sejong University, Seoul, Republic of Korea",
+      "orcid": "0000-0002-9456-9366"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "functional food",
+    "functional food database",
+    "food composition database",
+    "bioactive compounds",
+    "precision nutrition",
+    "knowledge graph",
+    "database survey",
+    "data deposit"
+  ],
+  "language": "eng",
+  "notes": "Funding: The work of Mogan Gim was supported by Hankuk University of Foreign Studies Research Fund (of 2025). This work was also supported by National Research Foundation of Korea (NRF) grants funded by the Korea government (MSIT) (Nos. RS-2026-25598339 and RS-2026-25604981)."
+}

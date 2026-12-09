@@ -1,0 +1,36 @@
+# MFPPDB — verified card
+
+- key: mfppdb (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide
+- scope stance: compositional, no functional-food concept — an in silico inventory of every proteome fragment of 121 plant species that a classifier (PrMFTP) labels with one of 21 functions; no food concept, no experimental evidence gate (only 293,408 BLAST matches to curated peptide databases, 20 %, are 'potentially verified')
+- food row granularity: plant species — unit of record = predicted peptide sequence (MFPPDBID); the food-facing unit is the plant species (121, incl. non-food models such as Arabidopsis), which is also the browse/download unit
+- food identifier: name only — scientific name
+- component classes: peptides
+- amounts: presence only — predicted presence in the proteome; no quantities
+- units: none that are food-related: molecular weight (Da), length (aa), pI, GRAVY, instability index
+- compound identifiers: none
+- other entities: plants — PMID/DOI appear only for the nine external peptide databases used for matching (02: 9 reference rows), not per peptide
+- associations: food – contains – compound
+- edge qualifiers: nothing
+- source of records: computationally predicted, aggregated from other databases — sequences from TPIA, TAIR, RGAP, SGN, SpudDB, IWGSC, Phytozome; functions predicted by PrMFTP
+- evidence-type field: no — all records are predictions; no evidence field exists (paper)
+- negative results recorded: no — only positive predictions are retained (paper §2)
+- access: broken (live probe 2026-11-05: no response within 30 s (01 also got ConnectTimeout on 2026-11-03))
+- formats: ? — paper says per-species Excel files on a Download page; unverifiable while the host is down
+- licence: not stated (article is CC BY; no database licence)
+- counts:
+  - foods: 121 (stated) — 121 plant species (paper); not all are foods
+  - compounds/peptides/taxa: 1482409 (stated) — 1,482,409 predicted peptides (paper); 999,471 anti-bacterial (67.4 %), 315,564 anti-fungal; up to 3 functions per peptide so peptide–function links exceed this. 02's 75,718 'unique Qseqid' and 293,408 BLAST rows are the supplementary matching table, not the database
+  - associations: ? (?) — peptide–function links not reported; 293,408 BLAST matches (246,591 unique pairs, 02 exact from Table S2) are similarity hits, not associations
+  - publications: ? (?)
+- disagreements resolved:
+  - access: 01=broken | 02=bulk download → adopted broken (02 counted the paper's supplementary workbook; the live host is dead)
+  - licence: 01=not verified | 02=CC BY (article notice) → adopted not stated (article licence ≠ data licence)
+  - cmp count: 01=1,482,409 (stated, paper) | 02=75,718 (exact, Table S2 subset) → adopted 01 (whole-database figure; 02's is the matched subset)
+  - entities: 01=plants, publications | 02=(blank) → adopted plants
+  - edge: 01=nothing | 02=(blank) → adopted nothing
+- confidence: low
+- adopted from: 01
+- notes:
+  - Dead host (bare IP with port, 124.223.195.214:9188) on 2026-11-03 and 2026-11-05; the only data 02 could reach was the article supplement.
+  - Predicted, not observed: 1.48 M peptides must not be compared with the ~4–6 k curated records of BIOPEP-UWM/DFBP/BioPepDB as if they were the same kind of thing.

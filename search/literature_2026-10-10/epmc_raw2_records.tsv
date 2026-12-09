@@ -1,0 +1,560 @@
+pmid	doi	title	year	journal
+41277987	10.1016/j.mex.2025.103691	Cleaning and using FooDB: a method for extracting compound information and applying FooDB in dietary cohort studies.	2025	MethodsX
+42309308	10.1016/j.tjnut.2026.101678	Evaluation of Large Language Models for Mapping Dietary Data to Food Databases.	2026	The Journal of nutrition
+42515804	10.3390/ph19071123	A Deep Learning Framework for the Discovery of Natural-Product Candidate Binders of Acetyl-CoA Carboxylase 2 (ACC2) with Potential Relevance to Cardiometabolic Lipid Metabolism.	2026	Pharmaceuticals (Basel, Switzerland)
+40472393	10.1021/acs.jafc.5c03646	Chemical Properties-Based Deep Learning Models for Recommending Rational Daily Diet Combinations to Diabetics Through Large-Scale Virtual Screening of α-Glucosidase Dietary-Derived Inhibitors and Verified In Vitro.	2025	Journal of agricultural and food chemistry
+42709778	10.1177/09287329261481865	Computational identification of isoflavonoids as novel PPAR-γ agonists for the treatment of type 2 diabetes mellitus.	2026	Technology and health care : official journal of the European Society for Engineering and Medicine
+42113456	10.1007/s12539-026-00838-3	HP-MoleQ: An Effective Predictive Model for High-Throughput Screening of Food-Derived Hepatoprotective Compounds.	2026	Interdisciplinary sciences, computational life sciences
+42816373	10.2131/jts.51.533	Integration of QSAR modeling and in vitro validation for identification of food-derived Nrf2 activators against arsenic-induced toxicity.	2026	The Journal of toxicological sciences
+42421483	10.1002/rcm.70134	Deep Learning Outperforms Descriptor-Based Classification of Food Items Using Chromatography-Mass Spectrometry Data.	2026	Rapid communications in mass spectrometry : RCM
+42300105	10.1039/d6fo00158k	Association between dietary polyphenol intake and polyphenol-utilizing bacteria in healthy adults.	2026	Food & function
+		Coupling food compounds data from FooDB and Phenol‐Explorer to the Dutch food coding system NEVO: towards a novel approach to studying the role of food in health and disease	2023	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+42635103	10.1039/d6fo02194h	Food-derived resveratrol confers multigenerational host defense against PA14 &lt;i&gt;via&lt;/i&gt; p38 MAPK and DAF-16 signaling in &lt;i&gt;C. elegans&lt;/i&gt;.	2026	Food & function
+41360205	10.1016/j.jnutbio.2025.110211	Food-derived chlorogenic acid prevents aortic aneurysm and dissection by nutritional restore branched-chain amino acid dyshomeostasis.	2026	The Journal of nutritional biochemistry
+41085466	10.1021/acs.jcim.5c01588	NRIP: A Model for NNRTI-RT Interaction Prediction and Enabling Virtual Screening of Anti-HIV Natural Compounds.	2025	Journal of chemical information and modeling
+42390567	10.1007/s00203-026-05017-y	Disrupting virulence: in silico discovery of MexL inhibitors to block pyocyanin biosynthesis in Pseudomonas aeruginosa.	2026	Archives of microbiology
+40201951	10.1039/d5fo00185d	Mining and validating quorum sensing interference molecules from food-derived compounds for &lt;i&gt;Salmonella&lt;/i&gt; Typhimurium.	2025	Food & function
+	10.64898/2026.05.27.26353727	Polyphenol Estimator: A New Tool to Estimate Dietary Polyphenol Intake from ASA24 and NHANES Dietary Data	2026	
+	10.20944/preprints202504.0997.v1	Discovery and Functional Validation of EP3 Receptor Ligands with Therapeutic Potential in Cardiovascular Disease	2025	
+40320851	10.1002/mnfr.70090	Development of a Korean Nutrition Model for In Silico Gut Microbiome Analyses Integrated With Nutrigenomics.	2025	Molecular nutrition & food research
+40430020	10.3390/ijms26104879	Discovery and Functional Validation of EP3 Receptor Ligands with Therapeutic Potential in Cardiovascular Disease.	2025	International journal of molecular sciences
+41227672	10.3390/foods14213703	Vegetables and Glycemic Index: Exploring Their Correlation and Health Implications.	2025	Foods (Basel, Switzerland)
+41375976	10.3390/foods14234038	Grains, Cereals, and Legumes: Implications in Glycemic Index and Perspectives.	2025	Foods (Basel, Switzerland)
+42523654	10.3389/fendo.2026.1890093	Tuber intake is independently associated with reduced risk of Hashimoto's thyroiditis: a community-based cross-sectional study.	2026	Frontiers in endocrinology
+38882162	10.1021/acsomega.4c03321	Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database.	2024	ACS omega
+39422798	10.1007/s11030-024-11006-4	Computational screening of umami tastants using deep learning.	2025	Molecular diversity
+39796494	10.3390/nu17010060	Nutritional Dermatology: Optimizing Dietary Choices for Skin Health.	2024	Nutrients
+39732228	10.1016/j.ijbiomac.2024.139231	Identification and mechanistic study of piceatannol as a natural xanthine oxidase inhibitor.	2025	International journal of biological macromolecules
+40002091	10.3390/foods14040646	Fruit Carbohydrates and Their Impact on the Glycemic Index: A Study of Key Determinants.	2025	Foods (Basel, Switzerland)
+39285183	10.1038/s41598-024-69497-y	Identification and biophysical characterization of potential phytochemical inhibitors of carboxyl/choline esterase from Helicoverpa armigera for advancing integrated pest management strategies.	2024	Scientific reports
+38568776	10.1109/tcbb.2024.3349572	NURECON: A Novel Online System for Determining Nutrition Requirements Based on Microbial Composition.	2024	IEEE/ACM transactions on computational biology and bioinformatics
+35938782	10.1021/acs.jcim.2c00888	Systematic Analysis and Prediction of the Target Space of Bioactive Food Compounds: Filling the Chemobiological Gaps.	2022	Journal of chemical information and modeling
+	10.21203/rs.3.rs-3719479/v1	Classification of substances by health hazard using deep neural networks and molecular electron densities	2023	
+34878782	10.1021/acs.jafc.1c05918	Updated Prediction of Aggregators and Assay-Interfering Substructures in Food Compounds.	2021	Journal of agricultural and food chemistry
+38627862	10.1186/s13321-024-00835-y	Classification of substances by health hazard using deep neural networks and molecular electron densities.	2024	Journal of cheminformatics
+38004131	10.3390/nu15224738	Predicting Personalized Diets Based on Microbial Characteristics between Patients with Superficial Gastritis and Atrophic Gastritis.	2023	Nutrients
+30135721	10.12688/f1000research.15440.2	Analysis of a large food chemical database: chemical space, diversity, and complexity.	2018	F1000Research
+39163972	10.1016/j.tjnut.2024.08.010	Fine-Scale Dietary Polyphenol Intake Is Associated with Systemic and Gastrointestinal Inflammation in Healthy Adults.	2024	The Journal of nutrition
+37895875	10.3390/ph16101404	Prediction of Phytochemicals for Their Potential to Inhibit New Delhi Metallo β-Lactamase (NDM-1).	2023	Pharmaceuticals (Basel, Switzerland)
+37112302	10.3390/s23083962	Development and Validation of an Explainable Machine Learning-Based Prediction Model for Drug-Food Interactions from Chemical Structures.	2023	Sensors (Basel, Switzerland)
+32687707	10.1021/acs.jafc.0c02521	Analysis of Nuisance Substructures and Aggregators in a Comprehensive Database of Food Chemical Compounds.	2020	Journal of agricultural and food chemistry
+35998428	10.1016/j.jpba.2022.114989	Antimicrobial and anticancer activities of Hainan dry noni fruit alcoholic extracts and their novel compounds identification using UPLC-Q-Exactive Obitrap-MS/MS.	2022	Journal of pharmaceutical and biomedical analysis
+38276481	10.3390/pharmaceutics16010003	Update and Application of a Deep Learning Model for the Prediction of Interactions between Drugs Used by Patients with Multiple Sclerosis.	2023	Pharmaceutics
+35037838	10.1080/07391102.2022.2025904	<i>In silico</i> identification of potential phytochemical inhibitors targeting farnesyl diphosphate synthase of cotton bollworm (<i>Helicoverpa armigera</i>).	2023	Journal of biomolecular structure & dynamics
+38296176	10.1016/j.jep.2024.117788	Anti-Shigella and antioxidant-based screening of some Cameroonian medicinal plants, UHPLC-LIT-MS/MS fingerprints, and prediction of pharmacokinetic and drug-likeness properties of identified chemicals.	2024	Journal of ethnopharmacology
+30861311	10.1002/minf.201800171	The Acid/Base Profile of a Large Food Chemical Database.	2019	Molecular informatics
+33186790	10.1016/j.ijmedinf.2020.104332	PCLiON: An Ontology for Data Standardization and Sharing of Prostate Cancer Associated Lifestyles.	2021	International journal of medical informatics
+32522154	10.1186/s12859-020-03582-7	PhyteByte: identification of foods containing compounds with specific pharmacological properties.	2020	BMC bioinformatics
+30558213	10.3390/pharmaceutics10040277	Food Bioactive Compounds and Their Interference in Drug Pharmacokinetic/Pharmacodynamic Profiles.	2018	Pharmaceutics
+31073241	10.1038/s41598-019-43664-y	BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules.	2019	Scientific reports
+	10.1101/2020.01.10.902197	PhyteByte: Identification of foods containing compounds with specific pharmacological properties	2020	
+	10.1101/426692	BitterSweet: Building machine learning models for predicting the bitter and sweet taste of small molecules	2018	
+30352151	10.1021/acs.jcim.8b00600	Computational Prediction of a New ADMET Endpoint for Small Molecules: Anticommensal Effect on Human Gut Microbiota.	2019	Journal of chemical information and modeling
+		Assessment of Diet via Food and Gut Microbiome Interactions (P20-036-19)	2019	Current developments in nutrition
+30065791	10.1186/s12263-018-0610-x	Biomarkers of food intake for cocoa and liquorice (products): a systematic review.	2018	Genes & nutrition
+36305829	10.1093/nar/gkac919	ChemFOnt: the chemical functional ontology resource.	2023	Nucleic acids research
+	10.21203/rs.3.rs-10663484/v1	Virtual Screening and In Vitro Evaluation of Natural Product Inhibitors of Xanthine Oxidase for Potential Gout Management	2026	
+42653791	10.3390/ph19081295	Machine Learning-Based Prediction of Transthyretin-Binding Activity and Its Application to Screening Food-Derived Compounds for ATTR Amyloidosis.	2026	Pharmaceuticals (Basel, Switzerland)
+	10.1101/2025.07.28.667289	BioTransformer 4.0 a comprehensive computational tool for small molecule metabolism prediction	2025	
+	10.20944/preprints202604.1199.v1	Machine Learning–Based Prediction of Transthyretin Binding Activity and its Application to Screening Food-derived Compounds for ATTR Amyloidosis	2026	
+41752505	10.3390/molecules31040728	Cross-Database Characterization of Flavonoids and Phenolic Acids: Integrating Drug-likeness Metrics, Molecular Interactions, and Dietary Sources.	2026	Molecules (Basel, Switzerland)
+41011118	10.3390/ph18091246	Leveraging Natural Compounds for Pancreatic Lipase Inhibition via Virtual Screening.	2025	Pharmaceuticals (Basel, Switzerland)
+42488190	10.5812/ijpr-166946	In silico Identification of Natural Compounds as Potential TrkA Inhibitors for Anticancer Drug Development.	2026	Iranian journal of pharmaceutical research : IJPR
+39868843	10.1002/cbdv.202402864	Phytochemical-Based Drug Discovery for Breast Cancer: Combining Virtual Screening and Molecular Dynamics to Identify Novel Therapeutics.	2025	Chemistry & biodiversity
+40707685	10.1038/s41598-025-12357-0	In silico and in vitro investigations reveal pan-PPAR agonist activity and anti-NAFLD efficacy of polydatin by modulating hepatic lipid-energy metabolism.	2025	Scientific reports
+	10.1101/2024.09.10.612359	<i>In silico</i>  study of selected alkaloids as dual inhibitors of β and γ-Secretases for Alzheimer’s disease	2024	
+39956948	10.1177/13872877241313049	&lt;i&gt;In silico&lt;/i&gt; study of selected alkaloids as dual inhibitors of β- and γ-secretases for Alzheimer's disease.	2025	Journal of Alzheimer's disease : JAD
+	10.21203/rs.3.rs-3919655/v1	Discovery of potential protein tyrosine phosphatase non-receptor type 2 inhibitors from phytochemical database through structure- based high-throughput virtual screening and machine learning Discovery of protein tyrosine phosphatase non-receptor type 2 inhibitors	2024	
+36423529	10.1016/j.compbiomed.2022.106318	Computational investigation of natural compounds as potential main protease (M<sup>pro</sup>) inhibitors for SARS-CoV-2 virus.	2022	Computers in biology and medicine
+37409760	10.1021/acs.analchem.3c01393	Exposomic Biomonitoring of Polyphenols by Non-Targeted Analysis and Suspect Screening.	2023	Analytical chemistry
+	10.21203/rs.3.rs-3107648/v1	Exploring indigenous fruits and vegetables with potential cardiometabolic health benefits: Understanding barriers and facilitators to consumption	2023	
+36732606	10.1038/s41598-022-26366-w	The human microbial exposome: expanding the Exposome-Explorer database with gut microbial metabolites.	2023	Scientific reports
+	10.21203/rs.3.rs-1754003/v2	The human microbial exposome: expanding the Exposome-Explorer database with gut microbial metabolites	2022	
+34490412	10.3389/frma.2021.689264	Information Retrieval Using Machine Learning for Biomarker Curation in the Exposome-Explorer.	2021	Frontiers in research metrics and analytics
+	10.1101/2020.12.20.423685	Information Retrieval using Machine Learning for Biomarker Curation in the Exposome-Explorer	2020	
+31724701	10.1093/nar/gkz1009	Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk.	2020	Nucleic acids research
+27924041	10.1093/nar/gkw980	Exposome-Explorer: a manually-curated database on biomarkers of exposure to dietary and environmental factors.	2017	Nucleic acids research
+29059383	10.1093/nar/gkx957	FlavorDB: a database of flavor molecules.	2018	Nucleic acids research
+	10.64898/2026.06.26.734512	Where do the ligands bind? Co-folding bitter taste GPCRs with the BitterDB chemical space	2026	
+42620770	10.3389/fnut.2026.1881293	Taste and odor metabolomics of &lt;i&gt;Schisandra chinensis&lt;/i&gt; flesh and seeds: integration of sensory evaluation, electronic tongue, LC-QTOF-MS/MS, VirtualTaste, and HS-GC-IMS.	2026	Frontiers in nutrition
+39535052	10.1093/nar/gkae1044	BitterDB: 2024 update on bitter ligands and taste receptors.	2025	Nucleic acids research
+		Discrimination of easily confused tea leaves with similar appearance (Gougu tea vs. Gonglao tea) via an integrated method of electronic tongue, HPLC-QTOF-MS-VirtualTaste, electronic nose, electrochemical fingerprinting and machine learning	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+39341310	10.1016/j.ijbiomac.2024.135921	A comparison of the physicochemical properties, digestibility, and expression patterns of starch-related genes of two supersweet corn hybrids (F1) and their parents.	2024	International journal of biological macromolecules
+38389834	10.7150/thno.92492	BitterDB database analysis plus cell stiffness screening identify flufenamic acid as the most potent TAS2R14-based relaxant of airway smooth muscle cells for therapeutic bronchodilation.	2024	Theranostics
+33905509	10.1093/nar/gkab292	VirtualTaste: a web server for the prediction of organoleptic properties of chemical compounds.	2021	Nucleic acids research
+30357384	10.1093/nar/gky974	BitterDB: taste ligands and receptors database in 2019.	2019	Nucleic acids research
+32007815	10.1016/j.foodchem.2020.126284	Anthocyanin composition and changes during kernel development in purple-pericarp supersweet sweetcorn.	2020	Food chemistry
+31050154	10.1111/pbi.13144	Supersweet and waxy: meeting the diverse demands for specialty maize by genome editing.	2019	Plant biotechnology journal
+33448222	10.1021/acs.jafc.0c06153	Temperature and Maturity Stages Affect Anthocyanin Development and Phenolic and Sugar Content of Purple-Pericarp Supersweet Sweetcorn during Storage.	2021	Journal of agricultural and food chemistry
+30984230	10.3389/fpls.2019.00388	Production of Marker-Free Apple Plants Expressing the Supersweet Protein Gene Driven by Plant Promoter.	2019	Frontiers in plant science
+26965414	10.1016/j.pep.2016.03.002	Purification and characterization of recombinant supersweet protein thaumatin II from tomato fruit.	2016	Protein expression and purification
+21940398	10.1093/nar/gkr755	BitterDB: a database of bitter compounds.	2012	Nucleic acids research
+29597324	10.3390/s18041010	Single-Kernel FT-NIR Spectroscopy for Detecting Supersweet Corn (Zea mays L. Saccharata Sturt) Seed Viability with Multivariate Data Analysis.	2018	Sensors (Basel, Switzerland)
+20952410	10.1093/nar/gkq917	SuperSweet--a resource on natural and artificial sweetening agents.	2011	Nucleic acids research
+		The experiment on drought tolerance identification of different supersweet corn cultivars in Guangdong		
+20834171	10.1271/bbb.100124	Antioxidative activities of Oxindole-3-acetic acid derivatives from supersweet corn powder.	2010	Bioscience, biotechnology, and biochemistry
+		Transformation of Bt gene into elite supersweet maize hybrid by ovary injection	2005	Journal of Maize Sciences
+		Dynamic relation of planting density and agronomic traitsin supersweet corn cultivar YUETIAN NO.3	2005	Zhongguo nong xue tong bao = Chinese agricultural science bulletin
+		Physiological and biochemical changes of supersweet corn seeds imbibed at low temperature	2001	Zuo wu xue bao
+		IMPROVED SUPERSWEET CORN	1994	
+		IMPROVED SUPERSWEET CORN	1993	
+		Genetic analysis of seed germinative traits in supersweet corn ( Zea mays L.)	1998	Acta Agriculturae Zhejiangensis
+		"Evaluation of fungicide seed treatments for Shrunken-2 (""supersweet"") sweet corn."	1993	Plant disease
+24233264	10.1007/bf00716662	Regeneration of haploid and dihaploid plants from protoplasts of supersweet (sh2sh2) corn.	1989	Plant cell reports
+		"Production of hybrid ""improved supersweet"" sweet corn"	1986	
+	10.1080/00221589.1993.11516326	Effects of imbibition and modified atmospheres on the soluble sugar content of supersweet sweet corn embryo and endosperm.	1993	Journal of horticultural science
+	10.1080/00221589.1992.11516305	Effect of postharvest desiccation at high temperature on soluble sugar changes of two supersweet sweet corn cultivars.	1992	Journal of horticultural science
+	10.1071/ea9900387	Comparison of yield, cob characteristics and sensory quality of six supersweet (sh2) corn cultivars grown in a subtropical environment.	1990	Australian journal of experimental agriculture
+29529902	10.1080/09637486.2018.1446916	BioPepDB: an integrated data platform for food-derived bioactive peptides.	2018	International journal of food sciences and nutrition
+37033295	10.1016/j.phyplu.2023.100446	"Identification of natural peptides from ""PlantPepDB"" database as anti-SARS-CoV-2 agents: A protein-protein docking approach."	2023	Phytomedicine plus : international journal of phytotherapy and phytopharmacology
+32042035	10.1038/s41598-020-59165-2	PlantPepDB: A manually curated plant peptide database.	2020	Scientific reports
+16381860	10.1093/nar/gkj008	The EROP-Moscow oligopeptide database.	2006	Nucleic acids research
+1924269		EROP-Moscow: specialized data bank for endogenous regulatory oligopeptides.	1991	Protein sequences & data analysis
+29688386	10.1093/database/bay038	StraPep: a structure database of bioactive peptides.	2018	Database : the journal of biological databases and curation
+26527728	10.1093/nar/gkv1114	SATPdb: a database of structurally annotated therapeutic peptides.	2016	Nucleic acids research
+25392419	10.1093/nar/gku1141	AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides.	2015	Nucleic acids research
+42807021	10.3389/fcimb.2026.1940083	Large-scale virtual screening of 17,967 IMPPAT phytochemicals identifies multiple CDR1 binders and reveals Apigenin-7-O-glucuronide as a putative CDR1-GSC1 dual-target lead against &lt;i&gt;Candida albicans&lt;/i&gt; with initial &lt;i&gt;in-vitro&lt;/i&gt; evidence.	2026	Frontiers in cellular and infection microbiology
+41552638	10.1007/s40203-025-00480-9	In silico screening of IMPPAT-derived phytochemicals targeting ERG6 and drug resistance-associated proteins in drug-resistant &lt;i&gt;Candida albicans&lt;/i&gt;: virtual screening and molecular dynamics using alphafold models.	2026	In silico pharmacology
+36910986	10.1021/acsomega.3c00156	IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants.	2023	ACS omega
+	10.1101/2022.06.17.496609	IMPPAT 2.0: an enhanced and expanded phytochemical atlas of Indian medicinal plants	2022	
+37643015	10.1080/07391102.2023.2252086	&lt;i&gt;In silico&lt;/i&gt; identification of potential protein kinase C alpha inhibitors from phytochemicals from IMPPAT database for anticancer therapeutics: a virtual screening approach.	2024	Journal of biomolecular structure & dynamics
+29531263	10.1038/s41598-018-22631-z	IMPPAT: A curated database of Indian Medicinal Plants, Phytochemistry And Therapeutics.	2018	Scientific reports
+	10.1101/206995	IMPPAT: A curated database of Indian Medicinal Plants, Phytochemistry And Therapeutics	2017	
+33693387	10.3389/fdata.2020.00012	FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques.	2020	Frontiers in big data
+33704266	10.3389/fdata.2020.00021	Corrigendum: FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques.	2020	Frontiers in big data
+33004889	10.1038/s41598-020-73105-0	Exploring food contents in scientific literature with FoodMine.	2020	Scientific reports
+	10.1101/2019.12.17.880062	Exploring Food Contents in Scientific Literature with FoodMine	2019	
+	10.64898/2026.05.23.26353942	Compatibility of National Food Composition Databases with USDA FoodData Central: A Seven-Country LLM-Based Analysis	2026	
+	10.64898/2026.05.10.26352824	Establishing a Bidirectional Correspondence Table between the Japanese Standard Tables of Food Composition 2020 (8th Edition) and the USDA FoodData Central Using Large Language Model-Based Matching	2026	
+34893796	10.1093/ajcn/nqab397	USDA's FoodData Central: what is it and why is it needed today?	2022	The American journal of clinical nutrition
+		FoodData Central, USDA's Updated Approach to Food Composition Data Systems	2021	Current developments in nutrition
+29220436	10.1093/database/bax044	NutriChem 2.0: exploring the effect of plant-based foods on human health and drug efficacy.	2017	Database : the journal of biological databases and curation
+25106869	10.1093/nar/gku724	NutriChem: a systems chemical biology resource to explore the medicinal value of plant-based foods.	2015	Nucleic acids research
+2051497	10.1080/15287399109531521	Binary effects of carcinogens and tumor promoters--a preliminary chemical structural analysis of BCIDB and PCIDB.	1991	Journal of toxicology and environmental health
+42558764	10.1177/11779322261455977	Integrated in Silico and in Vitro Bioactivity Profiling of Selected South African Plant Constituents Against Carbohydrate-Metabolizing Enzymes for Type 2 Diabetes Therapy.	2026	Bioinformatics and biology insights
+40986166	10.1007/s10735-025-10600-6	Moringa Oleifera mitigates oxidative stress and pancreatic toxicity induced by sodium valproate in female Sprague Dawley rats.	2025	Journal of molecular histology
+40393181	10.1016/j.compbiomed.2025.110408	An in-silico study to identify potent phytochemicals for reducing neurotoxicity triggered by calpain and CDK5/p25 complex.	2025	Computers in biology and medicine
+27069725	10.5455/jice.20160122065531	Ethnomedicinal studies on plants used by Yanadi tribe of Chandragiri reserve forest area, Chittoor District, Andhra Pradesh, India.	2016	Journal of intercultural ethnopharmacology
+33357192	10.2174/1381612826666201223095548	In Silico Studies Reveal Antiviral Effects of Traditional Indian Spices on COVID-19.	2021	Current pharmaceutical design
+28512597	10.5455/jice.20170330010555	Documentation of ethnomedicinal information and antimicrobial validation of <i>Thespesia populnea</i> used by Yanadi tribe of Ganugapenta village, Chittoor district, Andhra Pradesh, India.	2017	Journal of intercultural ethnopharmacology
+		Dr. Duke on the Cerebral Affections of Infancy and Childhood	1849	Journal of psychological medicine and mental pathology (London, England : 1848)
+	10.21203/rs.3.rs-8555103/v3	A Quantum Global Optimization Algorithm: Application to the Knapsack Problem	2026	
+41818674	10.1093/inteam/vjag033	Off-target spray drift deposition assessment from a knapsack application.	2026	Integrated environmental assessment and management
+41505280	10.1037/xge0001900	Lay beliefs of privilege: Consequences of the invisible knapsack.	2026	Journal of experimental psychology. General
+	10.21203/rs.3.rs-8555103/v1	A Quantum Global Optimization Algorithm: Application to the Knapsack Problem	2026	
+41997442	10.1016/j.etap.2026.105026	Assessment of applicators' exposure to pesticides during knapsack mist sprayer application in rice fields.	2026	Environmental toxicology and pharmacology
+40435178	10.1371/journal.pone.0322726	A simple and efficient attack on the Merkle-Hellman knapsack cryptosystem.	2025	PloS one
+41205276	10.1016/j.scitotenv.2025.180866	Pesticide spray drift and risk assessment using unmanned aerial vehicle (UAV) sprayer and traditional electric knapsack sprayer (EKS).	2025	The Science of the total environment
+38837918	10.1109/tcyb.2024.3402395	Chance-Constrained Multiple-Choice Knapsack Problem: Model, Algorithms, and Applications.	2024	IEEE transactions on cybernetics
+38755943	10.1103/physreve.109.044151	Large-W limit of the knapsack problem.	2024	Physical review. E
+39312563	10.1371/journal.pone.0310708	GCKSign: Simple and efficient signatures from generalized compact knapsack problems.	2024	PloS one
+	10.21203/rs.3.rs-3967246/v1	Addressing the Knapsack Challenge Through Cultural Algorithm Optimization	2024	
+	10.21203/rs.3.rs-3910771/v1	A Simple and Efficient Attack on the Merkle-Hellman Knapsack Cryptosystem	2024	
+	10.21203/rs.3.rs-4316986/v1	Knapsack-Based Approach for Optimizing Resource Management in Edge Computing	2024	
+	10.21203/rs.3.rs-4660146/v1	Knapsack-Sharing Model for Hybrid Hosting of Enterprise Resource Planning Software on IaaS Clouds	2024	
+	10.20944/preprints202409.0543.v1	Solving the Transport Infrastructure Investment Projects Selection and Scheduling as a Multiple Knapsack Problem Using Genetic Algorithms	2024	
+	10.21203/rs.3.rs-4206019/v1	The Enhanced Binary Mountain Gazelle Optimization Algorithm for 0-1 Knapsack Problems	2024	
+38787116	10.3390/toxics12050337	Biological Monitoring of Glyphosate Exposure among Knapsack Sprayers in Khon Kaen, Thailand.	2024	Toxics
+	10.22541/au.170670422.24229067/v1	SOLVING 0 - 1 KNAPSACK PROBLEM BASED ON HYBRID GREEDY FIREWORKS ALGORITHM	2024	
+37619214	10.1093/annweh/wxad045	Herbicide exposure during occupational knapsack spraying in French gardeners and municipal workers.	2023	Annals of work exposures and health
+37890833	10.1016/j.envres.2023.117480	Comparative studies of knapsack, boom, and drone sprayers for weed management in soybean (Glycine max L.).	2024	Environmental research
+37346609	10.7717/peerj-cs.1315	An efficient optimizer for the 0/1 knapsack problem using group counseling.	2023	PeerJ. Computer science
+38166803	10.1186/s12884-023-06208-x	A new step-wise surgical technique of knapsack-like uterine compression sutures for intractable postpartum hemorrhage in cesarean section.	2024	BMC pregnancy and childbirth
+	10.21203/rs.3.rs-1672572/v1	Stippling generation method based on superpixel and color knapsack algorithm	2022	
+	10.21203/rs.3.rs-2669226/v1	Whale optimization algorithm based on domain search to solve 0-1 knapsack problem	2023	
+36317076	10.1155/2022/1266529	Fast Polynomial Time Approximate Solution for 0-1 Knapsack Problem.	2022	Computational intelligence and neuroscience
+		Correction to: The Knapsack Problem with Forfeits	2020	Combinatorial Optimization
+32673199	10.1109/tcyb.2020.3002495	A Memetic Algorithm Based on Probability Learning for Solving the Multidimensional Knapsack Problem.	2022	IEEE transactions on cybernetics
+35390109	10.1371/journal.pone.0266537	Binary salp swarm algorithm for discounted {0-1} knapsack problem.	2022	PloS one
+	10.21203/rs.3.rs-3073425/v1	A new step-wise surgical technique of knapsack-like uterine compression sutures for intractable postpartum hemorrhage in cesarean section	2023	
+		Analyzing the synergistic impact of UAV-based technology and knapsack sprayer on weed management, yield-contributing traits, and yield in wheat (Triticum aestivum L.) for enhanced agricultural operations	2024	Computers and Electronics in Agriculture.
+	10.14293/s2199-1006.1.sor-.ppddjql.v2	New Bounds for the Stochastic Knapsack Problem	2020	
+33097105	10.12927/cjnl.2020.26319	A Knapsack Full of Dreams: Memoirs of a Street Nurse.	2020	Nursing leadership (Toronto, Ont.)
+	10.20944/preprints202104.0706.v1	Applications of Generating Functions to Stochastic Processes and to the Complexity of the Knapsack Problem	2021	
+33906479	10.1177/08901171211011266	Crossing the Empathy Chasm: Unpacking a Knapsack Full of Unearned Advantage.	2021	American journal of health promotion : AJHP
+33564300	10.1155/2021/8834324	Enhancing Hyperheuristics for the Knapsack Problem through Fuzzy Logic.	2021	Computational intelligence and neuroscience
+34720295	10.1007/s00453-021-00801-2	Improved Online Algorithms for Knapsack and GAP in the Random Order Model.	2021	Algorithmica
+32749202	10.1080/13854046.2020.1801845	White privilege in neuropsychology: An 'invisible knapsack' in need of unpacking?	2021	The Clinical neuropsychologist
+31335598	10.1097/corr.0000000000000864	Equity360: Gender, Race, and Ethnicity-What's in Your Knapsack?	2019	Clinical orthopaedics and related research
+33723497	10.1186/s40537-021-00433-x	Multi-objective database queries in combined knapsack and set covering problem domains.	2021	Journal of big data
+34066266	10.3390/e23050598	A Hybridization of Dragonfly Algorithm Optimization and Angle Modulation Mechanism for 0-1 Knapsack Problems.	2021	Entropy (Basel, Switzerland)
+		Hierarchical Reasoning and Knapsack Problem Modelling to Design the Ideal Assortment in Retail	2020	Information Processing and Management of Uncertainty in Knowledge-Based Systems
+	10.1016/j.compag.2022.107353	Evaluation of droplet deposition and efficiency of 28-homobrassinolide sprayed with unmanned aerial spraying system and electric air-pressure knapsack sprayer over wheat field	2022	Computers and Electronics in Agriculture.
+	10.21203/rs.3.rs-122216/v1	Multi-Objective Database Queries in Combined Knapsack and Set Covering Problem Domains	2020	
+32159160	10.34133/2020/1762107	Flexible Wolf Pack Algorithm for Dynamic Multidimensional Knapsack Problems.	2020	Research (Washington, D.C.)
+33200630	10.1080/13854046.2020.1844297	"Comment on Cory, 2021: ""White privilege in clinical neuropsychology: an invisible 'knapsack' in need of unpacking,""."	2021	The Clinical neuropsychologist
+33356876	10.1080/13854046.2020.1844299	Comment on Cory, 2021: Unpacking the invisible knapsack, a necessary step toward an antiracist cultural neuropsychology.	2021	The Clinical neuropsychologist
+31042709	10.1371/journal.pone.0213652	A portfolio selection model based on the knapsack problem under uncertainty.	2019	PloS one
+32563063	10.1016/j.chemosphere.2020.127231	Spatial interpolation methods to predict airborne pesticide drift deposits on soils using knapsack sprayers.	2020	Chemosphere
+30839948	10.1186/s13015-019-0138-7	Automated partial atomic charge assignment for drug-like molecules: a fast knapsack approach.	2019	Algorithms for molecular biology : AMB
+30529608	10.1016/j.ecoenv.2018.11.121	Effect of spraying direction on the exposure to handlers with hand-pumped knapsack sprayer in maize field.	2019	Ecotoxicology and environmental safety
+27626968	10.1162/neco_a_00887	Per-Round Knapsack-Constrained Linear Submodular Bandits.	2016	Neural computation
+24187428	10.1016/j.cor.2013.05.005	Exact solution of the robust knapsack problem.	2013	Computers & operations research
+27713516	10.1038/srep34851	How Humans Solve Complex Problems: The Case of the Knapsack Problem.	2016	Scientific reports
+		Scheduling shuttle ambulance vehicles for COVID-19 quarantine cases, a multi-objective multiple 0–1 knapsack model with a novel Discrete Binary Gaining-Sharing knowledge-based optimization algorithm	2021	Data Science for COVID-19
+26237221	10.1371/journal.pone.0134232	Knapsack--TOPSIS Technique for Vertical Handover in Heterogeneous Wireless Network.	2015	PloS one
+25114971	10.1155/2014/789053	Combinatorial efficiency evaluation: the knapsack problem in data envelopment analysis.	2014	TheScientificWorldJournal
+26479088	10.1021/acs.jafc.5b03772	Drift from the Use of Hand-Held Knapsack Pesticide Sprayers in Boyacá (Colombian Andes).	2016	Journal of agricultural and food chemistry
+		Knapsack tea picker	2012	
+		A KNAPSACK FOR FISHING	2010	
+		Knapsack	2009	
+23509451	10.1155/2013/341419	Solving the 0/1 knapsack problem by a biomolecular DNA computer.	2013	Advances in bioinformatics
+24527026	10.1155/2014/970456	An improved hybrid encoding cuckoo search algorithm for 0-1 knapsack problems.	2014	Computational intelligence and neuroscience
+22385108	10.1162/evco_a_00074	On local search for bi-objective knapsack problems.	2013	Evolutionary computation
+		KNAPSACK TYPE POWER WORKING EQUIPMENT	2011	
+23292603	10.1093/pcp/pcs186	KNApSAcK-3D: a three-dimensional structure database of plant metabolites.	2013	Plant & cell physiology
+24574905	10.1155/2014/637412	A novel harmony search algorithm based on teaching-learning strategies for 0-1 knapsack problems.	2014	TheScientificWorldJournal
+		Knapsack carrying-frame	2009	
+25635698	10.1162/evco_a_00145	A Case Study of Controlling Crossover in a Selection Hyper-heuristic Framework Using the Multidimensional Knapsack Problem.	2016	Evolutionary computation
+24285751	10.1093/pcp/pct176	KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities.	2014	Plant & cell physiology
+25404940	10.1155/2014/857254	An effective hybrid cuckoo search algorithm with improved shuffled frog leaping algorithm for 0-1 knapsack problems.	2014	Computational intelligence and neuroscience
+24804251	10.1155/2014/831751	Supervised clustering based on DPClusO: prediction of plant-disease relations using Jamu formulas of KNApSAcK database.	2014	BioMed research international
+		Clip and knapsack infusion support	2009	
+		KNAPSACK FOR DESCENDING DEVICE	2008	
+		Knapsack fertilizer	2007	
+		Knapsack	2006	
+26828854	10.1021/acs.jafc.5b05304	Simulating Human and Environmental Exposure from Hand-Held Knapsack Pesticide Application: Be-WetSpa-Pest, an Integrative, Spatially Explicit Modeling Approach.	2016	Journal of agricultural and food chemistry
+		Combined knapsack for epidemic prevention of animal	2009	
+		Knapsack up-down type sprayer	2009	
+		FORESTRY KNAPSACK TOOL	2007	
+		Knapsack electric sprayer	2006	
+18558527	10.1109/tsmcb.2008.915539	Multidimensional knapsack problem: a fitness landscape analysis.	2008	IEEE transactions on systems, man, and cybernetics. Part B, Cybernetics : a publication of the IEEE Systems, Man, and Cybernetics Society
+22123792	10.1093/pcp/pcr165	KNApSAcK family databases: integrated metabolite-plant species databases for multifaceted plant research.	2012	Plant & cell physiology
+		Power knapsack sprayer with automatic starter function	2008	
+		Foot pressure stabilizing knapsack sprayer	2007	
+23551066	10.1111/risa.12036	An approach for optimal allocation of safety resources: using the knapsack problem to take aggregated cost-efficient preventive measures.	2013	Risk analysis : an official publication of the Society for Risk Analysis
+		KNAPSACK POWER IMPLEMENT	2006	
+19596437	10.1016/j.evalprogplan.2009.06.007	Multiple Choice Knapsack Problem: example of planning choice in transportation.	2010	Evaluation and program planning
+		Knapsack type drop rack	2006	
+		KNAPSACK TYPE SPRAYER	2006	
+		Knapsack chemical fertilizer broadcast application device	2008	
+		Moveable knapsack type injection bottle stand	2007	
+16860927	10.1016/j.biosystems.2006.06.001	DNA computing of solutions to knapsack problems.	2007	Bio Systems
+		Knapsack type simple fertilizer distributor	2007	
+		Knapsack corn stem-fringe harvester	2007	
+		Knapsack with gas mask	2004	
+		KNAPSACK TYPE SPRAYING APPARATUS	2006	
+		KNAPSACK POWER SPRAYER	2004	
+		Spraying lance, adapter and nozzle set for knapsack sprayers	2009	
+		Knapsack sprayer	2004	
+		Knapsack sprayer (variants)	2004	
+42536629	10.1371/journal.pone.0355046	Herbal medicine use disclosure, database-flagged potential herb-drug interactions, and inter - interaction database concordance among patients with non-communicable diseases in Vietnam: A multicenter cross-sectional study.	2026	PloS one
+41323824	10.1002/fsn3.71251	Food-Herb Dual-Function in Astragali Radix-Poria-Rheum: Network Pharmacology and Database Mining for Diabetic Kidney Disease Mechanisms Exploration.	2025	Food science & nutrition
+39558177	10.1093/nar/gkae1037	HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine.	2025	Nucleic acids research
+40329977	10.1016/j.jpha.2024.101066	A tailored database combining reference compound-derived metabolite, metabolism platform and chemical characteristic of Chinese herb followed by activity screening: Application to Magnoliae Officinalis Cortex.	2025	Journal of pharmaceutical analysis
+35986023	10.1038/s41598-022-17704-z	Herb-anticancer drug interactions in real life based on VigiBase, the WHO global database.	2022	Scientific reports
+37578866	10.1016/j.xpro.2023.102510	Protocol to characterize target components of Gelsemium using an in-house herb database and high-performance liquid chromatography/quadrupole time-of-flight mass spectrometry.	2023	STAR protocols
+33264402	10.1093/nar/gkaa1063	HERB: a high-throughput experiment- and reference-guided database of traditional Chinese medicine.	2021	Nucleic acids research
+31775730	10.1186/s12906-019-2731-1	Constructing a bilingual website with validated database for Herb and Western medicine interactions using Ginseng, Ginkgo and Dong Quai as examples.	2019	BMC complementary and alternative medicine
+23203875	10.1093/nar/gks1100	TCMID: Traditional Chinese Medicine integrative database for herb molecular mechanism analysis.	2013	Nucleic acids research
+25172790	10.1016/j.phymed.2014.07.006	"Data mining and frequency analysis for licorice as a ""Two-Face"" herb in Chinese Formulae based on Chinese Formulae Database."	2014	Phytomedicine : international journal of phytotherapy and phytopharmacology
+21473396		Drug-herb interaction: database of medicinal plants of the Caribbean, their indications, toxicities and possible interactions with conventional medication.	2010	The West Indian medical journal
+15630306	10.1002/biof.5520220165	The construction of web database server-client system for functional food factors.	2004	BioFactors (Oxford, England)
+41033032	10.1016/j.foodchem.2025.146548	Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates.	2025	Food chemistry
+37908832	10.3389/fpls.2023.1224394	MFPPDB: a comprehensive multi-functional plant peptide database.	2023	Frontiers in plant science
+34681544	10.3390/foods10102496	In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database.	2021	Foods (Basel, Switzerland)
+34373503	10.1038/s41598-021-95461-1	Machine learning screening of bile acid-binding peptides in a peptide database derived from food proteins.	2021	Scientific reports
+28490127	10.1016/j.foodchem.2017.04.056	Milk bioactive peptide database: A comprehensive database of milk protein-derived bioactive peptides and novel visualization.	2017	Food chemistry
+18707150	10.1021/pr800037n	The construction of a bioactive peptide database in Metazoa.	2008	Journal of proteome research
+18727559	10.1093/jaoac/91.4.965	BIOPEP database and other programs for processing bioactive peptide sequences.	2008	Journal of AOAC International
+10399353	10.1002/(sici)1521-3803(19990601)43:3<190::aid-food190>3.0.co;2-a	Database of biologically active peptide sequences.	1999	Die Nahrung
+42040420	10.1021/acsomega.5c11939	IRACEMA: A Database Management System for Bioactive Compounds Obtained and Characterized by Brazilian Researchers.	2026	ACS omega
+39602490	10.1021/acs.jcim.4c00995	Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds: A Resource for Therapeutics and Bioremediation.	2024	Journal of chemical information and modeling
+27387194	10.1093/bib/bbw055	TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds.	2017	Briefings in bioinformatics
+32961649	10.3390/molecules22091571	Chemoinformatic Database Building and in Silico Hit-Identification of Potential Multi-Targeting Bioactive Compounds Extracted from Mushroom Species.	2017	Molecules (Basel, Switzerland)
+26433297	10.1016/j.foodchem.2015.03.126	ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements.	2016	Food chemistry
+		ePlantLIBRA database: containing validated scientific information on Plant Food Supplement bioactive compounds	2011	
+21542600	10.1021/np100935s	Inverse virtual screening of antitumor targets: pilot study on a small database of natural bioactive compounds.	2011	Journal of natural products
+	10.1111/j.1467-3010.2007.00649.x	Development of EuroFIR-BASIS - a composition and biological effects database for plant-based bioactive compounds	2008	Nutrition Bulletin.
+	10.1016/j.tifs.2007.05.008	EuroFIR-BASIS - a combined composition and biological activity database for bioactive compounds in plant-based foods	2007	Trends in Food Science & Technology.
+3753957	10.1016/0020-7101(86)90041-3	BACOMP--database of bioactive compounds for structure-activity relationship.	1986	International journal of bio-medical computing
+		Factors associated with knowledge, attitudes, and practices regarding food-drug interactions and drug-nutrient interactions among clinical nutrition specialists in Saudi Arabia		Frontiers in public health
+42195851	10.3390/foods15101647	Nutrient-Aware Personalized Meal Recommendation Using Structured Food Knowledge and Constraint Verification.	2026	Foods (Basel, Switzerland)
+42278850	10.3390/healthcare14111595	Dietitians' Knowledge, Attitudes, and Practices Regarding Food-Drug and Drug-Nutrient Interactions in Saudi Arabia: A Cross-Sectional Study.	2026	Healthcare (Basel, Switzerland)
+40002050	10.3390/foods14040606	Nutrition Knowledge Varies by Food Group and Nutrient Among Adults.	2025	Foods (Basel, Switzerland)
+24570219	10.1007/s12160-014-9601-3	Nutrient-specific perceptions of food healthiness and the role of nutrition knowledge: a comment on Rizk and Treat.	2014	Annals of behavioral medicine : a publication of the Society of Behavioral Medicine
+24901096	10.6133/apjcn.2014.23.2.02	Women's nutrient intakes and food-related knowledge in rural Kandal province, Cambodia.	2014	Asia Pacific journal of clinical nutrition
+27574604	10.3389/fnut.2016.00032	Assessment of Caregiver's Knowledge, Complementary Feeding Practices, and Adequacy of Nutrient Intake from Homemade Foods for Children of 6-23 Months in Food Insecure Woredas of Wolayita Zone, Ethiopia.	2016	Frontiers in nutrition
+19011651	10.1038/ijo.2008.181	Food and nutrient intake, nutritional knowledge and diet-related attitudes in European adolescents.	2008	International journal of obesity (2005)
+	10.64898/2026.03.10.26348068	Development and application of a Phytochemical Food Database (PhytoFooD) to assess the intake of dietary plant bioactives	2026	
+39007096	10.1016/j.phanu.2024.100377	Opportunities and challenges in using NIH's Dietary Supplement Label Database for research on non-nutrient ingredients: Use case for ingredients in honeybee products.	2024	PharmaNutrition
+34788962	10.1016/j.foodchem.2021.131350	ToxDP2 Database: Toxicity prediction of dietary polyphenols.	2022	Food chemistry
+33171921	10.3390/nu12113405	Extractable and Non-Extractable Antioxidants Composition in the eBASIS Database: A Key Tool for Dietary Assessment in Human Health and Disease Research.	2020	Nutrients
+31249427	10.1093/jn/nxy082	The Dietary Supplement Label Database: Recent Developments and Applications.	2018	The Journal of nutrition
+38749346	10.1016/j.hrtlng.2024.05.006	Association between dietary anthocyanin intake and chronic obstructive pulmonary disease in US adults: A public database survey.	2024	Heart & lung : the journal of critical care
+		Measuring the anthocyanin content of the Australian fruit and vegetables for the development of a food composition database	2022	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+32219283	10.1039/c9fo02885d	Structure-based design of human pancreatic amylase inhibitors from the natural anthocyanin database for type 2 diabetes.	2020	Food & function
+	10.1016/j.jfca.2017.04.001	First stage development of an Australian anthocyanin food composition database for dietary studies – A systematic process and its challenges	2017	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+17215190		Establishment of an isoflavone database for usual Korean foods and evaluation of isoflavone intake among Korean children.	2007	Asia Pacific journal of clinical nutrition
+18710246	10.1021/jf800491p	Group B saponins in soy products in the U.S. Department of Agriculture--Iowa State University isoflavone database and their comparison with isoflavone contents.	2008	Journal of agricultural and food chemistry
+16441935	10.1079/bjn20051603	A newly constructed and validated isoflavone database for the assessment of total genistein and daidzein intake.	2006	The British journal of nutrition
+22211850	10.1080/01635581.2012.638434	Development of an updated phytoestrogen database for use with the SWAN food frequency questionnaire: intakes and food sources in a community-based, multiethnic cohort study.	2012	Nutrition and cancer
+20007303	10.3945/ajcn.2009.28282	Breast, colorectal, and prostate cancer risk in the European Prospective Investigation into Cancer and Nutrition-Norfolk in relation to phytoestrogen intake derived from an improved database.	2010	The American journal of clinical nutrition
+10227038	10.1080/01635589909514742	Development of a database for assessing dietary phytoestrogen intake.	1999	Nutrition and cancer
+10843440	10.1023/a:1008995606699	Assessing phytoestrogen exposure in epidemiologic studies: development of a database (United States).	2000	Cancer causes & control : CCC
+10227039	10.1080/01635589909514743	Phytoestrogen intake and prostate cancer: a case-control study using a new database.	1999	Nutrition and cancer
+40343630	10.1007/s11030-025-11215-5	sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants.	2026	Molecular diversity
+	10.1101/2025.02.24.639916	sCentInDB: A database of essential oil chemical profiles of Indian medicinal plants	2025	
+15895251	10.1007/s00431-005-1692-1	Essential oil poisoning: N-acetylcysteine for eugenol-induced hepatic failure and analysis of a national database.	2005	European journal of pediatrics
+42679159	10.1021/acs.jmedchem.6c01875	PepGate: A Dual-Path Diffusion Framework for ACE Inhibitory Peptide De Novo Design.	2026	Journal of medicinal chemistry
+42584139	10.1021/acs.jafc.6c08999	Heterologous Expression, Antihypertensive Effect, and Underlying Mechanism of Sequence-Designed ACE Inhibitory Peptide YWLKP.	2026	Journal of agricultural and food chemistry
+42313066	10.1021/acs.jafc.6c03183	ACE Inhibitory Peptide Tailored Preparation, Screening, and Interaction Mechanism via Computer-Assisted Experimental Studies.	2026	Journal of agricultural and food chemistry
+		ACE‐inhibitory peptide Leu‐Tyr‐Ala in skeletal muscle actin exhibits anti‐aging effects through the inhibition of acn‐1 in Caenorhabditis elegans	2026	Journal of the science of food and agriculture.
+42124039	10.3390/nu18091436	Inhibition Mechanism, Multi-Target Regulation, and Protective Effects of Camel Casein ACE-Inhibitory Peptide on HUVECs Cells.	2026	Nutrients
+41029923	10.2174/0115665240408227250917073210	The Role of Rho-associated Kinase in the Cognitive Benefits of the ACE Inhibitory Peptide LAP for Hypertension.	2026	Current molecular medicine
+40907193	10.1016/j.foodchem.2025.146191	Rational module substitution strategy to enhance ACE-inhibitory peptide activity.	2025	Food chemistry
+42135920	10.1002/jsfa.70730	ACE-inhibitory peptide Leu-Tyr-Ala in skeletal muscle actin exhibits anti-aging effects through the inhibition of acn-1 in Caenorhabditis elegans.	2026	Journal of the science of food and agriculture
+40371738	10.1002/pro.70026	GRU4ACE: Enhancing ACE inhibitory peptide prediction by integrating gated recurrent unit with multi-source feature embeddings.	2025	Protein science : a publication of the Protein Society
+41151420	10.1016/j.ultsonch.2025.107642	Unlocking the potential of garlic by-product protein: Ultrasound-induced structural modification and fabrication of an ACE inhibitory peptide targeting endothelial dysfunction.	2025	Ultrasonics sonochemistry
+39863209	10.1016/j.ijbiomac.2025.140274	Heterologous expression of a recombinant ACE inhibitory peptide LYPVK and its potential antihypertensive action mechanism.	2025	International journal of biological macromolecules
+41417219	10.1007/s00210-025-04899-x	Intestinal-targeted medicine-food homology ACE-inhibitory peptide microcapsules ameliorate hypertension in an L-NAME-induced gestational rat model via renin-angiotensin system modulation.	2026	Naunyn-Schmiedeberg's archives of pharmacology
+42352354	10.3390/biom16060888	Antihypertensive Peptide ENWAAL Derived from &lt;i&gt;Coix&lt;/i&gt; Glutelin and Its Effect on the Expression of SHR Renin-Angiotensin System.	2026	Biomolecules
+40196322	10.1007/s10068-025-01826-x	Sodium alginate coated ferritin as ACE inhibitory peptide carrier: Prolonged release property and enhanced transepithelial transport.	2025	Food science and biotechnology
+	10.21203/rs.3.rs-3905872/v1	A novel ACE inhibitory peptide from Pelodiscus sinensis Wiegmann meat	2024	
+39436688	10.1021/acs.jafc.4c05518	Research on the Synergistic Inhibition of Angiotensin-Converting Enzyme (ACE) by the Gastrointestinal Digestion Products of the ACE Inhibitory Peptide FPPDVA.	2024	Journal of agricultural and food chemistry
+38847939	10.1007/s00726-024-03399-1	A novel ACE inhibitory peptide from Pelodiscus sinensis Wiegmann meat water-soluble protein hydrolysate.	2024	Amino acids
+39250996	10.1016/j.ijbiomac.2024.135469	Angiotensin converting enzyme (ACE) inhibitory peptide from the tuna (Thunnus thynnus) muscle: Screening, interaction mechanism and stability.	2024	International journal of biological macromolecules
+39106751	10.1016/j.foodchem.2024.140734	A novel ACE inhibitory peptide from Douchi hydrolysate: Stability, inhibition mechanism, and antihypertensive potential in spontaneously hypertensive rats.	2024	Food chemistry
+38611371	10.3390/foods13071067	Optimization of Extraction Process and Activity of Angiotensin-Converting Enzyme (ACE) Inhibitory Peptide from Walnut Meal.	2024	Foods (Basel, Switzerland)
+		A novel angiotensin I-converting enzyme (ACE) inhibitory peptide from Wuyi rock tea residue: Preparation, identification, and its potential molecular mechanism	2025	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+39517176	10.3390/foods13213392	Goat Milk Protein-Derived ACE Inhibitory Peptide SLPQ Exerts Hypertension Alleviation Effects Partially by Regulating the Inflammatory Stress of Endothelial Cells.	2024	Foods (Basel, Switzerland)
+41763799	10.1016/j.foodres.2026.118477	Discovery and molecular mechanism of a novel antihypertensive peptide from Chlamydomonas reinhardtii based on molecular docking, molecular dynamics simulation, in vitro, and in vivo analysis.	2026	Food research international (Ottawa, Ont.)
+37242257	10.3390/nu15102374	Purification, Identification, and Inhibitory Mechanisms of a Novel ACE Inhibitory Peptide from <i>Torreya grandis</i>.	2023	Nutrients
+39636769	10.38212/2224-6614.3522	Optimization, physicochemical stability and in vivo study of alginate-chitosan composites as nanocarriers for low molecular weight angiotensin I-converting enzyme (ACE)-inhibitory peptide.	2024	Journal of food and drug analysis
+37039471	10.1111/1750-3841.16562	Chitosan-coated nanoliposomes for the enhanced stability of walnut angiotensin-converting enzyme (ACE) inhibitory peptide.	2023	Journal of food science
+37360301	10.3389/fnut.2023.1167259	Release of an encrypted, highly potent ACE-inhibitory peptide by enzymatic hydrolysis of moth bean (<i>Vigna aconitifolia</i>) protein.	2023	Frontiers in nutrition
+37200791	10.17113/ftb.61.01.23.7635	Jack Bean (<i>Canavalia ensiformis</i>) Tempeh: ACE-Inhibitory Peptide Formation during Absorption in the Small Intestine.	2023	Food technology and biotechnology
+36096005	10.1016/j.foodchem.2022.134127	Purification identification and function analysis of ACE inhibitory peptide from Ulva prolifera protein.	2023	Food chemistry
+37827416	10.1016/j.ijbiomac.2023.127312	Selection of goat β-casein derived ACE-inhibitory peptide SQPK and insights into its effect and regulatory mechanism on the function of endothelial cells.	2023	International journal of biological macromolecules
+36076853	10.3390/foods11172667	Preparation, Characterization and In Vitro Stability of a Novel ACE-Inhibitory Peptide from Soybean Protein.	2022	Foods (Basel, Switzerland)
+37549627	10.1016/j.foodchem.2023.137074	A novel angiotensin-converting enzyme (ACE) inhibitory peptide from tilapia skin: Preparation, identification and its potential antihypertensive mechanism.	2024	Food chemistry
+37623739	10.3390/md21080458	Purification and Molecular Docking Study on the Angiotensin I-Converting Enzyme (ACE)-Inhibitory Peptide Isolated from Hydrolysates of the Deep-Sea Mussel <i>Gigantidas vrijenhoeki</i>.	2023	Marine drugs
+34940650	10.3390/md19120651	A Novel Angiotensin-I-Converting Enzyme (ACE) Inhibitory Peptide from <i>Takifugu flavidus</i>.	2021	Marine drugs
+	10.1007/s00217-022-04015-w	Characterization of ACE inhibitory peptide from Cassia tora L. globulin fraction and its antihypertensive activity in SHR	2022	European food research & technology.
+34940654	10.3390/md19120655	ACE Inhibitory Peptide from Skin Collagen Hydrolysate of <i>Takifugu bimaculatus</i> as Potential for Protecting HUVECs Injury.	2021	Marine drugs
+37604011	10.1016/j.foodchem.2023.137162	pLM4ACE: A protein language model based predictor for antihypertensive peptide screening.	2024	Food chemistry
+35144194	10.1016/j.ultsonch.2022.105937	Preparation of corn ACE inhibitory peptide-ferrous chelate by dual-frequency ultrasound and its structure and stability analyses.	2022	Ultrasonics sonochemistry
+37330111	10.1016/j.peptides.2023.171046	Screening potential hypertensive peptides using two consecutive bioassay-guided SPE fractionations and identification of an ACE inhibitory peptide, DHSTAVW (DW7), derived from pearl garlic protein hydrolysate.	2023	Peptides
+	10.1016/j.lwt.2021.111295	Proteolysis and ACE-inhibitory peptide profile of Cheddar cheese: Effect of digestion treatment and different probiotics	2021	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+38390181	10.1016/j.heliyon.2024.e26209	A sensitive and specific LC-MS/MS method for determination of a novel antihypertensive peptide FR-6 in rat plasma and pharmacokinetic study.	2024	Heliyon
+35448379	10.3390/membranes12040409	Semi-Industrial Production of a DPP-IV and ACE Inhibitory Peptide Fraction from Whey Protein Concentrate Hydrolysate by Electrodialysis with Ultrafiltration Membrane.	2022	Membranes
+33560131	10.1021/acs.jafc.0c07048	Transport, In Vivo Antihypertensive Effect, and Pharmacokinetics of an Angiotensin-Converting Enzyme (ACE) Inhibitory Peptide LVLPGE.	2021	Journal of agricultural and food chemistry
+39561530	10.1016/j.saa.2024.125433	Insight into the interaction of serum albumin with antihypertensive peptide Val-Ala-Pro from bovine casein hydrolysate based on the biolayer interferometry, multi-spectroscopic analysis and computational evaluation.	2025	Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy
+		Entrapment of an ACE inhibitory peptide into ferritin nanoparticles coated with sodium deoxycholate: Improved chemical stability and intestinal absorption	2021	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+31385307	10.1002/jsfa.9967	Preparation and antagonistic effect of ACE inhibitory peptide from cashew.	2019	Journal of the science of food and agriculture
+		A sensitive and specific LC–MS/MS method for determination of a novel antihypertensive peptide FR-6 in rat plasma and pharmacokinetic study	2024	Heliyon
+33102467	10.3389/fbioe.2020.585815	Integrated Continuous Bioprocess Development for ACE-Inhibitory Peptide Production by <i>Lactobacillus helveticus</i> Strains in Membrane Bioreactor.	2020	Frontiers in bioengineering and biotechnology
+		Novel antioxidant and ACE inhibitory peptide identified from Arthrospira platensis protein and stability against thermal/pH treatments and simulated gastrointestinal digestion	2022	Food research international (Ottawa, Ont.)
+34132090	10.1021/acs.jafc.1c02216	Optimization of Encapsulation Using Milk Polar Lipid Liposomes with S-Layer Protein and Transport Study of the ACE-Inhibitory Peptide RLSFNP.	2021	Journal of agricultural and food chemistry
+38639269	10.1021/acs.jafc.4c00155	Understanding the Transepithelial Transport and Transbilayer Diffusion of the Antihypertensive Peptide Asn-Cys-Trp: Insights from Caco-2 Cell Monolayers and the DPPC Model Membrane.	2024	Journal of agricultural and food chemistry
+32121212	10.3390/nu12030653	Efficacy of a Novel ACE-Inhibitory Peptide from <i>Sargassum Maclurei</i> in Hypertension and Reduction of Intracellular Endothelin-1.	2020	Nutrients
+37683466	10.1016/j.foodchem.2023.137332	Antihypertensive peptide resources map of ribulose-1,5-bisphosphate carboxylase/oxygenases (RuBisCO) in angiosperms: Revealed by an integrated in silico and in vitro approach.	2024	Food chemistry
+32650230	10.1016/j.foodchem.2020.127216	Effects of multi-mode S-type ultrasound pretreatment on the preparation of ACE inhibitory peptide from rice protein.	2020	Food chemistry
+34629521	10.1007/s13197-020-04944-y	Purification, characterization and molecular docking study of angiotensin-I converting enzyme (ACE) inhibitory peptide from shortfin scad (<i>Decapterus macrosoma</i>) protein hydrolysate.	2021	Journal of food science and technology
+33509476	10.1016/j.foodres.2020.109908	Novel antioxidant and ACE inhibitory peptide identified from Arthrospira platensis protein and stability against thermal/pH treatments and simulated gastrointestinal digestion.	2021	Food research international (Ottawa, Ont.)
+	10.1007/s00217-021-03783-1	A novel Angiotensin-I-converting enzyme (ACE) inhibitory peptide IAF (Ile-Ala-Phe) from pumpkin seed proteins: in silico screening, inhibitory activity, and molecular mechanisms	2021	European food research & technology.
+33071314	10.1007/s13197-020-04427-0	Purification and the secondary structure of a novel angiotensin I-converting enzyme (ACE) inhibitory peptide from the alcalase hydrolysate of seahorse protein.	2020	Journal of food science and technology
+29210412	10.1039/c7fo01558e	Identification and the molecular mechanism of a novel myosin-derived ACE inhibitory peptide.	2018	Food & function
+29606478	10.1016/j.foodchem.2018.02.107	Identification of a novel ACE-inhibitory peptide from casein and evaluation of the inhibitory mechanisms.	2018	Food chemistry
+29641461	10.3390/ijms19041156	Identification of an ACE-Inhibitory Peptide from Walnut Protein and Its Evaluation of the Inhibitory Mechanism.	2018	International journal of molecular sciences
+30511571	10.1021/acs.jafc.8b04303	Studies on the Interaction between Angiotensin-Converting Enzyme (ACE) and ACE Inhibitory Peptide from Saurida elongata.	2018	Journal of agricultural and food chemistry
+31810869	10.1016/j.ultsonch.2019.104859	Ultrasound-assisted preparation of ACE inhibitory peptide from milk protein and establishment of its in-situ real-time infrared monitoring model.	2020	Ultrasonics sonochemistry
+31007021	10.1021/acs.jafc.9b00397	Transepithelial Transport Route and Liposome Encapsulation of Milk-Derived ACE-Inhibitory Peptide Arg-Leu-Ser-Phe-Asn-Pro.	2019	Journal of agricultural and food chemistry
+32220144	10.1111/1750-3841.15115	Isolation of novel ACE-inhibitory peptide from naked oat globulin hydrolysates in silico approach: Molecular docking, in vivo antihypertension and effects on renin and intracellular endothelin-1.	2020	Journal of food science
+29803214	10.17306/j.afs.0536	The application of the Plackett-Burman design in investigating ACE inhibitory peptide-producing conditions and media for Lactobacillus bulgaricus LB6.	2018	Acta scientiarum polonorum. Technologia alimentaria
+	10.1007/s00217-020-03530-y	Production of an antihypertensive peptide from milk by the brown rot fungus Neolentinus lepideus	2020	European food research & technology.
+	10.1007/s00217-017-2886-2	Purification and identification of a novel ACE inhibitory peptide from marine alga Gracilariopsis lemaneiformis protein hydrolysate	2017	European food research & technology.
+29278298	10.1002/mnfr.201700602	Egg White Ovotransferrin-Derived ACE Inhibitory Peptide Ameliorates Angiotensin II-Stimulated Insulin Resistance in Skeletal Muscle Cells.	2018	Molecular nutrition & food research
+25347076	10.1371/journal.pone.0111188	Isolation, purification and molecular mechanism of a peanut protein-derived ACE-inhibitory peptide.	2014	PloS one
+30206615	10.1039/c8fo01146j	Isolation, purification and the anti-hypertensive effect of a novel angiotensin I-converting enzyme (ACE) inhibitory peptide from Ruditapes philippinarum fermented with Bacillus natto.	2018	Food & function
+	10.1016/j.lwt.2016.08.047	A novel antioxidant and ACE inhibitory peptide from rice bran protein: Biochemical characterization and molecular docking study	2017	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+	10.1007/s00217-014-2227-7	Purification and identification of an ACE-inhibitory peptide from walnut protein hydrolysate	2014	European food research & technology.
+26883099	10.3109/09637486.2016.1144722	Digestion and absorption of an egg white ACE-inhibitory peptide in human intestinal Caco-2 cell monolayers.	2016	International journal of food sciences and nutrition
+34460247	10.1021/acs.jafc.1c02733	Soybean-Derived Antihypertensive Peptide LSW (Leu-Ser-Trp) Antagonizes the Damage of Angiotensin II to Vascular Endothelial Cells through the Trans-vesicular Pathway.	2021	Journal of agricultural and food chemistry
+23566262	10.1021/jf4001378	Purification and identification of an ACE inhibitory peptide from walnut protein.	2013	Journal of agricultural and food chemistry
+29281178	10.1002/mnfr.201700732	A Novel Antihypertensive Peptide Identified in Thermolysin-Digested Rice Bran.	2018	Molecular nutrition & food research
+26295690	10.1089/jmf.2015.3483	A Novel ACE Inhibitory Peptide Ala-His-Leu-Leu Lowering Blood Pressure in Spontaneously Hypertensive Rats.	2016	Journal of medicinal food
+27816654	10.1016/j.jbiotec.2016.11.001	Bioactivity of an antihypertensive peptide expressed in Chlamydomonas reinhardtii.	2016	Journal of biotechnology
+27283651	10.1016/j.foodchem.2016.05.087	Purification and characterisation of a novel angiotensin-I converting enzyme (ACE)-inhibitory peptide derived from the enzymatic hydrolysate of Enteromorpha clathrata protein.	2016	Food chemistry
+22417578	10.1111/j.1750-3841.2011.02367.x	Characterization of ACE-inhibitory peptide associated with antioxidant and anticoagulation properties.	2011	Journal of food science
+29800740	10.1016/j.ijpharm.2018.05.051	Combination of PLGA nanoparticles with mucoadhesive guar-gum films for buccal delivery of antihypertensive peptide.	2018	International journal of pharmaceutics
+26016560	10.1002/mnfr.201500050	Egg ovotransferrin-derived ACE inhibitory peptide IRW increases ACE2 but decreases proinflammatory genes expression in mesenteric artery of spontaneously hypertensive rats.	2015	Molecular nutrition & food research
+21923188	10.1021/jf202902r	Inhibition strength of short peptides derived from an ACE inhibitory peptide.	2011	Journal of agricultural and food chemistry
+		ANGIOTENSIN-CONVERTING ENZYME (ACE) INHIBITORY PEPTIDE	2009	
+		ANGIOTENSIN-CONVERTING ENZYME (ACE) INHIBITORY PEPTIDE	2009	
+26116781	10.1016/j.peptides.2015.06.005	In vitro ACE-inhibitory peptide KGYGGVSLPEW facilitates noradrenaline release from sympathetic nerve terminals: Relationship with the lack of antihypertensive effect on spontaneous hypertensive rats.	2015	Peptides
+		ACE inhibitory peptide in fermented milk and preparation method thereof	2009	
+	10.1016/j.foodchem.2011.07.011	Studies on purification and the molecular mechanism of a novel ACE inhibitory peptide from whey protein hydrolysate	2012	Food chemistry
+	10.1111/ijfs.13449	High‐pressure microfluidisation pretreatment disaggregate peanut protein isolates to prepare antihypertensive peptide fractions	2017	International journal of food science & technology
+	10.1007/s00217-013-1923-z	Angiotensin I-converting enzyme (ACE) inhibitory peptide derived from Tenebrio molitor (L.) larva protein hydrolysate	2013	European food research & technology.
+19463733	10.1016/j.peptides.2009.03.002	A novel ACE inhibitory peptide isolated from Acaudina molpadioidea hydrolysate.	2009	Peptides
+	10.1007/s00217-011-1585-7	Effect of angiotensin I-converting enzyme (ACE) inhibitory peptide purified from enzymatic hydrolysates of Styela plicata 	2011	European food research & technology.
+24670259	10.1021/jf405639w	Transport of Egg White ACE-Inhibitory Peptide, Gln-Ile-Gly-Leu-Phe, in Human Intestinal Caco-2 Cell Monolayers with Cytoprotective Effect.	2014	Journal of agricultural and food chemistry
+22224920	10.1021/jf204118n	Purification of a novel angiotensin I-converting enzyme (ACE) inhibitory peptide with an antihypertensive effect from loach (Misgurnus anguillicaudatus).	2012	Journal of agricultural and food chemistry
+		Nisin-induced expression of a recombinant antihypertensive peptide in dairy lactic acid bacteria	2015	Biotechnology letters
+30913349	10.1002/mnfr.201900063	Egg White-Derived Antihypertensive Peptide IRW (Ile-Arg-Trp) Reduces Blood Pressure in Spontaneously Hypertensive Rats via the ACE2/Ang (1-7)/Mas Receptor Axis.	2019	Molecular nutrition & food research
+25962740	10.1016/j.pep.2015.05.001	Expression and purification recombinant antihypertensive peptide ameliorates hypertension in rats with spontaneous hypertension.	2015	Protein expression and purification
+		Preparation of dairy ACE inhibitory peptide	2004	
+25846139	10.1007/s10529-015-1817-1	Nisin-induced expression of a recombinant antihypertensive peptide in dairy lactic acid bacteria.	2015	Biotechnology letters
+34855377	10.1021/acs.jafc.1c04555	Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server for Prediction of Food-Derived Peptides with Potential Angiotensin-Converting Enzyme-I Inhibitory Activity.	2021	Journal of agricultural and food chemistry
+19666014	10.1016/j.brainres.2009.08.001	Circulating triglycerides after a high-fat meal: predictor of increased caloric intake, orexigenic peptide expression, and dietary obesity.	2009	Brain research
+41188726	10.1186/s12859-025-06283-1	A lightweight single-view contrastive learning hypergraph neural network for food-microbe-disease association prediction.	2025	BMC bioinformatics
+40738148	10.33321/cdi.2025.49.022	Monitoring the incidence and causes of disease potentially transmitted by food in Australia: Annual report of the OzFoodNet network, 2019.	2025	Communicable diseases intelligence (2018)
+40738147	10.33321/cdi.2025.49.021	Monitoring the incidence and causes of disease potentially transmitted by food in Australia: Annual report of the OzFoodNet network, 2018.	2025	Communicable diseases intelligence (2018)
+41135279	10.1016/j.compbiolchem.2025.108694	Integrating network pharmacology and multidimensional bioinformatics: Mechanistic exploration of six food and medicine homology plants in coronary heart disease therapy.	2026	Computational biology and chemistry
+40238509	10.3390/foods14071257	Exploring the Nutraceutical Potential of a Food-Medicine Compound for Metabolic-Associated Fatty Liver Disease via Lipidomics and Network Pharmacology.	2025	Foods (Basel, Switzerland)
+40076742	10.3390/ijms26052121	Therapeutic Mechanisms of Medicine Food Homology Plants in Alzheimer's Disease: Insights from Network Pharmacology, Machine Learning, and Molecular Docking.	2025	International journal of molecular sciences
+39323838	10.1016/j.heliyon.2024.e37937	Insights into diosgenin against inflammatory bowel disease as functional food based on network pharmacology and molecular docking.	2024	Heliyon
+		Insights into diosgenin against inflammatory bowel disease as functional food based on network pharmacology and molecular docking	2024	Heliyon
+39679099	10.1093/jcag/gwae034	Response from the Canadian Children Inflammatory Bowel Disease Network to the US Food and Drug Administration Draft Guidance for Industry on pediatric inflammatory bowel disease: developing drugs for treatment.	2024	Journal of the Canadian Association of Gastroenterology
+38001137	10.1038/s41598-023-47752-y	Food co-consumption network as a new approach to dietary pattern in non-alcoholic fatty liver disease.	2023	Scientific reports
+36154653	10.33321/cdi.2022.46.59	Monitoring the incidence and causes of disease potentially transmitted by food in Australia: Annual report of the OzFoodNet network, 2017.	2022	Communicable diseases intelligence (2018)
+32079833	10.1097/ede.0000000000001169	Tracing the Origin of Food-borne Disease Outbreaks: A Network Model Approach.	2020	Epidemiology (Cambridge, Mass.)
+34587876	10.33321/cdi.2021.45.52	Monitoring the incidence and causes of disease potentially transmitted by food in Australia: Annual report of the OzFoodNet network, 2016.	2021	Communicable diseases intelligence (2018)
+		Discovery of Taxus chinensis fruit wine as potentially functional food against Alzheimer's disease by UHPLC‐QE‐MS/MS, network pharmacology and molecular docking	2022	Journal of food biochemistry
+36394096	10.1111/jfbc.14502	Discovery of Taxus chinensis fruit wine as potentially functional food against Alzheimer's disease by UHPLC-QE-MS/MS, network pharmacology and molecular docking.	2022	Journal of food biochemistry
+30704467	10.1186/s12920-018-0459-2	Context-sensitive network analysis identifies food metabolites associated with Alzheimer's disease: an exploratory study.	2019	BMC medical genomics
+30535089	10.1093/ajcn/nqy151	Food groups and intermediate disease markers: a systematic review and network meta-analysis of randomized trials.	2018	The American journal of clinical nutrition
+27460907	10.1186/s13643-016-0302-9	Food groups and risk of chronic disease: a protocol for a systematic review and network meta-analysis of cohort studies.	2016	Systematic reviews
+23541197	10.1016/j.fm.2013.01.001	The Pathogen-annotated Tracking Resource Network (PATRN) system: a web-based resource to aid food safety, regulatory science, and investigations of foodborne pathogens and disease.	2013	Food microbiology
+19390910	10.1007/s12245-009-0093-z	Visual representation of National Institute of Allergy and Infectious Disease and Food Allergy and Anaphylaxis Network criteria for anaphylaxis.	2009	International journal of emergency medicine
+16546624	10.1016/j.annemergmed.2006.01.018	Second symposium on the definition and management of anaphylaxis: summary report--second National Institute of Allergy and Infectious Disease/Food Allergy and Anaphylaxis Network symposium.	2006	Annals of emergency medicine
+16461139	10.1016/j.jaci.2005.12.1303	Second symposium on the definition and management of anaphylaxis: summary report--Second National Institute of Allergy and Infectious Disease/Food Allergy and Anaphylaxis Network symposium.	2006	The Journal of allergy and clinical immunology
+9532675	10.1016/s0749-0720(15)30287-5	Determining the burden of human illness from food borne diseases. CDC's emerging infectious disease program Food Borne Diseases Active Surveillance Network (FoodNet).	1998	The Veterinary clinics of North America. Food animal practice
+37777465	10.1016/j.scib.2023.09.016	The iLABdb: a web-based integrated lactic acid bacteria database.	2023	Science bulletin
+37221044	10.1093/database/baad036	BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer, but beyond.	2023	Database : the journal of biological databases and curation
+31374334	10.1016/j.ijantimicag.2019.07.012	LABiocin database: A new database designed specifically for Lactic Acid Bacteria bacteriocins.	2019	International journal of antimicrobial agents
+14607400	10.1016/s0167-7012(03)00186-6	Construction and use of a computerized DNA fingerprint database for lactic acid bacteria from silage.	2003	Journal of microbiological methods
+39756918	10.1248/yakushi.24-00173-f	[Next-generation Health Functional Food Research Pioneered through Collaboration between Pharmaceutical Science and Agricultural Science].	2025	Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan
+34849049	10.1007/s10068-021-00999-5	Real-time analysis and predictability of the health functional food market using big data.	2021	Food science and biotechnology
+35796273	10.3988/jcn.2022.18.4.478	Efficacy and Safety of Low-Dose Gamma-Aminobutyric Acid From Unpolished Rice Germ as a Health Functional Food for Promoting Sleep: A Randomized, Double-Blind, Placebo-Controlled Trial.	2022	Journal of clinical neurology (Seoul, Korea)
+35614582	10.1002/jssc.202101030	Application of liquid chromatography-high resolution mass spectrometry and liquid chromatography-tandem mass spectrometry methods to 45 weight loss compounds in health functional food, food, and illegal drug.	2022	Journal of separation science
+32292755	10.3746/pnf.2020.25.1.50	Acidic-Treated Acorn Pollen as Health Functional Food Materials for Improvement of Post-Menopausal Glucose Metabolism.	2020	Preventive nutrition and food science
+30263551	10.1007/s10068-017-0049-7	An analysis method for determining residual hexane in health functional food products using static headspace gas chromatography.	2017	Food science and biotechnology
+		HEALTH FUNCTIONAL FOOD	2007	
+23431063	10.7762/cnr.2012.1.1.37	A study on intake of health functional food and its related factors in adults living in busan and gyeongnam area.	2012	Clinical nutrition research
+	10.3136/fstr.15.1	Development and industry of health functional food in Korea	2009	Food science and technology research
+		PRODUCTING METHOD FOR HEALTH FUNCTIONAL FOOD USING RED GINSENG	2011	
+		PRODUCTING METHOD FOR HEALTH FUNCTIONAL FOOD USING SILKWORM POWDER	2011	
+20041770	10.1089/jmf.2009.1036	Development of a database for government-funded health/functional food research.	2009	Journal of medicinal food
+		HEALTH FUNCTIONAL FOOD	2006	
+		HEALTH FUNCTIONAL FOOD TABLET	2007	
+		HEALTH FUNCTIONAL FOOD FOR PREVENTING AND IMPROVING OSTEOPOROSIS	2007	
+		HERBAL EXTRACT, PHARMACEUTICAL COMPOSITION INCLUDING THE SAME AND HEALTH FUNCTIONAL FOOD INCLUDING THE SAME	2012	
+21103090	10.4162/nrp.2010.4.5.428	Korean consumers' perceptions of health/functional food claims according to the strength of scientific evidence.	2010	Nutrition research and practice
+		A PHARMACEUTICAL COMPOSITION AND A HEALTH FUNCTIONAL FOOD COMPOSITION FOR PREVENTING, TREATING OR IMPROVING A GASTROINTESTINAL DYSKINETIC DISEASE	2011	
+		A METHOD FOR PREPARING HEALTH FUNCTIONAL FOOD USING COLD WATER EXTRACT OF WHEAT	2011	
+		PHARMACEUTICAL COMPOSITION AND HEALTH FUNCTIONAL FOOD FOR TREATMENT AND PREVENTION OF DIABETES COMPRISING CINNAMALDEHYDE	2011	
+		HEALTH FUNCTIONAL FOOD FOR HORSE	2005	
+		A PHARMACEUTICAL COMPOSITION AND A HEALTH FUNCTIONAL FOOD COMPOSITION FOR PREVENTING, TREATING OR IMPROVING A GASTROINTESTINAL DYSKINETIC DISEASE	2011	
+		METHOD FOR PREPARATION OF HEALTH FUNCTIONAL FOOD FOR AGING PROTECTION COMPRISING CHERRY FRUIT POWDER	2010	
+		HEALTH FUNCTIONAL FOOD INCLUDING MYCOLEPTODONOIDES AITCHISONII AND ALOE	2007	
+		KIMCHI CONTAINING SESAME POWDER AND PREPARING METHOD THEREOF AND HEALTH FUNCTIONAL FOOD CONTAINING THEREOF	2010	
+		HEALTH FUNCTIONAL FOOD HAVING AN ENERGETIC AND STURDY ACTION	2006	
+		HEALTH FUNCTIONAL FOOD HAVING AN ENERGETIC AND STURDY ACTION	2006	
+		HEALTH FUNCTIONAL FOOD HAVING AN ENERGETIC AND STURDY ACTION	2006	
+		PREPARATION OF HEALTH FUNCTIONAL FOOD USING WOOLGUM, DOONGLERAE, AND MALTODEXTRINE	2007	
+		CONCENTRATED LIQUID OF GINSENG FRUIT, MANUFACTURING METHOD THEREOF AND HEALTH FUNCTIONAL FOOD	2008	
+		PHARMACEUTICAL COMPOSITION FOR PREVENTING AND TREATING CANCER AND HEALTH FUNCTIONAL FOOD CONTAINING THEREOF FOR PREVENTING AND IMPROVING CANCER	2010	
+		COMPOSITION OF HEALTH FUNCTIONAL FOOD TO SUPPORT SKIN BEAUTY AND ANTIAGING	2006	
+		HEALTH FUNCTIONAL FOOD FOR IMPROVING HIGH PROTEIN AND SKIN BEAUTY COMPRISING GARDENIA FRUCTUS, SQUID AND BLUEBERRY, AND METHOD FOR PREPARING THE SAME	2011	
+		Application of fructus cannabis powder in preparation of health functional food for improving nutritional anemia	2007	
+		HEALTH FUNCTIONAL FOOD COMPOSITION CONSISTING OF ASTRAGALUS MEMBRANACEUS EXTRACTS, RED YEAST RICE EXTRACTS AND LIQUID RED YEAST RICE	2011	
+		HEALTH FUNCTIONAL FOOD COMPOSITION COMPRISING GINSENOSIDE COMPOUND STIMULATING MAGNESIUM-NUCLEOTIDE-REGULATED METAL ION CHANNEL OR CAPACITATIVE CALCIUM ENTRY	2010	
+		METHOD FOR PREPARING HEALTH FUNCTIONAL FOOD COMPRISING HERBAL MEDICINE EXTRACT OF GASTRODIA ELATA, ACANTHOPANAX SESSILIFLORUM, ANGELICA GIGAS AND CNIDII RHIZOMA HAVING ANTIOXIDANT EFFECT	2011	
+		HEALTH FUNCTIONAL FOOD OF FOOD AND DRINK OF AGAR JELLY CONTAINING MANY KINDS OF MINERALS	2007	
+		HEALTH FUNCTIONAL FOOD WITH YELLOW AND RED FRUITS AND VEGETABLES, MANUFACTURING METHOD THEREOF	2005	
+		HEALTH FUNCTIONAL FOOD COMPOSITIONS COMPRISING RED GINSENG ACID POLYSACCHARIDE AND LYCIUM CHINENSE EXTRACT FOR IMPROVING HYPERLIPIDEMIA	2008	
+		HEALTH FUNCTIONAL FOOD WITH WHITE-GREEN FRUITS AND VEGETABLES AND MANUFACTURING METHOD THEREOF	2005	
+		"HEALTH FUNCTIONAL FOOD COMPOSITION COMPRISING RED GINSENG ACID POLYSACCHARIDE AND LYCIUM CHINENSE EXTRACT FOR HYPERLIPIDEMIA IMPROVEMENT FUNCTION
+"	2007	
+		THE EXTRACT OF GREEN TEA HAVING INHIBITION ACTIVITY FOR UREASE OF HELICOBACTER PYLORI AND THE HEALTH FUNCTIONAL FOOD USING THEREOF	2006	
+		FUNCTIONALLY REINFORCING COMPOSITION FOR COMMON FOOD, HEALTH FUNCTIONAL FOOD OR HEALTH SUPPLEMENTAL FOOD, AND METHOD FOR THE SAME	2005	
+		FUNCTIONAL COMPOSITION COMPRISING EXTRACT OF QUILLAJA FOR DECREASING OR MAINTAINING BODY WEIGHT AND HEALTH FUNCTIONAL FOOD USING THE SAME	2006	
+		A PHARMACEUTICAL COMPOSITION FOR PREVENTING OR TREATING HYPERCHOLESTEROLEMIA OR CARDIOVASCULAR DISEASE AND A HEALTH FUNCTIONAL FOOD FOR PREVENTING OR IMPROVING HYPERCHOLESTEROLEMIA OR CARDIOVASCULAR DISEASE, CONTAINING AN EXTRACT OF HERICIUM ERINACEUM HYPHA CULTIVATED WITH ARTEMISIA CAPILLARIES AS AN EFFECTIVE INGREDIENT	2011	
+		REFINED PLANT VINEGAR ADDING HERB EXTRACT DEVELOPED RAW MATERIAL OR INGREDIENT OF HEALTH-FUNCTIONAL FOOD FOR IMPROVEMENT OF ATOPY DERMATITIS	2005	
+		Health Functional Food Composition for Promoting Neuronal Cell Differentiation Comprising Mixed Mycelium Extract of Tremella Fuciformis and Hypoxylon sp. or Extract of Mixed Mycelium Culture	2007	
+		REFINED PLANT VINEGAR ADDING GREEN TEA EXTRACT DEVELOPED RAW MATERIAL OR INGREDIENT OF HEALTH-FUNCTIONAL FOOD FOR ANTIPLATELET ACTIVITY AND IMPROVEMENT OF HANGOVER	2005	
+21787228	10.1089/met.2011.0004	Long chain omega-3 dietary supplements: a review of the National Library of Medicine Herbal Supplement Database.	2011	Metabolic syndrome and related disorders
+21417506	10.2165/11586590-000000000-00000	Safety of herbal products in Thailand: an analysis of reports in the thai health product vigilance center database from 2000 to 2008.	2011	Drug safety
+42514297	10.3390/nu18142228	NutriSteppe-AI: Development, Architecture, and Explainable Design of a Large Language Model-Driven Chatbot for Personalized Health Menu Generation.	2026	Nutrients
+	10.20944/preprints202606.1049.v1	NutriSteppe-AI: Development, Architecture, and Explainable Design of a Large Language Model–Driven Chatbot for Personalized Health Menu Generation	2026	
+39979771	10.1007/s40264-025-01520-1	Leveraging FDA Labeling Documents and Large Language Model to Enhance Annotation, Profiling, and Classification of Drug Adverse Events with AskFDALabel.	2025	Drug safety
+40945267	10.1016/j.foodchem.2025.146361	Molecular networking and deep learning synergy for bioactive metabolite discovery in L. plantarum-Fermented Sea buckthorn milk.	2025	Food chemistry
+39593966	10.3390/foods13223550	Sequence-Activity Relationship of Angiotensin-Converting Enzyme Inhibitory Peptides Derived from Food Proteins, Based on a New Deep Learning Model.	2024	Foods (Basel, Switzerland)
+38564880	10.1016/j.artmed.2024.102859	Ontology-based decision support systems for diabetes nutrition therapy: A systematic literature review.	2024	Artificial intelligence in medicine
+38922666	10.2196/50980	An Ontology-Based Decision Support System for Tailored Clinical Nutrition Recommendations for Patients With Chronic Obstructive Pulmonary Disease: Development and Acceptability Study.	2024	JMIR medical informatics
+39039509	10.1186/s12967-024-05484-1	A randomized translational study on protein- and glucose metabolism in skeletal muscles evaluated by gene-ontology, following preoperative oral carbohydrate loading compared to overnight peripheral parenteral nutrition (PPN) before major cancer surgery.	2024	Journal of translational medicine
+31946155	10.1109/embc.2019.8856604	An Ontology-Based Serious Game Design for the Development of Nutrition and Food Literacy Skills.	2019	Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference
+29736190	10.1186/s12263-018-0601-y	ONS: an ontology for a standardized description of interventions and observational studies in nutrition.	2018	Genes & nutrition
+42045329	10.1038/s41598-026-50890-8	Emerging risk identification in the food chain using text mining-supported monitoring of food safety news: insights from 2022 to 2023.	2026	Scientific reports
+42558923	10.3389/fpubh.2026.1868112	From algorithmic efficiency to cascading health burdens: a text-mining study of online food delivery riders in the platform economy.	2026	Frontiers in public health
+41120495	10.1038/s41598-025-20670-x	Text mining and machine learning reveal global determinants of food insecurity.	2025	Scientific reports
+		Exploring perceived values and purchase intentions for upcycled food: integrating survey analysis with text mining in South Korea	2026	Food Quality and Preference.
+	10.21203/rs.3.rs-5389116/v1	Determinants of food insecurity: a text mining approach	2024	
+41366720	10.1111/all.70169	Comprehensive Analysis of Food Allergy Research Trends via Large Language Model-Assisted Text Mining (1980-2024).	2026	Allergy
+		Combining text mining of social media data and conjoint approach to investigate consumer choices on organic food	2025	Food Quality and Preference.
+39608605	10.1016/j.jfp.2024.100418	Exploring Food Safety Emergency Incidents on Sina Weibo: Using Text Mining and Sentiment Evolution.	2025	Journal of food protection
+		Assessment of the synergy degree of China's food safety risk governance policy tools based on text mining and machine learning methods	2024	International journal of food science & technology
+		Exploring the nexus between food and veg*n lifestyle via text mining-based online community analytics	2024	Food Quality and Preference.
+36360032	10.3390/foods11213421	Quantitative Analysis of Food Safety Policy-Based on Text Mining Methods.	2022	Foods (Basel, Switzerland)
+		Analysing customers' reviews and ratings for online food deliveries: A text mining approach	2023	International journal of consumer studies
+34041321	10.1016/j.dib.2021.107135	Food packaging permeability and composition dataset dedicated to text-mining.	2021	Data in brief
+34653257	10.1111/1750-3841.15940	Applying text mining to identify relevant literature in food science: Cold denaturation as a case study.	2021	Journal of food science
+33314327	10.1111/risa.13651	Text Mining Approaches for Postmarket Food Safety Surveillance Using Online Media.	2022	Risk analysis : an official publication of the Society for Risk Analysis
+33325182	10.1111/1541-4337.12540	Utilization of text mining as a big data analysis tool for food science and nutrition.	2020	Comprehensive reviews in food science and food safety
+30910089	10.1016/j.fm.2018.04.011	Text mining tools for extracting information about microbial biodiversity in food.	2019	Food microbiology
+		Text mining tools for extracting information about microbial biodiversity in food	2018	Food microbiology
+32153899	10.1186/s40795-018-0246-7	"Curricular evaluation of ""SHOKUIKU program"" as a postgraduate minor course of food and nutrition education using a text-mining procedure."	2018	BMC nutrition
+22946669	10.3109/09637486.2012.718744	Analysis of ingredient lists of commercially available gluten-free and gluten-containing food products using the text mining technique.	2013	International journal of food sciences and nutrition
+39018591	10.1016/j.fct.2024.114864	"Corrigendum to ""Identification of sensitive endpoints for the assessment of phthalates induced reproductive and developmental toxicity: A literature mining study"" [Food Chem. Toxicol. 188, June (2024)]."	2024	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+37600463	10.1016/j.crfs.2023.100557	From data to insight: Exploring contaminants in different food groups with literature mining and machine learning techniques.	2023	Current research in food science
+31030306	10.1007/s10654-019-00523-4	Intake of 12 food groups and disability-adjusted life years from coronary heart disease, stroke, type 2 diabetes, and colorectal cancer in 16 European countries.	2019	European journal of epidemiology
+31665759	10.1093/database/baz097	NutriGenomeDB: a nutrigenomics exploratory and analytical platform.	2019	Database : the journal of biological databases and curation
+41755685	10.1111/jdi.70280	Impact of renal function on antidiabetic drug selection in Japan: A real-world analysis using the J-DREAMS database.	2026	Journal of diabetes investigation
+41502620	10.1021/acsomega.5c09685	DiaNat-DB-v2: A Molecular Database of Antidiabetic Compounds from Medicinal Plants and Functional Foods.	2025	ACS omega
+40803974	10.1016/j.pcd.2025.08.004	Trends and patterns in antidiabetic medication prescriptions: Insights from Greece's electronic prescription database.	2025	Primary care diabetes
+41700788	10.1177/13872877251410210	The cognitive neutrality of common antidiabetic medications in older adults: A propensity score-matched cohort analysis from the National Alzheimer's Coordinating Center database.	2026	Journal of Alzheimer's disease : JAD
+41177923	10.1111/dom.70255	Evolving trends of antidiabetic agents stratified by age, kidney function and body mass index: Insights from a nationwide claims database.	2026	Diabetes, obesity & metabolism
+38135802	10.1007/s40261-023-01337-9	Association Between Antidiabetic Drugs and Delirium: A Study Based on the Adverse Drug Event Reporting Database in Japan.	2024	Clinical drug investigation
+38198117	10.1007/s40261-024-01340-8	Correction to: Association Between Antidiabetic Drugs and Delirium: A Study Based on the Adverse Drug Event Reporting Database in Japan.	2024	Clinical drug investigation
+38634412	10.1111/jdi.14214	Medical database analysis of the association between kidney function and achievement of glycemic control in older Japanese adults with type 2 diabetes who started with oral antidiabetic drugs.	2024	Journal of diabetes investigation
+37898577	10.1007/s40801-023-00398-8	Effectiveness of Dapagliflozin as Add-On to Metformin with or without Other Oral Antidiabetic Drugs in Type 2 Diabetes Mellitus: A Multicentre, Retrospective, Real-World Database Study.	2024	Drugs - real world outcomes
+37206113	10.1155/2023/4105993	Antidiabetic Medication Utilisation before and during Pregnancy in Switzerland between 2012 and 2019: An Administrative Claim Database from the MAMA Cohort.	2023	Journal of diabetes research
+37011006	10.1080/07391102.2023.2187231	Comparative anti-Diabetic potential of phytocompounds from Dr. Duke's phytochemical and ethnobotanical database and standard antidiabetic drugs against diabetes hyperglycemic target proteins: an &lt;i&gt;in silico&lt;/i&gt; validation.	2023	Journal of biomolecular structure & dynamics
+34737647	10.2147/clep.s328342	Avoiding Time-Related Biases: A Feasibility Study on Antidiabetic Drugs and Pancreatic Cancer Applying the Parametric g-Formula to a Large German Healthcare Database.	2021	Clinical epidemiology
+33602606	10.1016/j.pcd.2021.02.003	Evaluation of clinical and antidiabetic treatment characteristics of different sub-groups of patients with type 2 diabetes: Data from a Mediterranean population database.	2021	Primary care diabetes
+35424427	10.1039/d0ra10453a	DiaNat-DB: a molecular database of antidiabetic compounds from medicinal plants.	2021	RSC advances
+31714320	10.1097/yic.0000000000000292	Use of cardiovascular and antidiabetic drugs before and after starting with clozapine versus other antipsychotic drugs: a Dutch database study.	2020	International clinical psychopharmacology
+31506542	10.1038/s41598-019-49424-2	Polypharmacy and oral antidiabetic treatment for type 2 diabetes characterised by drug class and patient characteristics: A Japanese database analysis.	2019	Scientific reports
+29762878	10.1002/jcph.1147	Risk of Hypoglycemia After Concomitant Use of Antidiabetic, Antihypertensive, and Antihyperlipidemic Medications: A Database Study.	2018	Journal of clinical pharmacology
+29879966	10.1186/s12913-018-3255-y	Effects of a price cut reform on the cost and utilization of antidiabetic drugs in Korea: a national health insurance database study.	2018	BMC health services research
+29974673	10.1111/dom.13463	Persistence of oral antidiabetic treatment for type 2 diabetes characterized by drug class, patient characteristics and severity of renal impairment: A Japanese database analysis.	2018	Diabetes, obesity & metabolism
+24307774	10.6026/97320630009941	DIACAN: Integrated Database for Antidiabetic and Anticancer Medicinal Plants.	2013	Bioinformation
+19131462	10.2337/dc08-1809	Antidiabetic action of bezafibrate in a large observational database.	2009	Diabetes care
+26929655	10.2147/dmso.s101370	Fracture risk in patients with type 2 diabetes under different antidiabetic treatment regimens: a retrospective database analysis in primary care.	2016	Diabetes, metabolic syndrome and obesity : targets and therapy
+29279487	10.2169/internalmedicine.9481-17	Changes in Antidiabetic Drug Prescription and Glycemic Control Trends in Elderly Patients with Type 2 Diabetes Mellitus from 2005-2013: An Analysis of the National Center Diabetes Database (NCDD-03).	2018	Internal medicine (Tokyo, Japan)
+22008948	10.1007/s00592-011-0340-7	The association of pancreatitis with antidiabetic drug use: gaining insight through the FDA pharmacovigilance database.	2013	Acta diabetologica
+23531154	10.1111/dom.12103	Progression to insulin for patients with diabetes mellitus on dual oral antidiabetic therapy using the US Department of Defense Database.	2013	Diabetes, obesity & metabolism
+22381712	10.1016/j.clinthera.2012.01.028	Adherence to oral antidiabetic medications in the pediatric population with type 2 diabetes: a retrospective database analysis.	2012	Clinical therapeutics
+25146418	10.1111/dom.12381	Use of the Japanese health insurance claims database to assess the risk of acute pancreatitis in patients with diabetes: comparison of DPP-4 inhibitors with other oral antidiabetic drugs.	2015	Diabetes, obesity & metabolism
+22386828	10.1016/j.clinthera.2012.02.007	A retrospective database analysis of neuropathic pain and oral antidiabetic medication use and adherence among Texas adults with type 2 diabetes enrolled in Medicaid.	2012	Clinical therapeutics
+18383443	10.1002/pds.1598	Coronary heart disease outcomes in patients receiving antidiabetic agents in the PharMetrics database 2000-2007.	2008	Pharmacoepidemiology and drug safety
+28502212	10.1556/650.2017.30769	[Trends in antidiabetic treatment prescribed for patients with type 2 diabetes in Hungary between 2001 and 2014 - results from the database analysis of the National Health Insurance Fund].	2017	Orvosi hetilap
+17472823	10.1016/j.clinthera.2007.02.012	Antidiabetic prescriptions and glycemic control in German patients with type 2 diabetes mellitus: a retrospective database study.	2007	Clinical therapeutics
+41899096	10.3390/jcm15062172	Identification of Drug Repurposing Opportunities of Immunomodulatory Drugs for Inflammatory Bowel Disease Through Inverse Pharmacovigilance Signal Detection in the FAERS Database.	2026	Journal of clinical medicine
+40392389	10.1007/s11096-025-01925-z	Peripheral neuropathy associated with immunomodulatory drugs: a pharmacovigilance analysis based on the FDA adverse event reporting system database.	2025	International journal of clinical pharmacy
+38513833	10.1016/j.jaad.2024.03.014	Biologic immunomodulatory medications and autoimmune cytopenias: A cross-sectional analysis of a national surveillance database.	2024	Journal of the American Academy of Dermatology
+41173427	10.1016/j.jaad.2025.10.096	JAAD Game Changers: No impact of immunomodulatory treatments on SARS-CoV-2 (COVID-19) vaccine outcomes: A cross-sectional analysis of biologic and small molecule inhibitors used for psoriasis and hidradenitis suppurativa patients from the Epic Cosmos database.	2026	Journal of the American Academy of Dermatology
+		P-2006. Individuals on Immunosuppressive or Immunomodulatory Therapies Remain at Increased Risk of COVID-19 Hospitalization, Despite Vaccination: Findings from INFORM, a Retrospective Health Database Study in England	2025	Open forum infectious diseases
+38734810	10.1007/s00403-024-02921-5	Examining the association of non-melanoma skin cancer with immunomodulatory conditions: a cross-sectional analysis of the All of Us database.	2024	Archives of dermatological research
+38490372	10.1016/j.jaad.2024.03.004	No impact of immunomodulatory treatments on SARS-CoV-2 (COVID-19) vaccine outcomes: A cross-sectional analysis of biologic and small molecule inhibitors used for psoriasis and hidradenitis suppurativa patients from the Epic Cosmos database.	2024	Journal of the American Academy of Dermatology
+33995478	10.3389/fgene.2021.633050	Construction of Unified Human Antimicrobial and Immunomodulatory Peptide Database and Examination of Antimicrobial and Immunomodulatory Peptides in Alzheimer's Disease Using Network Analysis of Proteomics Datasets.	2021	Frontiers in genetics
+26051605	10.1039/c5cc02728d	Structure-based discovery of an immunomodulatory inhibitor of TLR1-TLR2 heterodimerization from a natural product-like database.	2015	Chemical communications (Cambridge, England)
+22296946	10.1016/j.clinthera.2012.01.006	Long-term persistence with the immunomodulatory drugs for multiple sclerosis: a retrospective database study.	2012	Clinical therapeutics
+40867908	10.3390/antiox14081012	Evaluation of Anthocyanin Profiling, Total Phenolic and Flavonoid Content, and Antioxidant Activity of Korean &lt;i&gt;Rubus&lt;/i&gt; Accessions for Functional Food Applications and Breeding.	2025	Antioxidants (Basel, Switzerland)
+		HUMAN POWER INCREASE FUNCTIONAL FOOD COMPRISING OF KOREAN MISTLETO EXTRACT	2010	
+	10.1111/j.1745-4514.2007.00103.x	Physiological activities of chungkookjang (korean traditional soybean paste) pill as a functional food	2007	Journal of food biochemistry
+		METHOD FOR PRODUCING CHENG KOOK JANG AS A FUNCTIONAL FOOD BY USING EXTRACTS FROM KOREAN MISTLETOE	2005	
+		"HEPARIN-BINDING PROTEIN(HBP) OF KOREAN MISTLETOE WHICH IS USEFUL AS FUNCTIONAL FOOD OR FOOD ADDITIVES, AND AS INJECTION FOR PREVENTION AND TREATMENT OF CANCER AND EXTRACTION METHOD THEREOF
+"	2004	

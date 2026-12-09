@@ -1,0 +1,60 @@
+{
+ "key": "aodb",
+ "name": "AODB",
+ "type": "Assertion store",
+ "year": "2023",
+ "scope": "evidence-gated",
+ "food_row": "not applicable",
+ "food_id": "not applicable",
+ "components": [
+  "peptides",
+  "?"
+ ],
+ "amounts": "not applicable",
+ "units": "?",
+ "cmp_ids": [
+  "PubChem",
+  "ChEMBL",
+  "SMILES"
+ ],
+ "entities": [
+  "proteins",
+  "publications"
+ ],
+ "assoc": [
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation"
+ ],
+ "source": [
+  "wet-lab",
+  "curated from literature",
+  "aggregated from other databases"
+ ],
+ "ev_field": "?",
+ "neg": "?",
+ "access": "broken",
+ "live_status": "no HTTP response from https://aodb.idruglab.cn/ (2026-11-05)",
+ "formats": [
+  "?"
+ ],
+ "licence": "not stated (paper: non-commercial use / on request, per inspector 01)",
+ "foods_n": "not applicable",
+ "foods_how": "?",
+ "cmp_n": "56666",
+ "cmp_how": "stated (Deng et al. 2023 per inspector 01; plus 1,480 peptides and 998 proteins)",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "?",
+ "pub_how": "?",
+ "confidence": "low",
+ "adopted_from": "01 (02 blank); paper not held",
+ "bioavail": "?",
+ "food_types": "?",
+ "version": "v1.0; Database Commons lists 2022; latest live update unverified",
+ "tier": "A",
+ "route_cell": "Bulk, stated",
+ "outcome_cell": "cert",
+ "live_status_20261130": "certificate failure (tls_error; the host answers but its certificate does not verify)"
+}

@@ -1,0 +1,6 @@
+resource	role	variant	url	source	nov_status
+S3 FoodIE evaluation data	landing	primary-data	http://cs.ijs.si/repository/FoodIE/FoodIE%20datasets.zip	stated file address (role data in targets.tsv)	unreachable
+S3 SciFoodNER model	landing	primary-data	https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	stated share address (role data in targets.tsv)	unreachable
+FooDB	landing	downloads	https://foodb.ca/downloads	documented bulk page	blocked
+AI4FoodDB	landing	documented-bulk	https://bidalab.eps.uam.es/static/AI4FoodDB/AI4FoodDB.zip	README zip (tls_error today)	reached
+ChemFOnt	landing	documented-bulk	https://www.chemfont.ca/downloads	card downloads page (404 today)	reached

@@ -1,0 +1,31 @@
+# ePlantLIBRA — verified card
+
+- type: Supplement (audit prior "Composition" corrected: the resource is scoped to plant food supplements (PFS) and their botanical ingredients and stores composition, beneficial-effect and adverse-event records in one eBASIS-derived schema; "Supplement" names the unit of record, "Composition" names only one of its three modules)
+- scope stance: modified or formulated only (258 botanicals as PFS ingredients and 35 PFS products; not plain foods)
+- food row granularity: plant part (botanical with part and processing, LanguaL-described) for the plant records; branded product for the 35 PFS records. Not inspectable behind the login; from inspector 01's reading of the EuroFIR page and Plumb et al. 2016.
+- food identifier: name only (scientific name + LanguaL descriptors; no FoodOn/FoodEx2/NCBI id reported)
+- component classes: polyphenols (inspector 01); 620 bioactive compounds in PFS necessarily span other classes (terpenoids, alkaloids…), but none was seen — "?" for the rest
+- amounts: quantified (~30,000 composition datapoints; stated)
+- units: ? (not inspectable; eBASIS lineage suggests mg/kg but this is not evidence)
+- compound identifiers: ? (not inspectable)
+- other entities: plants, publications, biomarkers, populations (human study records), plus adverse-event cases and contaminants (outside the form's 12 types)
+- associations: food – contains – compound; food or compound – associated with – disease (beneficial effects on biomarkers; adverse events with causality assessment); assertion – cited in – publication
+- edge qualifiers: amount, dose, population, citation (human study records store dose, study design, subject characteristics, biomarker and whether the effect was significant — inspector 01 from Plumb 2016 Table 1); direction/effect size not confirmed
+- source of records: curated from literature; aggregated from other databases (eBASIS, MoniQA, HorizonScan — inspector 01 from the paper)
+- evidence-type field (in vitro/animal/human stored as a field): ? (study design is recorded for human studies; whether in vitro/animal records exist is not established)
+- negative results recorded: yes — per inspector 01's reading of Plumb 2016 Table 1 ("no-effect levels and statistically non-significant biomarker results can be recorded"); the paper is not held locally (green OA, no local copy), so this rests on one inspector's citation
+- access: login required (both students; EuroFIR account). Live probe 2026-11-05 on the only public URL, `https://www.eurofir.org/plantlibra/sub-page/eplantlibra-data-structure/`: `HTTP/2 200` (information page; the database itself has no anonymous entry point)
+- formats: none publicly; after login, search reports export to Excel and references to EndNote (inspector 01) — query-result export, no bulk file
+- licence: not stated
+- counts (all stated, none inspectable):
+  - foods: 258 plants + 35 plant food supplements (stated; EuroFIR "Data and Structure" page, inspector 01)
+  - compounds: 620 (stated; EuroFIR page); Plumb et al. 2016 Table 3 says 600 (stated; version difference)
+  - associations: ~30,000 composition datapoints (stated; EuroFIR page); paper Table 3: 31,500 (stated). Record counts, not distinct pairs.
+  - publications: >700 composition references, 931 beneficial-effect references, 210 adverse-event references with 243 adverse-event cases (stated; EuroFIR page); overlap unknown, no unique total
+- disagreements resolved:
+  - access: 01=login required | 02=login required → agree
+  - formats: 01=? | 02=blank → adopted none (public), Excel/EndNote export after login
+  - licence: 01=not verified | 02=blank → adopted not stated
+  - everything else: 01 filled, 02 blank except access → adopted 01 throughout, with the caveats above
+- confidence: low
+- notes: No paper held locally (`catalog.local` empty) and no website in the catalog; the EuroFIR information page is the only public surface. Inspector 02 did nothing beyond confirming the login gate. The stated figures come from two sources (EuroFIR page vs 2016 paper) that differ (620 vs 600 compounds; 30,000 vs 31,500 datapoints) — expected version drift, direction unknown.

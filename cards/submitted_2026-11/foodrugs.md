@@ -1,0 +1,37 @@
+# FooDrugs — verified card
+
+- type: Interaction (food–drug "potential interactions": a text-mined module and a transcriptomic-similarity module in one MySQL schema)
+- scope stance: mixed — food terms seeded from FooDB, CoFID, Phenol-Explorer, KEGG BRITE phytochemicals and PhytoHub, so plain foods, bioactives and supplements all appear as unnormalised strings
+- food row granularity: generic food (NER span strings in `TM_interactions.food`; treatment strings in `sample.treatment`) — no food table, no normalisation (strings such as "poor control", "[3H]pregnenolone" sit in the food column)
+- food identifier: name only
+- component classes: polyphenols (resveratrol, cranberry/grapeseed extracts as treatments), vitamins / minerals (vitamin D case study) — as treatment/NER strings only; no component-class schema
+- amounts: not applicable (no food composition)
+- units: treatment conditions only — `sample.concentration` free text (136 distinct strings: "500 µM", "4 g/day", "1:11000 v/v", "150 mM"), `time_point` ("6 hours"); tau score −100..+100; logFC
+- compound identifiers: none (treatment names and NER strings; `study.entrez_id` identifies the GEO series, `topTable.entrez_Id` identifies genes)
+- other entities: drugs (179,450 distinct raw drug strings in TM; CMap perturbagens with `pert_type`), genes (Entrez IDs in `topTable`), publications (`texts` 439,367 documents with `link`/`citation`; `study.pubmed_id`), cell lines / samples (`cmap.cell_line`, `sample.origin_type` {tissue, cell line, cell type, biopsy}), studies (150 GEO series)
+- associations: food – interacts with – drug (text-mined spans in `TM_interactions`; transcriptomic connectivity in `cmap_foodrugs`); compound – targets – gene/protein (treatment → DEGs in `topTable`); assertion – cited in – publication (`TM_interactions.texts_ID` → `texts`)
+- edge qualifiers: text module — citation only (character offsets into the source document; no sign, type or score); transcriptomic module — direction (sign of tau; `geneSet` UP/DN), effect size (tau; logFC), p-value (`P_value`, `adjusted_P_value`), dose (sample concentration + time point). No population, no evidence-type field. Predicted-vs-measured flag: yes at module level (two separate table sets and two query routes; text-mined vs transcriptomics-inferred), no per-row flag; every entry in both modules is a prediction (NER/RE output, or |tau| connectivity), none is a curated measured interaction. Severity grades ("Moderate Food Interaction||GENERALLY AVOID") exist only inside the document text of monograph-type records.
+- source of records: text-mined (DistilBERT NER/RE over PubMed, ClinicalTrials.gov, DDI corpus); computationally predicted (CMap connectivity, |tau| > 90); wet-lab reanalysed (GEO expression data, limma); aggregated from other databases (term lists, CMap)
+- evidence-type field (in vitro/animal/human stored as a field): partial — `sample.origin_type` (tissue / cell line / cell type / biopsy) in the omics module; nothing in the text module
+- negative results recorded: no (text arm stores positive mentions only; a negative tau is a direction, not a null result)
+- access: bulk download (Zenodo record 8192515, v2/v3/v4 MySQL dumps, no login); live probe `https://zenodo.org/records/8192515` → HTTP/1.1 200 OK on 2026-11-05. Web app at imdeafoodcompubio.com returned 301 at the earlier card check (not followed).
+- formats: SQL (mysqldump; v4 1,561,331,208 bytes, MD5-verified complete, "Dump completed on 2023-07-28")
+- licence: CC BY 4.0 (Zenodo deposit, both inspectors; article CC BY 4.0)
+- counts:
+  - foods: 55,863 distinct raw `food` strings in `TM_interactions` (approx; our regex stream of v4) vs 50,960 "food compounds or bioactives" (stated, paper). Adopt 55,863 approx with the caveat that these are NER spans, not foods; 298 distinct treatments in `sample` for the omics module.
+  - compounds: ? (no compound entity; treatments are strings)
+  - associations: 1,108,429 text-mined tuples (exact; strict 6-field regex over 58 INSERT statements matches the paper exactly) + 2,321,633 transcriptomic interactions at |tau| > 90 (stated, paper). The dump's `cmap_foodrugs` holds 26,365,254 rows (approx) because it stores every tau, not only |tau| > 90; the 2.3 M figure is a threshold applied at query time. Total stated 3,430,062. Unique text-mined pairs: 632,358 (stated, Results) vs 175,248 (stated, Discussion) — internal inconsistency; neither recomputed. Adopt 1,108,429 exact (rows) as the primary count and state the rows-vs-pairs gap.
+  - publications: 439,367 `texts` rows (approx, upper bound from the `),(` heuristic) vs 439,338 documents (stated: 425,023 PubMed + 13,778 ClinicalTrials.gov + 537 DDI corpus); 437,677 distinct `texts_ID` referenced by TM rows (approx). Adopt 439,338 stated, with the measured bound agreeing within 0.01 %.
+- disagreements resolved:
+  - access: 01=bulk download | 02=web search only → adopted bulk download (Zenodo dumps are held locally, 3.9 GB, MD5-verified)
+  - formats: 01=SQL | 02=CSV/TSV, SQL → adopted SQL (02's CSV is a UI result export of an 8-row query, not a distribution format)
+  - foods covered: 01=whole foods, supplements | 02=whole foods → adopted mixed (strings include extracts, supplements, bioactives)
+  - food_row: 01=? | 02=generic food → adopted generic food (unnormalised strings)
+  - components: 01=polyphenols, vitamins/minerals | 02=polyphenols → adopted 01 (vitamin D treatments present)
+  - entities: 01=drugs, genes, proteins, publications | 02=genes, drugs, publications → adopted drugs, genes, publications, cell lines/samples, studies (no protein entity in schema)
+  - edge: 01=citation | 02=dose, direction, effect size, citation, p-value → adopted the union split by module (01 described the text module only, 02 the omics module only)
+  - source: 02 adds wet-lab → adopted (GEO data are wet-lab measurements, re-analysed)
+  - s_assoc: 01=3,430,062 stated | 02="no verified global totals" → adopted 1,108,429 exact + 2,321,633 stated (from our dump measurements, which outrank both)
+  - version: 01=v4.0.0 2023-07-28 | 02=v4.0.0 created 2023-07-28/modified 07-29 → consistent; dump header confirms 2023-07-28
+- confidence: high (held dumps verified complete; schema read from CREATE TABLE blocks; counts from our streamed measurement)
+- notes: The headline 3.43 M is a document-level and threshold-dependent figure: TM rows repeat the same pair across papers, and the omics table ships 26.4 M scored pairs of which 2.3 M pass |tau| > 90. `sample` AUTO_INCREMENT=7779 vs 4,559 rows and `study` AUTO_INCREMENT=261 vs 150 rows — auto-increment is not a row count. Drug NER yields 179,450 "drugs", far beyond any pharmacopoeia, so the drug column is also unnormalised. The web application's status was not re-probed (one probe per database went to Zenodo).

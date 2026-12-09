@@ -1,0 +1,17 @@
+host	timestamp	ipv4	ipv6	error	local_ipv6_global
+portal.ijs.si	2026-11-30T14:02:41+09:00	193.2.4.107	2001:1470:ff80::da:507		global addresses: 0; default route: none
+foodviz.env4health.finki.ukim.mk	2026-11-30T14:02:41+09:00	194.149.135.92			global addresses: 0; default route: none
+bioware.ucd.ie	2026-11-30T14:02:41+09:00	137.43.92.145			global addresses: 0; default route: none
+distilldeep.ucd.ie	2026-11-30T14:02:42+09:00	193.1.132.218			global addresses: 0; default route: none
+sbb.hku.hk	2026-11-30T14:02:42+09:00	147.8.185.59			global addresses: 0; default route: none
+www.cqudfbp.net	2026-11-30T14:02:47+09:00	116.209.240.172 119.27.171.183			global addresses: 0; default route: none
+cqudfbp.net	2026-11-30T14:02:47+09:00	116.209.240.172 119.27.171.183			global addresses: 0; default route: none
+camellia.ahau.edu.cn	2026-11-30T14:02:47+09:00	210.45.176.92	2001:250:5405:2::92		global addresses: 0; default route: none
+124.223.195.214:9188	2026-11-30T14:02:47+09:00	124.223.195.214			global addresses: 0; default route: none
+aodb.idruglab.cn	2026-11-30T14:02:47+09:00	119.29.74.187			global addresses: 0; default route: none
+gitub.u-bordeaux.fr	2026-11-30T14:02:47+09:00	147.210.214.47			global addresses: 0; default route: none
+www.fcf.usp.br	2026-11-30T14:02:48+09:00	200.144.255.124			global addresses: 0; default route: none
+dsld.nlm.nih.gov	2026-11-30T14:02:48+09:00			gaierror: [Errno -2] Name or service not known	global addresses: 0; default route: none
+services.bioinformatics.dtu.dk	2026-11-30T14:02:49+09:00	192.38.87.75			global addresses: 0; default route: none
+nutrigenomedb.org	2026-11-30T14:02:49+09:00	185.23.70.100			global addresses: 0; default route: none
+bidalab.eps.uam.es	2026-11-30T14:02:49+09:00	150.244.56.108			global addresses: 0; default route: none

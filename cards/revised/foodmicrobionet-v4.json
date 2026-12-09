@@ -1,0 +1,59 @@
+{
+ "key": "foodmicrobionet-v4",
+ "name": "FoodMicrobionet v4",
+ "type": "Microbiome",
+ "year": "2022",
+ "scope": "includes plain foods",
+ "food_row": "ontology class",
+ "food_id": "FoodEx2",
+ "components": [
+  "not applicable"
+ ],
+ "amounts": "quantified",
+ "units": "relative abundance (% of reads) as edge `weight`; n_reads per sample",
+ "cmp_ids": [
+  "not applicable"
+ ],
+ "entities": [
+  "microbes",
+  "publications"
+ ],
+ "assoc": [
+  "food – hosts – microbe",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "GitHub",
+ "live_status": "HTTP/1.1 200 OK",
+ "formats": [
+  "XLSX",
+  "CSV/TSV"
+ ],
+ "licence": "MIT (repository LICENSE, Parente 2021–2022; the paper states data and software are under MIT)",
+ "foods_n": "224",
+ "foods_how": "exact",
+ "cmp_n": "19281",
+ "cmp_how": "exact",
+ "assoc_n": "1598866",
+ "assoc_how": "exact",
+ "pub_n": "299",
+ "pub_how": "exact",
+ "confidence": "high",
+ "adopted_from": "our own counts on the held repository; both students' version-specific counts verified",
+ "bioavail": "no",
+ "food_types": "whole foods; fermented; animal or marine",
+ "version": "Officialcurrent5.1.2; inspecteddata/specv4.2; Studies/Samples5f028d9(2022-09-01); specece7540(2022-12-18)",
+ "tier": "B",
+ "route_cell": "Repo",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: documented-repo 200; github-api 200]"
+}

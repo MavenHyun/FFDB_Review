@@ -1,0 +1,47 @@
+{
+ "key": "fideo",
+ "name": "FIDEO",
+ "type": "Ontology",
+ "year": "2024",
+ "scope": "includes plain foods",
+ "food_row": "ontology class",
+ "food_id": "FoodOn",
+ "components": [],
+ "amounts": "not applicable",
+ "units": "none",
+ "cmp_ids": [
+  "ChEBI"
+ ],
+ "entities": [
+  "drugs",
+  "plants"
+ ],
+ "assoc": [
+  "food – interacts with – drug",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "302 (OBO PURL, 2026-11-05); GitLab repo unreachable",
+ "formats": [
+  "OWL/RDF"
+ ],
+ "licence": "CC0 1.0",
+ "foods_n": "138",
+ "foods_how": "exact",
+ "cmp_n": "721",
+ "cmp_how": "exact",
+ "assoc_n": "1702",
+ "assoc_how": "exact",
+ "pub_n": "0",
+ "pub_how": "exact",
+ "confidence": "high",
+ "adopted_from": "measured (held fideo.owl 2023-12-18); inspector 02 closer"
+}

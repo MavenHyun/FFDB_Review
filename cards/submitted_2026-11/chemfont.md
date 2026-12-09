@@ -1,0 +1,37 @@
+# ChemFOnt — verified card
+- type: Ontology (chemical functional ontology; chemical-centric, foods appear only as "food source" disposition terms)
+- scope stance: mixed (compound-centric; health-effect and food-source terms attached to 341k chemicals; no functional-food class)
+- food row granularity: ontology class (food-source term, FooDB/FOBI-derived)
+- food identifier: none (internal ChemFOnt food-source IDs; not FoodOn)
+- component classes: polyphenols, carotenoids, peptides, fibre / β-glucan, phytosterols, glucosinolates, fatty acids, alkaloids, terpenoids, organosulfur, vitamins / minerals (inferred from the FooDB/HMDB chemical space; per-class membership not verified here — data not held)
+- amounts: presence only (free-text definitions quote quantities, e.g. caffeine "72–130 mg per 8 oz brewed coffee", but no quantity field)
+- units: none as fields
+- compound identifiers: PubChem, ChEBI, InChIKey, SMILES, CAS (inspector 02 from chemical pages/CSV; 01 saw CAS, SMILES; not verifiable from this host)
+- other entities: metabolites, plants (taxonomic sources), microbes (microbial sources), proteins (19,391 site / 23,819 paper Table 1), pathways (69,972 site / 111,429 paper), diseases (health effects), drugs (DrugBank-derived chemicals), publications (references)
+- associations: food – contains – compound (as compound –has food source→ food), compound – targets – gene / protein, food or compound – associated with – disease (health effects), assertion – cited in – publication
+- edge qualifiers: citation (paper: "every fact or factoid has a traceable provenance")
+- source of records: aggregated from other databases (HMDB, FooDB, DrugBank, T3DB, MarkerDB, PathBank, SMPDB, MiMeDB, FOBI, UniProt), text-mined (scripted extraction from source descriptions), curated from literature (manual hierarchy and category definitions)
+- evidence-type field: no
+- negative results recorded: no (nothing in the paper; inspector 02's "yes" has no stated basis)
+- access: bulk download (both students downloaded CSV zips; SQL/OWL/SDF listed on Downloads); our October probe found no links on /downloads — likely JS-rendered; live probe https://www.chemfont.ca → HTTP/2 200 (2026-11-05)
+- formats: CSV/TSV, SQL, OWL/RDF, SDF
+- licence: CC BY-NC 4.0 (website licensing page, both students; paper does not state a data licence)
+- counts:
+  - foods: 1,349 food-source term rows in food_descriptions.csv (exact per both students on the v1.0 zip; 1,238 unique raw names per 02; file not held here)
+  - compounds: 341,627 (exact, 01: rows = unique IDs in chemical_descriptions.csv; = paper and site Statistics; Browse shows 341,377 — 250 unresolved)
+  - associations: no single total in file or site. Site Statistics (stated, 02, 2026-11-03): metabolite–protein 3,974,162; metabolite–GO 4,148,816; metabolite–pathway 944,861; protein–pathway 886,517; metabolite–cellular location 71,190; metabolite–tissue 13,748. Paper Table 1 (stated): 10,298,339 "links to metabolites"; 3,974,409 metabolite–protein; 12,371,764 metabolite–pathway. Adopted 10,298,339 (stated, paper) as the only published aggregate; mark version drift.
+  - publications: 1,678 references (stated, site Statistics 2026-11-03) vs 11,191 (paper Table 1). Adopted 1,678 (current site); flag the 7× discrepancy as unexplained.
+  - other: functional terms 173,305 (site) vs 173,705 (paper)
+- disagreements resolved:
+  - food_row: 01=? | 02=ontology class → ontology class
+  - components: 01=— | 02=11 classes → 02's list, flagged inferred
+  - amounts: 01=? | 02=mixed → presence only (quantities are inside definition text)
+  - cmp_ids: 01=CAS, SMILES | 02=5 systems → 02's five (superset; unverifiable here)
+  - entities/assoc: 01=4 types / 2 assoc | 02=9 types / 5 assoc → 02 minus nutrients and metabolised-to (pathway terms are not metabolite edges)
+  - s_foods: 01=? | 02=1,349 exact → 1,349
+  - s_cmp: 01=341,627 exact | 02=341,627 stated (341,377 browse) → 341,627
+  - s_pub: 01=? | 02=1,678 stated → 1,678, paper 11,191 noted
+  - neg: 01=? | 02=yes → no
+  - ev_field: 01=— | 02=no → no
+- confidence: medium (not held; numbers rest on students' file counts and site statistics, which disagree with the paper on proteins, pathways, terms and references)
+- notes: Version 1.0 throughout; download files dated 2022-09 to 2023-03, so the site Statistics page and the files may be different builds. Largely a re-export of Wishart-lab databases — overlap, not new facts, for an FFDB. Inspector 02 closer (more complete and sourced); 01 correct where she committed.

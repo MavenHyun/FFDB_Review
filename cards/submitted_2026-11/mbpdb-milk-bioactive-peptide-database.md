@@ -1,0 +1,37 @@
+# MBPDB (Milk Bioactive Peptide Database) — verified card
+
+- key: mbpdb-milk-bioactive-peptide-database (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide
+- scope stance: evidence-gated — inclusion requires an exact sequence, a primary reference and demonstrated activity; predicted peptides and whole hydrolysates excluded (01, from the papers)
+- food row granularity: peptide sequence — unit of record = unique peptide sequence (peptide_peptideinfo, 729) vs peptide–function record (peptide_function, 914) vs reference row (1,096): the 2017 paper's '944 entries / 606 unique' and the 2023 paper's '691 unique' use different units and dates
+- food identifier: name only — milk source species as text (10 mammals); UniProt IDs identify the precursor protein, not the food
+- component classes: peptides
+- amounts: presence only
+- units: IC50 µM (activity potency; no food concentration)
+- compound identifiers: none
+- other entities: proteins, publications
+- associations: food – contains – compound; assertion – cited in – publication
+- edge qualifiers: effect size, citation
+- source of records: curated from literature
+- evidence-type field: ? — 01 found no evidence-type column in the SQLite schema; the 2023 paper grades evidence per bioactivity class in the text, not per record
+- negative results recorded: no — inclusion criteria admit only demonstrated activity (01)
+- access: GitHub (live probe 2026-11-05: HTTP/1.1 301 Moved Permanently (redirect to https; reachable)) — github.com/mbpdb/mbpdb include/peptide/db.sqlite3 (~2.04 MB, 01); the website exports search results as TSV. Our earlier sweep recorded 'no public data deposit found' — 01's find supersedes it, but I did not re-probe GitHub (one-probe rule)
+- formats: SQL, CSV/TSV
+- licence: not stated (no licence file in the repository, 01)
+- counts:
+  - foods: 10 (exact) — 10 source mammal species (01, SQLite) — a species count, not a food count
+  - compounds/peptides/taxa: 729 (exact) — 729 distinct peptide sequences (01: COUNT(DISTINCT peptide) FROM peptide_peptideinfo); 33 functions, 47 source-protein records. Stated figures for context: 944 entries / 606 unique (2017 paper), 691 unique (2023 paper), 712 (GitHub README 2026-01). Site shows update 2026-09-22; the SQLite snapshot date is unknown
+  - associations: 914 (exact) — peptide–function rows (01)
+  - publications: 335 (exact) — distinct non-empty DOIs among 1,096 reference rows (01); 2017 paper: 258 primary articles
+- disagreements resolved:
+  - access: 01=GitHub | 02=web search only → adopted GitHub (02 only ran one sequence search)
+  - schema_doc: 01=yes (Django models + SQLite) | 02=? → adopted yes
+  - edge: 01=citation | 02=effect size, citation → adopted both (IC50 present)
+  - neg: 01=no | 02=? → adopted no
+  - counts: 01=729 / 914 / 335 (exact, SQLite) | 02=none → adopted 01
+- confidence: medium
+- adopted from: 01
+- notes:
+  - 02's form is nearly empty (version field contains a stray keystroke 'ㅍ'); it adds nothing beyond the TSV export confirmation.
+  - Counts are 01's SQL on a GitHub snapshot that we do not hold; whether that snapshot equals the live site (updated 2026-09-22) is unverified.
+  - The 2024/2023 update's evidence grading (in vitro → clinical) lives in the review text, not as a per-record field.

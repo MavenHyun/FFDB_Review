@@ -1,0 +1,37 @@
+# Food4healthKG — verified card
+
+- type: Knowledge graph (prior confirmed; RDF named graphs exported from GraphDB as JSON-LD and TriG, plus a flat food–nutrient CSV used for the recommendation case study)
+- scope stance: includes plain foods (FoodData Central foods, generic and branded, routed to gut bacteria and mental disease via KEGG compounds; no functional-food gate)
+- food row granularity: generic food (an FDC food record, e.g. "Kale, raw"; branded records such as "SYRUP" are included)
+- food identifier: FDC (`fdc_id`; FoodOn classes used for food categories, a subset of FoodOn is embedded)
+- component classes: carotenoids (lutein, lycopene, zeaxanthin), fibre / β-glucan (total/soluble/insoluble fibre), phytosterols (campesterol, β-sitosterol, stigmasterol), fatty acids (76 SFA/MUFA/PUFA columns), alkaloids (caffeine, theobromine), vitamins / minerals. No polyphenol nutrient among the 211 distinct nutrient names.
+- amounts: quantified (`amount` + `nutrient_unit` in the CSV; `weight_id/<fdc>_<nutrient> rdf:value` in `Food_Nutrient.trig`)
+- units: G, MG, UG, IU, KCAL, kJ, SP_GR (FDC units; the per-100 g denominator is implied by FDC and not stored)
+- compound identifiers: none from the form list (nutrients bridged to KEGG compound IDs by `owl:sameAs`; diseases MeSH and SNOMED CT; bacteria NCBI taxids)
+- other entities: nutrients, metabolites (KEGG compounds, microbial metabolites), microbes (`entity#BacteriaSpecies`, NCBI taxid), diseases (MeSH, with SNOMED `sameAs`; MENDA depression terms), publications (partial: PubMed URLs attached to disease nodes via `qualifier#isAnnotated`, 280 mentions in `Disease_Bacteria.jsonld`)
+- associations: food – contains – compound (food → nutrient weight); food or compound – associated with – disease (MENDA `hasPositiveAssociation`/`hasNegativeAssociation` between depression and KEGG compounds; disease – `hasAssociation` – bacterium); bacterium – `hasMetabolites` – compound (not a form type). No typed food–microbe edge seen.
+- edge qualifiers: amount (food–nutrient), direction (MENDA positive/negative association). Citation: node-level only (PubMed/Wikipedia/Wikidata links hang on disease nodes, not on the edge). No confidence score, no evidence type, no PMID per edge.
+- source of records: aggregated from other databases (FDC, FoodOn, KEGG, NCBI Taxonomy, MeSH, SNOMED CT, MENDA, the group's MiKG/`nlp_microbe` bacteria graph); the paper additionally reports 4,741,023 reasoner-inferred triples (stated by 01)
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: no (`hasNegativeAssociation` is a direction, not a null result)
+- access: GitHub (`foodkg_triply.zip` 24 MB → 396 MB of RDF; `food_nutrient.csv.zip` 10.6 MB → 103 MB; no login). Live probe `https://github.com/ccszbd/Food4healthKG` → HTTP/2 200 on 2026-11-05.
+- formats: CSV/TSV, JSON (JSON-LD), OWL/RDF (TriG). `analyse/heatmap.xlsx` is analysis output, not the graph.
+- licence: not stated (no LICENSE file; the embedded `Food_Ontology.jsonld` carries FoodOn's CC BY-SA 3.0/4.0 annotations, which cover that subset only)
+- counts:
+  - foods: 80,305 unique `fdc_id` (exact; `food_nutrient.csv`, which is exactly 1,048,575 data rows — the Excel row limit — so the file is truncated and this is a lower bound for the CSV) | 34,250 FDC food samples in the KG (stated; paper §3.1 per 01). Adopted 80,305 as measured, with the paper figure recorded; the CSV is a preprocessed recommendation table and may draw on more FDC foods than the KG proper.
+  - compounds: 212 unique `nutrient_id` / 211 distinct names (exact; CSV) | 23,212 normalised compounds (stated; paper, includes KEGG compounds not in the CSV). Adopted 212 for nutrients; KEGG compound total not parsed.
+  - associations: 1,048,575 food–nutrient rows = 1,048,575 unique (fdc_id, nutrient_id) pairs (exact; truncated CSV) | 13,346,991 RDF triples incl. 4,741,023 inferred (stated; paper per 01). Adopted 13,346,991 for the KG (unit: RDF triples, all named graphs) because the measured figure covers one table of one subgraph; the TriG files (138 MB + 163 MB) were not parsed.
+  - entities: 1,637,915 total, 984,031 microbes (stated; paper per 01)
+  - publications: ? (PubMed URLs appear only as disease-node annotations; no publication entity)
+- disagreements resolved:
+  - formats: 01=CSV/TSV | 02=CSV/TSV, JSON, OWL/RDF, XLSX → adopted CSV/TSV, JSON, OWL/RDF (archive listing; XLSX is not graph data)
+  - licence: 01=not stated | 02=not stated; FoodOn subset CC BY-SA → adopted not stated, FoodOn annotation noted (verified by grep)
+  - schema_doc: 01=? | 02=yes → yes (paper + Supplements.docx SPARQL)
+  - foods coverage: 01=whole foods, packaged | 02=seven categories → adopted FDC-wide (generic and branded), i.e. 02 is right that FDC covers them
+  - food_row: 01=? | 02=generic food → adopted generic food
+  - components: 01=vitamins/minerals | 02=seven classes incl. polyphenols → adopted six classes; polyphenols dropped (no such nutrient among 211 names)
+  - entities: 01=microbes, diseases | 02=nutrients, metabolites, plants, microbes, diseases → adopted nutrients, metabolites, microbes, diseases, publications(partial); plants not seen as a type
+  - edge: 01=amount | 02=amount, direction, citation → adopted amount, direction; citation downgraded to node-level
+  - counts: 01=paper figures (stated) + CSV exact | 02=CSV exact only → both recorded; CSV figures reproduced exactly (1,048,575 / 80,305 / 212)
+- confidence: medium (CSV recounted; RDF archive inventoried and heads read, not parsed; paper not held)
+- notes: `food_nutrient.csv` has exactly 1,048,575 rows — the Excel limit — so it was saved through a spreadsheet and is truncated; the last rows are branded "SYRUP" entries. The `nutrient_kegg` column is "0" for the rows inspected. The archive dates from 2022-04-19 (paper 2023). KG4NH from the same group ships an archive with the same name and size (~24 MB), so the two resources almost certainly share this base graph.

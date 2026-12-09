@@ -1,0 +1,268 @@
+{
+ "key": "phytohub",
+ "name": "PhytoHub",
+ "type": "Exposure",
+ "year": "2016",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "terpenoids",
+  "carotenoids",
+  "alkaloids",
+  "glucosinolates",
+  "organosulfur",
+  "phytosterols",
+  "fatty acids"
+ ],
+ "amounts": "presence only",
+ "units": "none for food content; metabolism layer: h (Tmax), nmol/L (Cmax), nM h (AUC), h (half-life), percent of 24 h urinary excretion, µmol ingested, nmol excreted per interval",
+ "cmp_ids": [
+  "InChIKey",
+  "SMILES",
+  "CAS",
+  "PubChem",
+  "ChEBI"
+ ],
+ "entities": [
+  "metabolites",
+  "biomarkers",
+  "publications",
+  "populations"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "compound – metabolised to – metabolite",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation",
+  "dose",
+  "population",
+  "evidence type",
+  "amount"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases",
+  "computationally predicted",
+  "wet-lab"
+ ],
+ "ev_field": "partial",
+ "neg": "no",
+ "access": "broken (query interface when the host answers; HTTP 522 on every address on 2026-11-30)",
+ "live_status": "HTTP/2 522 Cloudflare origin timeout on https://phytohub.eu/ (two requests), http://phytohub.eu/, https://www.phytohub.eu/, /entries, /statistics and /downloads (2026-11-30 04:18 to 04:23 UTC); robots.txt 200 the same minute (default Rails file, nothing disallowed); unavailable at the time of access; Internet Archive captures with status 200 of the landing page (2026-10-11), /entries (2026-10-12), /about and /food_sources (2026-08-08) and record pages (2021 to 2026) were used for the inspection",
+ "formats": [
+  "none"
+ ],
+ "licence": "not stated (no licence, terms or copyright statement on the archived landing, about, contact or record pages; the landing page says freely available)",
+ "foods_n": "409",
+ "foods_how": "exact (Internet Archive capture of /food_sources dated 2026-08-08, 409 rows with distinct Food id, 333 with at least one phytochemical; landing page states more than 350 foods)",
+ "cmp_n": "2702",
+ "cmp_how": "exact (Internet Archive capture of /entries dated 2026-10-12, 2,702 distinct PHUB identifiers; the site flags 1,341 as food phytochemicals, 1,175 as metabolites and 186 as both, 3 as intake biomarkers; landing page states around 1,200 phytochemicals and more than 560 metabolites)",
+ "assoc_n": "approx. 4700",
+ "assoc_how": "exact for each capture (2,805 distinct food x compound links in the Food sources column plus 1,893 distinct precursor x metabolite pairs in the Metabolites / Precursor column of the archived /entries listing, 2026-10-12, plus 3 biomarker-of-intake links; the archived food list of 2026-08-08 sums to 2,848 food x compound links, so the food layer is approximate)",
+ "pub_n": "?",
+ "pub_how": "? (publications attach to every food-source, metabolism, intervention-study and biomarker record, but there is no site total and no export; not countable without fetching every record)",
+ "confidence": "medium",
+ "adopted_from": "revision inspection of Internet Archive captures (listings 2026-08-08 and 2026-10-12, six entry pages, two food pages, one biotransformation with its intervention studies, one food-source record, one biomarker record), HAL conference records, and the live probe of 2026-11-30",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "algae or fungi",
+  "animal or marine",
+  "medicinal plants"
+ ],
+ "version": "Version 1.4 (footer and navigation of every archived page from 2021 to 2026; V1.4 announced at FBHC 2016; PhytoHub 2.0 with health effects was announced at conferences in 2022 but is not on the public site); first public release PhytoHub 1.0 in 2014",
+ "bioavail": "yes (metabolites: 1,361 entries with a metabolite role tagged host or gut microbiota origin, known and predicted; absorption or kinetic measurements: Tmax, Cmax, AUC, half-life and urinary excretion from human intervention studies per precursor-metabolite pair; inter-individual response data: genotype, microbiota and sex effects with clusters, e.g., equol from daidzein)",
+ "tier": "A",
+ "tier_note": "B by the scope rule (compositional, no functional-food concept, as Phenol-Explorer); candidate for the hand re-examination foreseen in the plan because every component class is a bioactive class by design and the resource carries the metabolite, kinetic and inter-individual layers that precision nutrition calls for; by the literal tier definition (bioactive constituents) it would read A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": {
+  "doi": null,
+  "note": "no journal article describes PhytoHub; Crossref (query.bibliographic), OpenAlex (title.search and abstract.search), Europe PMC (TITLE:PhytoHub, 0 hits), DataCite and re3data return no describing record; HAL holds conference records only, none with a DOI: hal-02741681 (Giacomoni F, Fillatre Y, Rothwell J et al., PhytoHub version 1.0: a food metabolome database dedicated to dietary phytochemicals, NuGOweek 2014, communication with abstract), hal-01607427 (Bento da Silva A et al., PhytoHub V1.4: a new release for the online database dedicated to food phytochemicals and their human metabolites, FBHC 2016, poster), hal-01697081 (Giacomoni F et al., PhytoHub, an online platform to gather expert knowledge on polyphenols and other dietary phytochemicals, ICPH 2017, poster), hal-04793068 (Achour M, Giacomoni F et al., New developments for the database PhytoHub 2.0 on plant food bioactives: health effects and analytics for metabolomics, FBHC2023 held June 2022, communication; OpenAlex W4404681225); cite the website https://phytohub.eu/ (Version 1.4) with the access attempt of 2026-11-30 (HTTP 522) and the Internet Archive capture of 2026-10-11, plus the HAL record of choice",
+  "verified": "HAL API api.archives-ouvertes.fr/search/?q=PhytoHub fetched 2026-11-30 (13 records, 9 with PhytoHub in the title); OpenAlex works/W4404681225 fetched 2026-11-30 resolves to hal-04793068"
+ },
+ "stated_counts": {
+  "landing page, archived 2026-10-11": "around 1,200 polyphenols, terpenoids, alkaloids and other plant secondary metabolites in more than 350 foods, with more than 560 human or animal metabolites",
+  "about page, archived 2026-08-08": "more than 385 compounds and more than 420 precursor-metabolite relations added in 2016 (Bento da Silva); data compiled from more than 20 databases",
+  "HAL hal-01266525, 2015": "PhytoHub 1.0 held the 240 most consumed terpenes and all their known human metabolites",
+  "Internet Archive CDX, 2026-11-30": "2,485 distinct /entries pages and 1,255 distinct /biotransformations pages captured, biotransformation ids up to 2,693"
+ },
+ "retrieval_note": "retrieved by the 2026-10-10 sweep: six HAL conference records with PhytoHub in the title are in oa_raw.json (matched through the OpenAlex title and abstract queries such as phytochemical database and food metabolite database) and PhytoHub is a candidate in build.py with doi None and journal None; Europe PMC TITLE:PhytoHub gives 0 because no journal article exists; it was dropped at the verification stage for lacking a describing publication with a DOI, not for failing the inclusion criterion",
+ "sentence": "PhytoHub holds one record per dietary phytochemical or metabolite, curated from the literature by a network of experts and aggregated from FooDB, Phenol-Explorer and spectral libraries, with food sources recorded as presence with a citation and a metabolism layer that links each precursor to its human and gut microbial metabolites with kinetic measurements and inter-individual variation, a layer no other resource here provides~\\cite{db_phytohub}.",
+ "probe": [
+  {
+   "date": "2026-11-30T04:20:59Z",
+   "url": "https://phytohub.eu/",
+   "status": "522",
+   "final_url": "https://phytohub.eu/",
+   "note": "PhytoHub landing (2nd request)"
+  },
+  {
+   "date": "2026-11-30T04:21:20Z",
+   "url": "http://phytohub.eu/",
+   "status": "522",
+   "final_url": "https://phytohub.eu/",
+   "note": "PhytoHub landing plain http"
+  },
+  {
+   "date": "2026-11-30T04:21:41Z",
+   "url": "https://www.phytohub.eu/",
+   "status": "522",
+   "final_url": "https://www.phytohub.eu/",
+   "note": "PhytoHub www host"
+  },
+  {
+   "date": "2026-11-30T04:22:01Z",
+   "url": "https://phytohub.eu/robots.txt",
+   "status": "200",
+   "final_url": "https://phytohub.eu/robots.txt",
+   "note": "PhytoHub robots.txt"
+  },
+  {
+   "date": "2026-11-30T04:22:21Z",
+   "url": "https://phytohub.eu/entries",
+   "status": "522",
+   "final_url": "https://phytohub.eu/entries",
+   "note": "PhytoHub entries listing (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:22:41Z",
+   "url": "https://phytohub.eu/statistics",
+   "status": "522",
+   "final_url": "https://phytohub.eu/statistics",
+   "note": "PhytoHub statistics (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:23:02Z",
+   "url": "https://phytohub.eu/downloads",
+   "status": "522",
+   "final_url": "https://phytohub.eu/downloads",
+   "note": "PhytoHub downloads (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:27:16Z",
+   "url": "https://web.archive.org/web/20261011214611id_/https://phytohub.eu/",
+   "status": "200",
+   "final_url": "https://web.archive.org/web/20261011214611id_/https://phytohub.eu/",
+   "note": "Internet Archive capture of phytohub.eu landing, 2026-10-11"
+  },
+  {
+   "date": "2026-11-30T04:27:17Z",
+   "url": "https://web.archive.org/web/20261012054306id_/https://phytohub.eu/entries",
+   "status": "200",
+   "final_url": "https://web.archive.org/web/20261012054306id_/https://phytohub.eu/entries",
+   "note": "Internet Archive capture of /entries, 2026-10-12"
+  },
+  {
+   "date": "2026-11-30T04:27:19Z",
+   "url": "https://web.archive.org/web/20260808190624id_/https://phytohub.eu/about",
+   "status": "200",
+   "final_url": "https://web.archive.org/web/20260808190624id_/https://phytohub.eu/about",
+   "note": "Internet Archive capture of /about, 2026-08-08"
+  },
+  {
+   "date": "2026-11-30T04:34:41Z",
+   "url": "http://web.archive.org/web/20260808184858id_/https://phytohub.eu/food_sources",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260808184858id_/https://phytohub.eu/food_sources",
+   "note": "Internet Archive capture of /food_sources"
+  },
+  {
+   "date": "2026-11-30T04:34:42Z",
+   "url": "http://web.archive.org/web/20260814191639id_/https://phytohub.eu/entries/PHUB000001",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260814191639id_/https://phytohub.eu/entries/PHUB000001",
+   "note": "Internet Archive capture of /entries/PHUB000001"
+  },
+  {
+   "date": "2026-11-30T04:34:44Z",
+   "url": "http://web.archive.org/web/20210620034224id_/https://phytohub.eu/entries/PHUB000455",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20210620034224id_/https://phytohub.eu/entries/PHUB000455",
+   "note": "Internet Archive capture of /entries/PHUB000455"
+  },
+  {
+   "date": "2026-11-30T04:34:48Z",
+   "url": "http://web.archive.org/web/20260114123321id_/https://phytohub.eu/biotransformations/1018",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260114123321id_/https://phytohub.eu/biotransformations/1018",
+   "note": "Internet Archive capture of /biotransformations/1018"
+  },
+  {
+   "date": "2026-11-30T04:34:50Z",
+   "url": "http://web.archive.org/web/20260114134200id_/https://phytohub.eu/biotransformations/1018/intervention_studies",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260114134200id_/https://phytohub.eu/biotransformations/1018/intervention_studies",
+   "note": "Internet Archive capture of /biotransformations/1018/intervention_studies"
+  },
+  {
+   "date": "2026-11-30T04:34:52Z",
+   "url": "http://web.archive.org/web/20251217005726id_/https://phytohub.eu/entry_food_sources/1",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20251217005726id_/https://phytohub.eu/entry_food_sources/1",
+   "note": "Internet Archive capture of /entry_food_sources/1"
+  },
+  {
+   "date": "2026-11-30T04:34:54Z",
+   "url": "http://web.archive.org/web/20260215074348id_/https://phytohub.eu/biomarkers/1",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260215074348id_/https://phytohub.eu/biomarkers/1",
+   "note": "Internet Archive capture of /biomarkers/1"
+  },
+  {
+   "date": "2026-11-30T04:34:56Z",
+   "url": "http://web.archive.org/web/20260411211119id_/https://phytohub.eu/contact",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260411211119id_/https://phytohub.eu/contact",
+   "note": "Internet Archive capture of /contact"
+  },
+  {
+   "date": "2026-11-30T04:34:59Z",
+   "url": "http://web.archive.org/web/20260809010637id_/https://phytohub.eu/search/foods",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260809010637id_/https://phytohub.eu/search/foods",
+   "note": "Internet Archive capture of /search/foods"
+  },
+  {
+   "date": "2026-11-30T04:38:30Z",
+   "url": "http://web.archive.org/web/20260115234946id_/https://phytohub.eu/food_sources/149",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260115234946id_/https://phytohub.eu/food_sources/149",
+   "note": "Internet Archive capture of /food_sources/149"
+  },
+  {
+   "date": "2026-11-30T04:38:33Z",
+   "url": "http://web.archive.org/web/20260410084815id_/https://phytohub.eu/food_sources/131",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260410084815id_/https://phytohub.eu/food_sources/131",
+   "note": "Internet Archive capture of /food_sources/131"
+  },
+  {
+   "date": "2026-11-30T04:39:45Z",
+   "url": "http://web.archive.org/web/20260808190404id_/https://phytohub.eu/entries/PHUB000702",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260808190404id_/https://phytohub.eu/entries/PHUB000702",
+   "note": "Internet Archive capture of /entries/PHUB000702"
+  },
+  {
+   "date": "2026-11-30T04:39:47Z",
+   "url": "http://web.archive.org/web/20260410115044id_/https://phytohub.eu/entries/PHUB001391",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260410115044id_/https://phytohub.eu/entries/PHUB001391",
+   "note": "Internet Archive capture of /entries/PHUB001391"
+  },
+  {
+   "date": "2026-11-30T04:39:49Z",
+   "url": "http://web.archive.org/web/20260812155159id_/https://phytohub.eu/entries/PHUB001774",
+   "status": "200",
+   "final_url": "http://web.archive.org/web/20260812155159id_/https://phytohub.eu/entries/PHUB001774",
+   "note": "Internet Archive capture of /entries/PHUB001774"
+  }
+ ],
+ "added_at_revision": true,
+ "route_cell": "Query",
+ "outcome_cell": "522"
+}

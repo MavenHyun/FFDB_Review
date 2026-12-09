@@ -1,0 +1,48 @@
+{
+ "key": "ai4fooddb",
+ "name": "AI4FoodDB",
+ "type": "Exposure",
+ "year": "2023",
+ "scope": "includes plain foods",
+ "food_row": "dish",
+ "food_id": "name only",
+ "components": [
+  "none"
+ ],
+ "amounts": "not applicable",
+ "units": "clinical units (10^3/µL, g/dL, %, mmol/mol, mg/dL, µmol/L, UI/mL, µg/mL); kcal; kg; cm",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "biomarkers",
+  "populations"
+ ],
+ "assoc": [
+  "none"
+ ],
+ "edge": [
+  "nothing"
+ ],
+ "source": [
+  "wet-lab"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download; GitHub",
+ "live_status": "HTTP/2 200 https://github.com/AI4Food/AI4FoodDB (2026-11-05)",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "CC BY-NC-ND 4.0 (LICENSE.md; research-only clause in README)",
+ "foods_n": "?",
+ "foods_how": "? (food images with category labels; no food list)",
+ "cmp_n": "not applicable",
+ "cmp_how": "?",
+ "assoc_n": "not applicable",
+ "assoc_how": "?",
+ "pub_n": "not applicable",
+ "pub_how": "?",
+ "confidence": "medium",
+ "adopted_from": "01 (zip audit: 100 participants exact); repo sample holds 1"
+}

@@ -1,0 +1,82 @@
+{
+ "key": "foodb",
+ "name": "FooDB",
+ "type": "Composition",
+ "year": "?",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "NCBI taxon (ncbi_taxonomy_id in Food.csv of the 2020-04-07 release, 619 of 992 foods)",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "phytosterols",
+  "glucosinolates",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "organosulfur",
+  "vitamins / minerals"
+ ],
+ "amounts": "mixed",
+ "units": "mg/100 g; source-specific original units",
+ "cmp_ids": [
+  "PubChem",
+  "ChEBI",
+  "ChEMBL",
+  "InChIKey",
+  "SMILES",
+  "CAS"
+ ],
+ "entities": [
+  "nutrients",
+  "proteins",
+  "pathways",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "compound – targets – gene / protein",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "curated from literature",
+  "computationally predicted"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP/2 403 (2026-11-05, https://foodb.ca/; same 403 for inspector 01 and our October fetch; site works from a browser per inspector 02)",
+ "formats": [
+  "CSV/TSV",
+  "JSON",
+  "SQL"
+ ],
+ "licence": "CC BY-NC 4.0 (per both inspectors; not verifiable from this host)",
+ "foods_n": "2001",
+ "foods_how": "stated (Browse Foods pagination 2026-11-03, inspector 02; 01's 9,461 from Vos 2025 rejected)",
+ "cmp_n": "84237",
+ "cmp_how": "stated (compounds listing \"of 84237 in total\", 2026-11-08)",
+ "assoc_n": "approx. 5100000",
+ "assoc_how": "exact (5,145,532 rows in Content.csv of the 2020-04-07 release, 4,330,963 distinct food-compound pairs; approximate by author decision 2026-11-09)",
+ "pub_n": "?",
+ "pub_how": "?",
+ "confidence": "low",
+ "adopted_from": "02",
+ "validation_20261109": [
+  "food id, classes, ChEMBL, proteins and pathways, C-T, evidence and negatives, compounds and association counts from the 2020-04-07 CSV release and the site; validator 2026-11-08 (Table2_3_최종_20261109.xlsx); not re-checkable here (site answers 403)"
+ ],
+ "bioavail": "?",
+ "food_types": "whole foods; fermented; packaged products; medicinal plants; animal or marine",
+ "version": "UI FooDB1.0; FDB000004 updated2026-09-19; bulk Pre-release1.0 April7 2020; spectra October13 2022",
+ "tier": "A",
+ "route_cell": "Bulk",
+ "outcome_cell": "blocked",
+ "live_status_20261130": "blocked by bot protection (403, Cloudflare challenge page)"
+}

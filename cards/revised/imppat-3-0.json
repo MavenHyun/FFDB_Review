@@ -1,0 +1,71 @@
+{
+ "key": "imppat-3-0",
+ "name": "IMPPAT 3.0",
+ "type": "Assertion store",
+ "year": "2026",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "plant part",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "phytosterols",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "organosulfur"
+ ],
+ "amounts": "presence only",
+ "units": "none for plant-compound; bioactivity potencies mostly nM (also ug, ppm, ug/ml, %, uM) as pipe-joined strings with operators",
+ "cmp_ids": [
+  "PubChem",
+  "ChEMBL",
+  "ChEBI",
+  "InChIKey",
+  "SMILES"
+ ],
+ "entities": [
+  "plants",
+  "genes",
+  "proteins",
+  "diseases"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "compound – targets – gene / protein",
+  "food or compound – associated with – disease"
+ ],
+ "edge": [
+  "nothing"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP/2 200 (2026-11-05, https://cb.imsc.res.in/imppat/)",
+ "formats": [
+  "CSV/TSV",
+  "SDF"
+ ],
+ "licence": "CC BY-NC-ND 4.0 (data, per site as read by both inspectors); MIT (code repo)",
+ "foods_n": "4154",
+ "foods_how": "exact (Plant_Information_IMPPAT.tsv; 4,133 with >=1 phytochemical)",
+ "cmp_n": "18314",
+ "cmp_how": "exact (Chemical_Information_IMPPAT_Phytochemicals.tsv)",
+ "assoc_n": "130531",
+ "assoc_how": "exact (distinct plant x compound pairs over 196,220 plant x part x compound rows; other layers: 94,261 plant-use rows/63,737 pairs, 38,842 compound-gene, 31,812 compound-protein; site states 252,463 KG relations)",
+ "pub_n": "none",
+ "pub_how": "exact (no publication entity or per-record citation in the data)",
+ "confidence": "high",
+ "adopted_from": "ours",
+ "bioavail": "partial (predicted ADMET, website only)",
+ "food_types": "medicinal plants",
+ "version": "v3.0; home/footer/batch release30Sep2026, Statistics prose5Sep2026 — unresolved displayed-date difference",
+ "tier": "A",
+ "route_cell": "Bulk",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: documented-bulk 200; documented-repo 200; github-api 200]"
+}

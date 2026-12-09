@@ -1,0 +1,37 @@
+# PhInd — verified card
+
+- type: Composition (audit prior kept; polyphenol content values of agri-food by-products)
+- scope stance: compositional, no functional-food concept (raw material is plant by-product and waste — peel, pomace, seed, press cake — characterised by extraction condition; no food product, dose or health concept)
+- food row granularity: plant part (one entry = plant source × by-product fraction × pre-treatment × extraction condition; 690 such entries; inspector 02's export shows 322 raw Latin-name strings and 212 common-name strings behind them)
+- food identifier: name only (Latin name + common name columns; both students)
+- component classes: polyphenols (individual HPLC/UHPLC-quantified phenolics plus total phenolics; paper inclusion criterion)
+- amounts: quantified (HPLC/UHPLC content per compound; spectrophotometric total phenolics)
+- units: mg/100 g DM, mg/g, mg/g extract (HPLC total phenolics); mg GAE/g extract, mg GAE/mL (spectrophotometric total phenolics); individual-compound content columns have no dedicated unit column (inspector 02 from the export's 42 headers; inspector 01 "mg/100 g DM; source-dependent"); moisture and particle size in the source paper's units (paper)
+- compound identifiers: none (compound names only; no PubChem/CAS/InChIKey column reported by either inspector or the paper)
+- other entities: plants, publications (DOI + year per entry; paper §"Details")
+- associations: food – contains – compound; assertion – cited in – publication (each entry carries the source DOI)
+- edge qualifiers: amount, citation (plus extraction/pre-treatment conditions as entry-level context)
+- source of records: curated from literature (peer-reviewed papers 2015–2021 reporting HPLC/UHPLC quantification; inspector 02's "wet-lab" describes the origin of the values, not the resource's method)
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: no (not a concept for composition values)
+- access: bulk download — the search page exports results as XLSX; inspector 02 obtained one export covering all 690 entry IDs (855,676 bytes), inspector 01 a per-entry export (ID 2016-077, 9,400 bytes). The paper describes "downloading Excel files and graphs" from search results. Live probe 2026-11-05 on `https://phind.uns.ac.rs/`: `HTTP/1.1 200 OK` (our October probe failed to connect — host was intermittently unreachable, now up)
+- formats: XLSX
+- licence: not stated (article CC BY 4.0 is the paper's licence, not the database's — both students agree)
+- counts:
+  - foods: 690 entries (stated; paper abstract and Discussion "only 690 entries in total"; inspector 02 counted 690 condition IDs in the full export, a count not reproduced here because the export is not held). Entries are source×part×condition records, not foods; distinct taxa ≈322 raw Latin-name strings (inspector 02, unnormalised).
+  - compounds: 1,866 raw component-name strings (inspector 02's export count, unnormalised, across 7,524 named cells; not reproduced here). Paper gives no compound total.
+  - associations: >6,000 composition data (stated; paper); inspector 02's export: 7,313 unique entry×component pairs over 7,524 named cells (not reproduced). Adopted: >6,000 stated, with 7,313 recorded as 02's export count.
+  - publications: >450 (stated; paper); inspector 02's export: 428 distinct raw DOI strings (not reproduced). The 428 < 450 gap is unexplained (duplicated DOIs with formatting variants, or entries without DOI).
+- disagreements resolved:
+  - access: 01=web search only | 02=bulk download → adopted bulk download (full-result XLSX export; 01 itself downloaded an export but had no form option for "search + export")
+  - foods coverage: 01=whole foods | 02=fermented → adopted neither as stated; the unit is plant by-products (closest form tick: whole foods — plant material)
+  - cmp_ids: 01=unverified | 02=blank → adopted none (no identifier column in the export headers)
+  - source: 01=curated | 02=wet-lab, curated → adopted curated from literature
+  - ev_field: 01=? | 02=no → adopted no
+  - s_foods: 01=blank | 02=690 exact → adopted 690 (paper-stated; 02's exact count agrees)
+  - s_cmp: 01=blank | 02=1,866 raw strings exact → recorded as 02's export count; no normalised compound total exists
+  - s_assoc: 01=>6,000 stated | 02=7,313 exact → adopted >6,000 stated, 7,313 recorded
+  - s_pub: 01=>450 stated | 02=428 exact → adopted >450 stated, 428 recorded; discrepancy noted
+  - version: 01=2024, unverified | 02=site footer 2026, source years 2015–2021, no release date → adopted: no versioning; content window 2015–2021
+- confidence: medium
+- notes: We hold no PhInd file; inspector 02's "exact" counts come from an export we could not re-run (no scraping, single probe rule), so they are recorded as that inspector's counts rather than adopted as exact. The database has no compound identifiers, no release version and no declared licence, which limits reuse despite the export route. The host was unreachable from this network in October and reachable on 2026-11-05 — availability is intermittent.

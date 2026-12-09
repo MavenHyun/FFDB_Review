@@ -1,0 +1,193 @@
+{
+ "key": "usda-expanded-flavonoid-db-1-1",
+ "name": "USDA Expanded Flavonoid Database for the Assessment of Dietary Intakes, Release 1.1",
+ "type": "Composition",
+ "year": "2015",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "FDC (NDB number of SR22; 2,590 of 2,926 resolve in SR Legacy, none temporary, 336 retired SR numbers)",
+ "components": [
+  "polyphenols"
+ ],
+ "amounts": "quantified",
+ "units": "mg/100 g edible portion, fresh weight",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "computationally predicted"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP 200 (2026-11-30, https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/); FDB-EXP_R01-1.accdb timed out at the 30 s probe limit with 11.7 of 17.2 MB received, then HTTP 200, 17,231,872 bytes with a 300 s limit (2026-11-30)",
+ "formats": [
+  "Access (.accdb)"
+ ],
+ "licence": "CC0 1.0 Universal on the Ag Data Commons record 10.15482/USDA.ADC/1324677 (Figshare API, 2026-11-30); no license statement on the ARS page or in the documentation PDF",
+ "foods_n": "2926",
+ "foods_how": "exact (distinct NDB_No in FLAV_DAT, FDB-EXP_R01-1.accdb, 2026-11-30; equals the stated 2,926; FOOD_DES did not parse; the Release 1 file holds 2,927)",
+ "cmp_n": "29",
+ "cmp_how": "exact (NUTR_DEF rows, FDB-EXP_R01-1.accdb, 2026-11-30; the 26 flavonoids of the flavonoid database plus daidzein, genistein and glycitein)",
+ "assoc_n": "84854",
+ "assoc_how": "exact (FLAV_DAT rows = 2,926 foods x 29 compounds, FDB-EXP_R01-1.accdb, 2026-11-30; 2,663 analytical, 20,451 calculated or imputed, 61,740 assumed zero by source code; the documentation states 87,780 values)",
+ "pub_n": "0",
+ "pub_how": "exact (no sources table; the documentation names the flavonoid and isoflavone selected-foods databases and Phenol-Explorer release 2 as the sources)",
+ "confidence": "high",
+ "adopted_from": "revision inspection of the held files (one annotator)",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "fortified or enriched",
+  "supplements",
+  "packaged products",
+  "dishes",
+  "animal or marine",
+  "algae or fungi"
+ ],
+ "version": "Release 1.1 (December 2015); Release 1 September 2014",
+ "bioavail": "partial (values for cooked and processed foods were derived from raw forms with fixed retention factors of 85 percent for flavonols, flavan-3-ols, flavanones and flavones and 50 percent for anthocyanidins, flagged by derivation code BFSY on 1,214 values; no metabolite, ADME or inter-individual data)",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:17:53Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/",
+   "status": "200",
+   "note": "MAFCL landing page"
+  },
+  {
+   "date": "2026-11-30T04:17:55Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/",
+   "status": "200",
+   "note": "MAFCL flavonoids page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:17:56Z",
+   "url": "https://fdc.nal.usda.gov/download-datasets",
+   "status": "200",
+   "note": "FDC download page"
+  },
+  {
+   "date": "2026-11-30T04:17:58Z",
+   "url": "https://data.nal.usda.gov/",
+   "status": "200",
+   "note": "Ag Data Commons old host -> final URL https://www.nal.usda.gov/services/agdatacommons"
+  },
+  {
+   "date": "2026-11-30T04:18:02Z",
+   "url": "https://agdatacommons.nal.usda.gov/",
+   "status": "202",
+   "note": "Ag Data Commons new host"
+  },
+  {
+   "date": "2026-11-30T04:18:56Z",
+   "url": "https://agdatacommons.nal.usda.gov/search?q=flavonoid%20content%20selected%20foods",
+   "status": "202",
+   "note": "ADC search page"
+  },
+  {
+   "date": "2026-11-30T04:20:15Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-resources/",
+   "status": "200",
+   "note": "MAFCL Database Resources page"
+  },
+  {
+   "date": "2026-11-30T04:20:17Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavones/",
+   "status": "404",
+   "note": "MAFCL isoflavones page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:19Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidins/",
+   "status": "404",
+   "note": "MAFCL proanthocyanidins page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:20Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/special-interest-databases/",
+   "status": "404",
+   "note": "MAFCL special-interest page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:36Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP_R01-1_Doc.pdf",
+   "status": "200",
+   "note": "Expanded Flavonoid 1.1 documentation PDF"
+  },
+  {
+   "date": "2026-11-30T04:20:38Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP_R01-1.accdb",
+   "status": "timeout (curl 28)",
+   "note": "Expanded Flavonoid 1.1 Access database"
+  },
+  {
+   "date": "2026-11-30T04:21:08Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP.pdf",
+   "status": "200",
+   "note": "Expanded Flavonoid 1.0 documentation PDF"
+  },
+  {
+   "date": "2026-11-30T04:21:10Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP.accdb",
+   "status": "200",
+   "note": "Expanded Flavonoid 1.0 Access database"
+  },
+  {
+   "date": "2026-11-30T04:22:31Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavone/",
+   "status": "200",
+   "note": "MAFCL Isoflavones page"
+  },
+  {
+   "date": "2026-11-30T04:22:32Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidin/",
+   "status": "200",
+   "note": "MAFCL Pro-anthocyanidins page"
+  },
+  {
+   "date": "2026-11-30T04:22:33Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP_R01-1.accdb",
+   "status": "200",
+   "note": "Expanded Flavonoid 1.1 Access database, re-download with --max-time 300 after the 30 s probe cut the 17.2 MB transfer short"
+  },
+  {
+   "date": "2026-11-30T04:34:45Z",
+   "url": "http://www.ars.usda.gov/nutrientdata/flav",
+   "status": "200",
+   "note": "legacy NDL address cited in the 3.3 and PA 2.1 documentation -> final URL https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-appli"
+  },
+  {
+   "date": "2026-11-30T04:34:49Z",
+   "url": "https://data.nal.usda.gov/dataset/usda-database-isoflavone-content-selected-foods-release-21-november-2015",
+   "status": "202",
+   "note": "DataCite URL of the isoflavone 2.1 dataset DOI (old ADC host) -> final URL https://agdatacommons.nal.usda.gov/articles/USDA_Database_for_the_Isoflavone_Content_of_Selected_Foods_Release_2_0/25060"
+  },
+  {
+   "date": "2026-11-30T04:34:53Z",
+   "url": "https://agdatacommons.nal.usda.gov/articles/dataset/USDA_Database_for_the_Flavonoid_Content_of_Selected_Foods_Release_3_1_May_2014_/24659802",
+   "status": "202",
+   "note": "ADC landing page of the flavonoid 3.3 record"
+  },
+  {
+   "date": "2026-11-30T04:36:35Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/glucosinolates/",
+   "status": "200",
+   "note": "MAFCL Glucosinolates page (neighboring special-interest database, not among the resources suggested to us)"
+  }
+ ],
+ "dataset_doi": "10.15482/USDA.ADC/1324677 (DataCite verified 2026-11-30; Release 1 of September 2014 is 10.15482/USDA.ADC/1209672)",
+ "describing_paper": "Bhagwat S, Haytowitz DB, Wasswa-Kintu SI, Pehrsson PR. Process of formulating USDA's Expanded Flavonoid Database for the Assessment of Dietary intakes: a new tool for epidemiological research. Br J Nutr 2015;114(3):472-480, 10.1017/S0007114515001580 (Crossref verified 2026-11-30). Application paper: Sebastian RS et al. 2015, A new database facilitates characterization of flavonoid intake, sources, and positive associations with diet quality among US adults, J Nutr 145(6):1239-1248, 10.3945/jn.115.213025 (Crossref verified). Documentation report: Bhagwat S, Haytowitz DB, Wasswa-Kintu S. 2015, Release 1.1 Documentation and User Guide, https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/FDB-EXP_R01-1_Doc.pdf",
+ "retrieval_20261010": "Retrieved but not carried forward. The Europe PMC query (TITLE:flavonoid AND TITLE:database) of the 2026-10-10 sweep returned Bhagwat et al. 2015 (10.1017/S0007114515001580) and Sebastian et al. 2015 (10.3945/jn.115.213025) on its first page (survey/search_2026-10-10/epmc_raw.json), and the OpenAlex sweep returned the 2024 review of the USDA and NIH-ODS special-interest databases (Heydorn et al., 10.1016/j.cdnut.2024.102872, oa_raw.json), but none of these titles entered the title-screening lists t1 to t3. The selected-foods releases themselves have no journal article, only documentation reports and Ag Data Commons dataset records whose titles carry the compound class and the word Database but none of the sweep's functional food, bioactive or phytochemical terms. The describing paper itself was therefore in the raw hits of the sweep and was lost at title screening.",
+ "description_sentence": "The USDA Expanded Flavonoid Database holds one value for each of 29 flavonoids in each of 2,926 foods of the Standard Reference subset behind the national dietary survey, taking analytical values from the two selected-foods databases and filling the rest by rule-based estimation or assumed zeros, and it is the only composition resource here in which every value carries a source code and a derivation code that state whether it was measured, calculated or assumed.",
+ "added_at_revision": true
+}

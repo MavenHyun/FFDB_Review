@@ -1,0 +1,34 @@
+# K-FIND / 식품영양성분 통합 DB (MFDS) — verified card
+
+- type: Composition (audit prior confirmed; a national nutrient-composition table integrating MFDS, RDA and MOF data)
+- scope stance: compositional, no functional-food concept (raw foods, processed foods, dishes and a 건강기능식품 (health functional food / supplement) category are all plain nutrient tables; no claims or evidence layer)
+- food row granularity: mixed — generic food for raw foods and dishes, branded product for manufacturer-specific processed foods (316,734 of the 345,511 rows are processed products carrying a manufacturer field)
+- food identifier: none of the form's vocabularies — an internal 17-digit national food code plus name and category
+- component classes: vitamins/minerals, fatty acids, fibre, carotenoids (β-carotene, retinol/µg RAE); plus energy, macronutrients, sugars, cholesterol, sodium (the 24-component standard set in the integrated file; 141 components in the wider K-FIND DB)
+- amounts: quantified
+- units: kcal, g, mg, µg, µg RAE per 100 g for foods and dishes; supplements and some processed foods are expressed per serving or per package (inspector 02 saw a 415 mg serving basis and a 24.9 g package); reference-value % also shown — bases differ and must not be merged silently
+- compound identifiers: none
+- other entities: nutrients only
+- associations: food – contains – compound (a wide table: nutrient columns per food row; no relation table)
+- edge qualifiers: amount
+- source of records: aggregated from other databases (MFDS, Rural Development Administration, Ministry of Oceans and Fisheries, and other agencies, merged under a common provision standard); the agency data are wet-lab analyses and, for processed products, manufacturer declarations (the latter not verified here)
+- evidence-type field: no (not applicable)
+- negative results recorded: no (a blank cell is missing, not zero — both inspectors note this)
+- access: bulk download (per-category XLSX exports from the K-FIND site, which inspector 02 downloaded and opened; data.go.kr standard dataset 15100064 in CSV/XLS/XML/JSON/RDF, capped at 50,000 rows per grid download per inspector 01) plus API key required for the full Open API pull (free registration; catalog note and our measurement doc). Live probe of https://various.foodsafetykorea.go.kr/nutrient/ on 2026-11-05: HTTP/1.1 200 OK
+- formats: XLSX (verified by inspector 02's files); CSV/TSV, JSON (stated for the data.go.kr standard dataset by inspector 01; not opened by anyone)
+- licence: not stated per dataset — MFDS public-works copyright policy requires attribution and prior consultation for unmarked material (inspector 02); data.go.kr terms apply, KOGL type unverified (inspector 01)
+- counts:
+  - foods 345,511 (stated; K-FIND "수록된 DB 통계" page: processed 316,734 / dishes 19,617 / supplements 5,556 / raw 3,604 — inspector 02; inspector 01 cites the same total from dbChart.do). A second site table ("구축에 사용된 자료원", dated 2026-10-27) gives 351,715 — scope/version difference unresolved. Adopted 345,511 as the figure on the current statistics page.
+  - compounds 141 nutrient components (stated; statistics page per inspector 01); the source-coverage table lists 152 de-duplicated component names across 574 summed source components (inspector 02). Adopted 141 with 152 recorded; neither is a bioactive-compound count.
+  - associations ? (wide table; nutrient cells not counted by anyone — would be foods × 24 at most)
+  - publications not applicable (sources are agencies, not papers)
+- disagreements resolved:
+  - access: 01=bulk download | 02=web search only → adopted bulk download + API key required (02 itself downloaded XLSX exports, so "web search only" is wrong; the full set needs the keyed API)
+  - formats: 01=XLSX, JSON, CSV | 02=XLSX → adopted XLSX verified, CSV/JSON stated
+  - foods ticked: 01=whole, packaged, dishes, animal/marine | 02=adds fermented, supplements, algae/fungi → adopted 02 (the supplement category is explicit in the statistics; fermented foods and seaweed are standard Korean table entries)
+  - units: 01=per 100 g only | 02=per 100 g, per serving, per package → adopted 02 with the warning about bases
+  - source: 01=aggregated | 02=aggregated + wet-lab → adopted both
+  - neg: 01=no | 02=? → adopted no (not applicable)
+  - foods count: 01=345,511 cited in cmd only | 02=345,511 with breakdown and the 351,715 variant → adopted 02's record
+- confidence: medium (no file held by us; counts are site statements; both inspectors looked at the live site in the same week)
+- notes: No paper; the site is the only source. The statistics page and the source-coverage page disagree (345,511 vs 351,715) and the 76th update was posted 2026-11-02, so any quoted figure needs a date. This is a nutrient table, not a functional-food resource — it carries no bioactive beyond carotenoids and fatty acids and no compound identifiers.

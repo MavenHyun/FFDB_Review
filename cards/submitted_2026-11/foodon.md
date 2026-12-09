@@ -1,0 +1,34 @@
+# FoodOn — verified card
+- type: Ontology
+- scope stance: includes plain foods (a food vocabulary: raw, processed, fermented, fortified, dishes, supplements all appear as classes; no functional-food or health concept)
+- food row granularity: ontology class
+- food identifier: FoodOn (FOODON_ IRIs; FoodEx2 mapping exists as annotation only)
+- component classes: polyphenols, carotenoids, fatty acids, phytosterols, glucosinolates, alkaloids, terpenoids, organosulfur, fibre / β-glucan, peptides, vitamins / minerals — present ONLY as imported ChEBI (1,736) and CDNO (1,144) vocabulary classes (e.g. CHEBI_15600 catechin, CHEBI_15948 lycopene, CHEBI_24279 glucosinolate, CHEBI_15443 inulin); not as per-food composition. No live strains / postbiotics as components (18 food-microbe taxa such as Lactobacillus acidophilus appear as NCBITaxon classes).
+- amounts: not applicable (a few axioms assert ingredients; nothing is quantified)
+- units: none (one category-threshold label "i.u. vitamin A per gram" found by inspector 02 is a class label, not data)
+- compound identifiers: ChEBI (imported class IRIs)
+- other entities: nutrients (CDNO 1,144 classes), plants (NCBITaxon 5,284 classes, majority plants/animals), microbes (NCBITaxon, ≥18 fermentation taxa), populations (HANCESTRO 562 classes, imported but peripheral)
+- associations: food – contains – compound (only as `has ingredient` 158 / `has defining ingredient` 364 restriction axioms; 32 distinct ChEBI fillers); dominant relations are is_a (37,068 named subClassOf edges), `in taxon` (4,004), `derives from` (3,997). No targets / disease / drug / metabolite / microbe-host / publication edges.
+- edge qualifiers: nothing
+- source of records: curated from literature (consortium curation, GitHub term requests), aggregated from other databases (LanguaL, FDA SIREN, EuroFIR/USDA schemes, 20+ OBO imports)
+- evidence-type field: no
+- negative results recorded: no
+- access: GitHub + bulk download (github.com/FoodOntology/foodon; OBO PURL); live probe http://foodon.org → HTTP/1.1 301 Moved Permanently (2026-11-05; redirect not followed); GitHub 200 on 2026-11-04 (reading card)
+- formats: OWL/RDF, CSV/TSV (synonyms TSV)
+- licence: CC BY 4.0 (`dcterms:license https://creativecommons.org/licenses/by/4.0/` in the OWL header of release 2026-09-20). Our DATASETS.md said "CC-BY 3.0" — stale; the file says 4.0.
+- counts:
+  - classes: **40,107 named classes** (exact; `grep -o '<owl:Class rdf:about=' | sort -u` on held foodon.owl, versionIRI 2026-09-20). Native vs imported: 29,255 FOODON_ (of which 571 deprecated → 28,684 active; matches inspector 01's 28,684) + 10,852 imported (NCBITaxon 5,284; CHEBI 1,736; CDNO 1,144; HANCESTRO 562; AfPO 391; GAZ 341; PATO 235; PO 215; UBERON 204; ENVO 198; FAO 112; UO 96; ONS 86; others <50). `grep -c "<owl:Class"` gives 45,594 (anonymous restrictions) — do not use. Food-ish subtree by asserted named subClassOf: 'food material' FOODON_00002403 11,047 descendants (10,285 native, non-deprecated); 'agency food product type' 5,727; 'food product' FOODON_00001002 2,895. Inspector 01: 12,361 "food product descendants" (rdflib, exact, root/closure not reproducible from the note). Inspector 02: ">9,600 generic food product categories" (stated, homepage). Paper (2018): 9,445 product-type classes, ">27,000 classes" — founding figures, out of date. Adopted: 40,107 named / 29,255 native.
+  - compounds: 1,736 imported ChEBI classes (exact; vocabulary, not food content). Students: 01 ?, 02 ?.
+  - associations: 37,068 named rdfs:subClassOf edges (exact; my count on the held file; inspector 01's 34,510 via rdflib differs, probably excludes deprecated/imported edges) + ~11,000 restriction axioms. Adopted 37,068 is_a edges; note these are taxonomy edges, not food–compound facts.
+  - publications: ? (37,202 `hasDbXref` annotations are cross-references, not papers)
+- disagreements resolved:
+  - components: 01=none | 02=7 classes → adopted 11 classes as imported ChEBI/CDNO vocabulary only (verified labels in held OWL); flagged as not composition
+  - amounts: 01=? | 02=presence only → adopted not applicable (158+364 ingredient axioms, no quantities)
+  - entities: 01=nutrients, plants, microbes | 02=nutrients, plants, publications → adopted nutrients, plants, microbes, populations; publications dropped (no publication entities; dbxrefs only)
+  - assoc: 01=none | 02=contains + cited-in-publication → adopted contains (weak, 522 axioms); cited-in-publication rejected
+  - s_foods: 01=12,361 exact | 02=>9,600 stated → adopted 40,107 named / 29,255 native (held file), subtree figures given
+  - s_assoc: 01=34,510 exact | 02=— → adopted 37,068 (own count), 01's number recorded
+  - ev_field/neg: 01=no/no | 02=?/? → no/no (nothing in the model)
+  - licence: 01=CC BY 4.0 | 02=CC BY4.0 → CC BY 4.0 (OWL header)
+- confidence: high
+- notes: Held release is 2026-09-20 (versionInfo carries both 2026-02-02 and 2026-09-20). foodon.org answers 301 (site moved; data route is GitHub/PURL). The paper's numbers (2018) are 7 years stale — cite it for design, cite the file for counts. Inspector 01 was closer: her restraint on components/associations reflects the ontology correctly; 02's "publications" and "cited in publication" ticks are unsupported.

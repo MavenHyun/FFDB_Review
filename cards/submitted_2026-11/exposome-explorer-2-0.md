@@ -1,0 +1,37 @@
+# Exposome-Explorer 2.0 — verified card
+
+- type: Exposure (audit prior confirmed; biomarkers of dietary and environmental exposure with biospecimen concentrations, intake correlations and cancer-risk associations)
+- scope stance: includes plain foods (intake items are generic foods and food groups — Apple, Beer, Citrus fruits, Dairy foods — and dietary compounds; no functional-food concept)
+- food row granularity: generic food (the `Intake` label in correlations.csv and metabolomic_associations.csv; foods sit in a site-side "Foods" classification tree)
+- food identifier: name only (internal `Intake ID`; no FoodOn/FoodEx2/FDC)
+- component classes: polyphenols (140 biomarker rows across flavonoid, lignan, isoflavone, phenolic classes), fatty acids (135), organosulfur (36: phenylsulfates, isothiocyanates, cysteine conjugates), carotenoids (32), alkaloids (26, mainly xanthines), vitamins/minerals (22: tocopherols, vitamin D, cobalamin, trace elements), terpenoids (16), peptides (9) — from the `Classification` column of biomarkers.csv; 613 of 1,841 rows unclassified
+- amounts: quantified — but as intake amounts and biospecimen concentrations, not food composition
+- units: intake g/day, mg/day, µg/day, servings/day, % energy; biospecimen µmol/L, nmol/L, µg/dL, mg/dL, µmol/day, ng/g, pg/g, ng/mL, µg/L, µmol/mmol creatinine; placeholder strings "percentRoot", "missing unit", "not annotated" also occur
+- compound identifiers: CAS (883/1,841), PubChem (956), ChEBI (691, bare integers), InChIKey (992), SMILES (992); also FooDB ID (580) and HMDB ID (622)
+- other entities: biomarkers (1,841), metabolites (457 microbial metabolites), microbes (free-text `Organism` and `Bacterial source` in microbial_metabolite_identifications.csv), diseases (17 cancer categories), populations (`Population`, `Subject group`, `Country`, `Cohort`, `No. of subjects`), publications (1,113); plus 313 environmental pollutants (not a form type)
+- associations: food or compound – associated with – disease (biomarker–cancer, 1,356 rows); compound – metabolised to – metabolite (substrate → microbial metabolite, 1,848 identification rows); assertion – cited in – publication (every row carries `Publication`); and intake – correlates with – biomarker (8,898 rows), which the form has no slot for
+- edge qualifiers: amount (intake and biomarker means), effect size (`Correlation value` on 8,898/8,898 rows with 95 % CI), p-value (7,811/8,898), direction (sign of r; `Significant?` Yes 4,626 / No 3,278 / Unspecified 902), evidence type (`Study design`: nested case-control 1,136, prospective cohort 110, case-cohort 110 in cancer_associations; `Experimental evidence` tiers 2–4 for microbial origin), population, citation; dose only as free-text `Intervention dose` on 42 of 415 metabolomic associations. Cancer associations carry study context but no risk estimate.
+- source of records: curated from literature
+- evidence-type field: yes (`Study design` on cancer associations and publications; `Experimental evidence` on microbial identifications)
+- negative results recorded: yes (3,278 correlations flagged `Significant? = No`; the paper states that significant and non-significant cancer associations are both recorded)
+- access: bulk download (ten CSV zips from the Downloads menu, held locally). Live probe of http://exposome-explorer.iarc.fr on 2026-11-05: HTTP/1.1 301 Moved Permanently (host alive, redirecting)
+- formats: CSV/TSV (held); SDF structure export reported by inspector 02, not held
+- licence: not stated in the files; site copyright notice per inspector 02: IARC, all rights reserved, extracts reproducible for non-commercial research with acknowledgement, substantial reproduction requires written authorisation
+- counts (all exact figures from <local>/ffdb/datasets/exposome-explorer/*.csv.zip, release 4.0 files dated 2025-10-26):
+  - foods 172 (exact; distinct `Intake` labels in correlations + metabolomic_associations that are not themselves a biomarker name — foods, food groups and nutrient-level intakes such as "Dietary fibre"; 285 intake labels in all). Inspector 02 reports 128 entries in the site's root Foods classification (stated). Adopted 172 as the measurable figure, 128 recorded.
+  - compounds 1,841 biomarkers (exact; 1,500 single, 324 combined, 12 ratio, 992 with structure); 457 microbial metabolites and 313 pollutants separately
+  - associations 12,517 across the four association tables (exact: 8,898 correlations + 1,356 cancer + 415 metabolomic + 1,848 microbial identifications); 13,676 concentration records and 3,060 reproducibility records are measurements, not associations, and the concentration table nests strata under `Parent ID`/`Depth` (7,984 depth-0 rows)
+  - publications 1,113 (exact; PMID on 1,099, DOI on 1,005)
+  - Paper (release 2.0, 2019) states 908 biomarkers, 812 publications, 185 candidate dietary biomarkers with 403 intake associations, 1,356 cancer associations from 313 publications. Inspector 01 reported the 2.0 stated figures; inspector 02 reported the 4.0 exact figures. Adopted the exact 4.0 figures, with the 2.0 statements recorded as version drift.
+- disagreements resolved:
+  - formats: 01=CSV | 02=CSV, SDF → adopted CSV verified, SDF per 02
+  - licence: 01=not verified | 02=IARC notice → adopted 02's text, marked as from the site
+  - food_row: 01=? | 02=generic food → adopted generic food (Intake labels)
+  - components: 01=polyphenols | 02=nine classes incl. phytosterols → adopted eight classes measured from `Classification`; dropped phytosterols (only cholesterol/ergosterol rows) and glucosinolates (only two isothiocyanate rows)
+  - entities: 01=biomarkers, diseases, populations, publications | 02=adds nutrients, metabolites, microbes, drugs → adopted 01 + metabolites + microbes; dropped drugs (the `Antibiotic` column is an evidence flag, not an entity) and nutrients (nutrients appear as biomarkers)
+  - assoc: 01=disease, cited | 02=adds metabolised-to → adopted 02
+  - edge: 01=citation, population, p-value, effect size | 02=adds amount, evidence type → adopted 02 plus direction and partial dose
+  - neg: 01=yes | 02=? → adopted yes (measured)
+  - counts: 01=stated 2.0 | 02=exact 4.0 → adopted exact 4.0
+- confidence: high
+- notes: Version drift — the catalog entry is the 2019 NAR paper (release 2.0) but the only obtainable data is release 4.0 (October 2025), roughly double the size. The cancer-association export has no hazard ratio, so the direction of a biomarker–cancer edge cannot be read from the file. Unit strings include placeholders ("percentRoot", "missing unit") that will break naive unit parsing.

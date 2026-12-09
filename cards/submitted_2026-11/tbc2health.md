@@ -1,0 +1,35 @@
+# TBC2health — verified card
+
+- type: Assertion store (manually curated compound–disease/phenotype relationships from tea literature, one entry per relationship with evidence and reference)
+- scope stance: evidence-gated, single commodity (tea, Camellia sinensis; only relationships with experimental support in original research papers)
+- food row granularity: generic food (five tea types — green, white, oolong, black, post-fermented — stored as the compound's source attribute; plant parts also listed). The row itself is a compound–disease relationship, so food is an attribute, not a row.
+- food identifier: name only
+- component classes: polyphenols (flavan-3-ols, flavonoids, phenolic acids, theaflavins), alkaloids (caffeine, theobromine), terpenoids (triterpenoid saponins); inspector 02's fatty acids and vitamins/minerals not supported by the paper
+- amounts: presence only (no content values described)
+- units: none seen
+- compound identifiers: PubChem (CID), CAS (both stated in the paper's entry fields); structures in MOL2/SDF/PDB
+- other entities: diseases (DO ID, UMLS CUI, ICD-9-CM), phenotypes, genes (target genes), pathways (signalling pathways), metabolites (in vivo metabolites category), publications (reference per entry)
+- associations: food or compound – associated with – disease (1,338 compound–disease/phenotype relationships); compound – targets – gene/protein (target gene(s) per entry); assertion – cited in – publication
+- edge qualifiers: citation (reference per entry), evidence type (free-text "evidence of the relationship" per entry; the paper describes animal, cell-culture and epidemiological sources but does not say the tier is a coded field), direction (pathway effects described as inhibitory/down-regulated in Table S2). No dose, effect size, p-value or population fields described. Predicted-vs-measured flag: not applicable — all entries are curated experimental findings; nothing predicted.
+- source of records: curated from literature (manual extraction from >300 original research articles retrieved via SciFinder; reviews excluded)
+- evidence-type field (in vitro/animal/human stored as a field): partial — evidence is a per-entry field, tier coding unverified (site down)
+- negative results recorded: ? (not described; curation targeted "beneficial effects", so unlikely)
+- access: broken — paper describes whole-database and customised download pages, but live probe `http://camellia.ahau.edu.cn/TBC2health` → HTTP/1.1 503 Service Unavailable on 2026-11-05 (also 503 for inspector 01 on 2026-11-04 and for our earlier datasets pass)
+- formats: SDF (compound structures, per paper; plus MOL2/PDB); bulk data format not stated — "?" for the relationship table
+- licence: not stated (article CC BY-NC 4.0; paper says "freely available")
+- counts (all stated, Zhang et al. 2017; host down, nothing held):
+  - foods: ? (5 tea types are a source category, not a food count)
+  - compounds: 497 tea bioactive compounds (stated)
+  - associations: 1,338 compound–disease/phenotype relationships (stated; 918 disease + 420 phenotype per Figure 2). Inspector 02's "31 supplementary group records" counts rows of Tables S1/S2 (16 chemical–target–disease groups + 15 chemical–pathway groups) — these are paper summary tables, not the database.
+  - publications: >300 (stated; no exact number)
+- disagreements resolved:
+  - access: 01=broken | 02=bulk download → adopted broken (02 downloaded the OUP supplementary DOCX, which is not the database; the database host returns 503)
+  - components: 01=polyphenols, alkaloids, terpenoids | 02=adds fatty acids, vitamins/minerals → adopted 01 (paper names flavan-3-ols, flavonoids, saponins, phenolic acids, theaflavins, caffeine)
+  - entities: 01=diseases, genes, pathways, publications | 02=nutrients, genes, proteins, pathways, diseases → adopted diseases, phenotypes, genes, pathways, metabolites, publications (paper's field list)
+  - assoc: 01=assertion–cited–publication only | 02=compound–targets–gene, compound–disease → adopted the union (01 omitted the core compound–disease relationship; 02 omitted the citation)
+  - edge: 01=citation | 02=nothing → adopted citation + evidence (free text) + direction (partial)
+  - s_assoc: 01=1,338 stated | 02=31 exact (supplement) → adopted 1,338 stated
+  - cmp_ids: 01=PubChem, CAS | 02=— → adopted PubChem, CAS
+  - food_id: 01=none | 02=— → adopted name only (tea type names are stored)
+- confidence: low (host down; paper-only)
+- notes: Host has returned 503 on every probe since at least 2026-10 (server reachable, application down). The schema described in the paper — compound, source tea type/part, disease with DO/UMLS/ICD-9-CM, target gene, pathway, evidence, reference — is the cleanest single-commodity template in this batch, but it cannot currently be obtained. Inspector 02's "exact" count is of a Word supplement, a category error worth flagging.

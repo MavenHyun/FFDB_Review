@@ -1,0 +1,42 @@
+# FermFooDb — verified card
+
+- key: fermfoodb (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide — audit prior was 'Composition'; the data are peptide records with activity, not food composition — corrected
+- scope stance: evidence-gated — peptides from fermented foods with a reported bioactivity; food matrix is a free-text attribute of the peptide record
+- food row granularity: peptide sequence — unit of record = FMDB entry = peptide x food matrix x condition x reference: 2,205 entries vs 1,025 distinct sequence strings (GitHub CSV, 01); the site now shows 2,325 entries. 02's 'generic food' is wrong — the row is a peptide, the food is the `fm` column
+- food identifier: name only
+- component classes: peptides
+- amounts: presence only — no concentration in food; IC50 on 679 of 2,205 rows (01)
+- units: IC50 µM (also written 'umol/l'); the IC50 column also holds MIC values in mg/ml (FMDB2186); Mass in Da; fermentation 37 C / 24 h
+- compound identifiers: none — no SMILES/InChIKey in main_table.csv (01)
+- other entities: proteins, microbes, publications — precursor protein, starter culture (fermenting microbe), PMID; 'model' (SHR rat, human) is an evidence field, not a population entity
+- associations: food – contains – compound; assertion – cited in – publication
+- edge qualifiers: effect size, evidence type, citation — IC50 (effect size), testing condition in vitro/in vivo + model (evidence type), PMID
+- source of records: curated from literature — PubMed search ~2,300 articles → 134 selected (paper); 01's 'aggregated from other DBs' not supported by the paper
+- evidence-type field: yes — paper: 'testing conditions of sequences in vitro or in vivo, type of model' are fields; both students agree
+- negative results recorded: ?
+- access: GitHub (live probe 2026-11-05: HTTP/1.1 200 OK) — GitHub raghavagps/FermFooDb main_table.csv (01); the site itself is browse/search with per-filter CSV export (02); no site-wide bulk link (catalog note)
+- formats: CSV/TSV
+- licence: conflicting: CC0 1.0 (GitHub LICENSE and Zenodo) vs CC BY-NC-ND 4.0 (GitHub README); nothing stated on the website (02)
+- counts:
+  - foods: 110 (exact) — 110 distinct free-text food-matrix strings in main_table.csv (01); not normalised food concepts. 02 saw 35 distinct strings in the Milk-filtered export only
+  - compounds/peptides/taxa: 2205 (exact) — 2,205 FMDB entries (exact, GitHub CSV, 01; = paper abstract); 1,025 distinct sequence strings (exact, 01; paper Fig. 1 says 2,203 entries / 1,032 unique peptides); website now states 2,325 entries (02, stated). The GitHub CSV is not in our held data, so 'exact' rests on 01's run
+  - associations: 1404 (exact) — 1,404 distinct peptide-sequence–food-matrix pairs; 710 sequence–activity pairs; 1,861 entry–PMID pairs (all 01, CSV)
+  - publications: 86 (exact) — 86 distinct PMID strings in the CSV (01); paper claims 134 articles selected — different scope
+- disagreements resolved:
+  - access: 01=GitHub | 02=web search only → adopted GitHub (data file exists; site also exports filtered CSV)
+  - licence: 01=conflicting CC0 / CC BY-NC-ND | 02=not stated on site → adopted 'conflicting' with both sources named
+  - foods: 01=fermented, whole, animal | 02=fermented, medicinal plants, animal, algae/fungi → fermented + whole + animal/marine adopted; medicinal plants not supported
+  - food_row: 01=? | 02=generic food → adopted peptide sequence (row = peptide record)
+  - amounts: 01=? | 02=presence only → adopted presence only
+  - entities: 01=proteins, microbes, publications | 02=plants, microbes, proteins, publications, populations → adopted 01
+  - edge: 01=(blank) | 02=evidence type, citation → adopted effect size + evidence type + citation
+  - source: 01=curated + aggregated | 02=curated → adopted curated only (paper describes PubMed curation)
+  - cmp count: 01=2,205 entries / 1,025 sequences (exact) | 02=2,325 (stated, site) → adopted 01's exact CSV count, site figure recorded as drift
+  - foods count: 01=110 strings (exact, whole CSV) | 02=35 (exact, milk subset) → adopted 110
+- confidence: medium
+- adopted from: 01
+- notes:
+  - Version drift: paper 2,205 (abstract) / 2,203 (Fig. 1); GitHub CSV 2,205; live site 2,325. Nobody can say when the 120 extra entries were added — no version or date on the site.
+  - Licence drift inside the authors' own repository (CC0 file vs CC BY-NC-ND README).
+  - The held supplementary zip holds only the article figures (gr1–gr3), no data.

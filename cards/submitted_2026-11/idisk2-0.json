@@ -1,0 +1,59 @@
+{
+ "key": "idisk2-0",
+ "name": "iDISK2.0",
+ "type": "Supplement",
+ "year": "2025",
+ "scope": "modified or formulated only",
+ "food_row": "branded product",
+ "food_id": "none",
+ "components": [
+  "vitamins / minerals",
+  "fatty acids",
+  "live strains",
+  "polyphenols",
+  "fibre / β-glucan",
+  "peptides"
+ ],
+ "amounts": "presence only",
+ "units": "none",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "diseases",
+  "drugs",
+  "plants",
+  "microbes"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "food – interacts with – drug"
+ ],
+ "edge": [
+  "nothing"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "product labels",
+  "text-mined"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download (Google Drive via GitHub README)",
+ "live_status": "200 (GitHub, 2026-11-05)",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "Apache-2.0 (repository); data licence not stated",
+ "foods_n": "163806",
+ "foods_how": "exact",
+ "cmp_n": "7876",
+ "cmp_how": "exact",
+ "assoc_n": "319766",
+ "assoc_how": "exact",
+ "pub_n": "0",
+ "pub_how": "exact",
+ "confidence": "medium",
+ "adopted_from": "both inspectors (concordant file counts); README/paper for stated figures"
+}

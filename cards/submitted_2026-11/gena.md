@@ -1,0 +1,40 @@
+# GENA — verified card
+
+- type: Knowledge graph (prior confirmed, with a caveat: the released artefact is a single CSV of sentence-level assertions loaded into Neo4j; functionally it is a text-mined assertion store with typed nodes)
+- scope stance: mixed (NUTRITION nodes mix whole foods — wheat, yeast, insect — with nutrients — omega-3, choline, folate — and with drugs such as lithium; everything is a literature assertion about mental health or disease, no functional-food gate)
+- food row granularity: generic food (a NUTRITION node is a name string; 1,149 of them)
+- food identifier: name only (865 of 1,149 NUTRITION IDs are native `NEW…` placeholders; 146 are MeSH descriptors/supplementary concepts; 137 are OBO IRIs — partial ontology linking, not a food-ID scheme)
+- component classes: polyphenols (anthocyanins), fatty acids (omega-3, unsaturated fatty acids), vitamins / minerals (choline, folate, phosphorus); other classes appear only as sporadic entity names
+- amounts: presence only (no quantitative field; doses occur only inside the verbatim `Sentence`)
+- units: none structured (mg/kg, mg/day appear in sentence text only)
+- compound identifiers: none (MeSH IDs `D…`/`C…` on CHEMICAL nodes; no PubChem/ChEBI/InChIKey)
+- other entities: nutrients, metabolites (BIOCHEMICAL, 3,343), diseases (DISEASE 9,697 + MENTAL_HEALTH 2,628), drugs (within CHEMICAL), publications (PMID per row)
+- associations: food or compound – associated with – disease; assertion – cited in – publication. The relation is an unnormalised verb phrase (15,097 distinct strings; `CID` 2,434 imported from BC5CDR is the only typed relation). No typed food–contains–compound relation (verbs "include"/"have" exist but are not a composition edge).
+- edge qualifiers: citation (PMID + full sentence on every row). No direction field (polarity is implicit in the verb string), no confidence score, no evidence type. Provenance PMID: yes, per assertion.
+- source of records: text-mined (NER + syntax-based RE over PubMed abstracts), aggregated from other databases (BC5CDR CID relations; MeSH/FoodOn/DOID/FMA used for normalisation)
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: no (no polarity field; 121 of 43,367 relation strings contain a negation word such as "be without effect on", which is not a recorded negative result)
+- access: GitHub (`gena_data/gena_data_final.zip`, 4.9 MB, no login). A hosted Neo4j AuraDB instance is also described; its connection credentials are printed in the README and in `gena_db_info.txt` — not used, not reproduced here. Live probe `https://github.com/ddlinh/gena-db` → HTTP/2 200 on 2026-11-05.
+- formats: CSV/TSV (the two XLSX files are manual-evaluation sheets, not the graph)
+- licence: not stated (no LICENSE file; README says of the CSV "you can use this file for any specific purpose"; article CC BY-NC 4.0)
+- counts (released CSV `gena_data_final.csv`, commit 8ec01ed 2023-05-25, counted with `csv.DictReader`; the zipped and unzipped copies agree):
+  - foods: 1,149 NUTRITION-labelled entities (exact; `ID_to_ENTITIES_final.csv`) — not a clean food count, see scope. 1,191 distinct IDs occupy NUTRITION-typed slots in the edge file (exact; types overlap across rows). Paper Table 10 per 01: 1,149.
+  - compounds: 11,781 CHEMICAL entities + 3,343 BIOCHEMICAL (exact; `ID_to_ENTITIES_final.csv`). Edge-slot counts (02): CHEMICAL 11,961 / BIOCHEMICAL 3,427.
+  - associations: 43,367 rows = 43,367 unique (ID_1, Relation, ID_2) triples (exact; unit = sentence-level assertion, one per row). Paper: 43,367. Our earlier measurement doc recorded 43,371; re-measured today with the same reader as 43,367 on both copies, so 43,367 is adopted.
+  - entities: 28,598 (exact; both files; paper agrees)
+  - publications: 14,046 unique PMIDs (exact). Paper: 44,366 abstracts collected (corpus size, not cited publications).
+- disagreements resolved:
+  - formats: 01=CSV/TSV | 02=CSV/TSV, XLSX → adopted CSV/TSV (XLSX files are evaluation sheets)
+  - licence: 01=not specified; article CC BY-NC | 02=README "any specific purpose"; no formal licence → adopted "not stated" with both observations
+  - foods (coverage): 01=whole foods | 02=medicinal plants, algae/fungi → adopted whole foods plus nutrients/drugs mixed (entity sample: wheat, yeast, insect, lithium)
+  - components: 01=fatty acids, vitamins/minerals | 02=nine classes → adopted polyphenols, fatty acids, vitamins/minerals (classes seen in the top NUTRITION entities; 02's list is not supported by typed fields)
+  - amounts: 01=? | 02=presence only → adopted presence only
+  - cmp_ids: 01=none | 02=(blank) → adopted none (MeSH only)
+  - entities: 01=nutrients, diseases, drugs, publications | 02=ten types incl. plants, microbes, genes, proteins, pathways, populations → adopted nutrients, metabolites, diseases, drugs, publications (the five node labels are CHEMICAL, NUTRITION, BIOCHEMICAL, DISEASE, MENTAL_HEALTH; "in patients with" is a relation string, not a population entity)
+  - assoc: 01=associated-with-disease, cited-in-publication | 02=adds food–contains–compound → adopted 01 (no typed composition edge)
+  - edge: 01=citation | 02=dose, direction, citation → adopted citation only (no dose or direction field)
+  - source: 01=text-mined, aggregated | 02=text-mined → adopted 01 (BC5CDR `CID` edges are imported)
+  - neg: 01=no | 02=yes → adopted no (no polarity field; negation lives inside verb strings)
+  - s_pub: 01=? | 02=14,046 exact → adopted 14,046 (reproduced)
+- confidence: high (full data held and recounted; paper not held — stated figures via the students and the earlier reading card)
+- notes: Third-party credential leak in the clone (README and `gena_db_info.txt`); never echo it into any output. The `resource_csv/FOODON.csv` (83,592 rows) is a BioPortal export including obsoletes, not FoodOn. Each row is one sentence-level extraction, so "43,367 relationships" are assertions, not validated biological claims; the paper reports only sample-based precision.

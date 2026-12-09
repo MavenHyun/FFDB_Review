@@ -1,0 +1,35 @@
+# NutriGenomeDB — verified card
+
+- type: Assertion store (corrected emphasis: a transcriptomic experiment store — compound/extract treatment → differential gene expression records re-analysed from GEO; it is not a food database and holds no food–compound or food–health assertions)
+- scope stance: compositional, no functional-food concept — more precisely, no food concept at all: the unit is a nutrient/bioactive/extract treatment applied to human cells in a GEO study
+- food row granularity: not applicable (treatment conditions, not foods)
+- food identifier: none
+- component classes: polyphenols, fatty acids, vitamins / minerals, terpenoids, organosulfur, alkaloids (treatment substances seen by inspector 02 in the SQL dump: nutrients, dietary bioactives, natural-product extracts); unverified by us
+- amounts: not applicable (treatment doses are experimental conditions, not food contents)
+- units: treatment concentration uM/nM/mM, ug/ml, %; duration h/min/days; expression as log2FC, average expression, p and adjusted p (inspector 02, SQL; consistent with inspector 01's nM/µM/µg from the paper)
+- compound identifiers: none (treatment names only, per both inspectors)
+- other entities: genes (gene symbols), nutrients, microbes (probiotic treatments per inspector 02), publications (GEO study accessions rather than PMIDs)
+- associations: compound – targets – gene/protein (treatment → differential expression); nothing food-level
+- edge qualifiers: dose (treatment concentration), direction (sign of log2FC), effect size (log2FC), p-value (p, adjusted p). No citation per edge beyond GEO study, no population, no evidence type. Predicted-vs-measured flag: not applicable — all records are measured (LIMMA re-analysis of wet-lab microarray/RNA data); nothing predicted
+- source of records: wet-lab (GEO experiments, re-analysed); aggregated from other databases (GEO)
+- evidence-type field (in vitro/animal/human stored as a field): no as a tier — all experiments are human cell-based by inclusion criterion (per paper, inspector 01); platform and study metadata stored
+- negative results recorded: yes in the statistical sense — non-significant rows are stored (paper: 568,463 rows of which 156,374 pass adjusted p ≤ 0.05, per inspector 01); not "negative results" in the curated sense
+- access: broken for the web portal — live probe `https://nutrigenomedb.org` → no response within 30 s on 2026-11-05 (connection failure; same as our earlier datasets pass and inspector 01's certificate/connection failure). Inspector 02 reports obtaining a MySQL dump (commit 1cc8815, 2021-11-16) from a code repository — a GitHub route that we could not verify within the one-probe rule.
+- formats: SQL (dump, per inspector 02), XLSX (Supplementary Table 1 and web exports, per both)
+- licence: not stated for the data (GPL-3.0-or-later on the program per inspector 02; article CC BY 4.0)
+- counts:
+  - foods: ? (not applicable; no food entity)
+  - compounds: ? (272 raw experiment filenames and 65,810 raw symbol strings per inspector 02 are not compound counts; the paper gives 61 GEO studies / 231 experiments, 287 after a 2021 upgrade per inspector 02)
+  - associations: 568,463 stored gene-expression rows (stated, paper, 2019) vs 747,894 INSERT records in the 2021 SQL dump (inspector 02, exact by streaming). Adopt 568,463 stated for the published version and record 747,894 as the 2021 dump size; the gap is version drift (231 → 287 experiments).
+  - publications: ? (GEO studies: 61 stated in paper; 287 experiments on the 2021 home page per inspector 02; PMIDs not reported)
+- disagreements resolved:
+  - access: 01=broken | 02=bulk download → adopted broken for the portal, with 02's repository SQL route recorded as unverified (we hold no copy and no paper XML)
+  - formats: 01=? | 02=SQL, XLSX → adopted SQL, XLSX (02 inspected the dump)
+  - food_id: 01=none | 02=name only → adopted none (no food entity exists; treatments are substances)
+  - entities: 01=genes | 02=nutrients, microbes, genes → adopted genes, nutrients, microbes (02 read the dump)
+  - edge: 01=— | 02=dose, direction, effect size, p-value → adopted 02 (matches LIMMA output columns)
+  - source: 01=— | 02=wet-lab, aggregated → adopted 02
+  - s_assoc: 01=568,463 stated | 02=747,894 exact (SQL) → both recorded; 568,463 adopted as the citable published figure, 747,894 as the held-by-02 2021 dump
+  - licence: 01=— | 02=GPL-3.0 program → adopted not stated for data
+- confidence: low (no paper XML held locally, portal unreachable, the SQL evidence is second-hand from one inspector)
+- notes: Host unreachable on every probe we made (connection-level failure, not an HTTP error). The database is misfiled in a functional-food census: it is a nutrigenomics gene-expression resource whose only link to food is the treatment name (e.g. "resveratrol", "EGCG", a probiotic strain). Inspector 02 documents a version split: paper 231 experiments (2019) vs portal 287 experiments (2021-11-15 upgrade) vs SQL commit 2021-11-16; nothing ties the three together. Keep every count labelled with its version.

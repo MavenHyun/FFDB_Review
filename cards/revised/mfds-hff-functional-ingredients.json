@@ -1,0 +1,182 @@
+{
+ "key": "mfds-hff-functional-ingredients",
+ "name": "MFDS Health Functional Food functional ingredient register (건강기능식품 기능성 원료)",
+ "type": "Regulatory register",
+ "year": "2004",
+ "scope": "evidence-gated",
+ "food_row": "mixed: extract, compound, microbial strain or nutrient (one Code monograph or one recognition per record)",
+ "food_id": "none (register-assigned recognition or Code item number only)",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "phytosterols",
+  "fatty acids",
+  "terpenoids",
+  "organosulfur",
+  "live strains",
+  "postbiotics",
+  "vitamins / minerals"
+ ],
+ "amounts": "quantified (regulatory daily intake range per ingredient and marker compound content specification; not food composition)",
+ "units": "mg/day, g/day, CFU/day, mL/day, µg/day (daily intake); mg/g, % of labeled amount, mg RE (marker compound specification)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "plants",
+  "microbes",
+  "populations",
+  "drugs"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease"
+ ],
+ "edge": [
+  "dose",
+  "direction",
+  "population"
+ ],
+ "source": [
+  "regulatory assessment of submitted dossiers"
+ ],
+ "ev_field": "partial",
+ "neg": "no",
+ "access": "bulk download (portal board XLS export); API key required",
+ "live_status": "HTTP/1.1 200 https://www.foodsafetykorea.go.kr/portal/board/board.do?menu_grp=MENU_NEW01&menu_no=2660 (2026-11-30); XLS export 200 (837,120 bytes); API sample calls 200 (I-0040, I-0050, I2710); data.go.kr dataset pages 200; law.go.kr 200",
+ "formats": [
+  "XLSX",
+  "JSON",
+  "XML"
+ ],
+ "licence": "KOGL type not stated; data.go.kr license field reads 이용허락범위 제한 없음 (no restriction, free of charge); MFDS copyright policy allows free use of public works with source attribution (Copyright Act Articles 24-2 and 37)",
+ "foods_n": "approx. 490",
+ "foods_how": "stated (96 notified ingredients, 28 nutrients and 68 functional, plus 393 individually recognized ingredients as of December 2025, Kang et al. 2026); exact portal pages on 2026-11-30 from the XLS export: 28 nutrients, 69 notified, 471 individually recognized (420 distinct ingredient names, 503 distinct recognition numbers), 93 prohibited materials; API totals stated: I-0040 787 recognition records, I-0050 457 dose records, I2710 555 item records",
+ "cmp_n": "?",
+ "cmp_how": "? (one or more named marker compounds per monograph, not counted)",
+ "assoc_n": "?",
+ "assoc_how": "? (claims per ingredient not counted; 41 functionality categories stated by Kang et al. 2026; of the 471 individually recognized pages 464 carry a daily intake, 423 a claim text and 452 cautions, exact from the XLS export)",
+ "pub_n": "0",
+ "pub_how": "exact (no citation field in any record type)",
+ "confidence": "medium",
+ "adopted_from": "revision, one annotator, 2026-11-30 (held XLS export of the portal board and five sample rows per API service; distinct ingredient totals from Kang et al. 2026)",
+ "food_types": [
+  "supplements",
+  "medicinal plants",
+  "algae or fungi",
+  "fermented",
+  "animal or marine"
+ ],
+ "version": "Health Functional Food Code notice No. 2026-43 (2026-06-11; monographs 1-1 to 1-28 and 2-1 to 2-69 with 2-48 deleted); recognition regulation notice No. 2026-33 (2026-04-13); portal pages and API as of 2026-11-30; data.go.kr metadata modified 2025-08-26",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:19:20Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/healthyfoodlife/searchHomeHF.do",
+   "status": "200",
+   "note": "portal product search page (HTML, JavaScript search)"
+  },
+  {
+   "date": "2026-11-30T04:30:47Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/board/board.do?menu_grp=MENU_NEW01&menu_no=2660",
+   "status": "200",
+   "note": "portal board 건강기능식품 원료별 정보 (ingredient pages), cited by Kang et al. 2026"
+  },
+  {
+   "date": "2026-11-30T04:37:43Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/board/boardList.do",
+   "status": "200",
+   "note": "POST list endpoint of the board, total_cnt 661, paged 17 times"
+  },
+  {
+   "date": "2026-11-30T04:46:42Z",
+   "url": "https://www.foodsafetykorea.go.kr/portal/board/downloadBbsList.do",
+   "status": "200",
+   "note": "documented 엑셀다운로드 button, application/vnd.ms-excel, 837,120 bytes, 661 rows"
+  },
+  {
+   "date": "2026-11-30T04:30:45Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I-0040/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 기능성 원료인정현황, total_count 787, five rows"
+  },
+  {
+   "date": "2026-11-30T04:43:22Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I-0050/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 개별인정형 정보, total_count 457 (a 1/500 range still returns five rows)"
+  },
+  {
+   "date": "2026-11-30T04:30:46Z",
+   "url": "http://openapi.foodsafetykorea.go.kr/api/sample/I2710/json/1/5",
+   "status": "200",
+   "note": "documented sample key, 품목분류정보 with marker compound and daily intake range, total_count 555"
+  },
+  {
+   "date": "2026-11-30T04:30:39Z",
+   "url": "https://www.foodsafetykorea.go.kr/api/openApiInfo.do?svc_no=I-0040",
+   "status": "200",
+   "note": "Open API service page, fields and call limit 500"
+  },
+  {
+   "date": "2026-11-30T04:22:29Z",
+   "url": "https://www.data.go.kr/data/15058359/openapi.do",
+   "status": "200",
+   "note": "data.go.kr 건강기능식품 기능성 원료인정 현황, API type LINK, free, 이용허락범위 제한 없음, modified 2025-08-26"
+  },
+  {
+   "date": "2026-11-30T04:22:30Z",
+   "url": "https://www.data.go.kr/data/15074311/openapi.do",
+   "status": "200",
+   "note": "data.go.kr 건강기능식품 개별인정형 정보 (same terms)"
+  },
+  {
+   "date": "2026-11-30T04:22:36Z",
+   "url": "https://www.law.go.kr/법령/건강기능식품에관한법률",
+   "status": "200",
+   "note": "Act, current version 법률 제21525호 (2026-04-07, in force 2026-10-08); body loaded by JavaScript"
+  },
+  {
+   "date": "2026-11-30T04:22:36Z",
+   "url": "https://www.law.go.kr/행정규칙/건강기능식품의기준및규격",
+   "status": "200",
+   "note": "Health Functional Food Code, notice No. 2026-43 (2026-06-11)"
+  },
+  {
+   "date": "2026-11-30T04:43:44Z",
+   "url": "https://www.law.go.kr/행정규칙/건강기능식품기능성원료및기준ㆍ규격인정에관한규정",
+   "status": "200",
+   "note": "recognition regulation, notice No. 2026-33 (2026-04-13)"
+  },
+  {
+   "date": "2026-11-30T04:37:55Z",
+   "url": "https://elaw.klri.re.kr/eng_service/lawViewContent.do?hseq=68366",
+   "status": "200",
+   "note": "KLRI English text of the Act (Act No. 20138, 2024-01-23), Articles 14, 15, 15-2, 19"
+  },
+  {
+   "date": "2026-11-30T04:35:36Z",
+   "url": "https://www.mfds.go.kr/eng/brd/m_15/down.do?brd_id=eng0001&seq=70011&data_tp=A&file_seq=1",
+   "status": "200",
+   "note": "English Health Functional Food Code (No. 2020-92) PDF, 187 pages, held"
+  },
+  {
+   "date": "2026-11-30T04:35:28Z",
+   "url": "https://www.mfds.go.kr/brd/m_207/down.do?brd_id=data0008&seq=15173&data_tp=A&file_seq=5",
+   "status": "200",
+   "note": "notice 2026-43 amendment PDF (22 pages) and HWPX, held"
+  },
+  {
+   "date": "2026-11-30T04:24:35Z",
+   "url": "https://openapi.foodsafetykorea.go.kr/",
+   "status": "404",
+   "note": "API host root has no landing page; documentation lives on www.foodsafetykorea.go.kr/apiMain.do (200)"
+  }
+ ],
+ "added_at_revision": true
+}

@@ -1,0 +1,137 @@
+resource	role	variant	url	source	nov_status
+AI4FoodDB	repo	primary	https://github.com/AI4Food/AI4FoodDB	db_list.json u (address probed 5 to 9 November 2026)	reached
+AI4FoodDB	data	documented-bulk	https://bidalab.eps.uam.es/static/AI4FoodDB/AI4FoodDB.zip	README of github.com/AI4Food/AI4FoodDB; card ai4fooddb.md line 17	reached
+AODB	landing	primary	https://aodb.idruglab.cn/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+AODB	landing	alt-http	http://aodb.idruglab.cn/	alternative of the landing address	unreachable
+AODB	landing	parent-host	https://idruglab.cn/	parent host of aodb.idruglab.cn (liveness check)	unreachable
+AODB	landing	parent-host-www	https://www.idruglab.cn/	parent host of aodb.idruglab.cn (liveness check)	unreachable
+BASIL DB	landing	primary	https://basil-db.github.io/info.html	db_list.json u (address probed 5 to 9 November 2026)	reached
+BASIL DB	repo	documented-repo	https://github.com/basil-db/script	card basil-db.md line 17; classified.json repo	reached
+BIOPEP-UWM	landing	primary	https://biochemia.uwm.edu.pl/biopep/start_biopep.php	db_list.json u (address probed 5 to 9 November 2026)	reached
+BIOPEP-UWM	landing	query-ui	https://biochemia.uwm.edu.pl/biopep-uwm/	classified.json note (query interface)	reached
+BioPepDB	landing	primary	http://bis.zju.edu.cn/biopepdbr/	db_list.json u (address probed 5 to 9 November 2026)	reached
+ChemFOnt	landing	primary	https://www.chemfont.ca	db_list.json u (address probed 5 to 9 November 2026)	reached
+ChemFOnt	data	documented-bulk	https://www.chemfont.ca/downloads	card chemfont.md line 16 (Downloads page)	reached
+DFBP	landing	primary	http://www.cqudfbp.net/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+DFBP	landing	alt-https	https://www.cqudfbp.net/	alternative of the landing address	unreachable
+DFBP	landing	alt-nowww	http://cqudfbp.net/	alternative of the landing address	unreachable
+DFBP	landing	alt-nowww-https	https://cqudfbp.net/	alternative of the landing address	unreachable
+DiaNat-DB-v2	landing	primary		no public address (card)	no_address
+DiaNat-DB-v2	data	stated-SI	https://pubs.acs.org/doi/suppl/10.1021/acsomega.5c09685/suppl_file/ao5c09685_si_001.pdf	"paper: ""freely accessible as Supporting Information""; ffdb/papers/dianat2.xml; card dianat-db-v2.md line 17"	no_address
+DiaNat-DB-v2	landing	doi	https://doi.org/10.1021/acsomega.5c09685	db_list.json doi (the article, not a database address)	no_address
+eBASIS	landing	primary	https://ebasis.eurofir.org/Default.asp	db_list.json u (address probed 5 to 9 November 2026)	reached
+eBASIS	landing	alt-landing	https://fnnbri.quadram.ac.uk/data/bioactives/	card ebasis.json live_status (landing page, 200 on 2026-11-09)	reached
+eBASIS	landing	login-redirect-target	https://quadram.ac.uk/UKfoodcomposition/auth/validate-login?source=fbdb	card ebasis.json live_status (302 target on 2026-11-09)	reached
+Epi Food Chemical Database	repo	primary	https://github.com/DIFACQUIM/Epi_food_Chemical_Database	db_list.json u (address probed 5 to 9 November 2026)	reached
+ePlantLIBRA	landing	primary	https://www.eurofir.org/plantlibra/sub-page/eplantlibra-data-structure/	card live_status (db_list url empty)	reached
+Exposome-Explorer 2.0	landing	primary	http://exposome-explorer.iarc.fr	db_list.json u (address probed 5 to 9 November 2026)	reached
+Exposome-Explorer 2.0	data	documented-bulk	http://exposome-explorer.iarc.fr/downloads	card exposome-explorer-2-0.md line 17 (Downloads menu, ten CSV zips held)	reached
+FARFOOD	repo	primary	https://github.com/angelcroman/farfood	db_list.json u (address probed 5 to 9 November 2026)	reached
+FermFooDb	landing	primary	https://webs.iiitd.edu.in/raghava/fermfoodb/	db_list.json u (address probed 5 to 9 November 2026)	reached
+FermFooDb	repo	documented-repo	https://github.com/raghavagps/FermFooDb	card fermfoodb.md line 18 (inspector 01)	reached
+FIDEO	landing	primary	http://purl.obolibrary.org/obo/fideo.owl	db_list.json u (address probed 5 to 9 November 2026)	reached
+FIDEO	repo	documented-repo	https://gitub.u-bordeaux.fr/erias/fideo/	card fideo.md line 16; classified.json repo (GitLab, timed out in November)	reached
+Food4healthKG	repo	primary	https://github.com/ccszbd/Food4healthKG	db_list.json u (address probed 5 to 9 November 2026)	reached
+FoodAtlas	repo	primary	https://github.com/AI-Institute-Food-Systems/foodatlas	db_list.json u (address probed 5 to 9 November 2026)	blocked
+FoodAtlas	landing	website	https://www.foodatlas.ai/	card foodatlas.json live_status (429 on 2026-11-05)	blocked
+FoodAtlas	landing	alt-nowww	https://foodatlas.ai/	alternative of the website address	blocked
+FoodAtlas	landing	alt-http	http://www.foodatlas.ai/	alternative of the website address	blocked
+FoodAtlas	api	api-root	https://api.foodatlas.ai/	repository docs (query-bioactivity-api.sh); key required, any answer shows the host is up	blocked
+FooDB	landing	primary	https://foodb.ca/	db_list.json u (address probed 5 to 9 November 2026)	blocked
+FooDB	landing	alt-http	http://foodb.ca/	alternative of the landing address	blocked
+FooDB	landing	alt-www	https://www.foodb.ca/	alternative of the landing address	blocked
+FooDB	landing	alt-www-http	http://www.foodb.ca/	alternative of the landing address	blocked
+FooDB	data	documented-bulk	https://foodb.ca/downloads	card foodb.md line 17 (downloads page; 2020-04-07 release)	blocked
+FooDB	landing	browse-compounds	https://foodb.ca/compounds	card foodb.md (compounds listing browsed by inspector 02 on 2026-11-03)	blocked
+FoodMicrobionet v4	landing	primary	https://web.unibas.it/parente/?page_id=761	db_list.json u (address probed 5 to 9 November 2026)	reached
+FoodMicrobionet v4	repo	documented-repo	https://github.com/ep142/FoodMicrobionet	card foodmicrobionet-v4.md line 18; classified.json repo	reached
+FoodMicroDB	landing	primary	https://www.bic.ac.cn/FoodMicro/	db_list.json u (address probed 5 to 9 November 2026)	reached
+FoodMicroDB	repo	documented-repo	https://github.com/yli085/FoodMicroDB	classified.json repo (data-availability statement; scripts only per card)	reached
+FoodOn	landing	primary	http://foodon.org	db_list.json u (address probed 5 to 9 November 2026)	reached
+FoodOn	data	documented-bulk	http://purl.obolibrary.org/obo/foodon.owl	card foodon.md line 16 (OBO PURL)	reached
+FoodOn	repo	documented-repo	https://github.com/FoodOntology/foodon	card foodon.md line 16; classified.json repo	reached
+FooDrugs	landing	primary	https://zenodo.org/records/8192515	db_list.json u (address probed 5 to 9 November 2026)	reached
+FooDrugs	api	zenodo-api	https://zenodo.org/api/records/8192515	Zenodo REST record of the deposit named in card foodrugs.md line 17	reached
+ForestFoodKG	repo	primary	https://github.com/dadadaray/FTAND	db_list.json u (address probed 5 to 9 November 2026)	reached
+GENA	repo	primary	https://github.com/ddlinh/gena-db	db_list.json u (address probed 5 to 9 November 2026)	reached
+iDISK2.0	repo	primary	https://github.com/houyurain/iDISK2.0	db_list.json u (address probed 5 to 9 November 2026)	reached
+iDISK2.0	data	documented-bulk	https://drive.google.com/drive/folders/10mpvyHbRhhsrylw2o3xToT8RihvSWIA4	classified.json note (entities folder linked from the README)	reached
+iDISK2.0	data	documented-bulk-2	https://drive.google.com/drive/folders/1XTtb4KKxUXfqG8tZTbvxtwv7IDUHe424	classified.json note (relations folder linked from the README)	reached
+IMPPAT 3.0	landing	primary	https://cb.imsc.res.in/imppat/	db_list.json u (address probed 5 to 9 November 2026)	reached
+IMPPAT 3.0	data	documented-bulk	https://cb.imsc.res.in/imppat/download	card imppat-3-0.md line 17	reached
+IMPPAT 3.0	repo	documented-repo	https://github.com/asamallab/imppat2	card imppat-3-0.md line 17 (code for 2.0)	reached
+InterPAD	landing	primary	https://bddg.hznu.edu.cn/interpad/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+InterPAD	landing	alt-http	http://bddg.hznu.edu.cn/interpad/	alternative of the landing address	unreachable
+InterPAD	landing	host-root	https://bddg.hznu.edu.cn/	host root of the landing address (liveness check)	unreachable
+IRACEMA	landing	primary	https://iracema.fcf.usp.br/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+IRACEMA	landing	alt-http	http://iracema.fcf.usp.br/	alternative of the landing address	unreachable
+IRACEMA	landing	parent-host	https://www.fcf.usp.br/	parent host of iracema.fcf.usp.br (liveness check)	unreachable
+K-FIND / 식품영양성분 통합 DB (MFDS)	landing	primary	https://various.foodsafetykorea.go.kr/nutrient/	db_list.json u (address probed 5 to 9 November 2026)	reached
+K-FIND / 식품영양성분 통합 DB (MFDS)	data	documented-bulk	https://www.data.go.kr/data/15100064/standard.do	card k-find-db-mfds.md line 17 (data.go.kr standard dataset, inspector 01)	reached
+K-FIND / 식품영양성분 통합 DB (MFDS)	api	api-info	https://various.foodsafetykorea.go.kr/nutrient/industry/openApi/info.do	classified.json note (Open API information page)	reached
+KG-DFI	repo	primary	https://github.com/bmil-jnu/KG-DFI	db_list.json u (address probed 5 to 9 November 2026)	reached
+KG-DFI	data	documented-bulk	https://zenodo.org/records/21275098	card kg-dfi.md line 17 (Zenodo 10.5281/zenodo.21275098)	reached
+KG-DFI	api	zenodo-api	https://zenodo.org/api/records/21275098	Zenodo REST record of the deposit	reached
+KG4NH	repo	primary	https://github.com/ccszbd/KG4NH	card live_status (db_list url empty)	reached
+MBPDB (Milk Bioactive Peptide Database)	landing	primary	http://mbpdb.nws.oregonstate.edu	db_list.json u (address probed 5 to 9 November 2026)	reached
+MBPDB (Milk Bioactive Peptide Database)	repo	documented-repo	https://github.com/mbpdb/mbpdb	card mbpdb-milk-bioactive-peptide-database.md line 18 (inspector 01)	reached
+MFPPDB	landing	primary	http://124.223.195.214:9188/mfppdb/index	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+MFPPDB	landing	alt-https	https://124.223.195.214:9188/mfppdb/index	alternative of the landing address	unreachable
+MFPPDB	landing	host-root	http://124.223.195.214:9188/	root of the landing host and port	unreachable
+MFPPDB	landing	port-80	http://124.223.195.214/	same host on port 80	unreachable
+NICE-Food KG	landing	primary	https://zenodo.org/records/18450818	card live_status (db_list url empty)	reached
+NICE-Food KG	api	zenodo-api	https://zenodo.org/api/records/18450818	Zenodo REST record of the deposit named in card nice-food-kg.md line 17	reached
+NICE-Food KG	repo	documented-repo	https://github.com/rivm-syso/nicekg_processing	card nice-food-kg.md line 17	reached
+NIH Dietary Supplement Label Database (DSLD)	landing	primary	https://dsld.od.nih.gov/	db_list.json u (address probed 5 to 9 November 2026)	blocked
+NIH Dietary Supplement Label Database (DSLD)	landing	alt-http	http://dsld.od.nih.gov/	alternative of the landing address	blocked
+NIH Dietary Supplement Label Database (DSLD)	landing	api-guide	https://dsld.od.nih.gov/api-guide	card line 16; inspector 01 form	blocked
+NIH Dietary Supplement Label Database (DSLD)	api	api-version	https://api.ods.od.nih.gov/dsld/version	inspector 01 form: GET /dsld/version (v9.5.0, 2026-11-04)	blocked
+NIH Dietary Supplement Label Database (DSLD)	api	api-label	https://api.ods.od.nih.gov/dsld/v9/label/82118	inspector 01 form: GET /dsld/v9/label/82118 (200 on 2026-11-04)	blocked
+NIH Dietary Supplement Label Database (DSLD)	api	api-browse	https://api.ods.od.nih.gov/dsld/v9/browse-products	inspector 01 form: GET /dsld/v9/browse-products	blocked
+NIH Dietary Supplement Label Database (DSLD)	landing	relocation	https://dsld.nlm.nih.gov/dsld/	Europe PMC abstract of 10.1016/j.jfca.2021.104058 (the former NLM address)	blocked
+NutriChem 2.0	landing	primary	http://sbb.hku.hk/services/NutriChem-2.0/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+NutriChem 2.0	landing	alt-https	https://sbb.hku.hk/services/NutriChem-2.0/	alternative of the landing address	unreachable
+NutriChem 2.0	landing	host-root	http://sbb.hku.hk/	root of the landing host (liveness check)	unreachable
+NutriChem 2.0	landing	relocation	https://services.healthtech.dtu.dk/services/NutriChem-2.0/	DTU CBS services moved to services.healthtech.dtu.dk/services/<Name>/ (task brief)	unreachable
+NutriChem 2.0	landing	relocation-1.0	https://services.healthtech.dtu.dk/services/NutriChem-1.0/	DTU relocation pattern applied to the 1.0 release	unreachable
+NutriChem 2.0	landing	relocation-cbs	http://www.cbs.dtu.dk/services/NutriChem-1.0/	former CBS address of NutriChem 1.0 (candidate, background knowledge)	unreachable
+NutriGenomeDB	landing	primary	https://nutrigenomedb.org	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+NutriGenomeDB	landing	alt-http	http://nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	landing	alt-www	https://www.nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	landing	alt-www-http	http://www.nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	repo	documented-repo	https://github.com/rmartin84/NutriGenomeDB	card nutrigenomedb.json live_status (200 on 2026-11-09)	unreachable
+Open Food Facts	landing	primary	https://world.openfoodfacts.org/	db_list.json u (address probed 5 to 9 November 2026)	reached
+Open Food Facts	data	data-page	https://world.openfoodfacts.org/data	card open-food-facts.md line 16 (data page)	reached
+Open Food Facts	data	csv-export	https://static.openfoodfacts.org/data/en.openfoodfacts.org.products.csv.gz	classified.json (1.19 GB CSV export downloaded in October)	reached
+Open Food Facts	api	api-example	https://world.openfoodfacts.org/api/v2/product/737628064502.json	card line 16 (API); example barcode from the Open Food Facts API documentation	reached
+Phenol-Explorer 3.0	landing	primary	http://phenol-explorer.eu	db_list.json u (address probed 5 to 9 November 2026)	reached
+Phenol-Explorer 3.0	data	documented-bulk	http://phenol-explorer.eu/downloads	card phenol-explorer-3-0.md line 17	reached
+Phenol-Explorer 3.0	landing	alt-https	https://phenol-explorer.eu	card line 17 (inspector 01 saw a certificate error over HTTPS)	reached
+PhInd	landing	primary	https://phind.uns.ac.rs/	db_list.json u (address probed 5 to 9 November 2026)	intermittent
+PhInd	landing	alt-http	http://phind.uns.ac.rs/	alternative of the landing address	intermittent
+PhytoFooD	landing	primary		no public address (card)	no_address
+PhytoFooD	landing	doi-preprint	https://doi.org/10.64898/2026.03.10.26348068	db_list.json doi (the preprint, not a database address)	no_address
+Probio-Ichnos	landing	primary	https://probio-ichnos.streamlit.app/	db_list.json u (address probed 5 to 9 November 2026)	reached
+Probio-Ichnos	repo	documented-repo	https://github.com/Mtsif/probio-ichnos	card probio-ichnos.md line 18 (inspector 01)	reached
+TBC2health	landing	primary	http://camellia.ahau.edu.cn/TBC2health	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+TBC2health	landing	alt-https	https://camellia.ahau.edu.cn/TBC2health	alternative of the landing address	unreachable
+TBC2health	landing	host-root	http://camellia.ahau.edu.cn/	root of the landing host (liveness check)	unreachable
+S3 FoodIE evaluation data	data	primary	http://cs.ijs.si/repository/FoodIE/FoodIE%20datasets.zip	ai4ffdb/cards/popovski2019b.md line 22 (404 on 2026-11-07 per Table 4 note 1)	unreachable
+S3 FoodIE evaluation data	data	alt-https	https://cs.ijs.si/repository/FoodIE/FoodIE%20datasets.zip	scheme alternative	unreachable
+S3 FoodIE evaluation data	landing	parent-dir	http://cs.ijs.si/repository/FoodIE/	directory of the stated file	unreachable
+S3 FoodIE evaluation data	repo	documented-repo	https://github.com/GorjanP/FOM_mapper_client	ai4ffdb/cards/popovski2019b.md line 21 (FoodOntoMap mapping client listed as FoodIE code)	unreachable
+S3 FoodNER web interface	landing	primary	http://foodviz.env4health.finki.ukim.mk/	ai4ffdb/cards/stojanov2021.md line 22 (no response 2026-11-04)	unreachable
+S3 FoodNER web interface	landing	alt-https	https://foodviz.env4health.finki.ukim.mk/	scheme alternative	unreachable
+S3 FoodNER web interface	repo	documented-repo	https://github.com/ds4food/FoodNer	ai4ffdb/cards/stojanov2021.md line 22 (200 on 2026-11-04)	unreachable
+S3 SciFoodNER model	data	primary	https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	ai4ffdb/cards/cenikj2022.md line 22 (Nextcloud share; no response 2026-11-04)	unreachable
+S3 SciFoodNER model	landing	host-root	https://portal.ijs.si/	root of the share host (liveness check)	unreachable
+S3 SciFoodNER model	repo	documented-repo	https://github.com/gjorgjinac/SciFoodNER	ai4ffdb/cards/cenikj2022.md line 22 (200 on 2026-11-04)	unreachable
+S3 PeptideRanker web server	landing	primary	http://bioware.ucd.ie/	ai4ffdb/pred/cards/mooney2012.md line 29 (empty reply 2026-11-08)	unreachable
+S3 PeptideRanker web server	landing	alt-https	https://bioware.ucd.ie/	scheme alternative	unreachable
+S3 PeptideRanker web server	landing	relocation-candidate	http://distilldeep.ucd.ie/PeptideRanker/	candidate address from background knowledge (unverified); recorded only as a tried address	unreachable
+S3 NutriBench	landing	primary	https://mehak126.github.io/nutribench.html	ffdb4ai/cards/hua2024.md line 22 (404 on 2026-11-05; coded Dead in Table 5)	unreachable
+S3 NutriBench	landing	site-root	https://mehak126.github.io/	root of the GitHub Pages site	unreachable
+S3 NutriBench	landing	relocation-candidate	https://huggingface.co/datasets/dongx1997/NutriBench	candidate address from background knowledge (unverified); recorded only as a tried address	unreachable
+S3 NutriBench	landing	doi-preprint	https://arxiv.org/abs/2407.12843	ffdb4ai/cards/hua2024.md line 3 (arXiv:2407.12843; the paper, not the data)	unreachable
+S3 AnOxPePred (relocation control)	landing	relocation-control	https://services.healthtech.dtu.dk/services/AnOxPePred-1.0/	Table 4 note 3: moved to services.healthtech.dtu.dk, responded 2026-11-08	reached
+S3 AnOxPePred (relocation control)	landing	former-address	http://services.bioinformatics.dtu.dk/service.php?AnOxPePred-1.0	ai4ffdb/pred/cards/olsen2020.md line 29 (no response 2026-11-08)	reached

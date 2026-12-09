@@ -1,0 +1,1889 @@
+{
+ "AI4FoodDB": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "CC BY-NC-ND 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "dishes / recipes"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "amounts": "presence only",
+  "entities": [
+   "biomarkers",
+   "populations"
+  ],
+  "s_other": "100 participants",
+  "s_other_h": "stated",
+  "cmd": "GitHub AI4FoodDB repository About; one-participant CSV revalidation is not a full-database count",
+  "source": [
+   "wet-lab experiments"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-03",
+  "version": "master30d97a8 (2025-06-19); release v1.1.0 (2023-07-19);"
+ },
+ "AODB": {
+  "access": "broken / no response",
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "?",
+  "s_foods_h": "",
+  "cmd": "No DB count.",
+  "date": "2026-11-03",
+  "neg": "?",
+  "ev_field": "?"
+ },
+ "BASIL DB": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "About: educational and research use only; not intended for clinical use. Formal data redistribution licence not found.",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "animal or marine",
+   "algae / fungi",
+   "dishes / recipes",
+   "packaged products"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals",
+   "peptides"
+  ],
+  "amounts": "quantified",
+  "units": "Food content:mg/100g; Glucoraphanin1.982umol/g Fresh weight. Trial dosage:1g/day(PMID29511920);2mg aglycone equivalent/kg body weight(PMID31870463). Unit/source/method and intervention scope kept separate.",
+  "cmp_ids": [
+   "InChIKey",
+   "SMILES",
+   "CAS"
+  ],
+  "entities": [
+   "nutrients",
+   "plants",
+   "proteins",
+   "diseases",
+   "biomarkers",
+   "drugs",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "dose",
+   "direction",
+   "population",
+   "citation"
+  ],
+  "s_foods": "Website food file:1,020 raw food_id strings /4,316 raw food_name strings across41,574 records. Not normalized food concepts or healthy-food totals.",
+  "s_foods_h": "exact",
+  "s_cmp": "Website research:433 raw Bioactive labels. Website foods:171 raw public_id strings /172 Bioactive labels. Independent script CSV:440 raw Bioactive labels. No normalized molecule union.",
+  "s_cmp_h": "exact",
+  "s_other": "Independent script CSV:MetaMap Health Effects12,464 /Population10,072 distinct CUI-shaped strings (157,504 /155,132 occurrences respectively). No validated disease/population counts or summed union.",
+  "s_other_h": "exact",
+  "s_assoc": "Website:30,940 unique(PMID,Bioactive) pairs; foods8,180 unique(food_id,public_id) or8,218(food_id,Bioactive) pairs over41,574rows. Independent CSV:50,532(PMID,Bioactive) pairs. Not one merged KG edge total.",
+  "s_assoc_h": "exact",
+  "s_pub": "Website research:25,378 distinct raw PMID strings. Independent script CSV:40,296 distinct raw PMID strings. Not independently verified publications/trials; not added together.",
+  "s_pub_h": "exact",
+  "cmd": "python recheck/2026-11-03/checks/basil-received-data-counts.py — four immutable UI-received files; website JSON scopes separate from independent script CSV. Counts use stored rows/raw IDs/strings/pairs; current Quercetin154 and representative values/code bindings cross-checked, no whole KG or verified-trial inference.",
+  "source": [
+   "text-mined",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "date": "2026-11-03",
+  "version": "Website basil_v1/tagV1 released2025-11-18,commit0a44aaf(citation update). data_merged/bioactive_data:5804f24/2025-02-12; data/dosage:5a38a6c/2025-07-22; script CSV:4088beb/2025-03-05. Received file hashes kept separate; no same-version full KG assumption."
+ },
+ "BIOPEP-UWM": {
+  "access": "web search only",
+  "formats": [
+   "?"
+  ],
+  "schema_doc": "yes",
+  "licence": "Not stated on inspected Home/list/record/Definitions pages; redistribution permission unverified.",
+  "foods": [
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "presence only",
+  "units": "IC50 172.00 µM (ID3255 assay potency); EC50 0.00 µM (ID2566/Virtual9, meaning of zero unverified). Definitions B: µM^-1; A=a/N. Food content units not verified.",
+  "cmp_ids": [
+   "PubChem",
+   "InChIKey",
+   "SMILES"
+  ],
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "direction",
+   "evidence type",
+   "citation"
+  ],
+  "s_cmp": "5,890 bioactive-peptide records (displayed collection count; not unique sequences/structures).",
+  "s_cmp_h": "stated",
+  "s_other": "Separate stated collections: proteins 773; allergenic proteins with epitopes 136; sensory peptides/amino acids 618; Virtual peptides 704; amino acids/modifications 236. No sum or unique entity inference.",
+  "s_other_h": "stated",
+  "cmd": " Official Home collection counters → Bioactive peptides/Proteins/Virtual lists. Name lactorphin → 5 actual records, including same YLLF at IDs3255/3256. No full-file count performed.",
+  "source": [
+   "curated from literature",
+   "computationally predicted"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-03",
+  "version": "Home Last update: 2026-10-27. Current counters: bioactive5890/protein773/Virtual704, separate collections; individual cited years are not dataset versions."
+ },
+ "BioPepDB": {
+  "access": "web search only",
+  "licence": "All rights reserved by Ming Chen's Lab (current footer). Separate dataset reuse licence not found.",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "animal or marine"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "presence only",
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_cmp": "Document states more than4000 bioactive peptide entries (introductory statement,version not specified). Received source=milk subset:832FASTA records/832uniqueIDs/814raw sequence strings;not fullDB or healthy-food/validated-molecule total.",
+  "s_cmp_h": "stated",
+  "cmd": "Current Document>4000 stated;Browse→milk→FASTA sequence_milk.fa. Local complete-subset parse evidence/05/preserve-capture.py → public/milk-fasta-counts.json:832records/832IDs/814raw sequence strings,EOF/binaryheadercrosscheck;no wholeDB/food/edge count.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-03",
+  "version": "Home Update News:2016-05-03 Release;2016-09-27 prediction/hydroxylation platform added. Current dataset version/last-update date not otherwise specified."
+ },
+ "ChemFOnt": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "SQL",
+   "OWL/RDF",
+   "SDF"
+  ],
+  "licence": "CC BY-NC 4.0 (Creative Commons Attribution-NonCommercial 4.0 International). Licensing page requires attribution and excludes commercial derivative use.",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine",
+   "algae / fungi",
+   "fermented",
+   "dishes / recipes"
+  ],
+  "food_row": "ontology class",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "Caffeine Definition: 72–130 mg per 8 oz (=240 ml) brewed coffee;58–76 mg per espresso shot;~5 mg/kg dose. Free-text cited quantities/doses, not normalized per-food rows or per-edge fields.",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "InChIKey",
+   "SMILES",
+   "CAS"
+  ],
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "plants",
+   "microbes",
+   "proteins",
+   "pathways",
+   "diseases",
+   "drugs",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease",
+   "compound – metabolised to – metabolite",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_foods": "1,349 definition rows / 1,349 nonblank unique FDS IDs;1,238 unique raw names in old UI-received v1.0 food_descriptions.csv. Not current chemical-linked food coverage or healthy-food total.",
+  "s_foods_h": "exact",
+  "s_cmp": "Browse:341,377 chemical entries;Stats/Home:341,627 chemicals. Difference250 unresolved;not food-bioactive-only or unique verified structures.",
+  "s_cmp_h": "stated",
+  "s_other": "Stats stated: Number of Proteins19,391;Pathways69,972;Functional terms173,305;Number of Biological roles642;Biological locations746;Industrial applications1,320;Compound classifications4,825. Separate scopes;no sum.",
+  "s_other_h": "stated",
+  "s_assoc": "Stats stated: Metabolite-protein3,974,162;Protein-pathways886,517;Metabolite-cellular location71,190;Metabolite-tissue location13,748;Metabolite-Gene ontology terms4,148,816;Metabolite-pathway944,861 relationships. No combined total or file verification.",
+  "s_assoc_h": "stated",
+  "s_pub": "1,678 references supporting relationships (Stats stated;unique verified publications/PMIDs not counted).",
+  "s_pub_h": "stated",
+  "cmd": "Current About→Statistics and Browse→Browse Chemicals;file-scope audit: python recheck/2026-11-03/checks/chemfont-received-metadata-counts.py --include-process. Reuses immutable2026-10-29 UI-received v1.0 ZIPs;current-server bitwise identity unverified.",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "date": "2026-11-03",
+  "version": "Version1.0;current Downloads SQL2023-03-09,OWL/CSV/Hierarchy2022-09-15,SDF2022-09-19,HTML2022-08-16. Biotin updated2022-09-13. Old ZIPs received2026-10-29;newZIP completion unverified."
+ },
+ "DFBP": {
+  "access": "bulk download",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "S11 assay/effect/dose only: μM; mM; mmHg; mg/kg; %. Not food-composition units.",
+  "entities": [
+   "plants",
+   "microbes",
+   "proteins",
+   "pathways",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "dose",
+   "effect size",
+   "citation"
+  ],
+  "s_cmp": "645 unique raw ID cells / 645 raw sequence strings (Table S10 2022 subset; 644 regular IDs + 1 malformed cell)",
+  "s_cmp_h": "exact",
+  "s_other": "S10: 24 raw activity-line strings (no normalization); S11: 4 selected MBP ID groups, all within S10",
+  "s_other_h": "exact",
+  "s_assoc": "21 peptide–activity rows / 4 MBP groups (Table S11 selected subset)",
+  "s_assoc_h": "exact",
+  "cmd": "recheck/2026-11-03/evidence/07/count-supplementary-tables.py → public/supplementary-tables-counts.json; DOCX Tables S10/S11 only.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-03"
+ },
+ "DiaNat-DB-v2": {
+  "access": "web search only",
+  "licence": "CC BY-NC 4.0 (Figshare supplementary PDF only; underlying database licence unconfirmed)",
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "?",
+  "cmd": "No current DB count. Official ACS → Supporting Information → Download → ao5c09685_si_001.pdf; Figshare30702413 only that PDF.",
+  "date": "2026-11-03"
+ },
+ "eBASIS": {
+  "access": "login required",
+  "licence": "EuroFIR copyrighted material requires approval (public website guidelines); underlying eBASIS data licence unconfirmed",
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "?",
+  "amounts": "?",
+  "cmd": "No DB count. Home → Login (User name/Password required); General disclaimer → Copyrights and trademark.",
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-03"
+ },
+ "Epi Food Chemical Database": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Not stated in the inspected repository root/README/SAS_maps README and deployed table. Reuse licence not verified.",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "medicinal plants",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fibre / β-glucan",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "presence only",
+  "cmp_ids": [
+   "InChIKey",
+   "SMILES"
+  ],
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "plants",
+   "genes",
+   "proteins",
+   "diseases",
+   "drugs",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "assertion – cited in – publication"
+  ],
+  "s_cmp": "187 annotated compound rows / 187 unique Name strings;182 unique nonempty InChIKey strings,1 empty row. File-scope;not deduplicated validated molecular entities or healthy-food total.",
+  "s_cmp_h": "exact",
+  "s_other": "Main:50 target-column labels(including unknown bins),174 unique Source raw strings. S1:230 keyword-list rows,49 unique raw target strings,105 unique raw Gene strings(includes Not described marker in76rows),62 unique raw disease strings,16 unique raw DOI strings;not normalized entities.",
+  "s_other_h": "exact",
+  "s_assoc": "405 literal1 compound×target matrix cells across50 target columns;8945 literal0 cells. Sum Total Targets=405. Technical annotations including aliases/unknown bins;not unique biological edges or negative experiments.",
+  "s_assoc_h": "exact",
+  "s_pub": "S2:436 DOI rows,435 DOI-like rows,434 unique trim/lower DOI-like strings;one literal nan. README states436 research papers;distinct verified publications not established.",
+  "s_pub_h": "exact",
+  "cmd": "python recheck/2026-11-03/checks/epifood-received-data-counts.py;new4CSV receipt/SHA/header/strictEOF vs immutable prior main/S2/HTML;reuse prior exactcounts and independent S1 audit.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-03",
+  "version": "GitHub main e7bff3b/2024-04-13;main CSV f79e257/2024-04-10;S1 be81e06 and S2 bd2dd45/2023-08-28;SAS_maps fce2a29/2023-09-13.No release/tag found in inspected UI.HTML export separately received."
+ },
+ "ePlantLIBRA": {
+  "access": "login required",
+  "cmd": "No DB count. Google → official ePlantLIBRA Home → Help login notice → Login form.",
+  "date": "2026-11-04"
+ },
+ "Exposome-Explorer 2.0": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "SDF"
+  ],
+  "licence": "IARC Copyright Notice:All Rights Reserved;research/private-study extracts may be reproduced with source/URL acknowledgment for non-commercial use.Substantial reproduction requires prior written authorization.Separate bulk-dataset redistribution licence not found.",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "supplements",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "units": " Food intake:Apple47.0g/day,51.0g/10MJ Energy.Biospecimen:Polyphenols urine24h151.0mg/day;alpha-Carotene plasma umol/L,serum mg/mL,plasma ug/dL.As stored;not food compound concentrations or converted units.",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "InChIKey",
+   "SMILES",
+   "CAS"
+  ],
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "microbes",
+   "diseases",
+   "biomarkers",
+   "drugs",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food or compound – associated with – disease",
+   "compound – metabolised to – metabolite",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "effect size",
+   "p-value",
+   "evidence type",
+   "population",
+   "citation"
+  ],
+  "s_foods": "128 food entries in root Foods classification,including generic foods/groups/dietary mixtures and supplements;not128validated species or branded products.",
+  "s_foods_h": "stated",
+  "s_other": "Biomarker table1841uniqueIDs:Single1500/Combined324/Ratio12/Equivalent1/Other4;992unique nonemptyInChIKey strings.Microbialmetabolite table457uniqueIDs:Single440/Combined17;350sharedID strings with sameName.Identification Organism97rawstrings/Bacterialsource18nonempty rawstrings(not species/strains).Not summed.",
+  "s_other_h": "exact",
+  "s_assoc": "8898 correlation records;1356 cancer-association records;1848 microbial-origin identification/evidence records,each with unique nonemptyID.In separate tables,not summed or deduplicated cross-table biological edges.",
+  "s_assoc_h": "exact",
+  "s_pub": "1113 publications (current Statistics stated);author-year labels in received tables not resolved/deduplicated as publications.",
+  "s_pub_h": "stated",
+  "cmd": "Current Statistics/RootFoods Show200;python recheck/2026-11-03/checks/exposome-received-data-counts.py(6newUIZIPs,strictEOF/IDs/SHA/CRC);component examples:python recheck/2026-11-03/evidence/12/component-class-lookup.py.No external requests/code execution.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Manifest name Exposome-Explorer2.0;current official Releases4.0(October2025);all listed Downloads released2025-10-26.3.0historical page462microbialmetabolites vs currentStats/received457,not conflated."
+ },
+ "FARFOOD": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Not stated in inspected repository root/README/rawdata/app source. A separate reuse licence was not found.",
+  "schema_doc": "?",
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "cmp_ids": [
+   "SMILES"
+  ],
+  "entities": [
+   "nutrients",
+   "drugs"
+  ],
+  "s_cmp": "70,477 unique nonempty FooDB public_id compound records in the complete identical compound_smiles.txt;85,078 parsed rows include14,601 all-empty rows;64 ID-bearing records have blank structure. Not unique validated molecules or bioactive ingredients.",
+  "s_cmp_h": "exact",
+  "cmd": "Current official GitHub rawdata d7c6336 → compound_smiles.txt → Download raw file; new/old byte-SHA/header check in recheck/2026-11-03/evidence/13/preserve-capture.py and public/received-file-identity.json. Reused original full count: evidence/13/recount.ps1 → recount.json (byte-preserved public/old-recount.ps1/json). No similarity code/app executed.",
+  "source": [
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "README VERSION1.0(CHEMBL35/FOODB1.0);main/README ea188c8 and rawdata d7c6336(2025-09-02);farfood.mlapp8801a97(2025-07-22);app Contents9b3a6dd(2025-09-02);0 tags/no published releases."
+ },
+ "FermFooDb": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Not stated in inspected Home/Help/Browse/EntryCard pages. No dataset reuse licence found.",
+  "schema_doc": "?",
+  "foods": [
+   "fermented",
+   "medicinal plants",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "presence only",
+  "units": "Assay:IC50 132uM(FMDB102),36.7 uM(FMDB1290),300.1umol/l(FMDB64);IC50 column also stores MIC '(MIC )1.4 ± 0.2 mg/ml of peptides.'(FMDB2186).Fermentation37C/24h;Mass735.41(no unit stated) or952.217 da. Not food content/dose.",
+  "entities": [
+   "plants",
+   "microbes",
+   "proteins",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "evidence type",
+   "citation"
+  ],
+  "s_foods": "35 distinct raw Food_Matrix cell strings in the Milk-filter export only;not entire DB or normalized food concepts.",
+  "s_foods_h": "exact",
+  "s_cmp": "Home states2325 entries of unique peptides;not independently verified unique sequences. Milk subset has1265FMDB_ID/591Sequence strings;Yeast subset16FMDB_ID.",
+  "s_cmp_h": "stated",
+  "s_assoc": "Milk subset1265 peptide–matrix condition records/1265uniqueFMDB_ID;not full DB or deduplicated edge total. Separate Yeast subset16records is not added.",
+  "s_assoc_h": "exact",
+  "cmd": "Current Home2325 stated;Browse→Food_Matrix→Milk1265→CSV;new/old SHA equality in evidence14/public/received-scope-audit.json. Reused preserved old-subset-counts.json/old-independent-counts.json. Separate Yeast16 export checked in evidence14/preserve-capture.py;no extrapolation.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "No explicit current release/version or last-updated date found on inspected Home/Help/record pages. Home cites2021 paper;not treated as current version."
+ },
+ "FIDEO": {
+  "access": "bulk download",
+  "formats": [
+   "OWL/RDF",
+   "CSV/TSV"
+  ],
+  "licence": "CC0 1.0 (received FIDEO ontology artifact, version2023-12-18)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "supplements",
+   "medicinal plants",
+   "dishes / recipes",
+   "animal or marine"
+  ],
+  "food_row": "ontology class",
+  "food_id": "FoodOn",
+  "components": [
+   "vitamins / minerals",
+   "alkaloids"
+  ],
+  "amounts": "presence only",
+  "cmp_ids": [
+   "ChEBI"
+  ],
+  "entities": [
+   "plants",
+   "drugs"
+  ],
+  "assoc": [
+   "food – interacts with – drug"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_other": "45,392 asserted triples; 3,543 owl:Class URIs; 12 ObjectProperties; 7 AnnotationProperties; NamedIndividual0. FDI-role participantURI138 (111FOODON/26DRON/1FIDEO), inputURI721 (654CHEBI/67DRON); not food species/molecule totals.",
+  "s_other_h": "exact",
+  "s_assoc": "1,702 explicit FDI classes / 1,687 ordered participant–input URI pairs (extra15 raw class occurrences); ontology axioms, not experiment events.",
+  "s_assoc_h": "exact",
+  "cmd": "checks/fideo-received-owl-counts.py; evidence/15/count-explicit-FDI-axioms.py; checks/fideo-explicit-pairs-independent.json. Actual BioPortal2023-12-18 OWL only.",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "2023-12-18 (actual owl:versionInfo/versionIRI/date; BioPortal submission2024-01-08; live GitLab unverified)"
+ },
+ "Food4healthKG": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "OWL/RDF",
+   "XLSX"
+  ],
+  "licence": "Overall not stated; embedded Food_Ontology contains CC BY-SA 3.0 annotation (subset only)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "packaged products",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi",
+   "fortified / enriched"
+  ],
+  "food_row": "generic food",
+  "food_id": "FDC",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fibre / β-glucan",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "vitamins / minerals"
+  ],
+  "amounts": "quantified",
+  "units": "G, IU, KCAL, MG, SP_GR, UG, kJ; denominator not confirmed",
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "plants",
+   "microbes",
+   "diseases"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "amount",
+   "direction",
+   "citation"
+  ],
+  "s_foods": "80,305 unique fdc_id — released nutrition CSV only",
+  "s_foods_h": "exact",
+  "s_other": "212 unique nutrient_id — released nutrition CSV only",
+  "s_other_h": "exact",
+  "s_assoc": "1,048,575 rows / unique fdc_id–nutrient_id pairs — released nutrition CSV only",
+  "s_assoc_h": "exact",
+  "cmd": "Reuse evidence/16/recheck-20261029/counts-python.json after SHA256/header/first6 rows check; new recheck/2026-11-03/evidence/16/inspect-received-files.py → recheck/2026-11-03/evidence/16/received-files-review.json",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Repository main eae4c21(2023-08-04); KG file9fd698d(2022-09-30); nutrition06e4ab8(2023-08-04); embedded FoodOn2021-09-15"
+ },
+ "FoodAtlas": {
+  "access": "web search only",
+  "licence": "Data CC BY-NC 4.0; code MIT",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "peptides",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "mg/100g; range2–50mg/100g; normalized26mg/100g (catechins example)",
+  "cmp_ids": [
+   "ChEBI",
+   "PubChem"
+  ],
+  "entities": [
+   "nutrients",
+   "plants",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "direction",
+   "citation"
+  ],
+  "cmd": "PublicUI:Strawberrye1476Chemicals276;Quercetine60502Foods465/Diseases525 (representative subsets only; no global count)",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature",
+   "text-mined",
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Bundle latest v4.15 (2026-10-30); GitHub main844e469 (2026-10-22); DB README5330fe6 (2026-06-04)"
+ },
+ "FooDB": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "SQL",
+   "SDF"
+  ],
+  "licence": "CC BY-NC 4.0; commercial redistribution requires explicit permission",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "mg/100 g (food composition range/average)",
+  "cmp_ids": [
+   "InChIKey",
+   "SMILES",
+   "CAS"
+  ],
+  "entities": [
+   "nutrients",
+   "plants"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "s_foods": "2,001 foods — current Browse Foods (2026-11-03)",
+  "s_foods_h": "stated",
+  "s_cmp": "83,962 compounds — current Browse Compounds, all statuses (not bioactive-only)",
+  "s_cmp_h": "stated",
+  "cmd": "Browse Foods:Display1–25of2001; Browse Compounds:Display1–25of83962,default all statuses (stated; no whole-file count)",
+  "source": [
+   "curated from literature",
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "UI FooDB1.0; FDB000004 updated2026-09-19; bulk Pre-release1.0 April7 2020; spectra October13 2022"
+ },
+ "FoodMicrobionet v4": {
+  "access": "GitHub",
+  "formats": [
+   "XLSX"
+  ],
+  "licence": "Repository MIT; data-specific licence not separately confirmed",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "dishes / recipes",
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "FoodEx2",
+  "units": "OTU relative abundance weight (%) → frequency0–1/absolute reads in Shiny; not chemical concentration or CFU",
+  "amounts": "?",
+  "entities": [
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "food – hosts – microbe",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_other": "12,748 sample rows/unique sampleId;211 studyId strings;184 foodId codes — v4.2 Samples.xlsx only",
+  "s_other_h": "exact",
+  "s_pub": "207 unique DOI-format identifiers — received v4.2 Studies.xlsx only; not externally validated paper total",
+  "s_pub_h": "exact",
+  "cmd": "Samples:reuse prior-samples-counts.json after unchangedSHA256/header/rows2–7; Studies:bundled openpyxl Sheet1 all211 rows,DOI trim/casefold+regex→207 strings; scripts under recheck/2026-11-03/evidence/19/",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Officialcurrent5.1.2; inspecteddata/specv4.2; Studies/Samples5f028d9(2022-09-01); specece7540(2022-12-18)"
+ },
+ "FoodMicroDB": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "not found in observed Home/Help/footer and received TSVs",
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "amounts": "?",
+  "units": "Average/Median relative abundance; unit/scale not specified in received table",
+  "entities": [
+   "microbes",
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – hosts – microbe",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "62 Food labels/host categories in received foods.txt; includes environmental parts",
+  "s_foods_h": "exact",
+  "s_other": "108 projects",
+  "s_other_h": "stated",
+  "cmd": "Current Food export:Python csv TAB all62 rows /62 trim-unique Food labels;Home108Projects stated. received-tsv-review.json; existingDaquGenusTSV unchangedSHA/header/first6rows/currentUIvalues cross-check.",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "DB version/update not found yet; footer2023–2025 observed"
+ },
+ "FoodOn": {
+  "access": "GitHub",
+  "formats": [
+   "OWL/RDF",
+   "CSV/TSV"
+  ],
+  "licence": "CC BY4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "supplements",
+   "packaged products",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "ontology class",
+  "food_id": "FoodOn",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fibre / β-glucan",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "vitamins / minerals"
+  ],
+  "amounts": "presence only",
+  "units": "i.u. vitamin A per gram in category-threshold labels only; no measured sample concentration verified",
+  "cmp_ids": [
+   "ChEBI"
+  ],
+  "entities": [
+   "nutrients",
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "s_foods": "over9,600 generic food product categories — homepage, release unspecified",
+  "s_foods_h": "stated",
+  "s_other": "109,436 export rows (named-parent+annotation mixed)/33,721 literal subject IRIs;25,175 FOODONnamespace IRIs — unchanged2024synonymsTSV only",
+  "s_other_h": "exact",
+  "cmd": "recheck/2026-11-03/evidence/21/inspect-received-ontology.py:currentbaseOWL XML noimports; reuse prior-synonyms-counts.json after SHA/header/currentUIcommit match",
+  "source": [
+   "curated from literature",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "baseOWL versionIRI2026-09-20/cd73540;versionInfo2026-02-02 and2026-09-20; synonymsTSV8d1d467/2024-07-12"
+ },
+ "FooDrugs": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV",
+   "SQL"
+  ],
+  "licence": "CC BY4.0 (official Zenodo dataset)",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods"
+  ],
+  "food_row": "generic food",
+  "food_id": "name only",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "?",
+  "units": "150 mM/250 mM;10 µM;150 mg/day — treatment conditions, not food composition",
+  "entities": [
+   "genes",
+   "drugs",
+   "publications"
+  ],
+  "assoc": [
+   "food – interacts with – drug",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "dose",
+   "direction",
+   "effect size",
+   "citation",
+   "p-value"
+  ],
+  "cmd": "No verified current global totals. Python csv TAB inspected selectedGrapefruit-abemaciclib8-row export; officialUIquery/conditioncounts are subset only.",
+  "source": [
+   "wet-lab experiments",
+   "text-mined",
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "ZenodoV4.0.0;created2023-07-28/modified2023-07-29;publicUI version not separately confirmed"
+ },
+ "ForestFoodKG": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "not found in observed repository/README/data folder",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "medicinal plants",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "g/100g and mg/100g in narrative; % also appears; no dedicated amount/unit columns",
+  "entities": [
+   "nutrients",
+   "plants",
+   "proteins"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "s_other": " 1,191 node rows /1,073 exact nonblank name strings — English forest_foods.csv only; not normalized food total",
+  "s_other_h": "exact",
+  "s_assoc": "15,264 rows /15,264 unique literal triples — received English combined relations CSV only;7,776contains+7,488belongs to",
+  "s_assoc_h": "exact",
+  "cmd": "new-relations: csv.DictReader full file, exact EntityA/Relation/EntityB tuple set. Existing nodes/contains: reuse prior counts after unchanged SHA/header/current file-commit checks. Scripts under recheck/2026-11-03/evidence/23/",
+  "source": [
+   "text-mined"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "README/main f3335e0; data files fef34eb —2025-10-14, current UI rechecked2026-11-03"
+ },
+ "GENA": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV",
+   "XLSX"
+  ],
+  "licence": "README: use CSV for any specific purpose; formal licence not found",
+  "schema_doc": "?",
+  "foods": [
+   "medicinal plants",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "fibre / β-glucan",
+   "phytosterols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "presence only",
+  "units": "mg/kg and mg/day in experimental narrative; not food concentration",
+  "entities": [
+   "nutrients",
+   "plants",
+   "microbes",
+   "genes",
+   "proteins",
+   "pathways",
+   "diseases",
+   "drugs",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "dose",
+   "direction",
+   "citation"
+  ],
+  "s_other": "28,598 unique literal IDs overall; typed IDs CHEMICAL11,961 /NUTRITION1,191 /BIOCHEMICAL3,427 /MENTAL_HEALTH2,706 /DISEASE9,877; type sets may overlap",
+  "s_other_h": "exact",
+  "s_assoc": "43,367 rows /43,367 unique literal (ID_1,Relation,ID_2) triples — released CSV only",
+  "s_assoc_h": "exact",
+  "s_pub": "14,046 unique PMID strings — released CSV only; not independently resolved papers",
+  "s_pub_h": "exact",
+  "cmd": "Prior full csv.DictReader count reused after ZIP SHA256/current commit/header/representative-row checks; new evidence/24/inspect-existing-archive.py and targeted-records.py under recheck/2026-11-03/",
+  "source": [
+   "text-mined"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "date": "2026-11-04",
+  "version": "README8ec01ed /ZIP9164d1a — May25 2023; current UI checked2026-11-03"
+ },
+ "iDISK2.0": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "licence": "Apache-2.0 (repository); upstream data-specific conditions not separately verified",
+  "schema_doc": "yes",
+  "foods": [
+   "fermented",
+   "supplements",
+   "packaged products",
+   "medicinal plants",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "branded product",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "live strains",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "mg and billion CFU in product names; mg/day in study narrative; no food-composition denominator verified",
+  "entities": [
+   "nutrients",
+   "plants",
+   "microbes",
+   "proteins",
+   "diseases",
+   "drugs"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "food or compound – associated with – disease",
+   "food – interacts with – drug"
+  ],
+  "s_other": "163,806 product rows /unique DSP IDs; 7,876 ingredient rows /unique DSI IDs — received DSP.csv/DSI.csv only, mixed products/materials",
+  "s_other_h": "exact",
+  "s_assoc": "319,766 unique literal triples across 4 received relation CSVs: has_ingredient317,062 /has_adverse_reaction1,342 /is_effective_for827 /interacts_with535; README states319,700",
+  "s_assoc_h": "exact",
+  "cmd": "New DSP/dsi_d counts: evidence/25/independent-table-counts.json; other3 relation CSVs: audit-received-csvs.py/received-csv-review.json; relation-count-comparison.json sums exact literal triples. All under recheck/2026-11-03/",
+  "source": [
+   "aggregated from other databases",
+   "product labels"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "date": "2026-11-04",
+  "version": "iDISK2.0; repo/Relation f89abf0 and Entity255d2fb —2025-08-15; Drive files have mixed2024/2025 modified dates"
+ },
+ "IMPPAT 3.0": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "SDF"
+  ],
+  "licence": "CC BY-NC-ND 4.0",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "medicinal plants",
+   "fermented",
+   "animal or marine"
+  ],
+  "food_row": "plant species",
+  "food_id": "?",
+  "components": [
+   "polyphenols",
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "phytosterols",
+   "glucosinolates",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "presence only",
+  "units": "Plant–compound content units unverified. Bioactivity: nM, ug.mL-1; bulk also mg kg-1, ppm, 1/s etc, unharmonized assay/dose/rate strings, not food concentration.",
+  "cmp_ids": [
+   "PubChem",
+   "ChEBI",
+   "ChEMBL",
+   "ZINC",
+   "InChIKey",
+   "SMILES"
+  ],
+  "entities": [
+   "nutrients",
+   "plants",
+   "genes",
+   "proteins",
+   "microbes",
+   "diseases",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "citation"
+  ],
+  "s_foods": "4,154 Indian medicinal-plant entry IDs in complete Plant_Information TSV only; not verified edible/health-food total",
+  "s_foods_h": "exact",
+  "s_cmp": "18,314 phytochemical entry IDs in complete Chemical TSV only; not normalized distinct molecules or food-bioactive-only total",
+  "s_cmp_h": "exact",
+  "s_other": "1,576 formulation IDs (541 single/1,035 poly);1,544 TPUID tokens referenced across therapeutic/formulation files; target raw per-column IDs Gene_identifier1,940 /HGNC_Symbol1,943 /Entrez1,943; Bio.Target_name3,753 strings. Distinct units; not summed/externally verified.",
+  "s_other_h": "exact",
+  "s_assoc": "196,220 unique (Plant_identifier,Plant_part,IMPPAT_Phytochemical_identifier) tuples — complete Plant–Phytochemical TSV only; not a grand total across relation layers",
+  "s_assoc_h": "exact",
+  "s_pub": "7,000+ published articles and >100 books stated as curation sources on current official homepage; unique cited records in DB not counted",
+  "s_pub_h": "stated",
+  "cmd": "python recheck/2026-11-03/checks/imppat-received-tables-counts.py; whole received TSV streams plus independent binary first-ID multiset checks; archived audit evidence/26/received-eight-tsv-audit.json",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature",
+   "aggregated from other databases",
+   "computationally predicted"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "v3.0; home/footer/batch release30Sep2026, Statistics prose5Sep2026 — unresolved displayed-date difference"
+ },
+ "InterPAD": {
+  "access": "broken / no response",
+  "schema_doc": "?",
+  "date": "2026-10-29"
+ },
+ "IRACEMA": {
+  "access": "broken / no response",
+  "date": "2026-10-29"
+ },
+ "K-FIND / 식품영양성분 통합 DB (MFDS)": {
+  "access": "web search only",
+  "formats": [
+   "XLSX"
+  ],
+  "licence": "MFDS public-works copyright policy: attribution required; unmarked materials require prior consultation; dataset-specific KOGL/CC licence unverified",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "supplements",
+   "packaged products",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "carotenoids",
+   "fibre / β-glucan",
+   "fatty acids",
+   "vitamins / minerals"
+  ],
+  "amounts": "quantified",
+  "units": "g, mg, µg and kcal per100g (food/dish); µg RAE; supplement per415mg serving/daily intake, package24.9g; reference-value %. Do not convert package/serving bases silently.",
+  "entities": [
+   "nutrients"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "345,511 foods stated on current DB statistics (processed316,734/dishes19,617/supplements5,556/raw3,604); source-coverage table separately351,715, dated2026-10-27 — unresolved scope/version difference",
+  "s_foods_h": "stated",
+  "s_cmp": "152 duplicate-excluded component names stated in source-coverage table (574 summed source components); current category component counts141/137/50/130, overall category-union cell blank; not food-bioactive compound total",
+  "s_cmp_h": "stated",
+  "cmd": "Current official 수록된 DB 통계 and 구축에 사용된 자료원 tables; no bulk count. Local openpyxl read-only complete nonempty cells of two individual XLSX exports, not global counts.",
+  "source": [
+   "wet-lab experiments",
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-03",
+  "version": "Home notice76th update2026-11-02; download versions processed2026-10-29(updated10-30)/dishes2026-08-28/supplements2026-06-23; source table updated2026-10-27; two current detail XLSX reference date2026-09-29; manualver2025"
+ },
+ "KG-DFI": {
+  "access": "GitHub",
+  "formats": [
+   "CSV/TSV",
+   "JSON"
+  ],
+  "licence": "Zenodo21275098 v1 data: CC BY4.0. Code licence not found in observed repository root/README.",
+  "schema_doc": "yes",
+  "food_row": "generic food",
+  "food_id": "?",
+  "amounts": "presence only",
+  "cmp_ids": [
+   "ChEBI",
+   "ChEMBL",
+   "ZINC"
+  ],
+  "entities": [
+   "genes",
+   "diseases",
+   "drugs"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease",
+   "food – interacts with – drug"
+  ],
+  "edge": [
+   "direction"
+  ],
+  "s_foods": "894 Food:: entry-ID strings in complete mappings.json (not independently validated food names/health-food total); released4class CSV subset169 foods; binary train subset171",
+  "s_foods_h": "exact",
+  "s_other": "Raw mapping keys:Gene13,266;Disease3,284;SideEffect5,330;ATC1,922;PharmacologicClass289;Compound16,713 mixed food/drug. Total node keys41,698; relation dictionary72 including literal relation=71; declared num_relations73. 4class drug IDs677 / binary-train703, distinct scopes.",
+  "s_other_h": "exact",
+  "s_assoc": "1,642 unique(food_entity,drug_entity)pairs /1,642 rows in complete released4class CSV only. Binary train2,822 rows/2,813 unique pairs is a separate subset; not background-KG edge total.",
+  "s_assoc_h": "exact",
+  "cmd": "python recheck/2026-11-03/evidence/30/inspect-received.py — complete CSV/JSON reads, raw string keys/pairs; independent binary line/comma-width cross-checks. Current Zenodo MD5 matched reused original bytes; no graph deserialization.",
+  "source": [
+   "aggregated from other databases",
+   "curated from literature",
+   "text-mined"
+  ],
+  "date": "2026-11-04",
+  "neg": "yes",
+  "ev_field": "no",
+  "version": "GitHub main688991d/data1ed4c7d/code96cd2ac, Jul9 2026; Zenodo21275098 v1 published/modifiedJul9 2026. Reused CSV/mapping exactly match current published MD5."
+ },
+ "KG4NH": {
+  "access": "GitHub",
+  "formats": [
+   "JSON",
+   "OWL/RDF",
+   "XLSX"
+  ],
+  "schema_doc": "?",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "packaged products",
+   "animal or marine",
+   "fortified / enriched",
+   "dishes / recipes",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "FDC",
+  "components": [
+   "vitamins / minerals",
+   "carotenoids",
+   "fibre / β-glucan",
+   "phytosterols",
+   "fatty acids"
+  ],
+  "amounts": "quantified",
+  "entities": [
+   "nutrients",
+   "metabolites",
+   "microbes",
+   "diseases"
+  ],
+  "assoc": [
+   "food or compound – associated with – disease",
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount",
+   "direction"
+  ],
+  "cmd": "Current GitHub ZIP metadata/SHA256; shared11-file EOF technical audit plus targeted Food_Nutrient food–nutrient–weight statements; no normalized biological totals. recheck/2026-11-03/evidence/31/full-archive-audit.json and targeted-food-nutrient-links.json",
+  "source": [
+   "aggregated from other databases",
+   "computationally predicted"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "GitHub main ee9cc9d (2023-06-27); foodkg_triply.zip a692868 (2023-02-13)"
+ },
+ "MBPDB (Milk Bioactive Peptide Database)": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV"
+  ],
+  "schema_doc": "?",
+  "foods": [
+   "animal or marine"
+  ],
+  "food_row": "?",
+  "food_id": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "units": "IC50 (μM), activity endpoint; food concentration not confirmed",
+  "entities": [
+   "proteins",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "effect size",
+   "citation"
+  ],
+  "cmd": "Search YPFPGPIPN / sequence / 100%; current UI TSV header + 3 rows; no whole-DB count",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "ㅍ"
+ },
+ "MFPPDB": {
+  "access": "bulk download",
+  "formats": [
+   "XLSX"
+  ],
+  "licence": "CC BY (official article notice only; live database and XLSX-specific applicability unconfirmed)",
+  "schema_doc": "?",
+  "food_id": "?",
+  "food_row": "?",
+  "components": [
+   "peptides"
+  ],
+  "amounts": "?",
+  "s_cmp": "75,718 unique raw Qseqid strings (predicted-peptide matching subset in Table S2; not whole DB/validated molecule total).",
+  "s_cmp_h": "exact",
+  "s_other": "3,846 unique raw Sseqid strings in S2; S1 has 9 external-DB metadata rows / 9 nonblank unique raw reference-DOI cells. Units separate, not added.",
+  "s_other_h": "exact",
+  "s_assoc": "293,408 raw BLAST alignment records / 246,591 unique ordered (Qseqid,Sseqid) pairs; 280,387 unique 12-value rows (13,021 exact-row duplicate excess retained).",
+  "s_assoc_h": "exact",
+  "cmd": "checks/mfppdb-received-workbook-counts.py: actual Table_1.xlsx S1/S2 OOXML row streaming + task-local SQLite raw-ID/ordered-pair/12-value uniqueness. No live DB global count.",
+  "source": [
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04"
+ },
+ "NICE-Food KG": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "OWL/RDF"
+  ],
+  "licence": "Zenodo dataset v3: CC BY 4.0; nicekg_analysis code: EUPL-1.2.",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented",
+   "fortified / enriched",
+   "packaged products",
+   "dishes / recipes",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "generic food",
+  "food_id": "FoodOn",
+  "components": [
+   "carotenoids",
+   "fibre / β-glucan",
+   "fatty acids",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "LEDA: g/100 g and mg/100 g (om:gramPerHectogram/milligramPerHectogram). NEVO includes g/mg/kcal/kJ per hectogram and bare µg. LCA: kg CO2 eq, kg P eq, kg N eq, kg SO2 eq, m2a crop eq, cubicMetre; food-mass denominator unverified. KAP: stored unit PG/G reached through Measure→saref:isMeasuredIn Unit→om:hasUnit; no case/unit conversion or clinical-dose interpretation.",
+  "cmp_ids": [
+   "ChEBI"
+  ],
+  "entities": [
+   "nutrients",
+   "plants"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "Received-file direct typed URI instances:LEDA FoodItem270/FoodProduct21;NEVO23 FoodItem16;LCA FoodItem349. Exact URI union FoodItem635/FoodProduct21 (combined656), not normalized food concepts or whole-KG/healthy-food total. KAP uses FOI8251 with339 literal FoodEx2 codes, a different unit. Separately final_query.csv has76 fooditem URI strings/98derived rows.",
+  "s_foods_h": "exact",
+  "s_other": "Per received graph:Nutrient URI LEDA8/NEVO23 130;NutritionalValue168/2003;LCA Impact2256;Measure168/2003/2256/KAP8251. KAP Sample/FOI/Observation/Property each8251;Property raw lexical labels315/RDF label terms394/classification URI76;FoodEx2 raw codes339;FOI name raw strings656 or language-tagged terms684. Not summed entities. Separately CSV25taxon URI strings.",
+  "s_other_h": "exact",
+  "s_assoc": "Per-file unique RDF triples:LEDA3172/NEVO23 17388/LCA27936/KAP262815 (duplicate add0 each), not a canonical merged KG total or clinical associations. KAP Property→measurement8251pairs;LEDA/NEVO23 nutritional-value links168/2003;LCA impact links2256. Separately CSV85taxon–fooditem URI pairs/98rows.",
+  "s_assoc_h": "exact",
+  "cmd": "python recheck/2026-11-03/checks/nice-rdf-semantic-counts.py — authorized task-local RDFLib7.6.0/pyparsing3.3.3, received4TTL only, per-file unique triples/direct type URI/quantity links/KAP code-label scopes with SHA/index checks and network guard0. Existing checks/nice-received-subgraphs.py covers complete derived98-row CSV/representative lexical checks; no whole-KG total.",
+  "source": [
+   "aggregated from other databases"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Zenodo18450818 v3, published2026-02-03; technical created/modified2026-02-08. Analysis main79fca6c/file3d1a8ca, Feb2 2026. NEVO-Online2023 8.0 / environmental2024."
+ },
+ "NIH Dietary Supplement Label Database (DSLD)": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "XLSX"
+  ],
+  "licence": "CC0 1.0 Universal (DSLD data, per official API Guide)",
+  "schema_doc": "yes",
+  "foods": [
+   "supplements",
+   "packaged products",
+   "animal or marine"
+  ],
+  "food_row": "branded product",
+  "food_id": "?",
+  "components": [
+   "carotenoids",
+   "peptides",
+   "fibre / β-glucan",
+   "fatty acids",
+   "live strains",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "mg/mcg/mcg DFE/Gram(s) per labelled serving; IU and 2 billion CFU in notes; %DV reference group. No clinical-dose conversion.",
+  "entities": [
+   "nutrients",
+   "plants",
+   "microbes",
+   "proteins",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount",
+   "population"
+  ],
+  "s_foods": "214,780 current/historical label records (Search/About; release9.4.0 Jan2026), while same-visit Home shows210,469. Not deduplicated products/food species; discrepancy unresolved.",
+  "s_foods_h": "stated",
+  "s_assoc": "Two received label-JSON examples only:256965 has27 ingredient rows/27 quantity entries;333439 has9 ingredient rows/18 quantity entries(including10 NP+0 undeclared entries). Not global relations/independent molecules.",
+  "s_assoc_h": "exact",
+  "cmd": "evidence/35/audit-received-label-JSON.py:2 actual individual label JSONs only; UI Home/Search/Release History for stated label totals. No whole dump/API query or normalized compound count.",
+  "source": [
+   "product labels",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Web UI9.5.0|May2026; API specification9.4.0; release9.4.0 Jan2026 updated with September2025 dataset. Representative label dates2021-11-19/2025-09-25."
+ },
+ "NutriChem 2.0": {
+  "access": "broken / no response",
+  "cmd": "No current DB count. OUP actual HKU Database URL → ERR_CONNECTION_TIMED_OUT +2 normal reloads; official OUP13-page print/DTU Access to Document are references only.",
+  "date": "2026-11-04"
+ },
+ "NutriGenomeDB": {
+  "access": "bulk download",
+  "formats": [
+   "SQL",
+   "XLSX"
+  ],
+  "licence": "GPL-3.0-or-later (program); database/SQL data licence not separately established",
+  "schema_doc": "yes",
+  "foods": [
+   "fermented",
+   "fortified / enriched",
+   "animal or marine",
+   "algae / fungi"
+  ],
+  "food_row": "?",
+  "food_id": "name only",
+  "components": [
+   "polyphenols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "organosulfur",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "units": "Treatment: uM/nM/mM/ug per ml/%; duration h/min/days. Expression: log2FC/average-expression; p/adjusted-p columns. Not food content.",
+  "entities": [
+   "nutrients",
+   "microbes",
+   "genes"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein"
+  ],
+  "edge": [
+   "dose",
+   "direction",
+   "effect size",
+   "p-value"
+  ],
+  "s_other": "SQL: 65,810 raw symbol-argument strings; 43,970 exact double-quote wrapper labels; 272 raw experiment filenames (not normalized genes or compounds).",
+  "s_other_h": "exact",
+  "s_assoc": "747,894 SQL expression INSERT records; live NPC1L1;APOA1 query shows 49 entries (subset; global unique pairs not counted).",
+  "s_assoc_h": "exact",
+  "cmd": "checks/nutrigenomedb-received-sql-counts.py: read-only six-value INSERT streaming/EOF/SHA; no SQL execution/import. UI NPC1L1;APOA1 →49; SQL wrapper candidates43 unresolved.",
+  "source": [
+   "wet-lab experiments",
+   "aggregated from other databases"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Home upgrade 2021-11-15: 287 experiments (legacy text231); SQL file commit1cc8815,2021-11-16; repository5771b40. Live/SQL version identity unresolved."
+ },
+ "Open Food Facts": {
+  "access": "bulk download",
+  "formats": [
+   "CSV/TSV",
+   "JSON",
+   "OWL/RDF",
+   "XLSX"
+  ],
+  "licence": "Database ODbL1.0; individual database contents DbCL1.0; product images CC-BY-SA3.0.",
+  "schema_doc": "yes",
+  "foods": [
+   "fermented",
+   "fortified / enriched",
+   "packaged products",
+   "animal or marine"
+  ],
+  "food_row": "branded product",
+  "food_id": "?",
+  "components": [
+   "fibre / β-glucan",
+   "fatty acids",
+   "alkaloids",
+   "vitamins / minerals"
+  ],
+  "amounts": "mixed",
+  "units": "Packaging: g/100g, mg/100ml, µg/100ml, kJ/kcal per100g or100ml; serving quantity/unit stored separately; alcohol %vol. Preserve estimate/packaging/as_sold/prepared groups and original g/ml differences.",
+  "entities": [
+   "nutrients"
+  ],
+  "assoc": [
+   "food – contains – compound"
+  ],
+  "edge": [
+   "amount"
+  ],
+  "s_foods": "4,891,603 product records displayed on current world home (stated). Separately received Red Bull search export:1,487 unique code strings/1,487 rows; UI search1,483 products, difference4 unresolved.",
+  "s_foods_h": "stated",
+  "cmd": "Current world home product counter(stated); python recheck/2026-11-03/checks/off-received-export-counts.py for complete received Red Bull search TSV raw code/header/representative-cell checks only.",
+  "source": [
+   "crowdsourced",
+   "product labels",
+   "aggregated from other databases",
+   "computationally predicted"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Live site checked2026-11-03; nightly exports described. Fromage last edit2026-10-22, Red Bull9002490100070 last edit2026-10-18. Received search export snapshot SHA bda430...56ab1; no fixed whole-dump release received."
+ },
+ "Phenol-Explorer 3.0": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV",
+   "XLSX",
+   "SDF"
+  ],
+  "licence": "Freely available resource; commercial use/re-distribution requires explicit permission of authors and acknowledgment of Phenol-Explorer and original publications. Significant downloads should cite the database paper.",
+  "schema_doc": "yes",
+  "foods": [
+   "whole foods",
+   "fermented"
+  ],
+  "food_row": "generic food",
+  "food_id": "?",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "mixed",
+  "units": "Food composition: mg/100g fresh weight and mg/100mL; alternative mol/100mL seen. Rat dose100mg/kg bw; pharmacokinetic headers Tmax/half-life(h), Cmax(µmol/L), AUC(µmol/L·h), urinary excretion(%). Retention factor and yield factor are dimensionless ratios.",
+  "cmp_ids": [
+   "PubChem",
+   "CAS",
+   "SMILES",
+   "InChIKey"
+  ],
+  "entities": [
+   "metabolites",
+   "plants",
+   "publications",
+   "populations"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "compound – metabolised to – metabolite",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "dose",
+   "evidence type",
+   "population",
+   "citation"
+  ],
+  "s_foods": "Food Composition Statistics:458 foods; actual Foods listing:459 foods. Food Processing Statistics separately155 foods. Difference458/459 unresolved.",
+  "s_foods_h": "stated",
+  "s_cmp": "01 polyphenols in Food Composition Statistics; Processing separately161 polyphenols.",
+  "s_cmp_h": "stated",
+  "s_other": "Metabolites listing372 metabolites (6 classes/22 subclasses, including4 non-phenolic metabolites stated); Processing35 processes. Food list9 classes/67 subclasses. Categories and entities are separate units, not summed.",
+  "s_other_h": "stated",
+  "s_assoc": "38,063 collected content values (Food Composition);4,296 retention factors (Processing);424 intervention studies (Metabolism). These are different record units, not unique edges or a summed KG total.",
+  "s_assoc_h": "stated",
+  "s_pub": "637 publications (Food Composition);129 (Food Processing);221 (Metabolism). Module-specific stated counts; overlap and global unique total not measured.",
+  "s_pub_h": "stated",
+  "cmd": "Current official Statistics page and Foods/Metabolites listings (stated), not a command-derived total. No complete source download received; no exact whole-database count.",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature",
+   "computationally predicted",
+   "aggregated from other databases"
+  ],
+  "ev_field": "yes",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Current site Version3.6; Downloads Latest(Version3.6), all displayed release dates2016-12-10. Manifest names Phenol-Explorer3.0. Representative Apple updated2004-06-16 and Xanthohumol2007-09-21 are record timestamps, not global version dates."
+ },
+ "PhInd": {
+  "access": "bulk download",
+  "formats": [
+   "XLSX"
+  ],
+  "schema_doc": "?",
+  "foods": [
+   "fermented"
+  ],
+  "food_row": "plant part",
+  "food_id": "name only",
+  "components": [
+   "polyphenols"
+  ],
+  "amounts": "quantified",
+  "units": "TPspectrophotometric: Y2 Unit → Y23 mg GAE/g extract, Y28 mg GAE/mL FWE. TPHPLC: AB2 Unit → AB3 mg/100 g DM, AB16 mg/g, AB23 mg/g extract. Individual Content/STD have no dedicated unit column. Particle size U2[µm] / U3 literal0.5mm; no conversion.",
+  "entities": [
+   "plants",
+   "publications"
+  ],
+  "assoc": [
+   "food – contains – compound",
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "amount",
+   "citation"
+  ],
+  "s_foods": "690 unique source/part/processing/extraction-condition entry IDs (export scope; distinct food concepts/species not counted)",
+  "s_foods_h": "exact",
+  "s_cmp": "1,866 unique raw component-name strings across 7,524 named class-slot cells (export scope; normalized chemical molecules not counted)",
+  "s_cmp_h": "exact",
+  "s_other": "Latin Name322 / Common Name212 raw strings (trim-only296/203); 690 condition records. No taxonomic normalization or species count.",
+  "s_other_h": "exact",
+  "s_assoc": "7,313 unique(condition entry ID, raw component-name) pairs; 7,524 named class-slot cells; 211 extra pair occurrences (export scope)",
+  "s_assoc_h": "exact",
+  "s_pub": "428 unique raw DOI strings across690 metadata cells (trim-only425; verified publications not counted)",
+  "s_pub_h": "exact",
+  "cmd": "python recheck/2026-11-03/checks/phind-received-full-export-counts.py — full received855676B XLSX; raw XML/42headers/690condition IDs/7524named cells/1866raw labels/7313entry×name pairs/DOI428raw strings. Original recovery provenance and single13raw-cell match preserved; no network or workbook mutation.",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature"
+  ],
+  "ev_field": "no",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Current home/footer/Cite us show2026; included source-publication years2015—2021. No explicit data release/version date found. Received single2016-077 XLSX SHAfd441021...fe19e; publication year2016 is not current DB release. "
+ },
+ "PhytoFooD": {
+  "access": "?"
+ },
+ "Probio-Ichnos": {
+  "access": "web search only",
+  "formats": [
+   "CSV/TSV",
+   "JSON"
+  ],
+  "schema_doc": "yes",
+  "components": [
+   "live strains"
+  ],
+  "amounts": "presence only",
+  "units": "질적 성질 결과 ✔ / ✗ / ∅ / ?; N = 균주별 인용 연구 수. 확인한 표에는 CFU/g, 용량, 농도 단위가 없다.",
+  "entities": [
+   "microbes",
+   "publications"
+  ],
+  "assoc": [
+   "assertion – cited in – publication"
+  ],
+  "edge": [
+   "direction",
+   "citation"
+  ],
+  "s_other": "11,202 distinct microbial strains; 7 in vitro validated probiotic properties",
+  "s_other_h": "stated",
+  "s_assoc": "12,993 database entries",
+  "s_assoc_h": "stated",
+  "s_pub": "2,207 distinct publications",
+  "s_pub_h": "stated",
+  "cmd": "공식 앱 → Data Statistics: Microorganisms 11,202 strains; Features 7 properties; Total Entries 12,993 entries; Literature 2,207 publications. 모두 stated. 전체 JSON/CSV 미수신으로 직접 고유 집계 없음.",
+  "source": [
+   "wet-lab experiments",
+   "curated from literature"
+  ],
+  "ev_field": "no",
+  "neg": "yes",
+  "date": "2026-11-04",
+  "version": "현재 Stats/Help는 latest release라고만 표시. 명시 release 번호·최근 수정일은 찾지 못함. 소개 논문2024-09-27은 DB 현재 갱신일로 전용하지 않음."
+ },
+ "TBC2health": {
+  "access": "bulk download",
+  "schema_doc": "?",
+  "components": [
+   "polyphenols",
+   "fatty acids",
+   "alkaloids",
+   "terpenoids",
+   "vitamins / minerals"
+  ],
+  "amounts": "?",
+  "entities": [
+   "nutrients",
+   "genes",
+   "proteins",
+   "pathways",
+   "diseases"
+  ],
+  "assoc": [
+   "compound – targets – gene / protein",
+   "food or compound – associated with – disease"
+  ],
+  "edge": [
+   "nothing"
+  ],
+  "s_assoc": "31 supplementary group records: Table S1 16 chemical–target–disease groups; Table S2 15 chemical–pathway groups (not individual pairs/global DB count).",
+  "s_assoc_h": "exact",
+  "cmd": "Official OUP Supplementary data → DOCX; checks/tbc2health-received-supplement-counts.py: read-only XML comparison, 16+15 group rows, no Cartesian expansion/Word code execution.",
+  "source": [
+   "curated from literature"
+  ],
+  "ev_field": "?",
+  "neg": "?",
+  "date": "2026-11-04",
+  "version": "Supplement to bbw055, article published 2016-07-05; current official attachment received 2026-11-04. Live DB release/update unverified."
+ }
+}

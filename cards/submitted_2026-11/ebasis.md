@@ -1,0 +1,37 @@
+# eBASIS — verified card
+
+- type: Composition (audit prior kept; a composition table with a companion human-bioeffects module)
+- scope stance: includes plain foods (267 foods/plants from almond to watermelon, plus a few products such as "Ginkgo product" and "Green tea dietary supplement"; paper Table 1)
+- food row granularity: generic food (paper Table 1 output fields: Scientific name, Compound, Level, Unit, Part, Plant description, Shape/state/form, EuroFIR classification; processing is coded with LanguaL)
+- food identifier: name only (scientific name text; LanguaL/EuroFIR descriptors are classification codes, not a food identifier in the form's sense). Not inspectable behind the login; inferred from paper Table 1.
+- component classes: polyphenols (anthocyanins, flavanols, ellagitannins, flavanones, flavonols, proanthocyanidins — paper Table 1); peptides (meat bioactives carnosine, anserine, plus taurine and citrulline; paper §3.1, Table 4). The paper says 24 compound classes exist but lists only these; other classes "?".
+- amounts: quantified (39,756 composition records with level + unit)
+- units: mg/kg (paper compares eBASIS 640 mg/kg hesperidin in orange juice with Phenol-Explorer); other units not inspectable
+- compound identifiers: ? (not inspectable without login; neither student saw a compound record; paper does not mention PubChem/ChEBI/CAS)
+- other entities: plants, publications, biomarkers (bioeffects records "providing data on biomarkers mainly relating to cardio-metabolic and bone health outcomes"), populations (human randomised controlled trials)
+- associations: food – contains – compound (composition); food or compound – associated with – disease (bioeffects: food/compound → human biomarker outcome, 1,117 records); assertion – cited in – publication (every record is tied to a quality-evaluated publication)
+- edge qualifiers: amount, citation (composition); dose, population, citation (bioeffects, per paper description of human RCT records; direction/significance fields not confirmed). Inspector 01's "dose" is adopted for the bioeffects module only.
+- source of records: curated from literature (quality-evaluated peer-reviewed papers using the EuroFIR evaluation form); wet-lab (BACCHUS project HPLC analyses added 2012–2016, paper §2–3)
+- evidence-type field (in vitro/animal/human stored as a field): partial — bioeffects are restricted to human intervention studies by design, so study type is a scope rule rather than a per-record in vitro/animal/human field; not inspectable
+- negative results recorded: ? (paper silent; the sister ePlantLIBRA schema records non-significant outcomes, but that cannot be transferred)
+- access: login required (free EuroFIR account; catalog note and both students). Live probe 2026-11-05: `HTTP/2 302` on `https://ebasis.eurofir.org/Default.asp` (redirect, consistent with a login gate; host alive)
+- formats: none publicly; after login a search report "can be downloaded and manipulated in spreadsheets" (paper §2) — spreadsheet export of query results, no whole-database bulk file
+- licence: not stated (EuroFIR copyright/trademark notice per inspector 02; no data-reuse licence found; article CC BY 4.0 is the paper's, not the data's)
+- counts:
+  - foods: 267 (stated; paper Table 2 "Plants, Composition Total"; abstract and conclusion say 267, one body sentence says 266). Inspector 01 notes the EuroFIR site now says ">300 foods" — a later, uncounted figure.
+  - compounds: 794 (stated; paper Table 2 and abstract)
+  - associations: 39,756 composition records + 1,117 bioeffect records (stated; paper Table 2). These are record counts (one per publication × food × compound measurement), not distinct food×compound pairs; a pair count is not derivable. Table 4's 608 meat inputs are a subset.
+  - publications: 1,147 composition references + 567 bioeffects references (stated; paper Table 2); overlap unknown, so no single unique total.
+  - Adopted: paper Table 2 figures, all stated, 2017 vintage; inspector 01 and the paper agree, inspector 02 gave no counts.
+- disagreements resolved:
+  - access: 01=login required | 02=login required → adopted login required (agree; probe 302)
+  - formats: 01=? | 02=blank → adopted none (public) with spreadsheet export after login (paper)
+  - licence: 01=membership-controlled, reuse licence unverified | 02=EuroFIR copyright requires approval → adopted not stated (both are right that no data licence is published)
+  - schema_doc: 01=yes | 02=? → adopted yes (paper Table 1 lists the export fields; evaluation form described in Methods)
+  - amounts: 01=quantified | 02=? → adopted quantified (39,756 records with level/unit)
+  - food_row / food_id: 01=? | 02=? → adopted generic food / name only (paper Table 1)
+  - components, entities, assoc, edge, source: 01 filled | 02 blank → adopted 01, trimmed to what the paper supports (peptides kept for meat dipeptides; "dose" confined to bioeffects)
+  - ev_field: 01=blank | 02=? → adopted partial (human-only by design)
+  - counts: 01=267/794 stated | 02=none → adopted 01 (matches paper Table 2)
+- confidence: medium
+- notes: Nothing behind the login was inspected by either student or by us; every structural claim derives from the 2017 paper. The 266/267 inconsistency is internal to the paper. The 2017 figures are certainly stale (EuroFIR advertises >300 foods). Supplementary zip held at `<local>/ffdb/papers/supplementary/ebasis_supplementary.zip` (article figures only, not data).

@@ -1,0 +1,61 @@
+{
+ "key": "foodmicrodb",
+ "name": "FoodMicroDB",
+ "type": "Microbiome",
+ "year": "2024",
+ "scope": "includes plain foods",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "not applicable"
+ ],
+ "amounts": "quantified",
+ "units": "relative abundance (average/median per food part; per-sample fraction 0–1 in plots)",
+ "cmp_ids": [
+  "not applicable"
+ ],
+ "entities": [
+  "microbes",
+  "publications"
+ ],
+ "assoc": [
+  "food – hosts – microbe",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "web search only",
+ "live_status": "HTTP/1.1 200 OK",
+ "formats": [
+  "CSV/TSV"
+ ],
+ "licence": "not stated (not on Home/Help/footer or in exported TSVs, 02; article CC BY 4.0)",
+ "foods_n": "62",
+ "foods_how": "exact",
+ "cmp_n": "4710",
+ "cmp_how": "stated",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "?",
+ "pub_how": "?",
+ "confidence": "medium",
+ "adopted_from": "02 for access/foods, 01 for stated totals",
+ "validation_20261109": [
+  "citation added, each project carries the paper DOI; validator 2026-11-08 (Table2_3_최종_20261109.xlsx)"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; fermented; animal or marine; algae / fungi",
+ "version": "DB version/update not found yet; footer2023–2025 observed",
+ "tier": "B",
+ "route_cell": "Query",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: documented-repo 200; github-api 200]"
+}

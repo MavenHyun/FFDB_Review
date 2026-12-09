@@ -1,0 +1,35 @@
+# NIH Dietary Supplement Label Database (DSLD) — verified card
+- type: Supplement (a label database of supplement products; unit of record is the label, like Open Food Facts for supplements)
+- scope stance: modified or formulated only
+- food row granularity: branded product (one label record; the same product can hold several DSLD IDs across label revisions)
+- food identifier: none (DSLD ID, UPC/SKU; LanguaL product-type codes; ingredient UNII)
+- component classes: vitamins / minerals, fibre / β-glucan, polyphenols (botanical extracts), carotenoids, fatty acids, peptides (protein/amino acids), live strains (probiotic CFU) — union of what the two students saw in label JSON
+- amounts: mixed (declared amount per serving for most ingredients; proprietary blends list components without amounts)
+- units: mg, mcg, mcg DFE, g, IU, CFU per labelled serving; %DV against a reference group
+- compound identifiers: none of the listed (UNII per ingredient)
+- other entities: nutrients, plants (botanicals), microbes (probiotics), populations (only as the %DV reference group / target group on the label)
+- associations: food – contains – compound (label – ingredient, quantified)
+- edge qualifiers: amount (per serving). Serving directions are a product dose, not a studied dose; no direction/effect/evidence.
+- source of records: product labels (manufacturer-submitted and market-purchased labels, NIH ODS/NLM curated)
+- evidence-type field: no
+- negative results recorded: no ("Off Market" is a sales status, not a negative result)
+- access: API (no key; data.gov key optional for 10,000/h) + bulk download documented in the API Guide + web search; live probe https://dsld.od.nih.gov/ → HTTP/2 403 (2026-11-05) — this host is blocked (also 403 in the October audit), while inspector 01's GET /dsld/version, /v9/label/82118, /v9/browse-products returned 200 on 2026-11-04 (API v9.5.0)
+- formats: JSON (API), CSV/TSV and XLSX (search exports)
+- licence: CC0 1.0 Universal (API Guide, both students; not verifiable from this host)
+- counts (nothing held; the 2021 paper is not in our papers folder):
+  - products/labels: 214,780 current + historical label records (stated; Search/About page, release 9.4.0 Jan 2026, inspector 02) — same visit the Home counter showed 210,469; inspector 01 reports "200,000+" (ODS page); the 2021 paper reports "125,000+" (per 01); the iDISK2.0 paper gives 183,012 by January 2024 (verified in idisk2.xml). Adopted 214,780 stated.
+  - ingredients: ? (no site total; iDISK2.0 derived 4,318 ingredient concepts from DSLD after synonym grouping — not DSLD's own count)
+  - associations: ? (two label JSONs inspected by 02: 27 and 9 ingredient rows)
+  - publications: 0 (label database)
+- disagreements resolved:
+  - access: 01=API | 02=bulk download → API + bulk download (both documented; API verified live by 01)
+  - foods list: 01=packaged | 02=supplements, packaged, animal → supplements, packaged products
+  - food_row: 01=— | 02=branded product → branded product
+  - components: 01=4 | 02=6 → union of 7
+  - entities: 01=— | 02=nutrients, plants, microbes, proteins, populations → nutrients, plants, microbes, populations (proteins only as protein ingredients)
+  - edge: 01=amount, dose | 02=amount, population → amount (dose = serving directions, population = %DV group; both noted)
+  - source: 01=— | 02=product labels + aggregated → product labels
+  - ev_field/neg: 01=no/no | 02=?/? → no/no
+  - s_foods: 01=200,000+ stated | 02=214,780 stated → 214,780
+- confidence: medium (not held; this host is blocked; counts are site statements that differ between pages of the same visit)
+- notes: Version drift within one visit (214,780 vs 210,469) and across years (125k → 183k → 215k). Inspector 02 closer on counts and fields; inspector 01's API verification is the only live-access evidence we have, since our probe returns 403.

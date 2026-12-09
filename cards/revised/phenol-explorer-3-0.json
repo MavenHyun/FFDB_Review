@@ -1,0 +1,64 @@
+{
+ "key": "phenol-explorer-3-0",
+ "name": "Phenol-Explorer 3.0",
+ "type": "Composition",
+ "year": "2013",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "polyphenols"
+ ],
+ "amounts": "quantified",
+ "units": "mg/100 g fresh weight; mg/100 ml; mg/100 g dry weight (2 rows); retention factors dimensionless (processing module)",
+ "cmp_ids": [
+  "PubChem",
+  "CAS",
+  "ChEBI",
+  "SMILES"
+ ],
+ "entities": [
+  "metabolites",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP/1.1 200 OK (2026-11-05, http://phenol-explorer.eu)",
+ "formats": [
+  "CSV/TSV",
+  "XLSX"
+ ],
+ "licence": "not stated (files/paper); site terms per inspector 02, unverified: free, commercial use/redistribution requires authors' permission",
+ "foods_n": "459",
+ "foods_how": "exact (foods.csv; 458 with composition rows)",
+ "cmp_n": "approx. 500",
+ "cmp_how": "exact (501 rows in compounds.csv, 508 labels in composition-data.xlsx, 492 in compounds-structures.csv, recounted 2026-11-09; approximate by author decision 2026-11-09)",
+ "assoc_n": "7036",
+ "assoc_how": "exact (distinct food x compound pairs over 7,486 rows, composition-data.xlsx)",
+ "pub_n": "1308",
+ "pub_how": "exact (publications.csv; 637 cited from composition rows, 293 with PMID)",
+ "confidence": "high",
+ "adopted_from": "ours",
+ "validation_20261109": [
+  "compounds 501 -> approx. 500; validator 2026-11-08 (Table2_3_최종_20261109.xlsx) (its compounds.csv 516 is 501 records in the held file)"
+ ],
+ "bioavail": "yes (retention factors and metabolites)",
+ "food_types": "whole foods; fermented",
+ "version": "3.0 (2013); current export version/date unverified",
+ "tier": "A",
+ "route_cell": "Bulk",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: documented-bulk 200]"
+}

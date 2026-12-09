@@ -1,0 +1,58 @@
+{
+ "key": "nih-dietary-supplement-label-database-ds",
+ "name": "NIH Dietary Supplement Label Database (DSLD)",
+ "type": "Supplement",
+ "year": "2021",
+ "scope": "modified or formulated only",
+ "food_row": "branded product",
+ "food_id": "none",
+ "components": [
+  "vitamins / minerals",
+  "fibre / β-glucan",
+  "polyphenols",
+  "carotenoids",
+  "fatty acids",
+  "peptides",
+  "live strains"
+ ],
+ "amounts": "mixed",
+ "units": "mg, mcg, mcg DFE, g, IU, CFU per serving; %DV",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "plants",
+  "microbes",
+  "populations"
+ ],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "product labels"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "API; bulk download (documented)",
+ "live_status": "403 (this host, 2026-11-05); API 200 for inspector 01 on 2026-11-04",
+ "formats": [
+  "JSON",
+  "CSV/TSV",
+  "XLSX"
+ ],
+ "licence": "CC0 1.0 Universal",
+ "foods_n": "214780",
+ "foods_how": "stated",
+ "cmp_n": "?",
+ "cmp_how": "?",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "0",
+ "pub_how": "exact",
+ "confidence": "medium",
+ "adopted_from": "inspector 02 (site figures), inspector 01 (API access)"
+}

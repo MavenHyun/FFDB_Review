@@ -1,0 +1,35 @@
+# Epi Food Chemical Database — verified card
+
+- type: Assertion store (audit prior "Composition" corrected: the record is a food-derived compound with a binary epigenetic-target activity profile and one DOI; no composition values)
+- scope stance: evidence-gated (a compound enters only if a peer-reviewed paper from 2017-01 to 2023-03 reports epigenetic activity; 436 papers were used)
+- food row granularity: not applicable (food is a free-text `Source` string on each compound row, e.g. "Cruciferous vegetables (broccoli, cauliflower, cabbage)", "Figs, dates"; one string can name many foods)
+- food identifier: name only
+- component classes: polyphenols (EGCG, quercetin, resveratrol, genistein, curcumin), carotenoids (lycopene, lutein, beta-carotene), fatty acids (butyrate, DHA, EPA), alkaloids (berberine, caffeine, capsaicin), terpenoids (ursolic acid), organosulfur (allicin, diallyl disulfide, S-allylcysteine), glucosinolates/isothiocyanates (sulforaphane, PEITC, indole-3-carbinol), vitamins/minerals (vitamins B, C, D, E, folate, selenium) — read from the `Name` column of EpiFoodChemicalDatabase.csv
+- amounts: presence only (binary 0/1 activity flags per target; no concentrations)
+- units: none
+- compound identifiers: InChIKey (186/187 non-empty, 182 distinct), SMILES and InChI (all rows); FooDB ID (148 real IDs, remainder the literal "Not in database"), COCONUT ID (153)
+- other entities: proteins (epigenetic enzymes as 50 columns: 46 named — DNMT1/3a/3b, HAT variants, EZH2, PRMT1, HDAC1–11, SIRT1–7, LSD1, 18 KDM isoforms, BET/BRD4 — plus 4 "Unknown epigenetic target" bins), genes and diseases (TableS1: 230 rows of target / target type / epigenetic tool / gene / associated diseases / DOI; 49 distinct targets), publications (DOI per compound row, 114 distinct; TableS2 436 rows)
+- associations: compound – targets – gene/protein (the 0/1 matrix); assertion – cited in – publication (one DOI per compound row); food – contains – compound only weakly (free-text Source, presence)
+- edge qualifiers: citation only — no direction, potency, dose or evidence tier; TableS1 links targets (not compounds) to diseases
+- source of records: curated from literature (PubMed and Web of Science search; 8,906 unique papers screened, 436 used)
+- evidence-type field: no
+- negative results recorded: no (a 0 cell means "no activity reported", not "tested inactive" — both inspectors read it this way and the paper's wording agrees)
+- access: GitHub (public repository; CSV plus an HTML rendering served via GitHub Pages). Live probe of https://github.com/DIFACQUIM/Epi_food_Chemical_Database on 2026-11-05: HTTP/2 200
+- formats: CSV/TSV (and HTML)
+- licence: not stated (no LICENSE file in the repository, nothing in README; article CC BY 4.0)
+- counts:
+  - foods ? — 174 distinct free-text `Source` strings (exact, <local>/ffdb/repos/epi-food-chemical/EpiFoodChemicalDatabase.csv); these are not foods and cannot be split reliably
+  - compounds 187 rows / 187 distinct names (exact, same file; 182 distinct InChIKeys, so ~5 structures appear under two names)
+  - associations 405 activity flags (exact; sum of all 1-cells across the 50 target columns, equal to the sum of `Total Targets`); 42 of the 50 columns carry at least one flag
+  - publications 436 rows in TableS2_Researchpapers.csv (exact; 435 non-empty, 434 distinct after trimming/lower-casing; paper states 436)
+  - Inspector 01: 187 / 46 named targets / 405 / 435 (exact). Inspector 02: 187 / 50 target columns / 405 / 436 rows, 434 distinct (exact). Both agree with my recount. Our earlier measurement doc says "50 named enzyme columns + 4 unknown" and "54 target columns"; the file has 59 columns of which 9 are non-target, so the correct figure is 46 named + 4 unknown = 50 — both students were right and the measurement doc overcounts by four.
+- disagreements resolved:
+  - access: 01=bulk download | 02=GitHub → adopted GitHub (the files live in a repository; there is no separate download page)
+  - foods ticked: 01=whole foods, animal/marine | 02=seven categories incl. fermented, fortified, algae/fungi → adopted whole foods, animal/marine, medicinal plants (Source strings name produce, meat/fish/dairy, garlic preparations, herbs); fortified/enriched and algae/fungi not evidenced
+  - components: 01=polyphenols only | 02=eight classes incl. fibre/β-glucan → adopted eight classes from the Name column; dropped fibre/β-glucan (no such compound), added glucosinolates/isothiocyanates
+  - entities: 01=proteins, genes, diseases, publications | 02=adds nutrients, metabolites, plants, drugs → adopted 01 (no drug, metabolite or plant table exists; vitamins are compound rows, not a nutrient entity)
+  - assoc: 01=targets, cited | 02=adds food–contains–compound → adopted 02's list with the "weak, free-text" caveat
+  - ev_field: 01=? | 02=no → adopted no (no such column)
+  - licence: both "not stated/not confirmed" → not stated
+- confidence: high (every count reproduced from the held CSVs)
+- notes: Wide-matrix encoding: 187 compounds × 50 target columns, not an edge list; 8,945 zero cells are absence of report. `FooDB ID` uses the literal string "Not in database" as a null. The repository is a Supporting-Information drop (last commit 2024-04-12), with no versioning or release tags.

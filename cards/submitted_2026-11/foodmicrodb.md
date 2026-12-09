@@ -1,0 +1,39 @@
+# FoodMicroDB — verified card
+
+- key: foodmicrodb (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Microbiome
+- scope stance: includes plain foods — fresh (agricultural, incl. rhizosphere soil and animal gut) and processed foods; 29 of 62 foods fermented
+- food row granularity: generic food — unit of record = amplicon sample (6,358) within a project (108); foods (62) are a curated host–food–organism table with food parts and PTFI classification
+- food identifier: name only — PTFI category labels (L1/L3) and food names; no code system
+- component classes: none — microbial taxa (bacteria, archaea, fungi) from re-analysed 16S/18S/ITS data; not strains
+- amounts: quantified
+- units: relative abundance (average/median per food part; per-sample fraction 0–1 in plots)
+- compound identifiers: none
+- other entities: microbes, publications — projects carry BioProject accessions and source publications; 02's 'plants' = host organisms of the foods
+- associations: food – hosts – microbe; assertion – cited in – publication
+- edge qualifiers: amount
+- source of records: aggregated from other databases, curated from literature — raw data from NCBI SRA / ENA / CNCB GSA re-run through EasyAmplicon; metadata curated from PubMed papers; 02's 'wet-lab' rejected
+- evidence-type field: no
+- negative results recorded: no
+- access: web search only (live probe 2026-11-05: HTTP/1.1 200 OK) — interactive site with per-view 'Download Data' TSV (02 exported the 62-row food table; 01 a 74-genus Pit-mud table). The GitHub repo named in the data-availability statement holds only shell/R scripts and two summary workbooks — no entity-level data (our earlier check, confirmed)
+- formats: CSV/TSV
+- licence: not stated (not on Home/Help/footer or in exported TSVs, 02; article CC BY 4.0)
+- counts:
+  - foods: 62 (exact) — 62 rows in the site's food export (02) = paper (35 plant, 25 animal, 2 other; 29 fermented). The repo's final_check/stat.xlsx and L3_stat.xlsx sum to 79 (21 vegetables, 20 land-animal, …; 29/79 fermented) — a food×category tally that drifts from the published 62
+  - compounds/peptides/taxa: 4710 (stated) — 4,710 taxa: 3,182 bacteria, 123 archaea, 1,405 fungi (paper). Projects 108 (paper, site); the repo's 16S/project_16s_list.txt holds 112 BioProject accessions (ours). Amplicon samples 6,358 (paper)
+  - associations: ? (?) — sample–taxon abundances are only exported per view; no whole-database edge count possible
+  - publications: ? (?) — ≈ one publication per project (108) but not counted
+- disagreements resolved:
+  - access: 01=? | 02=bulk download → adopted web search only with per-view TSV export (no whole-database file anywhere, incl. GitHub)
+  - foods: 01=whole, fermented, animal | 02=+algae/fungi → adopted 02 (stat.xlsx lists an Algae category)
+  - food_row: 01=? | 02=generic food → adopted generic food
+  - amounts: 01=quantified | 02=? → adopted quantified
+  - entities: 01=microbes, publications | 02=+plants → adopted 01
+  - assoc: 01=food–hosts–microbe | 02=+citation → adopted both (project → publication)
+  - source: 01=curated, aggregated | 02=wet-lab, curated → adopted 01
+  - foods count: 01=62 (stated) | 02=62 (exact, export) → 62 exact
+- confidence: medium
+- adopted from: 02 for access/foods, 01 for stated totals
+- notes:
+  - Paper vs repo mismatch: 62 foods / 108 projects published; the repo tallies 79 food-category rows and 112 16S BioProjects. Likely a later or pre-curation state; no version number anywhere (footer 2023–2025).
+  - The data-availability statement points to GitHub, but the repository contains no data tables.

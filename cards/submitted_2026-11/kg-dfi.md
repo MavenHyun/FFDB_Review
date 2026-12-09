@@ -1,0 +1,36 @@
+# KG-DFI — verified card
+
+- type: Interaction (audit prior kept; the released artefact is a background knowledge graph of 1,447,967 aggregated triples plus a 1,642-record curated drug–food interaction label set and a trained predictor — a model release, not a database of predictions)
+- scope stance: includes plain foods (FooDB "foods" category only; herbs deliberately excluded)
+- food row granularity: generic food (FooDB food entities, `Food::<FoodID>`; 889 after removing category-level entries such as "fruits")
+- food identifier: none of the listed vocabularies (FooDB internal food ID)
+- component classes: not encoded — FooDB compounds enter as `Compound::<ID>` nodes without class; the 11,580 food compounds span FooDB's full chemical space
+- amounts: presence only (binary `CONTAINS` edges; no concentration, no dose anywhere — the paper states DDID labels carry no dose threshold either)
+- units: none
+- compound identifiers: PubChem CID, ChEMBL, DrugBank used to merge FooDB with DRKG (KG_CONSTRUCTION.md); raw node keys in `mappings.json` carry ChEBI, ChEMBL, ZINC, DrugBank, MeSH-style prefixes (inspector 02); CAS required for CTD compounds
+- other entities: genes (13,266, Entrez), diseases (3,284), drugs (within 16,713 Compound nodes), side effects (5,330), ATC codes (1,922), pharmacologic classes (289) — 41,698 nodes in 7 categories (exact per both inspectors from mappings.json; matches docs)
+- associations: food – contains – compound (98,603 FooDB triples); compound – targets – gene/protein (CTD 85,010 with 21 relation subtypes; DRKG/GNBR/DGIdb); food or compound – associated with – disease (DRKG drug–disease); food – interacts with – drug (1,642 DDID labels, held outside the graph; 4-class)
+- edge qualifiers: direction (CTD relation subtype, e.g. increases_expression / decreases_activity; DDID class Possible / Positive / Negative / Harmful). No dose, effect size, p-value, evidence type, population or citation. Predicted-vs-measured flag: no — nothing predicted is distributed; the KG edges are aggregated and the DFI labels are DDID-curated, so the question does not arise in the released data; the model's outputs (uncalibrated probabilities) are not shipped as a table
+- source of records: aggregated from other databases (FooDB, DRKG = DrugBank/Hetionet/GNBR/STRING/IntAct/DGIdb, CTD, DDID for labels). Inspector 02's "curated from literature" and "text-mined" describe the upstream sources (DDID curation, GNBR mining), not this resource's own work
+- evidence-type field (in vitro/animal/human stored as a field): no (both inspectors; nothing in docs)
+- negative results recorded: ? — inspector 01 found 122 DDID "No Effect" rows labelled 1 in the released binary CSV (total 3,528 rows vs 3,284 stated), which would be recorded null results, while the 1,642 random "No_Interaction" negatives are closed-world sampling, not measured; the 4-class file has no null class. Unverifiable without the Zenodo data.
+- access: bulk download (Zenodo 10.5281/zenodo.21275098: DGL graph, mappings.json, train/val/test CSVs, 4-class CSV, checkpoints; no login) + GitHub (code only); live probe `https://github.com/bmil-jnu/KG-DFI` → HTTP/2 200 on 2026-11-05. No web query interface (named as future work).
+- formats: CSV/TSV (DFI splits), JSON (mappings.json, phase1_results.json), plus DGL `.pt` graph and PyTorch checkpoints (outside the form's list)
+- licence: CC BY 4.0 on the Zenodo deposit (both inspectors; not verifiable here); no LICENSE file in the GitHub repository; article CC BY 4.0
+- counts:
+  - foods: 894 Food:: nodes (exact per both inspectors from mappings.json; equals KG_CONSTRUCTION.md and the paper). Adopt 894 exact (inspector-measured, documentation-confirmed). The labelled subsets touch 169 (4-class) / 171 (binary train) foods.
+  - compounds: 16,713 Compound:: nodes (exact per both inspectors; mixed food constituents and drugs) of which 11,580 food compounds (stated, docs/paper). Adopt 16,713 exact with the 11,580 stated food subset.
+  - associations: 1,447,967 KG triples (stated; 98,603 FooDB + 1,264,354 DRKG + 85,010 CTD; the DGL graph was not deserialised by either inspector) and 1,642 DFI label rows = 1,642 unique (food, drug) pairs in the 4-class CSV (exact per both inspectors; matches paper Table 1: 1,209 / 309 / 84 / 40). Adopt both, labelled.
+  - publications: ? (no publication entity; GNBR edges are literature-derived upstream but carry no PMIDs here)
+- disagreements resolved:
+  - access: 01=bulk download | 02=GitHub → adopted bulk download (data) + GitHub (code); JSON records bulk download since the data route is Zenodo
+  - cmp_ids: 01=PubChem, ChEMBL | 02=ChEBI, ChEMBL, ZINC → adopted PubChem, ChEMBL, ChEBI (01 from the merge documentation, 02 from raw node keys; both correct at different layers)
+  - entities: 01=genes, proteins, diseases, drugs | 02=genes, diseases, drugs → adopted genes, diseases, drugs, side effects, ATC, pharmacologic class (no protein node type; "proteins" dropped)
+  - assoc: 02 adds food/compound–disease → adopted (DRKG drug–disease edges exist)
+  - source: 01=aggregated | 02=aggregated, curated, text-mined → adopted aggregated only
+  - neg: 01=? (flags the 122 No Effect rows for verification) | 02=yes → adopted ? with the 01 observation recorded
+  - s_assoc: 01=1,447,967 stated | 02=1,642 exact (labels) → both adopted at their own level
+  - binary rows: 01=3,528 total (vs 3,284 stated) | 02=2,822 train rows / 2,813 unique → not a disagreement; 02 counted the train split only; the 3,528 vs 3,284 gap (01) is real and unexplained
+  - version: 01=Zenodo 2026-07-09 / paper 2026-08-18 | 02=GitHub main 688991d, Zenodo v1 2026-07-09 → consistent
+- confidence: medium (data not held by us; both inspectors independently reproduced the node counts and label counts from the same Zenodo files with matching MD5, and these agree with the repository documentation)
+- notes: No prediction table is published, so the "database" a user receives is the aggregated background KG and the DDID labels; any predictions must be generated locally and would carry no provenance flag. Binary CSV total (3,528) exceeds the paper's 3,284, apparently from 122 "No Effect" DDID records counted as positives — a label-definition drift worth citing cautiously. Dose and concentration are absent by design at every layer, and the authors say so.

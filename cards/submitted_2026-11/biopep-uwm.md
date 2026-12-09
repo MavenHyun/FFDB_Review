@@ -1,0 +1,40 @@
+# BIOPEP-UWM — verified card
+
+- key: biopep-uwm (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide
+- scope stance: evidence-gated — a peptide enters only with a literature-reported activity; there is no food table at all — the food axis is implicit in the precursor protein
+- food row granularity: peptide sequence — unit of record = one BIOPEP ID = one peptide sequence x one activity assignment (same sequence GHS is ID 9472 renin inhibitor and ID 9473 ACE inhibitor); 5,890 IDs but only 4,639 distinct sequence strings
+- food identifier: none
+- component classes: peptides
+- amounts: presence only — no food concentration anywhere; EC50/IC50 potency values are stored per activity record
+- units: IC50 / EC50 in µM (assay potency, not food content); A (frequency of bioactive fragments, a/N) and B (potency index, µM^-1) in Definitions
+- compound identifiers: PubChem, InChIKey, SMILES
+- other entities: proteins, publications
+- associations: compound – targets – gene / protein; assertion – cited in – publication
+- edge qualifiers: effect size, citation — EC50/IC50 counted as effect size (potency); the activity label (e.g. 'ACE inhibitor') implies a direction but is not a separate direction field
+- source of records: curated from literature, computationally predicted — main bioactive-peptide collection is literature-curated; the 704-record 'Virtual' collection (the 2022 catalog paper) is in silico predicted
+- evidence-type field: no — 02 inspected live record and Definitions pages: no in vitro/animal/human field; 01 '?'
+- negative results recorded: ?
+- access: web search only (live probe 2026-11-05: HTTP/1.1 200 OK)
+- formats: none — HTML listing and record pages only; both students '?', catalog note confirms no bulk export
+- licence: not stated
+- counts:
+  - foods: not applicable (not applicable) — no food entity; not applicable
+  - compounds/peptides/taxa: 5890 (exact) — 5,890 bioactive-peptide records = site counter (stated, 02) = 01's full enumeration of the 393-page listing (exact); 4,639 distinct sequence strings (exact, 01); 143 records use non-standard residue notation. Separate collections (stated, 02): proteins 773, allergenic proteins with epitopes 136, sensory peptides/amino acids 618, Virtual peptides 704, amino acids/modifications 236
+  - associations: ? (?) — peptide–activity assignments equal the 5,890 records by construction, but peptide–enzyme/target links were not enumerated by either student
+  - publications: ? (?) — references sit on individual record pages, which neither student enumerated
+- disagreements resolved:
+  - licence: 01=not confirmed | 02=not stated on Home/list/record/Definitions → adopted 'not stated' (02 looked at the pages)
+  - amounts: 01=? | 02=presence only → adopted presence only (no food amounts; potency values are not amounts)
+  - cmp_ids: 01=InChIKey, SMILES (from 2019 paper Table 1) | 02=PubChem, InChIKey, SMILES (live record ID3255) → adopted 02 (live page outranks the 2019 table)
+  - edge: 01=citation | 02=direction, evidence type, citation → adopted effect size + citation (EC50/IC50 present; 02's 'evidence type' contradicts their own ev_field=no)
+  - source: 01=wet-lab, curated | 02=curated, computationally predicted → adopted curated + predicted (the DB runs no experiments; Virtual subset is predicted)
+  - ev_field: 01=? | 02=no → adopted no
+  - counts: 01=5,890 rows / 4,639 sequences (exact, listing scrape) | 02=5,890 (stated, site counter) → adopted 5,890 records exact with the sequence count as the second unit
+- confidence: medium
+- adopted from: 02 for categorical fields (live inspection), 01 for the record enumeration
+- notes:
+  - The catalog row's DOI (10.3390/app12147204) is the 2022 BIOPEP-UWM *Virtual* paper (704 predicted peptides); both students inspected the main BIOPEP-UWM bioactive-peptide collection (2019 Minkiewicz et al. reference). The review should say which collection it cites.
+  - Site 'Last update' 2026-10-27 — actively maintained.
+  - Our own earlier measurement classed BIOPEP-UWM as not determinable without scraping; 01 did scrape the public listing (393 pages). I report their figure because it matches the site's own counter, not as our measurement.
+  - The peptide-database unit-of-record trap is visible here: 5,890 IDs vs 4,639 sequences; any cross-database comparison must say which it uses.

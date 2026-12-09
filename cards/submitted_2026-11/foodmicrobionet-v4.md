@@ -1,0 +1,39 @@
+# FoodMicrobionet v4 — verified card
+
+- key: foodmicrobionet-v4 (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Microbiome
+- scope stance: includes plain foods — raw, intermediate and finished foods plus food-environment samples; no functional gate; fermented foods are a subset
+- food row granularity: ontology class — unit of record = sequenced sample (sampleId); each sample carries a FoodEx2 exposure-hierarchy code (foodId) with L1/L4/L6 labels, which is the food axis
+- food identifier: FoodEx2
+- component classes: none — none of the 13 classes — the component axis is bacterial/fungal taxa from 16S/ITS/18S/26S amplicons (SILVA 138.x), not strains
+- amounts: quantified
+- units: relative abundance (% of reads) as edge `weight`; n_reads per sample
+- compound identifiers: none — no NCBI taxid column; Taxa.NCBI_outlink points at the authors' site for every row (our earlier check)
+- other entities: microbes, publications — plus studies (314), samples (22,069), primers (154), BioSample/SRA accessions
+- associations: food – hosts – microbe; assertion – cited in – publication
+- edge qualifiers: amount, citation — citation is at study level (Studies.DOI), not per edge
+- source of records: aggregated from other databases, curated from literature — raw reads from NCBI SRA reprocessed with DADA2; study/sample metadata curated from the papers; 33 studies contributed by partners. 02's 'wet-lab' rejected: FMBN itself generates no sequences
+- evidence-type field: no — all entries are amplicon surveys; no evidence-type field
+- negative results recorded: no — edges exist only for detected taxa; absence is not recorded
+- access: GitHub (live probe 2026-11-05: HTTP/1.1 200 OK) — github.com/ep142/FoodMicrobionet the_real_thing/ (held locally); also Mendeley Data and the ShinyFMBN app
+- formats: XLSX, CSV/TSV — Excel tables + tab-delimited Edges_B/F.txt + R .rds lists
+- licence: MIT (repository LICENSE, Parente 2021–2022; the paper states data and software are under MIT)
+- counts:
+  - foods: 224 (exact) — v5.1.2 (held, ours): 224 distinct FoodEx2 foodId codes among food samples (233 incl. environment/mock codes), 23 L1 groups. v4.1.2 (held, ours, = 01): 163 among 8,467 food samples (169 incl. environment). v4.2 (held, ours, = 02): 184 across 12,748 samples
+  - compounds/peptides/taxa: 19281 (exact) — taxa: v5.1.2 19,281 (Taxa.xlsx, ours); v4.1.2 9,098 (ours = 01 = paper). Samples: v5.1.2 18,211 bacterial + 3,858 fungal = 22,069 (15,035 + 3,157 food samples); v4.1.2 10,151 (8,467 food + 1,684 environment) = paper; v4.2 12,748 = 02
+  - associations: 1598866 (exact) — sample–taxon edges v5.1.2: 1,367,119 (Edges_B.txt) + 231,747 (Edges_F.txt), `wc -l` minus header, ours; v4.1.2 Edges.xlsx 886,712 (ours = 01)
+  - publications: 299 (exact) — distinct DOIs in v5.1.2 Studies.xlsx (314 studies), ours; v4.1.2 179 DOIs / 180 studies (ours = 01); v4.2 210 DOIs / 211 studies (ours; 02 got 207 with a stricter DOI regex)
+- disagreements resolved:
+  - foods: 01=whole, fermented, animal | 02=+dishes/recipes → adopted 01 (FoodEx2 L1 groups are food categories, not dishes)
+  - food_id: 01=(blank) | 02=FoodEx2 → adopted FoodEx2
+  - amounts: 01=quantified | 02=? → adopted quantified
+  - assoc: 01=food–hosts–microbe | 02=+assertion–cited in–publication → adopted both (study-level DOI)
+  - edge: 01=amount, citation | 02=amount → adopted amount + citation (study level)
+  - source: 01=curated, aggregated | 02=wet-lab, curated, aggregated → adopted 01
+  - version counted: 01=v4.1.2 (180 / 10,151 / 9,098 / 886,712 / 163 / 179) | 02=v4.2 (211 / 12,748 / 184 / 207) → both reproduced exactly from the held files; card adopts v5.1.2 and lists the others
+- confidence: high
+- adopted from: our own counts on the held repository; both students' version-specific counts verified
+- notes:
+  - Version drift is the story: v4.1.2 (2022 paper) → v4.2 → v4.2.1 → v5 (fungi added, Foods 2024) → v5.1.2 (314 studies). The catalog row names v4; the held repo is v5.1.2 — cite v5 (10.3390/foods13111689) if the newer counts are used.
+  - Studies.xlsx `study_type` records cross-sectional vs longitudinal designs — a design field, not an evidence-type field.
+  - The .rds files were not opened (no R); Excel/text mirrors are the same release.

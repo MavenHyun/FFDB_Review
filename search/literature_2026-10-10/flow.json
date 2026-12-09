@@ -1,0 +1,3594 @@
+{
+ "generated": "2026-11-30T13:24:11",
+ "sweep_folder": "<local>/revision1/survey/search_2026-10-10",
+ "catalog": "<local>/revision1/work/catalog.csv",
+ "not_logged": [
+  "OpenAlex per-query result counts (meta.count was printed to stdout, not saved) and per-query attribution of the 1,040 works",
+  "Europe PMC pass 2 repeat hits (harvest2.py kept only the first query per record)",
+  "the title-screening decisions that reduced the merged records to the 75 candidate titles (t1.json, t2.json) and their exclusion reasons",
+  "the outcome of the 15 OpenAlex re-queries in t3.json (oa_title.py printed to stdout; no v3 file)",
+  "the checks that turned 75 candidate titles into the 34 build.py candidates",
+  "the reasons for dropping the 4 candidates absent from catalog.csv",
+  "request errors during the sweep (printed to stdout only)",
+  "the exact run timestamps (no timestamp inside any file)"
+ ],
+ "numbers": {
+  "queries_openalex": {
+   "value": 24,
+   "provenance": "len(QS) in oa_sweep.py"
+  },
+  "queries_epmc_pass1": {
+   "value": 60,
+   "provenance": "len(QUERIES) in harvest_epmc.py"
+  },
+  "queries_epmc_pass2": {
+   "value": 66,
+   "provenance": "len(QUERIES) in harvest2.py"
+  },
+  "queries_total": {
+   "value": 150,
+   "provenance": "sum of the three lists"
+  },
+  "page_size_openalex": {
+   "value": 50,
+   "provenance": "per-page=50 in oa_sweep.py (first page only)"
+  },
+  "page_size_epmc": {
+   "value": 100,
+   "provenance": "pageSize=100 in harvest_epmc.py and harvest2.py (first page only)"
+  },
+  "unique_openalex": {
+   "value": 1040,
+   "provenance": "len(oa_raw.json); keyed by OpenAlex work id in oa_sweep.py"
+  },
+  "unique_epmc_pass1": {
+   "value": 602,
+   "provenance": "len(epmc_raw.json); keyed by doi-or-id in harvest_epmc.py"
+  },
+  "unique_epmc_pass2": {
+   "value": 557,
+   "provenance": "len(epmc_raw2.json); keyed by doi-or-id in harvest2.py"
+  },
+  "unique_sum_of_sources": {
+   "value": 2199,
+   "provenance": "sum of the three file lengths"
+  },
+  "openalex_with_doi": {
+   "value": 955,
+   "provenance": "oa_raw.json doi field non-empty"
+  },
+  "epmc_pass1_with_doi": {
+   "value": 515,
+   "provenance": "epmc_raw.json doi field non-empty"
+  },
+  "epmc_pass2_with_doi": {
+   "value": 444,
+   "provenance": "epmc_raw2.json doi field non-empty"
+  },
+  "within_file_duplicate_keys": {
+   "value": {
+    "oa": 0,
+    "e1": 0,
+    "e2": 7
+   },
+   "provenance": "records whose normalized key collides inside the same file"
+  },
+  "retrieved_firstpage_epmc_pass1": {
+   "value": 618,
+   "provenance": "sum(len(_q)) over epmc_raw.json; harvest_epmc.py appended every hitting query to _q, so this is the number of first-page records returned across the 60 queries (records lacking both doi and id were skipped before logging)"
+  },
+  "retrieved_firstpage_epmc_pass2": {
+   "value": null,
+   "provenance": "NOT LOGGED: harvest2.py kept only the first query per record (continue on duplicates); bounds 557 <= n <= 6600"
+  },
+  "retrieved_firstpage_openalex": {
+   "value": null,
+   "provenance": "NOT LOGGED: oa_sweep.py printed meta.count to stdout only and did not record per-query attribution; bounds 1040 <= n <= 1200"
+  },
+  "epmc_pass1_records_hit_by_more_than_one_query": {
+   "value": 16,
+   "provenance": "epmc_raw.json records with len(_q) > 1"
+  },
+  "epmc_pass1_multi_hit_examples": {
+   "value": [
+    {
+     "title": "In silico genotoxicity of coumarins: application of the Phenol-Explorer food database to functional food science.",
+     "doi": "10.1039/c7fo00402h",
+     "queries": [
+      "(TITLE:\"functional food\" AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "BASIL DB: bioactive semantic integration and linking database.",
+     "doi": "10.1186/s13326-025-00336-3",
+     "queries": [
+      "(TITLE:\"bioactive\" AND TITLE:database AND ABSTRACT:food)",
+      "(ABSTRACT:\"database of bioactive compounds\")"
+     ]
+    },
+    {
+     "title": "eBASIS (Bioactive Substances in Food Information Systems) and Bioactive Intakes: Major Updates of the Bioactive Compound Composition and Beneficial Bioeffects Database and the Development of a Probabilistic Model to Assess Intakes in Europe.",
+     "doi": "10.3390/nu9040320",
+     "queries": [
+      "(TITLE:\"bioactive\" AND TITLE:database AND ABSTRACT:food)",
+      "(TITLE:\"food\" AND TITLE:\"compound\" AND TITLE:database)"
+     ]
+    },
+    {
+     "title": "Milk bioactive peptide database: A comprehensive database of milk protein-derived bioactive peptides and novel visualization.",
+     "doi": "10.1016/j.foodchem.2017.04.056",
+     "queries": [
+      "(TITLE:\"bioactive peptide\" AND TITLE:database)",
+      "(TITLE:\"milk\" AND TITLE:peptide AND TITLE:database)"
+     ]
+    },
+    {
+     "title": "A new food-composition database for 437 polyphenols in 19,899 raw and prepared foods used to estimate polyphenol intakes in adults from 10 European countries.",
+     "doi": "10.1093/ajcn/nqy098",
+     "queries": [
+      "(TITLE:\"food composition\" AND TITLE:database)",
+      "(TITLE:polyphenol AND TITLE:database)"
+     ]
+    },
+    {
+     "title": "Impact of dietary fiber energy on the calculation of food total energy value in the Brazilian Food Composition Database.",
+     "doi": "10.1016/j.foodchem.2015.01.051",
+     "queries": [
+      "(TITLE:\"food composition\" AND TITLE:database)",
+      "(TITLE:\"dietary fiber\" AND TITLE:database)"
+     ]
+    },
+    {
+     "title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition.",
+     "doi": "10.3390/foods14244186",
+     "queries": [
+      "(TITLE:\"food\" AND TITLE:\"knowledge graph\")",
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    },
+    {
+     "title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation.",
+     "doi": "10.3390/foods13132144",
+     "queries": [
+      "(TITLE:\"food\" AND TITLE:\"knowledge graph\")",
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    },
+    {
+     "title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+     "doi": null,
+     "queries": [
+      "(TITLE:\"precision nutrition\" AND TITLE:database)",
+      "(TITLE:\"metabolome\" AND TITLE:food AND TITLE:database)"
+     ]
+    },
+    {
+     "title": "Systematic analysis of the polyphenol metabolome using the Phenol-Explorer database.",
+     "doi": "10.1002/mnfr.201500435",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Prediction of the wine polyphenol metabolic space: an application of the Phenol-Explorer database.",
+     "doi": "10.1002/mnfr.201300411",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods.",
+     "doi": "10.1093/database/bap024",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Phenol-Explorer - a new comprehensive database for polyphenol content in foods",
+     "doi": null,
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database to incorporate data on the effects of food processing on polyphenol content.",
+     "doi": "10.1093/database/bat070",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Phenol-Explorer 2.0: a major update of the Phenol-Explorer database integrating data on polyphenol metabolism and pharmacokinetics in humans and experimental animals.",
+     "doi": "10.1093/database/bas031",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    },
+    {
+     "title": "Coupling food compounds data from FooDB and Phenol‐Explorer to the Dutch food coding system NEVO: towards a novel approach to studying the role of food in health and disease",
+     "doi": null,
+     "queries": [
+      "(TITLE:\"food metabolome\") OR (TITLE:FooDB)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    }
+   ],
+   "provenance": "epmc_raw.json"
+  },
+  "epmc_pass1_queries_with_zero_logged_records": {
+   "value": [
+    "(TITLE:\"food-derived peptide\" OR TITLE:\"food derived peptides\") AND TITLE:database",
+    "(TITLE:\"antioxidant peptide\" AND TITLE:database)",
+    "(TITLE:\"antimicrobial peptide\" AND TITLE:database AND ABSTRACT:food)",
+    "(TITLE:\"prebiotic\" AND TITLE:database)",
+    "(TITLE:\"traditional Chinese medicine\" AND TITLE:\"food\" AND TITLE:database)",
+    "(TITLE:\"medicinal plant\" AND TITLE:database AND ABSTRACT:food)",
+    "(TITLE:\"food safety\" AND TITLE:database AND ABSTRACT:bioactive)",
+    "(TITLE:\"text mining\" AND ABSTRACT:food AND ABSTRACT:database AND ABSTRACT:bioactive)",
+    "(TITLE:\"food\" AND TITLE:\"bioactivity\" AND TITLE:database)",
+    "(TITLE:\"plant\" AND TITLE:\"metabolite\" AND TITLE:database AND ABSTRACT:food)",
+    "(TITLE:\"spice\" OR TITLE:\"herbs\") AND TITLE:database AND ABSTRACT:bioactive",
+    "(TITLE:\"nutrient\" AND TITLE:\"gene\" AND TITLE:database)",
+    "(TITLE:\"bioavailability\" AND TITLE:database AND ABSTRACT:food)",
+    "(TITLE:\"food allergen\" AND TITLE:database)",
+    "(TITLE:\"fermented food\" AND TITLE:database)",
+    "(TITLE:\"seaweed\" OR TITLE:\"algae\") AND TITLE:database AND ABSTRACT:bioactive",
+    "(ABSTRACT:\"functional food database\")",
+    "(ABSTRACT:\"nutraceutical database\")",
+    "(TITLE:\"food\" AND TITLE:\"repository\" AND ABSTRACT:bioactive)"
+   ],
+   "provenance": "queries of harvest_epmc.py absent from every _q (zero hits or a request error; the two cannot be told apart from the file)"
+  },
+  "epmc_pass2_queries_with_zero_first_attributed_records": {
+   "value": [
+    "TITLE:\"FoodComEx\"",
+    "TITLE:\"DietRx\"",
+    "TITLE:\"SuperFood\" OR TITLE:\"Superfoods\" AND TITLE:database",
+    "TITLE:\"bioactive\" AND TITLE:\"knowledgebase\"",
+    "TITLE:\"saponin\" OR TITLE:\"alkaloid\" AND TITLE:\"database\" AND ABSTRACT:food",
+    "TITLE:\"terpenoid\" AND TITLE:\"database\" AND ABSTRACT:food",
+    "TITLE:\"vitamin\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"",
+    "TITLE:\"omega-3\" OR TITLE:\"fatty acid\" AND TITLE:\"database\" AND ABSTRACT:\"functional food\"",
+    "TITLE:\"diet\" AND TITLE:\"microbiome\" AND TITLE:\"database\"",
+    "TITLE:\"gut microbiota\" AND TITLE:\"database\" AND ABSTRACT:\"food\"",
+    "TITLE:\"starter culture\" OR TITLE:\"postbiotic\" AND TITLE:\"database\"",
+    "TITLE:\"botanical\" AND TITLE:\"database\" AND ABSTRACT:\"supplement\"",
+    "TITLE:\"food\" AND TITLE:\"chemical\" AND TITLE:\"ontology\"",
+    "ABSTRACT:\"food-compound\" AND ABSTRACT:database",
+    "TITLE:\"Nutri\" AND TITLE:\"DB\"",
+    "TITLE:\"bioactivity\" AND TITLE:\"plant food\"",
+    "TITLE:\"anticancer\" AND TITLE:\"food\" AND TITLE:\"database\"",
+    "TITLE:\"obesity\" AND TITLE:\"food\" AND TITLE:\"database\"",
+    "TITLE:\"food protein\" AND TITLE:\"database\"",
+    "TITLE:\"proteomics\" AND TITLE:\"food\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"",
+    "TITLE:\"encapsulation\" OR TITLE:\"delivery\" AND TITLE:\"database\" AND ABSTRACT:\"nutraceutical\"",
+    "TITLE:\"EFSA\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\""
+   ],
+   "provenance": "queries of harvest2.py absent from every _q (zero hits, all hits already seen, or a request error)"
+  },
+  "queries_in_files_not_in_scripts": {
+   "value": {
+    "e1": [],
+    "e2": []
+   },
+   "provenance": "consistency check: _q strings not found in the script lists"
+  },
+  "unique_after_merge_by_key": {
+   "value": 2072,
+   "provenance": "union of normalized keys over the three files (DOI lower-cased, https://doi.org/ stripped; OpenAlex id, PMID, PMCID or normalized title when no DOI)"
+  },
+  "overlap_oa_e1": {
+   "value": 78,
+   "provenance": "keys shared by oa_raw.json and epmc_raw.json (only DOIs can match across sources)"
+  },
+  "overlap_oa_e2": {
+   "value": 27,
+   "provenance": "keys shared by oa_raw.json and epmc_raw2.json"
+  },
+  "overlap_e1_e2": {
+   "value": 25,
+   "provenance": "keys shared by epmc_raw.json and epmc_raw2.json"
+  },
+  "overlap_all_three": {
+   "value": 10,
+   "provenance": "keys in all three files"
+  },
+  "records_in_more_than_one_file": {
+   "value": 110,
+   "provenance": "keys present in at least two files (each file came from a different query set, so these were hit by at least two queries)"
+  },
+  "records_hit_by_more_than_one_query_lower_bound": {
+   "value": 113,
+   "provenance": "union of epmc_raw.json len(_q)>1 records and keys present in >= 2 files; a LOWER BOUND because oa_sweep.py and harvest2.py did not log repeat hits"
+  },
+  "additional_title_level_duplicates_across_distinct_keys": {
+   "value": 86,
+   "provenance": "normalized titles shared by records whose keys differ (a DOI-less record in one file and a DOI record in another, or preprint and journal versions); NOT removed in unique_after_merge_by_key"
+  },
+  "additional_title_level_duplicate_examples": {
+   "value": [
+    "food and functional dyspepsia a systematic review",
+    "phytochemical databases of chinese herbal constituents and bioactive plant compounds with known target specificities",
+    "eplantlibra database containing validated scientific information on plant food supplement bioactive compounds",
+    "advances in machine learning screening of food bioactive compounds",
+    "food bioactive small molecule databases deep boosting for the study of food molecular behaviors",
+    "identification of antioxidant peptides from a bioactive peptide database pwdb of walnut family protein hydrolysates",
+    "nutraceutical supplement in the management of tendinopathies a systematic review",
+    "integrating omic tools to design nutraceutically rich citrus",
+    "nutraceutical and functional foods in treatment of anemia",
+    "dr duke s phytochemical and ethnobotanical databases",
+    "databases on food phytochemicals and their health promoting effects",
+    "systematic review on phytochemicals structure and activity databases",
+    "farfood a database of potential interactions between food compounds and drugs",
+    "a summary of food and drug administration reported adverse events and drug interactions occurring during therapy with omeprazole lansoprazole and pantoprazole",
+    "development of a dietary supplement database"
+   ],
+   "provenance": "first 15"
+  },
+  "unique_after_merge_by_key_and_title": {
+   "value": 1981,
+   "provenance": "unique_after_merge_by_key minus the extra title-level duplicates"
+  },
+  "candidate_titles_t1": {
+   "value": 50,
+   "provenance": "len(t1.json)"
+  },
+  "candidate_titles_t2": {
+   "value": 25,
+   "provenance": "len(t2.json)"
+  },
+  "candidate_titles_t3": {
+   "value": 15,
+   "provenance": "len(t3.json)"
+  },
+  "candidate_titles_t1_t2_unique": {
+   "value": 75,
+   "provenance": "distinct normalized titles in t1.json + t2.json"
+  },
+  "candidate_titles_traced_to_raw_hits": {
+   "value": 73,
+   "provenance": "t1+t2 titles whose normalized title matches a record title in any raw file (equality, prefix >= 20 chars, or token Jaccard >= 0.8)"
+  },
+  "candidate_titles_not_in_raw_hits": {
+   "value": [
+    "PhytoHub: a curated database of dietary phytochemicals and their human metabolites",
+    "FooDB"
+   ],
+   "provenance": "t1+t2 titles with no title match in the three raw files (entered from reading, cross-references or the authors knowledge; not logged)"
+  },
+  "candidate_titles_by_file": {
+   "value": {
+    "epmc_raw2.json": 23,
+    "oa_raw.json": 54,
+    "epmc_raw.json": 30
+   },
+   "provenance": "number of t1+t2 titles traced to each raw file (a title may count in several files)"
+  },
+  "t3_reformulations_mapped_to_t1_t2": {
+   "value": 11,
+   "provenance": "t3.json titles whose token Jaccard with some t1/t2 title is >= 0.5 (t3 holds punctuation-stripped re-queries for oa_title.py, whose output was printed, not saved)"
+  },
+  "t3_mapping": {
+   "value": [
+    {
+     "t3": "PepLab Platform Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+     "best_t1_t2": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "FONDUE A Food Ontology for Depression-Related Dietary Recommendations",
+     "best_t1_t2": "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "NICE-Food KG knowledge graph Nutritional Ingredient Contaminant Environmental characteristics of food",
+     "best_t1_t2": "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food",
+     "jaccard": 0.69
+    },
+    {
+     "t3": "Herb-drug interaction resources The PHYDGI database",
+     "best_t1_t2": "Herb-drug interaction resources: The PHYDGI database",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "IMPPAT 3.0 updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+     "best_t1_t2": "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+     "jaccard": 0.93
+    },
+    {
+     "t3": "PhytoHub database plant food bioactives",
+     "best_t1_t2": null,
+     "jaccard": 0.42
+    },
+    {
+     "t3": "FooDB the food database",
+     "best_t1_t2": null,
+     "jaccard": 0.25
+    },
+    {
+     "t3": "The Metabolome of Food Knowledge Database Development of a Nutrition Database to Support Precision Nutrition",
+     "best_t1_t2": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "Dietary Supplement Ingredient Database DSID",
+     "best_t1_t2": null,
+     "jaccard": 0.42
+    },
+    {
+     "t3": "iProbiotics machine learning platform probiotic properties whole-genome",
+     "best_t1_t2": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences",
+     "jaccard": 0.5
+    },
+    {
+     "t3": "Food bioactive small molecule databases Deep boosting for the study of food molecular behaviors",
+     "best_t1_t2": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods presenting a database for dietary AGEs",
+     "best_t1_t2": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database",
+     "jaccard": 0.82
+    },
+    {
+     "t3": "Sanjeevani manually curated anti-cancerous phytochemical database integrated with tools",
+     "best_t1_t2": "Sanjeevani: A manually curated anti-cancerous phytochemical database",
+     "jaccard": 0.64
+    },
+    {
+     "t3": "PFDB Polyphenol Family Database",
+     "best_t1_t2": "PFDB: Polyphenol Family Database",
+     "jaccard": 1.0
+    },
+    {
+     "t3": "Dr Duke's Phytochemical and Ethnobotanical Database",
+     "best_t1_t2": null,
+     "jaccard": 0.15
+    }
+   ],
+   "provenance": "computed"
+  },
+  "v1_entries": {
+   "value": 50,
+   "provenance": "len(v1.json)"
+  },
+  "v1_zero_hits": {
+   "value": [],
+   "provenance": "v1.json entries with empty hits"
+  },
+  "v1_errors": {
+   "value": [],
+   "provenance": "v1.json entries with error"
+  },
+  "v1_top_hit_matches_title": {
+   "value": 48,
+   "provenance": "v1.json entries whose first Europe PMC hit title matches the queried title"
+  },
+  "v1_any_hit_matches_title": {
+   "value": 48,
+   "provenance": "v1.json entries where some hit title matches the queried title"
+  },
+  "v1_no_hit_matches_title": {
+   "value": [
+    "PhytoHub: a curated database of dietary phytochemicals and their human metabolites",
+    "FooDB"
+   ],
+   "provenance": "v1.json entries where no returned title matches (verification failed, candidates for t3 re-query)"
+  },
+  "v2_entries": {
+   "value": 25,
+   "provenance": "len(v2.json)"
+  },
+  "v2_zero_hits": {
+   "value": [
+    "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+    "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+    "New developments for the database PhytoHub 2.0 on plant food bioactives"
+   ],
+   "provenance": "v2.json entries with empty hits"
+  },
+  "v2_errors": {
+   "value": [],
+   "provenance": "v2.json entries with error"
+  },
+  "v2_top_hit_matches_title": {
+   "value": 17,
+   "provenance": "v2.json entries whose first Europe PMC hit title matches the queried title"
+  },
+  "v2_any_hit_matches_title": {
+   "value": 17,
+   "provenance": "v2.json entries where some hit title matches the queried title"
+  },
+  "v2_no_hit_matches_title": {
+   "value": [
+    "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+    "Herb-drug interaction resources: The PHYDGI database",
+    "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food",
+    "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+    "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+    "New developments for the database PhytoHub 2.0 on plant food bioactives",
+    "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database",
+    "Systematic review on phytochemicals structure and activity databases"
+   ],
+   "provenance": "v2.json entries where no returned title matches (verification failed, candidates for t3 re-query)"
+  },
+  "v1_queries_equal_t1": {
+   "value": true,
+   "provenance": "v1.json query list equals t1.json"
+  },
+  "v2_queries_equal_t2": {
+   "value": true,
+   "provenance": "v2.json query list equals t2.json"
+  },
+  "catalog_rows": {
+   "value": 43,
+   "provenance": "rows in catalog.csv"
+  },
+  "seed_resources": {
+   "value": 13,
+   "provenance": "catalog rows with source == 'notion_261010.pdf'"
+  },
+  "included_from_sweep": {
+   "value": 30,
+   "provenance": "catalog rows with source == 'literature sweep'"
+  },
+  "candidates_build": {
+   "value": 34,
+   "provenance": "len(E) in build.py"
+  },
+  "candidates_included": {
+   "value": 30,
+   "provenance": "build.py names matched to catalog literature-sweep names (name before any parenthesis, case-insensitive)"
+  },
+  "candidates_excluded": {
+   "value": [
+    {
+     "name": "PhytoHub",
+     "doi": null,
+     "year": 2022,
+     "reason_logged_in_sweep_folder": null
+    },
+    {
+     "name": "PHYDGI",
+     "doi": "10.1016/j.phyplu.2022.100324",
+     "year": 2022,
+     "reason_logged_in_sweep_folder": null
+    },
+    {
+     "name": "PepLab Platform",
+     "doi": "10.3390/app13020961",
+     "year": 2023,
+     "reason_logged_in_sweep_folder": null
+    },
+    {
+     "name": "ToxDP2",
+     "doi": "10.1016/j.foodchem.2021.131350",
+     "year": 2022,
+     "reason_logged_in_sweep_folder": null
+    }
+   ],
+   "provenance": "build.py names with no catalog match; exclusion reasons are not logged in survey/search_2026-10-10/"
+  },
+  "catalog_sweep_names_not_in_build": {
+   "value": [],
+   "provenance": "consistency check"
+  },
+  "candidates_34_detail": {
+   "value": [
+    {
+     "name": "Phenol-Explorer 3.0",
+     "doi": "10.1093/database/bat070",
+     "year": 2013,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "FooDB",
+     "doi": null,
+     "year": 2025,
+     "included": true,
+     "doi_in_raw_files": [],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "PhytoHub",
+     "doi": null,
+     "year": 2022,
+     "included": false,
+     "doi_in_raw_files": [],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "ePlantLIBRA",
+     "doi": "10.1016/j.foodchem.2015.03.126",
+     "year": 2016,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "PhInd",
+     "doi": "10.3390/antiox13010097",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "IRACEMA",
+     "doi": "10.1021/acsomega.5c11939",
+     "year": 2026,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "Epi Food Chemical Database",
+     "doi": "10.1021/acsomega.4c03321",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "AODB",
+     "doi": "10.1016/j.foodchem.2023.135992",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "Exposome-Explorer 2.0",
+     "doi": "10.1093/nar/gkz1009",
+     "year": 2020,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "TBC2health",
+     "doi": "10.1093/bib/bbw055",
+     "year": 2017,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "IMPPAT 3.0",
+     "doi": "10.48550/arXiv.2610.07478",
+     "year": 2026,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "BioPepDB",
+     "doi": "10.1080/09637486.2018.1446916",
+     "year": 2018,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "MBPDB (Milk Bioactive Peptide Database)",
+     "doi": "10.1080/10408398.2023.2240396",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": []
+    },
+    {
+     "name": "MFPPDB",
+     "doi": "10.3389/fpls.2023.1224394",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "FooDrugs",
+     "doi": "10.1093/database/baad075",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "FARFOOD",
+     "doi": "10.1186/s13040-025-00493-2",
+     "year": 2025,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "FIDEO",
+     "doi": "10.1186/s13326-024-00302-5",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "PHYDGI",
+     "doi": "10.1016/j.phyplu.2022.100324",
+     "year": 2022,
+     "included": false,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "InterPAD",
+     "doi": "10.1038/s41598-025-10240-6",
+     "year": 2025,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "KG-DFI",
+     "doi": "10.34133/csbj.0205",
+     "year": 2026,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "ChemFOnt",
+     "doi": "10.1093/nar/gkac919",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "FoodOn",
+     "doi": "10.1038/s41538-018-0032-6",
+     "year": 2018,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "Food4healthKG",
+     "doi": "10.1016/j.artmed.2023.102677",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "GENA",
+     "doi": "10.1016/j.jbi.2023.104460",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json",
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "KG4NH",
+     "doi": "10.1109/JBHI.2023.3338356",
+     "year": 2025,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "ForestFoodKG",
+     "doi": "10.3390/foods14244186",
+     "year": 2025,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "NICE-Food KG",
+     "doi": "10.1016/j.fufo.2026.100935",
+     "year": 2026,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "AI4FoodDB",
+     "doi": "10.1093/database/baad049",
+     "year": 2023,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "FoodMicroDB",
+     "doi": "10.1002/imo2.40",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "Probio-Ichnos",
+     "doi": "10.3390/microorganisms12101955",
+     "year": 2024,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "NIH Dietary Supplement Label Database (DSLD)",
+     "doi": "10.1016/j.jfca.2021.104058",
+     "year": 2021,
+     "included": true,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw.json"
+     ]
+    },
+    {
+     "name": "NutriGenomeDB",
+     "doi": "10.1093/database/baz097",
+     "year": 2019,
+     "included": true,
+     "doi_in_raw_files": [
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "epmc_raw2.json"
+     ]
+    },
+    {
+     "name": "PepLab Platform",
+     "doi": "10.3390/app13020961",
+     "year": 2023,
+     "included": false,
+     "doi_in_raw_files": [
+      "oa_raw.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json"
+     ]
+    },
+    {
+     "name": "ToxDP2",
+     "doi": "10.1016/j.foodchem.2021.131350",
+     "year": 2022,
+     "included": false,
+     "doi_in_raw_files": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ],
+     "name_in_raw_titles": [
+      "oa_raw.json",
+      "epmc_raw2.json"
+     ]
+    }
+   ],
+   "provenance": "build.py E list cross-checked against the raw files by DOI and by name-in-title"
+  },
+  "candidates_34_doi_in_raw": {
+   "value": 32,
+   "provenance": "build.py DOIs found in at least one raw file"
+  },
+  "candidates_34_name_in_raw_titles_only": {
+   "value": 2,
+   "provenance": "build.py entries whose DOI is absent from the raw files but whose name occurs in a raw title"
+  },
+  "candidates_34_untraced": {
+   "value": [],
+   "provenance": "build.py entries traced to no raw record by DOI or name (found at verification, via cross-references, or from the authors knowledge)"
+  },
+  "doi2oa_resolved": {
+   "value": 59,
+   "provenance": "len(doi2oa.json), produced by doi2oa.py (59 DOIs listed in the script)"
+  },
+  "doi2oa_matching_build34": {
+   "value": 32,
+   "provenance": "doi2oa.json keys that are build.py DOIs"
+  },
+  "doi2oa_matching_seeds": {
+   "value": 0,
+   "provenance": "doi2oa.json keys that are seed DOIs from catalog.csv"
+  },
+  "doi2oa_other": {
+   "value": [
+    "10.1016/j.compbiomed.2025.110760",
+    "10.1016/j.foodchem.2025.146548",
+    "10.1016/j.mex.2025.103691",
+    "10.1016/j.scib.2023.09.016",
+    "10.1021/acs.jafc.1c04555",
+    "10.1021/acsomega.3c00156",
+    "10.1038/s41538-025-00562-0",
+    "10.1038/s41538-025-00680-9",
+    "10.1038/s41598-019-44227-x",
+    "10.1038/s41598-020-59165-2",
+    "10.1038/s41598-023-34981-4",
+    "10.1093/bib/bbab477",
+    "10.1093/bioadv/vbad153",
+    "10.1093/cdn/nzac078.008",
+    "10.1093/jn/nxy092",
+    "10.1093/nar/gkae1037",
+    "10.1093/nar/gku1141",
+    "10.1177/15705838261434792",
+    "10.20517/mrr.2021.13",
+    "10.21203/rs.3.rs-5665767/v1",
+    "10.26599/fshw.2022.9250159",
+    "10.3389/fdata.2020.00012",
+    "10.3389/fphar.2025.1727224",
+    "10.3390/ijms19102955",
+    "10.6026/97320630010592",
+    "10.6026/973206300191217",
+    "10.64898/2026.06.15.732344"
+   ],
+   "provenance": "doi2oa.json keys that are neither (also_see predecessors, alternatives or reviews)"
+  },
+  "seed_dois_in_raw_hits": {
+   "value": [
+    "10.1016/j.heliyon.2021.e06668",
+    "10.1021/acsomega.5c09685",
+    "10.1093/bioinformatics/btac323",
+    "10.1093/database/bax044",
+    "10.1186/s13326-025-00336-3",
+    "10.3390/nu9040320",
+    "10.64898/2026.03.10.26348068"
+   ],
+   "provenance": "seed resource DOIs that also appear in the raw sweep files"
+  },
+  "per_query_epmc_pass1_firstpage": {
+   "value": {
+    "(TITLE:\"functional food\" AND TITLE:database)": 4,
+    "(TITLE:\"bioactive\" AND TITLE:database AND ABSTRACT:food)": 7,
+    "(TITLE:\"bioactive peptide\" AND TITLE:database)": 4,
+    "(TITLE:\"food-derived peptide\" OR TITLE:\"food derived peptides\") AND TITLE:database": 0,
+    "(TITLE:phytochemical AND TITLE:database)": 11,
+    "(TITLE:nutraceutical AND TITLE:database)": 1,
+    "(TITLE:\"food composition\" AND TITLE:database)": 100,
+    "(TITLE:\"dietary supplement\" AND TITLE:database)": 27,
+    "(TITLE:\"food\" AND TITLE:\"knowledge graph\")": 9,
+    "(TITLE:nutrition AND TITLE:\"knowledge graph\")": 7,
+    "(TITLE:\"food ontology\") OR (TITLE:FoodOn)": 4,
+    "(TITLE:\"food microbiome\" AND TITLE:database)": 1,
+    "(TITLE:\"precision nutrition\" AND TITLE:database)": 1,
+    "(TITLE:\"food-drug interaction\" OR TITLE:\"food drug interactions\")": 100,
+    "(TITLE:\"herb\" AND TITLE:database AND ABSTRACT:bioactive)": 3,
+    "(TITLE:polyphenol AND TITLE:database)": 12,
+    "(TITLE:flavonoid AND TITLE:database)": 14,
+    "(TITLE:\"antioxidant peptide\" AND TITLE:database)": 0,
+    "(TITLE:\"antimicrobial peptide\" AND TITLE:database AND ABSTRACT:food)": 0,
+    "(TITLE:\"milk\" AND TITLE:peptide AND TITLE:database)": 2,
+    "(TITLE:\"probiotic\" AND TITLE:database)": 8,
+    "(TITLE:\"prebiotic\" AND TITLE:database)": 0,
+    "(TITLE:\"traditional Chinese medicine\" AND TITLE:\"food\" AND TITLE:database)": 0,
+    "(TITLE:\"medicinal plant\" AND TITLE:database AND ABSTRACT:food)": 0,
+    "(TITLE:\"food safety\" AND TITLE:database AND ABSTRACT:bioactive)": 0,
+    "(TITLE:\"foodomics\")": 100,
+    "(TITLE:\"metabolome\" AND TITLE:food AND TITLE:database)": 1,
+    "(TITLE:\"food metabolome\") OR (TITLE:FooDB)": 4,
+    "(TITLE:\"health claim\" AND TITLE:database)": 4,
+    "(TITLE:\"text mining\" AND ABSTRACT:food AND ABSTRACT:database AND ABSTRACT:bioactive)": 0,
+    "(TITLE:\"diet\" AND TITLE:\"disease\" AND TITLE:database)": 4,
+    "(TITLE:\"food\" AND TITLE:\"bioactivity\" AND TITLE:database)": 0,
+    "(TITLE:\"plant\" AND TITLE:\"metabolite\" AND TITLE:database AND ABSTRACT:food)": 0,
+    "(TITLE:\"edible\" AND TITLE:database)": 4,
+    "(TITLE:\"spice\" OR TITLE:\"herbs\") AND TITLE:database AND ABSTRACT:bioactive": 0,
+    "(TITLE:\"carotenoid\" AND TITLE:database)": 14,
+    "(TITLE:\"glucosinolate\" AND TITLE:database)": 2,
+    "(TITLE:\"dietary fiber\" AND TITLE:database)": 11,
+    "(TITLE:\"anti-inflammatory\" AND TITLE:database AND ABSTRACT:food)": 1,
+    "(TITLE:\"peptide\" AND TITLE:database AND ABSTRACT:\"food protein\")": 1,
+    "(TITLE:\"natural product\" AND TITLE:database AND ABSTRACT:food)": 2,
+    "(TITLE:\"food\" AND TITLE:database AND TITLE:\"machine learning\")": 5,
+    "(TITLE:\"nutrient\" AND TITLE:\"gene\" AND TITLE:database)": 0,
+    "(TITLE:nutrigenomics AND TITLE:database)": 2,
+    "(TITLE:\"bioavailability\" AND TITLE:database AND ABSTRACT:food)": 0,
+    "(TITLE:\"food allergen\" AND TITLE:database)": 0,
+    "(TITLE:\"fermented food\" AND TITLE:database)": 0,
+    "(TITLE:\"seaweed\" OR TITLE:\"algae\") AND TITLE:database AND ABSTRACT:bioactive": 0,
+    "(TITLE:\"mushroom\" AND TITLE:database AND ABSTRACT:bioactive)": 1,
+    "(TITLE:\"honey\" OR TITLE:\"propolis\") AND TITLE:database": 3,
+    "(TITLE:\"insect\" AND TITLE:database AND ABSTRACT:\"food\")": 4,
+    "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")": 15,
+    "(TITLE:\"food\" AND TITLE:\"compound\" AND TITLE:database)": 3,
+    "(ABSTRACT:\"functional food database\")": 0,
+    "(ABSTRACT:\"database of bioactive compounds\")": 9,
+    "(ABSTRACT:\"bioactive peptide database\")": 12,
+    "(ABSTRACT:\"nutraceutical database\")": 0,
+    "(ABSTRACT:\"food-bioactive\")": 100,
+    "(TITLE:\"food\" AND TITLE:\"repository\" AND ABSTRACT:bioactive)": 0,
+    "(TITLE:\"webserver\" OR TITLE:\"web server\" OR TITLE:\"web-based platform\") AND ABSTRACT:\"food\" AND ABSTRACT:\"bioactive\"": 1
+   },
+   "provenance": "Counter over _q in epmc_raw.json (exact, see retrieved_firstpage_epmc_pass1)"
+  },
+  "per_query_epmc_pass2_first_attribution": {
+   "value": {
+    "TITLE:\"FooDB\" OR ABSTRACT:\"FooDB\"": 53,
+    "TITLE:\"ChemFOnt\"": 1,
+    "TITLE:\"PhytoHub\" OR ABSTRACT:\"PhytoHub\"": 15,
+    "TITLE:\"Exposome-Explorer\"": 6,
+    "TITLE:\"FoodComEx\"": 0,
+    "TITLE:\"FlavorDB\"": 1,
+    "TITLE:\"BitterDB\" OR TITLE:\"SuperSweet\" OR TITLE:\"VirtualTaste\"": 30,
+    "TITLE:\"BioPepDB\"": 1,
+    "TITLE:\"PlantPepDB\"": 2,
+    "TITLE:\"MilkAMP\" OR TITLE:\"EROP-Moscow\"": 2,
+    "TITLE:\"SATPdb\" OR TITLE:\"StraPep\" OR TITLE:\"AHTPDB\"": 3,
+    "TITLE:\"IMPPAT\"": 7,
+    "TITLE:\"DietRx\"": 0,
+    "TITLE:\"FoodKG\" OR ABSTRACT:\"FoodKG\"": 2,
+    "TITLE:\"FoodMine\" OR ABSTRACT:\"FoodMine\"": 2,
+    "TITLE:\"FoodData Central\"": 4,
+    "TITLE:\"NutriChem\"": 2,
+    "TITLE:\"PCIDB\" OR TITLE:\"phytochemical interactions database\"": 1,
+    "TITLE:\"Dr. Duke\" OR ABSTRACT:\"Dr. Duke's Phytochemical and Ethnobotanical Database\"": 7,
+    "TITLE:\"KNApSAcK\"": 100,
+    "TITLE:\"TCMSP\" OR TITLE:\"HERB\" AND TITLE:database": 11,
+    "TITLE:\"SuperFood\" OR TITLE:\"Superfoods\" AND TITLE:database": 0,
+    "ABSTRACT:\"functional food\" AND ABSTRACT:\"database\" AND TITLE:\"web\"": 1,
+    "TITLE:\"peptide\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive peptides\"": 8,
+    "TITLE:\"bioactive compounds\" AND TITLE:\"database\"": 10,
+    "TITLE:\"bioactive\" AND TITLE:\"knowledgebase\"": 0,
+    "TITLE:\"food\" AND TITLE:\"nutrient\" AND TITLE:\"knowledge\"": 8,
+    "TITLE:\"dietary\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"": 5,
+    "TITLE:\"anthocyanin\" AND TITLE:\"database\"": 4,
+    "TITLE:\"isoflavone\" AND TITLE:\"database\"": 3,
+    "TITLE:\"phytosterol\" OR TITLE:\"phytoestrogen\" AND TITLE:\"database\"": 5,
+    "TITLE:\"saponin\" OR TITLE:\"alkaloid\" AND TITLE:\"database\" AND ABSTRACT:food": 0,
+    "TITLE:\"terpenoid\" AND TITLE:\"database\" AND ABSTRACT:food": 0,
+    "TITLE:\"essential oil\" AND TITLE:\"database\"": 3,
+    "TITLE:\"vitamin\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"": 0,
+    "TITLE:\"omega-3\" OR TITLE:\"fatty acid\" AND TITLE:\"database\" AND ABSTRACT:\"functional food\"": 0,
+    "TITLE:\"antihypertensive peptide\" OR TITLE:\"ACE inhibitory peptide\"": 100,
+    "TITLE:\"peptide\" AND TITLE:\"predictor\" AND ABSTRACT:\"food\"": 2,
+    "TITLE:\"food\" AND TITLE:\"disease\" AND TITLE:\"network\"": 23,
+    "TITLE:\"diet\" AND TITLE:\"microbiome\" AND TITLE:\"database\"": 0,
+    "TITLE:\"gut microbiota\" AND TITLE:\"database\" AND ABSTRACT:\"food\"": 0,
+    "TITLE:\"lactic acid bacteria\" AND TITLE:\"database\"": 4,
+    "TITLE:\"starter culture\" OR TITLE:\"postbiotic\" AND TITLE:\"database\"": 0,
+    "TITLE:\"health functional food\"": 49,
+    "TITLE:\"botanical\" AND TITLE:\"database\" AND ABSTRACT:\"supplement\"": 0,
+    "TITLE:\"herbal\" AND TITLE:\"database\" AND ABSTRACT:\"food\"": 2,
+    "TITLE:\"large language model\" AND ABSTRACT:\"food\" AND ABSTRACT:\"database\"": 3,
+    "TITLE:\"deep learning\" AND ABSTRACT:\"food\" AND ABSTRACT:\"bioactive\" AND ABSTRACT:\"database\"": 2,
+    "TITLE:\"food\" AND TITLE:\"chemical\" AND TITLE:\"ontology\"": 0,
+    "TITLE:\"nutrition\" AND TITLE:\"ontology\"": 5,
+    "TITLE:\"food\" AND TITLE:\"text mining\"": 20,
+    "TITLE:\"literature\" AND TITLE:\"food\" AND TITLE:\"mining\"": 2,
+    "ABSTRACT:\"food-disease associations\" AND ABSTRACT:database": 1,
+    "ABSTRACT:\"food-compound\" AND ABSTRACT:database": 0,
+    "TITLE:\"NutriGenomeDB\" OR TITLE:\"NutriGenome\"": 1,
+    "TITLE:\"Nutri\" AND TITLE:\"DB\"": 0,
+    "TITLE:\"bioactivity\" AND TITLE:\"plant food\"": 0,
+    "TITLE:\"antidiabetic\" AND TITLE:\"database\"": 31,
+    "TITLE:\"anticancer\" AND TITLE:\"food\" AND TITLE:\"database\"": 0,
+    "TITLE:\"obesity\" AND TITLE:\"food\" AND TITLE:\"database\"": 0,
+    "TITLE:\"immunomodulatory\" AND TITLE:\"database\"": 10,
+    "TITLE:\"food protein\" AND TITLE:\"database\"": 0,
+    "TITLE:\"proteomics\" AND TITLE:\"food\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"": 0,
+    "TITLE:\"encapsulation\" OR TITLE:\"delivery\" AND TITLE:\"database\" AND ABSTRACT:\"nutraceutical\"": 0,
+    "TITLE:\"Korean\" AND TITLE:\"functional food\"": 5,
+    "TITLE:\"EFSA\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\"": 0
+   },
+   "provenance": "Counter over _q[0] in epmc_raw2.json (first-attribution only)"
+  },
+  "per_query_openalex_firstpage": {
+   "value": {
+    "functional food database": "<=50, not logged per query",
+    "bioactive compound database": "<=50, not logged per query",
+    "food bioactive database": "<=50, not logged per query",
+    "bioactive peptide database food": "<=50, not logged per query",
+    "nutraceutical database": "<=50, not logged per query",
+    "phytochemical database": "<=50, not logged per query",
+    "food drug interaction database": "<=50, not logged per query",
+    "dietary supplement database": "<=50, not logged per query",
+    "food knowledge graph": "<=50, not logged per query",
+    "nutrition knowledge graph": "<=50, not logged per query",
+    "food ontology": "<=50, not logged per query",
+    "food microbiome database": "<=50, not logged per query",
+    "precision nutrition database": "<=50, not logged per query",
+    "polyphenol database": "<=50, not logged per query",
+    "food composition bioactive database": "<=50, not logged per query",
+    "functional ingredient database": "<=50, not logged per query",
+    "health functional food database": "<=50, not logged per query",
+    "edible plant database bioactive": "<=50, not logged per query",
+    "food peptide web server": "<=50, not logged per query",
+    "food compound disease database": "<=50, not logged per query",
+    "food health database text mining": "<=50, not logged per query",
+    "antioxidant compound database food": "<=50, not logged per query",
+    "probiotic genome database": "<=50, not logged per query",
+    "food metabolite database": "<=50, not logged per query"
+   },
+   "provenance": "oa_sweep.py"
+  }
+ },
+ "candidate_titles": [
+  {
+   "title": "IRACEMA: A Database Management System for Bioactive Compounds",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "IRACEMA: A Database Management System for Bioactive Compounds Obtained and Characterized by Brazilian Researchers",
+     "doi": "https://doi.org/10.1021/acsomega.5c11939",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "IRACEMA: A Database Management System for Bioactive Compounds Obtained and Characterized by Brazilian Researchers.",
+     "doi": "10.1021/acsomega.5c11939",
+     "queries": [
+      "TITLE:\"bioactive compounds\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sanjeevani: A manually curated anti-cancerous phytochemical database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Sanjeevani: A manually curated anti-cancerous phytochemical database integrated with tools",
+     "doi": "https://doi.org/10.64898/2026.06.15.732344",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Sanjeevani: A manually curated anti-cancerous phytochemical database integrated with tools",
+     "doi": "10.64898/2026.06.15.732344",
+     "queries": [
+      "(TITLE:phytochemical AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles.",
+     "doi": "10.1038/s41538-025-00680-9",
+     "queries": [
+      "(TITLE:\"foodomics\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database",
+     "doi": "https://doi.org/10.1021/acsomega.4c03321",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database.",
+     "doi": "10.1021/acsomega.4c03321",
+     "queries": [
+      "TITLE:\"FooDB\" OR ABSTRACT:\"FooDB\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PFDB: Polyphenol Family Database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "PFDB: Polyphenol Family Database",
+     "doi": "https://doi.org/10.21203/rs.3.rs-5665767/v1",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "PFDB: Polyphenol Family Database",
+     "doi": "10.21203/rs.3.rs-5665767/v1",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "PhInd—Database on Polyphenol Content in Agri-Food By-Products and Waste: Features of the Database",
+     "doi": "https://doi.org/10.3390/antiox13010097",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste: Features of the Database.",
+     "doi": "10.3390/antiox13010097",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties",
+     "doi": "https://doi.org/10.3390/microorganisms12101955",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties.",
+     "doi": "10.3390/microorganisms12101955",
+     "queries": [
+      "(TITLE:\"probiotic\" AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains",
+     "doi": "https://doi.org/10.20517/mrr.2021.13",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains.",
+     "doi": "10.20517/mrr.2021.13",
+     "queries": [
+      "(TITLE:\"probiotic\" AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "FooDrugs: a comprehensive food–drug interactions database with text documents and transcriptional data",
+     "doi": "https://doi.org/10.1093/database/baad075",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data.",
+     "doi": "10.1093/database/baad075",
+     "queries": [
+      "(TITLE:\"food-drug interaction\" OR TITLE:\"food drug interactions\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GENA: A knowledge graph for nutrition and mental health",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "GENA: A knowledge graph for nutrition and mental health",
+     "doi": "https://doi.org/10.1016/j.jbi.2023.104460",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "GENA: A knowledge graph for nutrition and mental health.",
+     "doi": "10.1016/j.jbi.2023.104460",
+     "queries": [
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health",
+     "doi": "https://doi.org/10.1109/jbhi.2023.3338356",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health.",
+     "doi": "10.1109/jbhi.2023.3338356",
+     "queries": [
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition",
+     "doi": "https://doi.org/10.3390/foods14244186",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition.",
+     "doi": "10.3390/foods14244186",
+     "queries": [
+      "(TITLE:\"food\" AND TITLE:\"knowledge graph\")",
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data insights from a Moroccan phytochemical database (MPDB)",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Data insights from a Moroccan phytochemical database (MPDB) derived from aromatic & medicinal plants",
+     "doi": "https://doi.org/10.6026/973206300191217",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Data insights from a Moroccan phytochemical database (MPDB) derived from aromatic & medicinal plants.",
+     "doi": "10.6026/973206300191217",
+     "queries": [
+      "(TITLE:phytochemical AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ChemFOnt: the chemical functional ontology resource",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "ChemFOnt: the chemical functional ontology resource.",
+     "doi": "10.1093/nar/gkac919",
+     "queries": [
+      "TITLE:\"ChemFOnt\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+     "doi": "https://doi.org/10.1093/cdn/nzac078.008",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+     "doi": null,
+     "queries": [
+      "(TITLE:\"precision nutrition\" AND TITLE:database)",
+      "(TITLE:\"metabolome\" AND TITLE:food AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bioactive milk peptides: an updated comprehensive overview and database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "Bioactive milk peptides: an updated comprehensive overview and database.",
+     "doi": "10.1080/10408398.2023.2240396",
+     "queries": [
+      "(ABSTRACT:\"bioactive peptide database\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "BioPepDB: an integrated data platform for food-derived bioactive peptides",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "BioPepDB: an integrated data platform for food-derived bioactive peptides",
+     "doi": "https://doi.org/10.1080/09637486.2018.1446916",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "BioPepDB: an integrated data platform for food-derived bioactive peptides.",
+     "doi": "10.1080/09637486.2018.1446916",
+     "queries": [
+      "TITLE:\"BioPepDB\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PlantPepDB: A manually curated plant peptide database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "PlantPepDB: A manually curated plant peptide database.",
+     "doi": "10.1038/s41598-020-59165-2",
+     "queries": [
+      "TITLE:\"PlantPepDB\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "MFPPDB: a comprehensive multi-functional plant peptide database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "MFPPDB: a comprehensive multi-functional plant peptide database.",
+     "doi": "10.3389/fpls.2023.1224394",
+     "queries": [
+      "TITLE:\"peptide\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive peptides\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements",
+     "doi": "https://doi.org/10.1016/j.foodchem.2015.03.126",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements.",
+     "doi": "10.1016/j.foodchem.2015.03.126",
+     "queries": [
+      "(TITLE:\"bioactive\" AND TITLE:database AND ABSTRACT:food)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements.",
+     "doi": "10.1016/j.foodchem.2015.03.126",
+     "queries": [
+      "TITLE:\"bioactive compounds\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "NutriGenomeDB: a nutrigenomics exploratory and analytical platform",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "NutriGenomeDB: a nutrigenomics exploratory and analytical platform.",
+     "doi": "10.1093/database/baz097",
+     "queries": [
+      "TITLE:\"NutriGenomeDB\" OR TITLE:\"NutriGenome\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds",
+     "doi": "https://doi.org/10.1093/bib/bbw055",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds.",
+     "doi": "10.1093/bib/bbw055",
+     "queries": [
+      "TITLE:\"bioactive compounds\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols",
+     "doi": "https://doi.org/10.1016/j.foodchem.2021.131350",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols.",
+     "doi": "10.1016/j.foodchem.2021.131350",
+     "queries": [
+      "TITLE:\"dietary\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants.",
+     "doi": "10.1021/acsomega.3c00156",
+     "queries": [
+      "TITLE:\"IMPPAT\""
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "IMPPAT 2.0: an enhanced and expanded phytochemical atlas of Indian medicinal plants",
+     "doi": "10.1101/2022.06.17.496609",
+     "queries": [
+      "TITLE:\"IMPPAT\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk.",
+     "doi": "10.1093/nar/gkz1009",
+     "queries": [
+      "TITLE:\"Exposome-Explorer\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Enriching the FIDEO ontology with food-drug interactions from online knowledge sources",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "Enriching the FIDEO ontology with food-drug interactions from online knowledge sources.",
+     "doi": "10.1186/s13326-024-00302-5",
+     "queries": [
+      "(TITLE:\"food-drug interaction\" OR TITLE:\"food drug interactions\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FoodOn: a harmonized food ontology to increase global food traceability",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration",
+     "doi": "https://doi.org/10.1038/s41538-018-0032-6",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration.",
+     "doi": "10.1038/s41538-018-0032-6",
+     "queries": [
+      "(TITLE:\"food ontology\") OR (TITLE:FoodOn)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The iLABdb: a web-based integrated lactic acid bacteria database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "The iLABdb: a web-based integrated lactic acid bacteria database.",
+     "doi": "10.1016/j.scib.2023.09.016",
+     "queries": [
+      "TITLE:\"lactic acid bacteria\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds: A Resource for Therapeutics and Bioremediation",
+     "doi": "https://doi.org/10.1021/acs.jcim.4c00995",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds: A Resource for Therapeutics and Bioremediation.",
+     "doi": "10.1021/acs.jcim.4c00995",
+     "queries": [
+      "TITLE:\"bioactive compounds\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AICD: an integrated anti-inflammatory compounds database for drug discovery",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "AICD: an integrated anti-inflammatory compounds database for drug discovery",
+     "doi": "https://doi.org/10.1038/s41598-019-44227-x",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "AICD: an integrated anti-inflammatory compounds database for drug discovery.",
+     "doi": "10.1038/s41598-019-44227-x",
+     "queries": [
+      "(TITLE:\"anti-inflammatory\" AND TITLE:database AND ABSTRACT:food)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "KG-DFI: A Prediction of Drug–Food Interactions Based on Knowledge Graph Embedding",
+     "doi": "https://doi.org/10.34133/csbj.0205",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding.",
+     "doi": "10.34133/csbj.0205",
+     "queries": [
+      "(TITLE:\"food\" AND TITLE:\"knowledge graph\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery",
+     "doi": "https://doi.org/10.3389/fphar.2025.1569127",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery.",
+     "doi": "10.3389/fphar.2025.1569127",
+     "queries": [
+      "(TITLE:phytochemical AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database",
+     "doi": "https://doi.org/10.1016/j.compbiomed.2025.110760",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database.",
+     "doi": "10.1016/j.compbiomed.2025.110760",
+     "queries": [
+      "(TITLE:phytochemical AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates",
+     "doi": "https://doi.org/10.1016/j.foodchem.2025.146548",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "oa_raw.json",
+     "title": "Identification of Antioxidant Peptides from a Bioactive Peptide Database Pwdb of Walnut Family Protein Hydrolysates",
+     "doi": "https://doi.org/10.2139/ssrn.5120314",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates.",
+     "doi": "10.1016/j.foodchem.2025.146548",
+     "queries": [
+      "(TITLE:\"bioactive peptide\" AND TITLE:database)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates.",
+     "doi": "10.1016/j.foodchem.2025.146548",
+     "queries": [
+      "TITLE:\"peptide\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive peptides\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server for Prediction of Food-Derived Peptides with Potential Angiotensin-Converting Enzyme-I Inhibitory Activity",
+     "doi": "https://doi.org/10.1021/acs.jafc.1c04555",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server for Prediction of Food-Derived Peptides with Potential Angiotensin-Converting Enzyme-I Inhibitory Activity.",
+     "doi": "10.1021/acs.jafc.1c04555",
+     "queries": [
+      "TITLE:\"peptide\" AND TITLE:\"predictor\" AND ABSTRACT:\"food\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants.",
+     "doi": "10.1007/s11030-025-11215-5",
+     "queries": [
+      "TITLE:\"essential oil\" AND TITLE:\"database\""
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "sCentInDB: A database of essential oil chemical profiles of Indian medicinal plants",
+     "doi": "10.1101/2025.02.24.639916",
+     "queries": [
+      "TITLE:\"essential oil\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities.",
+     "doi": "10.1093/pcp/pct176",
+     "queries": [
+      "TITLE:\"KNApSAcK\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Modernization of the National Institutes of Health Dietary Supplement Label Database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Modernization of the National Institutes of Health Dietary Supplement Label Database",
+     "doi": "https://doi.org/10.1016/j.jfca.2021.104058",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Modernization of the National Institutes of Health Dietary Supplement Label Database",
+     "doi": null,
+     "queries": [
+      "(TITLE:\"dietary supplement\" AND TITLE:database)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Modernization of the National Institutes of Health Dietary Supplement Label Database.",
+     "doi": "10.1016/j.jfca.2021.104058",
+     "queries": [
+      "(TITLE:\"dietary supplement\" AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates of Ingredient Amount to Intake Calculations.",
+     "doi": "10.1093/jn/nxy092",
+     "queries": [
+      "(TITLE:\"dietary supplement\" AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity",
+     "doi": "https://doi.org/10.3390/ijms19102955",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity.",
+     "doi": "10.3390/ijms19102955",
+     "queries": [
+      "(TITLE:\"dietary supplement\" AND TITLE:database)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine.",
+     "doi": "10.1093/nar/gkae1037",
+     "queries": [
+      "TITLE:\"TCMSP\" OR TITLE:\"HERB\" AND TITLE:database"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques.",
+     "doi": "10.3389/fdata.2020.00012",
+     "queries": [
+      "TITLE:\"FoodKG\" OR ABSTRACT:\"FoodKG\""
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "Corrigendum: FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques.",
+     "doi": "10.3389/fdata.2020.00021",
+     "queries": [
+      "TITLE:\"FoodKG\" OR ABSTRACT:\"FoodKG\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods",
+     "doi": "https://doi.org/10.1093/database/bap024",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods.",
+     "doi": "10.1093/database/bap024",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PhytoHub: a curated database of dietary phytochemicals and their human metabolites",
+   "list": "t1",
+   "found_in": [],
+   "hits": []
+  },
+  {
+   "title": "Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides having potential health benefits.",
+     "doi": "10.6026/97320630010592",
+     "queries": [
+      "(TITLE:\"bioactive\" AND TITLE:database AND ABSTRACT:food)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw.json",
+     "title": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database.",
+     "doi": "10.3390/foods10102496",
+     "queries": [
+      "(TITLE:\"edible\" AND TITLE:database)"
+     ]
+    },
+    {
+     "file": "epmc_raw2.json",
+     "title": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database.",
+     "doi": "10.3390/foods10102496",
+     "queries": [
+      "TITLE:\"peptide\" AND TITLE:\"database\" AND ABSTRACT:\"bioactive peptides\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides.",
+     "doi": "10.1093/nar/gku1141",
+     "queries": [
+      "TITLE:\"SATPdb\" OR TITLE:\"StraPep\" OR TITLE:\"AHTPDB\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FooDB",
+   "list": "t1",
+   "found_in": [],
+   "hits": []
+  },
+  {
+   "title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation",
+     "doi": "https://doi.org/10.3390/foods13132144",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation.",
+     "doi": "10.3390/foods13132144",
+     "queries": [
+      "(TITLE:\"food\" AND TITLE:\"knowledge graph\")",
+      "(TITLE:nutrition AND TITLE:\"knowledge graph\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer",
+   "list": "t1",
+   "found_in": [
+    "epmc_raw2.json"
+   ],
+   "hits": [
+    {
+     "file": "epmc_raw2.json",
+     "title": "BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer, but beyond.",
+     "doi": "10.1093/database/baad036",
+     "queries": [
+      "TITLE:\"lactic acid bacteria\" AND TITLE:\"database\""
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database",
+   "list": "t2",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database to incorporate data on the effects of food processing on polyphenol content",
+     "doi": "https://doi.org/10.1093/database/bat070",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database to incorporate data on the effects of food processing on polyphenol content.",
+     "doi": "10.1093/database/bat070",
+     "queries": [
+      "(TITLE:polyphenol AND TITLE:database)",
+      "(TITLE:\"phenol-explorer\") OR (TITLE:\"Phenol Explorer\")"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AODB: A comprehensive database for antioxidants including small molecules, peptides and proteins",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "AODB: A comprehensive database for antioxidants including small molecules, peptides and proteins",
+     "doi": "https://doi.org/10.1016/j.foodchem.2023.135992",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FARFOOD: a database of potential interactions between food compounds and drugs",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "FARFOOD: A database of potential interactions between food compounds and drugs",
+     "doi": "https://doi.org/10.1101/2024.11.22.24317802",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "oa_raw.json",
+     "title": "FARFOOD: a database of potential interactions between food compounds and drugs",
+     "doi": "https://doi.org/10.1186/s13040-025-00493-2",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "InterPAD is a database of drug-drug interaction between phytochemicals and anticancer drugs",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "InterPAD is a database of drug-drug interaction between phytochemicals and anticancer drugs",
+     "doi": "https://doi.org/10.1038/s41598-025-10240-6",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AI4FoodDB: a database for personalized e-Health nutrition and lifestyle through wearable devices and artificial intelligence",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "AI4FoodDB: a database for personalized e-Health nutrition and lifestyle through wearable devices and artificial intelligence",
+     "doi": "https://doi.org/10.1093/database/baad049",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Food4healthKG: Knowledge graphs for food recommendations based on gut microbiota and mental health",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Food4healthKG: Knowledge graphs for food recommendations based on gut microbiota and mental health",
+     "doi": "https://doi.org/10.1016/j.artmed.2023.102677",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "oa_raw.json",
+     "title": "Food4healthKG: Knowledge Graphs for Food Recommendations Based on Gut Microbiota and Mental Health",
+     "doi": "https://doi.org/10.2139/ssrn.4180448",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+     "doi": "https://doi.org/10.3390/app13020961",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FoodMicroDB: A microbiome database for composition and time-series research in food",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "FoodMicroDB: A microbiome database for composition and time‐series research in food",
+     "doi": "https://doi.org/10.1002/imo2.40",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains",
+     "doi": "https://doi.org/10.1093/bioadv/vbad153",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences",
+     "doi": "https://doi.org/10.1093/bib/bbab477",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Herb-drug interaction resources: The PHYDGI database",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Herb-drug interaction resources: The PHYDGI database",
+     "doi": "https://doi.org/10.1016/j.phyplu.2022.100324",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food for food system research",
+     "doi": "https://doi.org/10.1016/j.fufo.2026.100935",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+     "doi": "https://doi.org/10.1177/15705838261434792",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+     "doi": "https://doi.org/10.48550/arxiv.2610.07478",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "GRAYU: graph-based database integrating Ayurvedic formulations, medicinal plants, phytochemicals and diseases",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "GRAYU: graph-based database integrating Ayurvedic formulations, medicinal plants, phytochemicals and diseases",
+     "doi": "https://doi.org/10.3389/fphar.2025.1727224",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "New developments for the database PhytoHub 2.0 on plant food bioactives",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "New developments for the database PhytoHub 2.0 on plant food bioactives: Health effects and analytics for metabolomics",
+     "doi": null,
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "From language models to large-scale food and biomedical knowledge graphs",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "From language models to large-scale food and biomedical knowledge graphs",
+     "doi": "https://doi.org/10.1038/s41598-023-34981-4",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "ONMR: an orthopedic and nutritional Mendelian randomization database",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "ONMR: an orthopedic and nutritional Mendelian randomization database",
+     "doi": "https://doi.org/10.1038/s41538-025-00562-0",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database for dietary AGEs and associated exposure assessment",
+     "doi": "https://doi.org/10.26599/fshw.2022.9250159",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "PlantMolecularTasteDB: A Database of Taste Active Phytochemicals",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "PlantMolecularTasteDB: A Database of Taste Active Phytochemicals",
+     "doi": "https://doi.org/10.3389/fphar.2021.751712",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "AVPCD: a plant-derived medicine database of antiviral phytochemicals",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "AVPCD: a plant-derived medicine database of antiviral phytochemicals for cancer, Covid-19, malaria and HIV",
+     "doi": "https://doi.org/10.1093/database/baad056",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Dietary supplement databases: Public health tools",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Dietary supplement databases: Public health tools",
+     "doi": "https://doi.org/10.1016/j.jfca.2021.104244",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "A critical assessment of bioactive compounds databases",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "A critical assessment of bioactive compounds databases",
+     "doi": "https://doi.org/10.1080/17568919.2024.2342203",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Systematic review on phytochemicals structure and activity databases",
+   "list": "t2",
+   "found_in": [
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Systematic review on phytochemicals structure and activity databases",
+     "doi": "https://doi.org/10.1016/j.phyplu.2024.100644",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "oa_raw.json",
+     "title": "Systematic Review on Phytochemicals Structure and Activity Databases",
+     "doi": "https://doi.org/10.2139/ssrn.4818928",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+   "list": "t2",
+   "found_in": [
+    "epmc_raw.json",
+    "oa_raw.json"
+   ],
+   "hits": [
+    {
+     "file": "oa_raw.json",
+     "title": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+     "doi": "https://doi.org/10.1016/j.ifset.2020.102499",
+     "queries": [
+      "not logged per query (OpenAlex)"
+     ]
+    },
+    {
+     "file": "epmc_raw.json",
+     "title": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+     "doi": null,
+     "queries": [
+      "(ABSTRACT:\"food-bioactive\")"
+     ]
+    }
+   ]
+  }
+ ],
+ "verification_v1": [
+  {
+   "query": "IRACEMA: A Database Management System for Bioactive Compounds",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1021/acsomega.5c11939",
+   "top_title": "IRACEMA: A Database Management System for Bioactive Compounds Obtained and Characterized by Brazilian Researchers."
+  },
+  {
+   "query": "Sanjeevani: A manually curated anti-cancerous phytochemical database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.64898/2026.06.15.732344",
+   "top_title": "Sanjeevani: A manually curated anti-cancerous phytochemical database integrated with tools"
+  },
+  {
+   "query": "A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41538-025-00680-9",
+   "top_title": "A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles."
+  },
+  {
+   "query": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1021/acsomega.4c03321",
+   "top_title": "Food Chemicals and Epigenetic Targets: An Epi Food Chemical Database."
+  },
+  {
+   "query": "PFDB: Polyphenol Family Database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.21203/rs.3.rs-5665767/v1",
+   "top_title": "PFDB: Polyphenol Family Database"
+  },
+  {
+   "query": "PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/antiox13010097",
+   "top_title": "PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste: Features of the Database."
+  },
+  {
+   "query": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/microorganisms12101955",
+   "top_title": "Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties."
+  },
+  {
+   "query": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.20517/mrr.2021.13",
+   "top_title": "The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains."
+  },
+  {
+   "query": "FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/baad075",
+   "top_title": "FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data."
+  },
+  {
+   "query": "GENA: A knowledge graph for nutrition and mental health",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.jbi.2023.104460",
+   "top_title": "GENA: A knowledge graph for nutrition and mental health."
+  },
+  {
+   "query": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1109/jbhi.2023.3338356",
+   "top_title": "KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health."
+  },
+  {
+   "query": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/foods14244186",
+   "top_title": "ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition."
+  },
+  {
+   "query": "Data insights from a Moroccan phytochemical database (MPDB)",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.6026/973206300191217",
+   "top_title": "Data insights from a Moroccan phytochemical database (MPDB) derived from aromatic & medicinal plants."
+  },
+  {
+   "query": "ChemFOnt: the chemical functional ontology resource",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/nar/gkac919",
+   "top_title": "ChemFOnt: the chemical functional ontology resource."
+  },
+  {
+   "query": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": null,
+   "top_title": "The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition"
+  },
+  {
+   "query": "Bioactive milk peptides: an updated comprehensive overview and database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1080/10408398.2023.2240396",
+   "top_title": "Bioactive milk peptides: an updated comprehensive overview and database."
+  },
+  {
+   "query": "BioPepDB: an integrated data platform for food-derived bioactive peptides",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1080/09637486.2018.1446916",
+   "top_title": "BioPepDB: an integrated data platform for food-derived bioactive peptides."
+  },
+  {
+   "query": "PlantPepDB: A manually curated plant peptide database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41598-020-59165-2",
+   "top_title": "PlantPepDB: A manually curated plant peptide database."
+  },
+  {
+   "query": "MFPPDB: a comprehensive multi-functional plant peptide database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3389/fpls.2023.1224394",
+   "top_title": "MFPPDB: a comprehensive multi-functional plant peptide database."
+  },
+  {
+   "query": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.foodchem.2015.03.126",
+   "top_title": "ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements."
+  },
+  {
+   "query": "NutriGenomeDB: a nutrigenomics exploratory and analytical platform",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/baz097",
+   "top_title": "NutriGenomeDB: a nutrigenomics exploratory and analytical platform."
+  },
+  {
+   "query": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/bib/bbw055",
+   "top_title": "TBC2health: a database of experimentally validated health-beneficial effects of tea bioactive compounds."
+  },
+  {
+   "query": "ToxDP2 Database: Toxicity prediction of dietary polyphenols",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.foodchem.2021.131350",
+   "top_title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols."
+  },
+  {
+   "query": "IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1021/acsomega.3c00156",
+   "top_title": "IMPPAT 2.0: An Enhanced and Expanded Phytochemical Atlas of Indian Medicinal Plants."
+  },
+  {
+   "query": "Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/nar/gkz1009",
+   "top_title": "Exposome-Explorer 2.0: an update incorporating candidate dietary biomarkers and dietary associations with cancer risk."
+  },
+  {
+   "query": "Enriching the FIDEO ontology with food-drug interactions from online knowledge sources",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1186/s13326-024-00302-5",
+   "top_title": "Enriching the FIDEO ontology with food-drug interactions from online knowledge sources."
+  },
+  {
+   "query": "FoodOn: a harmonized food ontology to increase global food traceability",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41538-018-0032-6",
+   "top_title": "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration."
+  },
+  {
+   "query": "The iLABdb: a web-based integrated lactic acid bacteria database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.scib.2023.09.016",
+   "top_title": "The iLABdb: a web-based integrated lactic acid bacteria database."
+  },
+  {
+   "query": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1021/acs.jcim.4c00995",
+   "top_title": "Machine Learning-Driven Discovery and Database of Cyanobacteria Bioactive Compounds: A Resource for Therapeutics and Bioremediation."
+  },
+  {
+   "query": "AICD: an integrated anti-inflammatory compounds database for drug discovery",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41598-019-44227-x",
+   "top_title": "AICD: an integrated anti-inflammatory compounds database for drug discovery."
+  },
+  {
+   "query": "KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.34133/csbj.0205",
+   "top_title": "KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding."
+  },
+  {
+   "query": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3389/fphar.2025.1569127",
+   "top_title": "Psychoactive Plant Database: a phytochemical resource for neurological drug discovery."
+  },
+  {
+   "query": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.compbiomed.2025.110760",
+   "top_title": "A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database."
+  },
+  {
+   "query": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.foodchem.2025.146548",
+   "top_title": "Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates."
+  },
+  {
+   "query": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1021/acs.jafc.1c04555",
+   "top_title": "Anti-hypertensive Peptide Predictor: A Machine Learning-Empowered Web Server for Prediction of Food-Derived Peptides with Potential Angiotensin-Converting Enzyme-I Inhibitory Activity."
+  },
+  {
+   "query": "sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1007/s11030-025-11215-5",
+   "top_title": "sCentInDB: a database of essential oil chemical profiles of Indian medicinal plants."
+  },
+  {
+   "query": "KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/pcp/pct176",
+   "top_title": "KNApSAcK Metabolite Activity Database for retrieving the relationships between metabolites and biological activities."
+  },
+  {
+   "query": "Modernization of the National Institutes of Health Dietary Supplement Label Database",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": null,
+   "top_title": "Modernization of the National Institutes of Health Dietary Supplement Label Database"
+  },
+  {
+   "query": "Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/jn/nxy092",
+   "top_title": "Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates of Ingredient Amount to Intake Calculations."
+  },
+  {
+   "query": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/ijms19102955",
+   "top_title": "The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity."
+  },
+  {
+   "query": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/nar/gkae1037",
+   "top_title": "HERB 2.0: an updated database integrating clinical and experimental evidence for traditional Chinese medicine."
+  },
+  {
+   "query": "FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3389/fdata.2020.00012",
+   "top_title": "FoodKG: A Tool to Enrich Knowledge Graphs Using Machine Learning Techniques."
+  },
+  {
+   "query": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/bap024",
+   "top_title": "Phenol-Explorer: an online comprehensive database on polyphenol contents in foods."
+  },
+  {
+   "query": "PhytoHub: a curated database of dietary phytochemicals and their human metabolites",
+   "n_hits": 3,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.1016/j.tjnut.2026.101461",
+   "top_title": "Advancing Whole-Person Health through Informatics: A Narrative Review of Knowledge Resources for Complementary and Integrative Health."
+  },
+  {
+   "query": "Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.6026/97320630010592",
+   "top_title": "Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides having potential health benefits."
+  },
+  {
+   "query": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/foods10102496",
+   "top_title": "In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database."
+  },
+  {
+   "query": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/nar/gku1141",
+   "top_title": "AHTPDB: a comprehensive platform for analysis and presentation of antihypertensive peptides."
+  },
+  {
+   "query": "FooDB",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.1016/j.mex.2025.103691",
+   "top_title": "Cleaning and using FooDB: a method for extracting compound information and applying FooDB in dietary cohort studies."
+  },
+  {
+   "query": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3390/foods13132144",
+   "top_title": "Nutrition-Related Knowledge Graph Neural Network for Food Recommendation."
+  },
+  {
+   "query": "BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/baad036",
+   "top_title": "BLAB2CancerKD: a knowledge graph database focusing on the association between lactic acid bacteria and cancer, but beyond."
+  }
+ ],
+ "verification_v2": [
+  {
+   "query": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/bat070",
+   "top_title": "Phenol-Explorer 3.0: a major update of the Phenol-Explorer database to incorporate data on the effects of food processing on polyphenol content."
+  },
+  {
+   "query": "AODB: A comprehensive database for antioxidants including small molecules, peptides and proteins",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": null,
+   "top_title": "AODB: A comprehensive database for antioxidants including small molecules, peptides and proteins"
+  },
+  {
+   "query": "FARFOOD: a database of potential interactions between food compounds and drugs",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1186/s13040-025-00493-2",
+   "top_title": "FARFOOD: a database of potential interactions between food compounds and drugs."
+  },
+  {
+   "query": "InterPAD is a database of drug-drug interaction between phytochemicals and anticancer drugs",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41598-025-10240-6",
+   "top_title": "InterPAD is a database of drug-drug interaction between phytochemicals and anticancer drugs."
+  },
+  {
+   "query": "AI4FoodDB: a database for personalized e-Health nutrition and lifestyle through wearable devices and artificial intelligence",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/baad049",
+   "top_title": "AI4FoodDB: a database for personalized e-Health nutrition and lifestyle through wearable devices and artificial intelligence."
+  },
+  {
+   "query": "Food4healthKG: Knowledge graphs for food recommendations based on gut microbiota and mental health",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1016/j.artmed.2023.102677",
+   "top_title": "Food4healthKG: Knowledge graphs for food recommendations based on gut microbiota and mental health."
+  },
+  {
+   "query": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+   "n_hits": 0,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": null,
+   "top_title": null
+  },
+  {
+   "query": "FoodMicroDB: A microbiome database for composition and time-series research in food",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1002/imo2.40",
+   "top_title": "FoodMicroDB: A microbiome database for composition and time-series research in food."
+  },
+  {
+   "query": "ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/bioadv/vbad153",
+   "top_title": "ProbioMinServer: an integrated platform for assessing the safety and functional properties of potential probiotic strains."
+  },
+  {
+   "query": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/bib/bbab477",
+   "top_title": "iProbiotics: a machine learning platform for rapid identification of probiotic properties from whole-genome primary sequences."
+  },
+  {
+   "query": "Herb-drug interaction resources: The PHYDGI database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.1039/d4sc04107k",
+   "top_title": "AI empowering traditional Chinese medicine?"
+  },
+  {
+   "query": "NICE-Food KG: A knowledge graph for the analysis of the Nutritional, Ingredient, Contaminant, and Environmental characteristics of food",
+   "n_hits": 3,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": null,
+   "top_title": "Special Collection: Abstracts from IUNS-ICN Paris 2025"
+  },
+  {
+   "query": "FONDUE: A Food Ontology for Depression-Related Dietary Recommendations",
+   "n_hits": 0,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": null,
+   "top_title": null
+  },
+  {
+   "query": "IMPPAT 3.0: An updated FAIR database of phytochemicals and formulations of Indian Medicinal plants",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.1007/s13659-026-00614-2",
+   "top_title": "Exploring the global mosaic of medicinal plant databases: unveiling nature's pharmacopoeia."
+  },
+  {
+   "query": "GRAYU: graph-based database integrating Ayurvedic formulations, medicinal plants, phytochemicals and diseases",
+   "n_hits": 2,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3389/fphar.2025.1727224",
+   "top_title": "GRAYU: graph-based database integrating Ayurvedic formulations, medicinal plants, phytochemicals and diseases."
+  },
+  {
+   "query": "New developments for the database PhytoHub 2.0 on plant food bioactives",
+   "n_hits": 0,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": null,
+   "top_title": null
+  },
+  {
+   "query": "From language models to large-scale food and biomedical knowledge graphs",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41598-023-34981-4",
+   "top_title": "From language models to large-scale food and biomedical knowledge graphs."
+  },
+  {
+   "query": "ONMR: an orthopedic and nutritional Mendelian randomization database",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1038/s41538-025-00562-0",
+   "top_title": "ONMR: an orthopedic and nutritional Mendelian randomization database."
+  },
+  {
+   "query": "Comprehensive analysis of advanced glycation end-products in commonly consumed foods: presenting a database",
+   "n_hits": 3,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.3390/nu18101508",
+   "top_title": "Effects of Animal-Based Foods on Metabolic Outcomes in Adults with MASLD and Comorbidities: A Systematic Review of Randomized Controlled Trials (2020-2026)."
+  },
+  {
+   "query": "PlantMolecularTasteDB: A Database of Taste Active Phytochemicals",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.3389/fphar.2021.751712",
+   "top_title": "PlantMolecularTasteDB: A Database of Taste Active Phytochemicals."
+  },
+  {
+   "query": "AVPCD: a plant-derived medicine database of antiviral phytochemicals",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1093/database/baad056",
+   "top_title": "AVPCD: a plant-derived medicine database of antiviral phytochemicals for cancer, Covid-19, malaria and HIV."
+  },
+  {
+   "query": "Dietary supplement databases: Public health tools",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": null,
+   "top_title": "Dietary supplement databases: Public health tools"
+  },
+  {
+   "query": "A critical assessment of bioactive compounds databases",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": "10.1080/17568919.2024.2342203",
+   "top_title": "A critical assessment of bioactive compounds databases."
+  },
+  {
+   "query": "Systematic review on phytochemicals structure and activity databases",
+   "n_hits": 3,
+   "error": null,
+   "top_hit_matches_title": false,
+   "any_hit_matches_title": false,
+   "top_doi": "10.3390/ijms27177512",
+   "top_title": "Phytochemical Modulation of the Kynurenine Pathway (KYNP) and Its Emerging Mechanistic Insights into Cancer Progression: A Systematic Review."
+  },
+  {
+   "query": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors",
+   "n_hits": 1,
+   "error": null,
+   "top_hit_matches_title": true,
+   "any_hit_matches_title": true,
+   "top_doi": null,
+   "top_title": "Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors"
+  }
+ ],
+ "original_file_mtimes": {
+  "folder": "<local>/ffdb/_logs/scan",
+  "note": "mtimes of the originals (the revision1 copies carry the copy date); no file carries an internal timestamp",
+  "mtimes": {
+   "build.py": "2026-10-10T23:57:48+09:00",
+   "doi2oa.json": "2026-10-10T23:49:33+09:00",
+   "doi2oa.py": "2026-10-10T23:49:29+09:00",
+   "epmc_raw.json": "2026-10-10T23:39:39+09:00",
+   "epmc_raw2.json": "2026-10-10T23:43:04+09:00",
+   "harvest2.py": "2026-10-10T23:41:00+09:00",
+   "harvest_epmc.py": "2026-10-10T23:37:33+09:00",
+   "oa_raw.json": "2026-10-10T23:46:36+09:00",
+   "oa_sweep.py": "2026-10-10T23:46:07+09:00",
+   "oa_title.py": "2026-10-10T23:48:47+09:00",
+   "t1.json": "2026-10-10T23:44:10+09:00",
+   "t2.json": "2026-10-10T23:47:39+09:00",
+   "t3.json": "2026-10-10T23:48:47+09:00",
+   "urlcheck.sh": "2026-10-10T23:50:21+09:00",
+   "v1.json": "2026-10-10T23:45:31+09:00",
+   "v2.json": "2026-10-10T23:48:29+09:00",
+   "verify.py": "2026-10-10T23:44:10+09:00",
+   "../seed.json": "2026-10-10T23:19:51+09:00"
+  }
+ }
+}

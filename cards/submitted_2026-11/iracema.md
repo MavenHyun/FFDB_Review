@@ -1,0 +1,31 @@
+# IRACEMA — verified card
+
+- type: Assertion store (audit prior "Composition" corrected: IRACEMA is "the first comprehensive database of synthetic bioactive compounds in Brazil" — compound → measured bioactivity assertions manually curated from Brazilian papers, plus predicted physicochemical/ADME properties. It contains no food, plant or composition data of any kind; paper abstract, §1, §2.1)
+- scope stance: not applicable — no food concept (synthetic organic compounds synthesised by Brazilian groups; natural-product databases BrNPDB/NuBBEDB/SistematX are explicitly contrasted as the biodiversity side the resource does NOT cover)
+- food row granularity: not applicable
+- food identifier: none
+- component classes: not applicable (synthetic small molecules; none of the 13 food-component classes)
+- amounts: not applicable (no food composition); bioactivity values are quantified per record
+- units: no food-composition units; bioactivity records store activity name, value, unit, target name, organism name, activity relation and description (paper §2.1: IC50, EC50, LC50 etc. in assay-specific units)
+- compound identifiers: SMILES (drawn in Marvin JS), InChIKey (and InChI), CAS (registry number and name), IUPAC name; no PubChem/ChEBI/ChEMBL cross-reference mentioned (paper §3)
+- other entities: proteins (assay targets), publications (journal, year, volume, issue, pages, DOI per record), organisms (assay organism), laboratories/institutions (source metadata) — the last two outside the form's 12 types
+- associations: compound – targets – gene / protein (compound → target/organism bioactivity record); assertion – cited in – publication
+- edge qualifiers: citation (DOI on every curated activity), plus activity value/unit/relation (a potency-type qualifier not in the form's list; not "amount" in the food sense, not dose)
+- source of records: curated from literature (manual multistep workflow: screening → curation → cleaning); computationally predicted (RDKit/SwissADME physicochemical and ADME properties — predictions, kept separate from measured activities)
+- evidence-type field (in vitro/animal/human stored as a field): no (assay target and organism are recorded, not a study-type class)
+- negative results recorded: no — the curation step excludes "molecules with duplicate entries, no biological activity, or incorrect molecular structures" (paper §2.1)
+- access: broken on probe — documented route is a full-database download as two CSV files (all molecules + all individual curated activities) from the homepage footer, plus CSV/2D-3D SDF export of search results (paper §3.2); live probe 2026-11-05 on `https://iracema.fcf.usp.br/`: no response within 30 s (timeout). Inspector 01 also timed out (2026-11-02) and inspector 02 recorded "broken / no response" (2026-10-29); our October audit reached the site but located no bulk export. Three failures out of four contacts: recorded as broken, with the documented bulk-CSV route noted.
+- formats: CSV/TSV, SDF (documented, not retrieved)
+- licence: not stated ("freely available to the scientific community"; article CC BY 4.0 is the paper's)
+- counts: all "?" — the paper gives no totals for compounds, activity records, targets or source publications (searched the full text for any number followed by molecules/compounds/activities/articles/records: none), and the site could not be reached. Nothing from either inspector either.
+- disagreements resolved:
+  - access: 01=? | 02=broken / no response → adopted broken (probe timeout; documented CSV download recorded)
+  - formats: 01=? | 02=blank → adopted CSV/TSV, SDF (paper-documented)
+  - food_id: 01=none | 02=blank → adopted none
+  - cmp_ids: 01=SMILES, InChIKey, CAS | 02=blank → adopted 01 (paper §3)
+  - entities: 01=genes, proteins, publications | 02=blank → adopted proteins, publications (+organisms); "genes" not supported — targets are named proteins/organisms
+  - assoc / edge / source: 01 filled | 02 blank → adopted 01, adding computationally predicted (paper)
+  - neg: 01=? | 02=blank → adopted no (inactive molecules excluded at curation)
+  - type: both left the audit prior → corrected to Assertion store; not a food database
+- confidence: medium (type and structure are certain from the paper; every count is unknown)
+- notes: IRACEMA belongs in the review only as a contrast case: a national, synthetic-compound bioactivity repository with no food dimension; the catalog note calling it a "regional bioactive-compound repository" is accurate but it should not be tabled among composition databases. The host is intermittently unreachable from this network (one success in October, three timeouts since). Peer-reviewed, 2026, PostgreSQL/Prisma back end; continuous curation declared.

@@ -1,0 +1,195 @@
+{
+ "key": "flavordb",
+ "name": "FlavorDB (FlavorDB2)",
+ "type": "Composition",
+ "year": "2018",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "terpenoids",
+  "fatty acids",
+  "polyphenols",
+  "organosulfur",
+  "alkaloids",
+  "carotenoids",
+  "glucosinolates",
+  "phytosterols",
+  "vitamins / minerals"
+ ],
+ "amounts": "presence only",
+ "units": "none for the food–molecule occurrence; FlavorDB2 molecule pages add FEMA usual and maximum use levels in ppm per food category, aroma and taste thresholds in ppb or ppm, annual consumption in lb and individual intake in mg/kg/day, which are flavoring use levels rather than food contents",
+ "cmp_ids": [
+  "PubChem",
+  "SMILES",
+  "CAS"
+ ],
+ "entities": [
+  "proteins"
+ ],
+ "entities_note": "proteins = a standalone table of 1,101 taste and odor receptors with UniProt ids, not linked to any molecule; the natural source of each entity (529 distinct taxon or group names with Wikipedia links) is a per-entity attribute, as in Phenol-Explorer, not an entity table",
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "nothing"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "web search only (per-record JSON, SDF and Mol2 download links on every entity and molecule page; no bulk file and no API documentation)",
+ "live_status": "HTTP 200 (2026-11-30, https://cosylab.iiitd.edu.in/flavordb/ and https://cosylab.iiitd.edu.in/flavordb2/); /flavordb/entities_json?id=N and /flavordb/molecules_json?id=N answer 200 with JSON; all 935 entity records obtained 04:30 to 05:05 UTC; the three Google Sheets behind the landing-page charts answer 403 to a script",
+ "formats": [
+  "JSON",
+  "SDF"
+ ],
+ "licence": "CC BY-NC-SA 3.0 Unported (footer of every page, both versions)",
+ "foods_n": "935",
+ "foods_how": "exact (entity JSON records with at least one molecule, ids 1 to 978 with 43 gaps, /flavordb/entities_json?id=N, count_flavordb.py, 2026-11-30; the site and both papers state 936)",
+ "cmp_n": "1788",
+ "cmp_how": "exact (distinct PubChem CIDs across the 935 entity records, 2026-11-30; the site states 2,254 natural molecules, and the 466 not reached from any entity are flagged natural with 'source is not available' on their molecule pages; 25,595 molecules in total, 13,869 synthetic and 9,472 of unknown source, stated)",
+ "assoc_n": "60208",
+ "assoc_how": "exact (distinct entity x PubChem CID pairs over the 935 entity records, 2026-11-30)",
+ "pub_n": "0",
+ "pub_how": "exact (no publication field in entity or molecule records; the compilation sources, Fenaroli's handbook, FooDB, Flavornet, BitterDB, SuperSweet and PubMed searches, are listed only in the FAQ)",
+ "confidence": "high",
+ "adopted_from": "revision inspection, one annotator: full entity layer downloaded through the documented per-entity JSON links, help pages, receptor table, both describing papers and the FlavorDB2 preprint",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "dishes",
+  "animal or marine",
+  "algae or fungi"
+ ],
+ "version": "FlavorDB2 (Goel 2024, https://cosylab.iiitd.edu.in/flavordb2/) is the current release; the 2018 FlavorDB remains served at /flavordb/ with the same entity and molecule records (all 60 sampled entities identical in molecule set and field values, empty string versus null aside); no version string or update date on either site (footer Copyright 2017; network data file fdb_0.116.json)",
+ "bioavail": "partial (computed ADMET descriptors per molecule from Discovery Studio, such as absorption level, blood-brain barrier level, hepatotoxicity and plasma protein binding predictions; no measured absorption or kinetic data, no metabolites, no retention or processing factors, no inter-individual data)",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": [
+  {
+   "doi": "10.1093/nar/gkx957",
+   "title": "FlavorDB: a database of flavor molecules",
+   "venue": "Nucleic Acids Research 46(D1):D1210-D1216",
+   "year": "2018",
+   "first_author": "Garg, Neelansh",
+   "verified": "Crossref api.crossref.org/works/10.1093/nar/gkx957, 2026-11-30, title matches (online 2017-10-20); PMID 29059383, PMC5753196; not in references.bib (suggested key garg2018)"
+  },
+  {
+   "doi": "10.1111/1750-3841.17298",
+   "title": "FlavorDB2: An updated database of flavor molecules",
+   "venue": "Journal of Food Science 89(11):7076-7082",
+   "year": "2024",
+   "first_author": "Goel, Mansi",
+   "verified": "Crossref api.crossref.org/works/10.1111/1750-3841.17298, 2026-11-30, title matches; PMID 39318152; preprint arXiv:2205.05451; not in references.bib (suggested key goel2024)"
+  }
+ ],
+ "retrieval_2026_10_10": "retrieved by the Europe PMC name query TITLE:\"FlavorDB\" of harvest2.py (epmc_raw2.json record 75, PMID 29059383) and dropped at title screening (absent from t1, t2, t3, v1, v2); no OpenAlex topic query matches it; FlavorDB2 (2024) was not retrieved by any query",
+ "probe": [
+  {
+   "date": "2026-11-30T04:18:16Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/",
+   "status": "200",
+   "note": "landing page, 16,427 bytes, no redirect; footer CC BY-NC-SA 3.0"
+  },
+  {
+   "date": "2026-11-30T04:18:17Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/",
+   "status": "200",
+   "note": "FlavorDB2 landing page, 16,495 bytes"
+  },
+  {
+   "date": "2026-11-30T04:19:42Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/download",
+   "status": "404",
+   "note": "guessed paths /about, /download, /downloads on both versions all 404; no bulk route exists"
+  },
+  {
+   "date": "2026-11-30T04:21:00Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/faq",
+   "status": "200",
+   "note": "FAQ Q14 documents per-molecule Mol2, 2D image, SDF, SMILES and JSON downloads; Q15 lists the data sources; how_to_use, contact, receptors, search also 200"
+  },
+  {
+   "date": "2026-11-30T04:27:08Z",
+   "url": "https://docs.google.com/spreadsheets/d/153mKh4495-HFxMVAjFvjQTd1zXGORqXytjJe9dWsILM/gviz/tq",
+   "status": "403",
+   "note": "statistics sheets loaded by the landing-page charts (three ids); refused to the script, not worked around"
+  },
+  {
+   "date": "2026-11-30T04:28:17Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/entity_details?id=1",
+   "status": "200",
+   "note": "entity page with Download link to /flavordb/entities_json?id=1 and Pair It link to /flavordb/food_pairing?id=1"
+  },
+  {
+   "date": "2026-11-30T04:29:09Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/entities_json?id=1",
+   "status": "200",
+   "note": "JSON 8,323 bytes; ids 1000 and 1200 answer 404"
+  },
+  {
+   "date": "2026-11-30T04:29:23Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/entities_json?id=1",
+   "status": "200",
+   "note": "same molecule set as FlavorDB; FlavorDB2 ids 937 and 960 answer 200, 999 and 1000 answer 404"
+  },
+  {
+   "date": "2026-11-30T04:30:08Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/molecules_details?id=22201",
+   "status": "200",
+   "note": "molecule modal with Download as Mol2, 2D Image, SDF, JSON; FlavorDB2 modal adds nomenclature, regulatory status, thresholds, natural occurrence, consumption, specifications, reported uses and synthesis sections"
+  },
+  {
+   "date": "2026-11-30T04:30:08Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/molecules_json?id=22201",
+   "status": "200",
+   "note": "JSON 1,352 bytes with 43 keys; FlavorDB2 1,362 bytes, same keys and values with null for five empty strings"
+  },
+  {
+   "date": "2026-11-30T04:30:08Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb/entities_json?id=1..1038",
+   "status": "200/404",
+   "note": "bulk per-entity download, 0.4 s pause, max-time 30: 935 records 200 (ids 1 to 978), 104 ids 404 (43 gaps below 978 and 979 to 1038), 2 transient URL errors (ids 235 and 915) refetched at 05:04 with max-time 90; log _fetch_log.tsv"
+  },
+  {
+   "date": "2026-11-30T04:39:16Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/molecules?type=natural",
+   "status": "200",
+   "note": "one page listing 2,254 rows with 2,254 distinct PubChem ids; the FlavorDB page paginates at 50"
+  },
+  {
+   "date": "2026-11-30T04:41:24Z",
+   "url": "https://arxiv.org/pdf/2205.05451",
+   "status": "200",
+   "note": "FlavorDB2 preprint, 10 pages, text extracted"
+  },
+  {
+   "date": "2026-11-30T04:41:53Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/entities?entity=&category=",
+   "status": "404",
+   "note": "an empty entity search is not served"
+  },
+  {
+   "date": "2026-11-30T05:04:00Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/entities_json?id=1..978 step 16",
+   "status": "200/404",
+   "note": "sampled FlavorDB2 entity records for the version comparison; see compare_flavordb_versions.out"
+  },
+  {
+   "date": "2026-11-30T05:05:21Z",
+   "url": "https://cosylab.iiitd.edu.in/flavordb2/molecules_details?id=119",
+   "status": "200",
+   "note": "a molecule flagged natural but absent from every entity record reads 'Naturally occurring but the source is not available', source entity count 0; same for ids 206 and 641625"
+  },
+  {
+   "date": "2026-11-30T04:24:00Z",
+   "url": "https://archive.org/wayback/available?url=cosylab.iiitd.edu.in/flavordb/",
+   "status": "200",
+   "note": "Internet Archive snapshots available: flavordb 2026-11-19, flavordb2 2026-10-01"
+  }
+ ],
+ "added_at_revision": true
+}

@@ -1,0 +1,111 @@
+{
+ "key": "japan-foshu-permitted-product-list",
+ "name": "Japan FOSHU permitted product list (Consumer Affairs Agency, 特定保健用食品許可(承認)品目一覧)",
+ "type": "Regulatory register",
+ "year": "1991",
+ "scope": "evidence-gated",
+ "food_row": "branded product",
+ "food_id": "none (register-assigned permit number only)",
+ "components": [
+  "fibre / β-glucan",
+  "peptides",
+  "polyphenols",
+  "live strains",
+  "vitamins / minerals",
+  "fatty acids",
+  "phytosterols",
+  "organosulfur",
+  "terpenoids"
+ ],
+ "amounts": "mixed",
+ "units": "1日摂取目安量 (recommended daily intake) is free text per day and names a product quantity: g (471 strings), 本 bottle or stick (310), mL (306), 袋 sachet (277), 粒 tablet (119), 個 piece (57), 杯 cup (42), 包 packet (32), 食 meal (30), L (19), 枚 slice (13), 缶 can (13), パック (10), mg (3); the amount of the functional ingredient appears only inside some strings (e.g. 乳果オリゴ糖 約2～4 g)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "microbes"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease"
+ ],
+ "edge": [
+  "dose"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP 200 for the policy page https://www.caa.go.jp/policies/policy/food_labeling/foods_for_specified_health_uses/ and for the XLSX food_labeling_cms206_261110_02.xlsx (2026-11-30)",
+ "formats": [
+  "XLSX"
+ ],
+ "licence": "Public Data License v1.0 (PDL1.0) under the CAA terms of use updated 2025-08-26: attribution required, edits must be marked; the PDL1.0 text states compatibility with CC BY 4.0",
+ "foods_n": "1017",
+ "foods_how": "exact (1,016 product rows in sheet 許可一覧表（～R8.11.10) plus 1 row in sheet 承認一覧表 of food_labeling_cms206_261110_02.xlsx after dropping one trailing note row; 1,016 distinct permit numbers and serial numbers; count_foshu.py, 2026-11-30)",
+ "cmp_n": "114",
+ "cmp_how": "exact (distinct 関与する成分 strings after splitting multi-ingredient cells on ◆ and newlines, count_foshu.py, 2026-11-30; 113 after removing spaces and brackets; spelling variants of the same strain or compound remain, so the number of distinct ingredients is somewhat lower)",
+ "assoc_n": "1017",
+ "assoc_how": "exact (one permitted claim text per product row; approval categories 区分: 特保 422, 再許可等特保 480, 規格基準型特保 99, 疾病リスク低減表示特保 15, 条件付き特保 1; keyword classes of the claim text, approx.: gut 341, body fat or triglyceride 220, blood glucose 167, cholesterol 105, teeth 95, blood pressure 92, bone 39, mineral absorption 8, skin 4, other 10, 63 claims hit two classes)",
+ "pub_n": "0",
+ "pub_how": "exact (no citation column; the clinical dossier is reviewed by the agency and is not part of the list)",
+ "confidence": "high",
+ "adopted_from": "revision inspection by one annotator (agent eu-japan-registers, 2026-11-30); no second inspector, no reconciliation",
+ "food_types": [
+  "packaged products",
+  "fermented",
+  "fortified or enriched",
+  "supplements",
+  "animal or marine",
+  "dishes"
+ ],
+ "version": "list updated 2026-11-10 (令和8年11月10日更新; sheet title 許可一覧表（～R8.11.10)); permit dates run from 1997-10-21 to 2026-11-10",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:20:00Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/foods_for_specified_health_uses/",
+   "status": "200",
+   "note": "CAA FOSHU policy page"
+  },
+  {
+   "date": "2026-11-30T04:20:01Z",
+   "url": "https://www.caa.go.jp/policies/policy/food_labeling/health_promotion/assets/food_labeling_cms206_261110_02.xlsx",
+   "status": "200",
+   "note": "FOSHU permitted product list XLSX linked from the FOSHU page, updated 2026-11-10"
+  },
+  {
+   "date": "2026-11-30T04:22:46Z",
+   "url": "https://data.e-gov.go.jp/data/api/3/action/package_search?q=%E7%89%B9%E5%AE%9A%E4%BF%9D%E5%81%A5%E7%94%A8%E9%A3%9F%E5%93%81&rows=10",
+   "status": "200",
+   "note": "e-Gov data portal CKAN search: 特定保健用食品"
+  },
+  {
+   "date": "2026-11-30T04:28:38Z",
+   "url": "https://www.caa.go.jp/terms_of_use/",
+   "status": "200",
+   "note": "CAA website terms of use (利用規約・リンク・著作権等)"
+  },
+  {
+   "date": "2026-11-30T04:30:55Z",
+   "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+   "status": "200",
+   "note": "Public Data License v1.0 (PDL1.0) referenced by the CAA terms"
+  },
+  {
+   "date": "2026-11-30T04:38:17Z",
+   "url": "https://data.e-gov.go.jp/data/api/3/action/package_search?q=title:%E7%89%B9%E5%AE%9A%E4%BF%9D%E5%81%A5%E7%94%A8%E9%A3%9F%E5%93%81&rows=20",
+   "status": "200",
+   "note": "e-Gov CKAN title query 特定保健用食品"
+  }
+ ],
+ "describing_paper": "no describing paper for the list itself; cite the CAA page (accessed 2026-11-30). The system is reviewed in Iwatani S, Yamamoto N. Functional food products in Japan: a review. Food Sci Hum Wellness 2019;8(2):96-101, doi 10.1016/j.fshw.2019.03.011 (verified on Crossref /works, title and venue match)",
+ "not_retrieved_because": "Iwatani and Yamamoto 2019 carries functional food four times in its abstract but no resource term (database, resource, atlas, knowledge base) in title or abstract (OpenAlex record checked), so the paired queries of the 2026-10-10 sweep could not match it, and its DOI is absent from the 2,199 raw records; the list itself has no indexed description and the CAA page is in Japanese",
+ "draft_sentence": "In the FOSHU permitted product list of the Japanese Consumer Affairs Agency one record is an approved product with its functional ingredient, the permitted claim wording, the recommended daily intake and the approval date, entered after the agency reviewed the clinical trials in the application dossier, and it is the one resource in which the dose is a serving of the product rather than an amount of the compound.",
+ "added_at_revision": true
+}

@@ -1,0 +1,78 @@
+{
+ "key": "foodrugs",
+ "name": "FooDrugs",
+ "type": "Interaction",
+ "year": "2023",
+ "scope": "mixed",
+ "food_row": "generic food",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "vitamins / minerals",
+  "fatty acids",
+  "carotenoids",
+  "organosulfur",
+  "alkaloids",
+  "terpenoids",
+  "peptides",
+  "live strains"
+ ],
+ "amounts": "not applicable",
+ "units": "treatment concentration free text ('500 µM', '4 g/day', '1:11000 v/v'), time_point; tau −100..+100; logFC",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "drugs",
+  "genes",
+  "publications",
+  "cell lines / samples",
+  "studies"
+ ],
+ "assoc": [
+  "food – interacts with – drug",
+  "compound – targets – gene / protein",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation",
+  "direction",
+  "effect size",
+  "p-value",
+  "dose"
+ ],
+ "source": [
+  "text-mined",
+  "computationally predicted",
+  "wet-lab",
+  "aggregated from other databases"
+ ],
+ "ev_field": "partial",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP/1.1 200 OK (Zenodo, 2026-11-05)",
+ "formats": [
+  "SQL"
+ ],
+ "licence": "CC BY 4.0",
+ "foods_n": "55863",
+ "foods_how": "exact",
+ "cmp_n": "not applicable",
+ "cmp_how": "not applicable",
+ "assoc_n": "1108429",
+ "assoc_how": "exact",
+ "pub_n": "439338",
+ "pub_how": "stated",
+ "confidence": "high",
+ "adopted_from": "our v4 dump measurements + paper; inspector 01 closer on access/formats/totals, inspector 02 closer on omics-module edge attributes",
+ "validation_20261109": [
+  "classes added from treatments in the SQL dump (all eight substances found in FinalFooDrugs_v4.sql 2026-11-09); validator 2026-11-08 (Table2_3_최종_20261109.xlsx)"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; supplements",
+ "version": "ZenodoV4.0.0;created2023-07-28/modified2023-07-29;publicUI version not separately confirmed",
+ "tier": "A",
+ "route_cell": "Bulk",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: zenodo-api 200]"
+}

@@ -1,0 +1,81 @@
+{
+ "key": "foodatlas",
+ "name": "FoodAtlas",
+ "type": "Knowledge graph",
+ "year": "2024",
+ "scope": "includes plain foods",
+ "food_row": "generic food",
+ "food_id": "FoodOn",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "glucosinolates",
+  "peptides",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "phytosterols",
+  "vitamins / minerals"
+ ],
+ "amounts": "mixed",
+ "units": "mg/100g (contains edges); MICROMOLAR (assay potency); mmol/100g (predicted antioxidant); unitless glycemic load",
+ "cmp_ids": [
+  "PubChem",
+  "ChEBI",
+  "InChIKey"
+ ],
+ "entities": [
+  "nutrients",
+  "diseases",
+  "publications",
+  "proteins"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "compound – targets – gene / protein",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "direction",
+  "evidence type",
+  "citation"
+ ],
+ "source": [
+  "text-mined",
+  "curated from literature",
+  "aggregated from other databases",
+  "computationally predicted"
+ ],
+ "ev_field": "partial",
+ "neg": "yes",
+ "access": "API key required",
+ "live_status": "HTTP/2 429 on https://www.foodatlas.ai/ (2026-11-05)",
+ "formats": [
+  "JSON",
+  "Parquet"
+ ],
+ "licence": "Data CC BY-NC 4.0 (LICENSE-DATA.md); code MIT",
+ "foods_n": "1430",
+ "foods_how": "stated (Li et al. 2026 abstract; website v4.15 shows 1,779 per inspector 01)",
+ "cmp_n": "3610",
+ "cmp_how": "stated (Li et al. 2026 abstract; Fig. 2 legend 10,266; website v4.15 5,433)",
+ "assoc_n": "96981",
+ "assoc_how": "stated (Li et al. 2026 abstract, provenance-tracked typed edges excl. is-a; website v4.15 ~357,800; 2024 v1 285,077 triplets)",
+ "pub_n": "60004",
+ "pub_how": "stated (website v4.15 per inspector 01, unverified)",
+ "confidence": "medium",
+ "adopted_from": "paper (Li 2026 XML) for counts; repo code for access/edge qualifiers/licence; inspector 01 for website statistics",
+ "validation_20261109": [
+  "carotenoids, glucosinolates, peptides added; Parquet bundle confirmed in the repository download page 2026-11-09; validator 2026-11-08 (Table2_3_최종_20261109.xlsx)",
+  "row named and cited as in the validator's sheet (prose change 22): FoodAtlas (2026 graph) (2024), citing youn2024 and li2026, author decision 2026-11-09 (\"Prioritize the student's excel files\")"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; medicinal plants",
+ "version": "Bundle latest v4.15 (2026-10-30); GitHub main844e469 (2026-10-22); DB README5330fe6 (2026-06-04)",
+ "tier": "A",
+ "route_cell": "Key",
+ "outcome_cell": "429",
+ "live_status_20261130": "rate limited (429) by a bot-protection checkpoint [documented route answered: github-api 200]"
+}

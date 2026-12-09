@@ -1,0 +1,72 @@
+key	field	old	new	evidence
+lain2025codietcorpus	doi		10.1038/s41597-026-08594-1	Crossref bibliographic search: exact title and first author
+lain2025codietcorpus	note	In press. Preprint: bioRxiv, doi:10.1101/2025.09.04.673740	doi:10.1038/s41597-026-08594-1	article published 2026-11-12 (Crossref); no volume or article number in Crossref or PubMed yet, so the DOI is kept as the printed locator
+choi2024cookingsense	doi		10.63317/4p4geitad7ci	Crossref bibliographic search: exact title and first author
+rahimah2026functional	journal	Journal of Functional Foods	J Funct Foods	NLM Catalog UID 101513493 (Title search (1 hits)), PubMed source=
+rahimah2026functional	doi		10.1016/j.jff.2026.107240	Crossref bibliographic search: exact title and first author
+ogrinc2024	journal	Front. Nutr.	Front Nutr	NLM Catalog UID 101642264 (ISSN 2296-861X), PubMed source=Front Nutr
+dooley2018	journal	npj Sci Food	NPJ Sci Food	NLM Catalog UID 101739627 (ISSN 2396-8370), PubMed source=NPJ Sci Food
+wishart2022	journal	Nucleic Acids Research	Nucleic Acids Res	NLM Catalog UID 411011 (ISSN 1362-4962), PubMed source=Nucleic Acids Res
+wishart2022	year	2022	2023	online 2022, print 2023 (Crossref 10.1093/nar/gkac919); PubMed pubdate 2023 Jan 6
+azzi2024	journal	J Biomed Semant	J Biomed Semantics	NLM Catalog UID 101531992 (ISSN 2041-1480), PubMed source=J Biomed Semantics
+jensen2015nutrichem	journal	Nucleic Acids Research	Nucleic Acids Res	NLM Catalog UID 411011 (ISSN 1362-4962), PubMed source=Nucleic Acids Res
+ni2017	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+ni2017	pages		bax044	INFERRED from DOI suffix 10.1093/database/bax044: Crossref has no page, PubMed PMID 29220436 and Europe PMC give no page, OUP landing page answered 403; the five other Database (Oxford) articles in this file (bat070, baad075, baz097, baad049, baz121) have Crossref page == DOI suffix
+lacruzpleguezuelos2023	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+dang2023	journal	Journal of Biomedical Informatics	J Biomed Inform	NLM Catalog UID 100970413 (ISSN 1532-0464), PubMed source=J Biomed Inform
+jackson2025	journal	J Biomed Semant	J Biomed Semantics	NLM Catalog UID 101531992 (ISSN 2041-1480), PubMed source=J Biomed Semantics
+fu2023	journal	Artificial Intelligence in Medicine	Artif Intell Med	NLM Catalog UID 8915031 (ISSN 0933-3657), PubMed source=Artif Intell Med
+youn2024	journal	Computers in Biology and Medicine	Comput Biol Med	NLM Catalog UID 1250250 (ISSN 0010-4825), PubMed source=Comput Biol Med
+fu2025	journal	IEEE J. Biomed. Health Inform.	IEEE J Biomed Health Inform	NLM Catalog UID 101604520 (ISSN 2168-2208), PubMed source=IEEE J Biomed Health Inform
+li2026	journal	npj Sci Food	NPJ Sci Food	NLM Catalog UID 101739627 (ISSN 2396-8370), PubMed source=NPJ Sci Food
+ryu2018	journal	Proc. Natl. Acad. Sci. U.S.A.	Proc Natl Acad Sci U S A	NLM Catalog UID 7505876 (ISSN 1091-6490), PubMed source=Proc Natl Acad Sci U S A
+ryu2018	pages		E4304--E4311	PubMed PMID 29666228
+nevadobulnes2025	journal	BioData Mining	BioData Min	NLM Catalog UID 101319161 (ISSN 1756-0381), PubMed source=BioData Min
+hou2026	pages	e86073--e86073	e86073	duplicated article number; Crossref 10.2196/86073 page=e86073-e86073
+yan2025	journal	Commun Med	Commun Med (Lond)	NLM Catalog UID 488847 (ISSN 2730-664X), PubMed source=Commun Med (Lond)
+yang2024	journal	Smart Health	Smart Health (Amst)	NLM Catalog UID 101706213 (ISSN 2352-6483), PubMed source=
+ponzo2024b	journal	JCM	J Clin Med	NLM Catalog UID 101606588 (ISSN 2077-0383), PubMed source=J Clin Med
+db_ai4fooddb	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+db_aodb	journal	Food Chemistry	Food Chem	NLM Catalog UID 7702639 (ISSN 0308-8146), PubMed source=Food Chem
+db_biopepdb	journal	International Journal of Food Sciences and Nutrition	Int J Food Sci Nutr	NLM Catalog UID 9432922 (ISSN 1465-3478), PubMed source=Int J Food Sci Nutr
+db_biopepuwm	journal	Applied Sciences	Appl Sci (Basel)	NLM Catalog UID 101633495 (ISSN 2076-3417), PubMed source=
+db_dianatdbv2	pages	acsomega.5c09685	59782--59791	early-access id replaced; PubMed PMID 41502620 pages=59782-59791
+db_dianatdbv2	volume		10	PubMed PMID 41502620
+db_dianatdbv2	number		48	PubMed PMID 41502620
+db_eplantlibra	journal	Food Chemistry	Food Chem	NLM Catalog UID 7702639 (ISSN 0308-8146), PubMed source=Food Chem
+db_exposomeexplorer20	journal	Nucleic Acids Research	Nucleic Acids Res	NLM Catalog UID 411011 (ISSN 1362-4962), PubMed source=Nucleic Acids Res
+db_exposomeexplorer20	pages	gkz1009	D908--D912	early-access id replaced; PubMed PMID 31724701 pages=D908-D912
+db_exposomeexplorer20	volume		48	PubMed PMID 31724701
+db_exposomeexplorer20	number		D1	PubMed PMID 31724701
+db_exposomeexplorer20	year	2019	2020	issue year from PubMed PMID 31724701 pubdate 2020 Jan 8 (online 2019)
+db_foodmicrobionetv4	journal	International Journal of Food Microbiology	Int J Food Microbiol	NLM Catalog UID 8412849 (ISSN 0168-1605), PubMed source=Int J Food Microbiol
+db_foodmicrodb	journal	iMetaOmics	IMetaOmics	NLM Catalog UID 390446 (ISSN 2996-9514), PubMed source=IMetaOmics
+db_mbpdb	journal	Critical Reviews in Food Science and Nutrition	Crit Rev Food Sci Nutr	NLM Catalog UID 8914818 (ISSN 1549-7852), PubMed source=Crit Rev Food Sci Nutr
+db_mbpdb	year	2023	2024	online 2023, print 2024 (Crossref 10.1080/10408398.2023.2240396); PubMed pubdate 2024 Nov
+db_mfppdb	journal	Front. Plant Sci.	Front Plant Sci	NLM Catalog UID 101568200 (ISSN 1664-462X), PubMed source=Front Plant Sci
+db_nihdietarysupplement	journal	Journal of Food Composition and Analysis	J Food Compost Anal	NLM Catalog UID 8807504 (ISSN 0889-1575), PubMed source=J Food Compost Anal
+db_nutrigenomedb	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+db_phenolexplorer30	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+db_phenolexplorer30	number	0		Crossref issue "0" is a registry artifact; removed
+db_phenolexplorer30	pages	bat070--bat070	bat070	duplicated article number; Crossref 10.1093/database/bat070 page=bat070-bat070
+db_phind	journal	Antioxidants	Antioxidants (Basel)	NLM Catalog UID 101668981 (ISSN 2076-3921), PubMed source=Antioxidants (Basel)
+db_tbc2health	pages	bbw055	830--836	early-access id replaced; PubMed PMID 27387194 pages=830-836
+db_tbc2health	volume		18	PubMed PMID 27387194
+db_tbc2health	number		5	PubMed PMID 27387194
+db_tbc2health	year	2016	2017	issue year from PubMed PMID 27387194 pubdate 2017 Sep 1 (online 2016)
+gao2025	title	<i>HealthGenie</i> : a knowledge-driven {LLM} framework for tailored dietary guidance	HealthGenie: a knowledge-driven {LLM} framework for tailored dietary guidance	HTML tags copied from Crossref removed
+joshi2024	journal	AAAI	Proc AAAI Conf Artif Intell	NLM Catalog UID 101524790 (ISSN 2374-3468), PubMed source=
+lo2024	journal	IEEE J. Biomed. Health Inform.	IEEE J Biomed Health Inform	NLM Catalog UID 101604520 (ISSN 2168-2208), PubMed source=IEEE J Biomed Health Inform
+perera2022	journal	MAKE	Mach Learn Knowl Extr	NLM Catalog UID 101766567 (ISSN 2504-4990), PubMed source=
+popovski2019	journal	Database	Database (Oxford)	NLM Catalog UID 101517697 (ISSN 1758-0463), PubMed source=Database (Oxford)
+tedeschi2026	journal	Front. Nutr.	Front Nutr	NLM Catalog UID 101642264 (ISSN 2296-861X), PubMed source=Front Nutr
+tsampos2025	journal	Computers	Computers (Basel)	NLM Catalog UID 387250 (ISSN 2073-431X), PubMed source=
+yang2025	pages	e75421--e75421	e75421	duplicated article number; Crossref 10.2196/75421 page=e75421-e75421
+liu2019roberta	doi		10.48550/arXiv.1907.11692	DataCite record for the arXiv id in the note; exact title match (compare.py)
+clark2020electra	doi		10.48550/arXiv.2003.10555	DataCite record for the arXiv id in the note; exact title match (compare.py)
+touvron2023llama2	doi		10.48550/arXiv.2307.09288	DataCite record for the arXiv id in the note; exact title match (compare.py)
+jiang2023mistral	doi		10.48550/arXiv.2310.06825	DataCite record for the arXiv id in the note; exact title match (compare.py)
+openai2023gpt4	doi		10.48550/arXiv.2303.08774	DataCite record for the arXiv id in the note; exact title match (compare.py)
+huang2026dfi	volume		66	Crossref 10.1021/acs.jcim.6c01669
+huang2026dfi	number		22	Crossref 10.1021/acs.jcim.6c01669
+huang2026dfi	pages		14792--14801	Crossref 10.1021/acs.jcim.6c01669

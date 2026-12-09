@@ -1,0 +1,39 @@
+# BioPepDB — verified card
+
+- key: biopepdb (live probe 2026-11-05, curl HEAD, UA jnh-review-survey/1.0)
+- type: Bioactive peptide
+- scope stance: evidence-gated — peptides with reported function; sources include non-food organisms (amphibian) alongside milk, cereal, egg, fish
+- food row granularity: peptide sequence — unit of record = BioPepDB entry: 4,807 entries vs 3,371 unique sequences (Qin et al. 2022 Table 1); source category is an attribute
+- food identifier: name only — source category label (milk, cereal, …)
+- component classes: peptides
+- amounts: presence only
+- units: none verified (no concentration or potency column seen by either student)
+- compound identifiers: none
+- other entities: proteins, publications — precursor protein and PMID on detail pages (01); 02's 'plants' = source categories, not entities
+- associations: food – contains – compound; assertion – cited in – publication
+- edge qualifiers: citation
+- source of records: curated from literature, aggregated from other databases — literature plus AHTPDB, CancerPPD, APD, BIOPEP (both students agree)
+- evidence-type field: ?
+- negative results recorded: ?
+- access: web search only (live probe 2026-11-05: HTTP/1.1 302 Found (redirect; reachable)) — browse/search interface; source-specific sequence-only FASTA files are downloadable (12 files, 2,633 IDs — 01), but no export carries activity, precursor or reference fields, so this is not a bulk download of the records
+- formats: none — FASTA only (not a form option)
+- licence: 'All rights reserved by Ming Chen's Lab' (site footer, 02); no dataset licence
+- counts:
+  - foods: ? (?)
+  - compounds/peptides/taxa: 4807 (stated) — 4,807 entries = sum of the 10 functional-category counts on Browse → Functions (stated, 01, 2026-11-03) = Qin et al. 2022 Table 1; 3,371 unique sequences (stated, Qin 2022). Document page says '>4000' (02). Partial exact counts: 2,633 distinct IDs / 2,549 sequences in the 12 FASTA files (01); 832 records in the milk FASTA (02)
+  - associations: ? (?)
+  - publications: ? (?) — 50 distinct PMIDs in a 100-page sample (01) — not a total
+- disagreements resolved:
+  - access: 01=bulk download | 02=web search only → adopted web search only (FASTA export is sequence-only; 01's own notes say no full CSV/SQL export)
+  - licence: 01=not confirmed | 02=all rights reserved (footer) → adopted 02
+  - food_row: 01=? | 02=generic food → adopted peptide sequence
+  - food_id: 01=? | 02=name only → adopted name only
+  - amounts: 01=? | 02=presence only → adopted presence only
+  - entities: 01=proteins, publications | 02=plants, publications → adopted 01
+  - assoc: 01=citation | 02=food–contains–compound, citation → adopted 02 (source → peptide is an explicit relation)
+  - cmp count: 01=4,807 entries / 3,371 unique (stated) | 02='>4000' (stated) + 832 milk subset (exact) → adopted 01
+- confidence: medium
+- adopted from: 01 for counts, 02 for licence
+- notes:
+  - Last release news on the site: 2016-05-03 / 2016-09-27 (02); Database Commons 'last update 2018'. Effectively frozen since 2016.
+  - FASTA IDs (2,633) cover only ~55 % of the 4,807 entries — the per-source FASTA set is not the whole database.

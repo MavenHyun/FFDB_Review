@@ -1,0 +1,62 @@
+{
+ "key": "open-food-facts",
+ "name": "Open Food Facts",
+ "type": "Product label",
+ "year": "?",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "branded product",
+ "food_id": "GTIN (barcode)",
+ "components": [
+  "vitamins / minerals",
+  "fibre / β-glucan",
+  "fatty acids",
+  "carotenoids",
+  "alkaloids"
+ ],
+ "amounts": "mixed",
+ "units": "g, mg, µg, kJ, kcal per 100 g or 100 ml; per serving; % vol",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients"
+ ],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "crowdsourced",
+  "product labels"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download; API",
+ "live_status": "200 (2026-11-05)",
+ "formats": [
+  "CSV/TSV",
+  "JSON",
+  "OWL/RDF",
+  "XLSX"
+ ],
+ "licence": "ODbL 1.0 (database); DbCL 1.0 (contents); CC BY-SA 3.0 (images)",
+ "foods_n": "4535553",
+ "foods_how": "exact",
+ "cmp_n": "123",
+ "cmp_how": "exact",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "0",
+ "pub_how": "exact",
+ "confidence": "high",
+ "adopted_from": "measured (held export 2026-10-10); inspector 02 closer",
+ "bioavail": "no",
+ "food_types": "packaged products",
+ "version": "Continuously updated; export snapshot date varies",
+ "tier": "B",
+ "route_cell": "Bulk, API",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: data-page 200; csv-export 200; api-example 200]"
+}

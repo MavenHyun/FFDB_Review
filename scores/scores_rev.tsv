@@ -1,0 +1,61 @@
+key	name	type	tier	shared food identifier	resolvable compound identifier	quantified amount with units	dose	direction	study type	population	per-record provenance	score_of_8	missing
+exposome-explorer-2-0	Exposome-Explorer 2.0	Exposure	A	0	1	1	1	1	1	1	1	7	shared food identifier
+foodatlas	FoodAtlas	Knowledge graph	A	1	1	1	0	1	1	0	1	6	dose; population
+basil-db	BASIL DB	Assertion store	A	0	1	1	1	1	0	1	1	6	shared food identifier; study type
+eu-register-of-nutrition-and-health-claims	EU Register of nutrition and health claims (European Commission)	Regulatory register	A	0	0	1	1	1	0	1	1	5	shared food identifier; resolvable compound identifier; study type
+mfds-hff-functional-ingredients	MFDS Health Functional Food functional ingredient register (건강기능식품 기능성 원료)	Regulatory register	A	0	0	1	1	1	1	1	0	5	shared food identifier; resolvable compound identifier; per-record provenance
+phytohub	PhytoHub	Exposure	A	0	1	0	1	0	1	1	1	5	shared food identifier; quantified amount with units; direction
+dr-dukes-phytochemical-ethnobotanical	Dr. Duke's Phytochemical and Ethnobotanical Databases	Composition	A	0	1	1	1	0	0	0	1	4	shared food identifier; direction; study type; population
+foodb	FooDB	Composition	A	1	1	1	0	0	0	0	1	4	dose; direction; study type; population
+japan-foods-with-function-claims-database	Japan Foods with Function Claims notification database (Consumer Affairs Agency, 機能性表示食品の届出情報検索)	Regulatory register	A	0	0	1	1	0	1	0	1	4	shared food identifier; resolvable compound identifier; direction; population
+eplantlibra	ePlantLIBRA	Supplement	A	0	0	0	1	0	1	1	1	4	shared food identifier; resolvable compound identifier; quantified amount with units; direction
+foodrugs	FooDrugs	Interaction	A	0	0	0	1	1	1	0	1	4	shared food identifier; resolvable compound identifier; quantified amount with units; population
+mfds-hff-product-notifications	MFDS Health Functional Food product notification register (건강기능식품 품목제조신고)	Regulatory register	A	0	0	1	1	1	0	1	0	4	shared food identifier; resolvable compound identifier; study type; per-record provenance
+interpad	InterPAD	Interaction	A	0	1	0	0	1	1	0	1	4	shared food identifier; quantified amount with units; dose; population
+tbc2health	TBC2health	Assertion store	A	0	1	0	0	1	1	0	1	4	shared food identifier; quantified amount with units; dose; population
+food4healthkg	Food4healthKG	Knowledge graph	A	1	0	1	0	1	0	0	0	3	resolvable compound identifier; dose; study type; population; per-record provenance
+phenol-explorer-3-0	Phenol-Explorer 3.0	Composition	A	0	1	1	0	0	0	0	1	3	shared food identifier; dose; direction; study type; population
+foodkg	FoodKG	Knowledge graph	B	1	1	1	0	0	0	0	0	3	dose; direction; study type; population; per-record provenance
+nice-food-kg	NICE-Food KG	Knowledge graph	B	1	1	1	0	0	0	0	0	3	dose; direction; study type; population; per-record provenance
+usda-flavonoid-db-3-3	USDA Database for the Flavonoid Content of Selected Foods, Release 3.3	Composition	A	1	0	1	0	0	0	0	1	3	resolvable compound identifier; dose; direction; study type; population
+usda-isoflavone-db-2-1	USDA Database for the Isoflavone Content of Selected Foods, Release 2.1	Composition	A	1	0	1	0	0	0	0	1	3	resolvable compound identifier; dose; direction; study type; population
+usda-proanthocyanidin-db-2-1	USDA Database for the Proanthocyanidin Content of Selected Foods, Release 2.1	Composition	A	1	0	1	0	0	0	0	1	3	resolvable compound identifier; dose; direction; study type; population
+about-herbs	About Herbs, Botanicals and Other Products (MSKCC)	Supplement	A	0	0	0	0	1	1	0	1	3	shared food identifier; resolvable compound identifier; quantified amount with units; dose; population
+ebasis	eBASIS	Composition	A	0	0	1	0	0	1	0	1	3	shared food identifier; resolvable compound identifier; dose; direction; population
+foodmicrobionet-v4	FoodMicrobionet v4	Microbiome	B	1	0	1	0	0	0	0	1	3	resolvable compound identifier; dose; direction; study type; population
+fideo	FIDEO	Ontology	A	1	1	0	0	0	0	0	1	3	quantified amount with units; dose; direction; study type; population
+nutrichem-2-0	NutriChem 2.0	Assertion store	A	1	1	0	0	0	0	0	1	3	quantified amount with units; dose; direction; study type; population
+kg4nh	KG4NH	Knowledge graph	A	1	0	1	0	0	0	0	0	2	resolvable compound identifier; dose; direction; study type; population; per-record provenance
+nih-dietary-supplement-label-database-ds	NIH Dietary Supplement Label Database (DSLD)	Supplement	A	1	0	1	0	0	0	0	0	2	resolvable compound identifier; dose; direction; study type; population; per-record provenance
+usda-expanded-flavonoid-db-1-1	USDA Expanded Flavonoid Database for the Assessment of Dietary Intakes, Release 1.1	Composition	A	1	0	1	0	0	0	0	0	2	resolvable compound identifier; dose; direction; study type; population; per-record provenance
+dietary-supplement-ingredient-database	Dietary Supplement Ingredient Database (DSID)	Supplement	A	1	0	1	0	0	0	0	0	2	resolvable compound identifier; dose; direction; study type; population; per-record provenance
+fermfoodb	FermFooDb	Bioactive peptide	A	0	0	0	0	0	1	0	1	2	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; population
+japan-foshu-permitted-product-list	Japan FOSHU permitted product list (Consumer Affairs Agency, 特定保健用食品許可(承認)品目一覧)	Regulatory register	A	0	0	1	1	0	0	0	0	2	shared food identifier; resolvable compound identifier; direction; study type; population; per-record provenance
+chemfont	ChemFOnt	Ontology	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+epi-food-chemical-database	Epi Food Chemical Database	Assertion store	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+foodon	FoodOn	Ontology	B	1	1	0	0	0	0	0	0	2	quantified amount with units; dose; direction; study type; population; per-record provenance
+nutrigenomedb	NutriGenomeDB	Assertion store	A	0	0	0	1	1	0	0	0	2	shared food identifier; resolvable compound identifier; quantified amount with units; study type; population; per-record provenance
+phind	PhInd	Composition	A	0	0	1	0	0	0	0	1	2	shared food identifier; resolvable compound identifier; dose; direction; study type; population
+dfbp	DFBP	Bioactive peptide	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+kg-dfi	KG-DFI	Interaction	A	0	1	0	0	1	0	0	0	2	shared food identifier; quantified amount with units; dose; study type; population; per-record provenance
+open-food-facts	Open Food Facts	Product label	B	1	0	1	0	0	0	0	0	2	resolvable compound identifier; dose; direction; study type; population; per-record provenance
+foodmicrodb	FoodMicroDB	Microbiome	B	0	0	1	0	0	0	0	1	2	shared food identifier; resolvable compound identifier; dose; direction; study type; population
+probio-ichnos	Probio-Ichnos	Assertion store	A	0	0	0	0	1	0	0	1	2	shared food identifier; resolvable compound identifier; quantified amount with units; dose; study type; population
+biopep-uwm	BIOPEP-UWM	Bioactive peptide	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+phydgi	PHYDGI (PHYtotherapy DruG Interaction)	Interaction	A	0	0	0	0	0	1	0	1	2	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; population
+dianat-db-v2	DiaNat-DB-v2	Assertion store	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+aodb	AODB	Assertion store	A	0	1	0	0	0	0	0	1	2	shared food identifier; quantified amount with units; dose; direction; study type; population
+imppat-3-0	IMPPAT 3.0	Assertion store	A	0	1	0	0	0	0	0	0	1	shared food identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+mbpdb-milk-bioactive-peptide-database	MBPDB (Milk Bioactive Peptide Database)	Bioactive peptide	A	0	0	0	0	0	0	0	1	1	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population
+k-find-db-mfds	K-FIND / 식품영양성분 통합 DB (MFDS)	Composition	B	0	0	1	0	0	0	0	0	1	shared food identifier; resolvable compound identifier; dose; direction; study type; population; per-record provenance
+flavordb	FlavorDB (FlavorDB2)	Composition	A	0	1	0	0	0	0	0	0	1	shared food identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+gena	GENA	Knowledge graph	A	0	0	0	0	0	0	0	1	1	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population
+peplab-platform	PepLab Platform (PepLab, Peptides Laboratory)	Bioactive peptide	A	0	0	0	0	0	0	0	1	1	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population
+phytofood	PhytoFooD	Composition	A	0	0	1	0	0	0	0	0	1	shared food identifier; resolvable compound identifier; dose; direction; study type; population; per-record provenance
+farfood	FARFOOD	Interaction	A	0	1	0	0	0	0	0	0	1	shared food identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+biopepdb	BioPepDB	Bioactive peptide	A	0	0	0	0	0	0	0	1	1	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population
+mfppdb	MFPPDB	Bioactive peptide	A	0	0	0	0	0	0	0	1	1	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population
+idisk2-0	iDISK2.0	Supplement	A	0	0	0	0	0	0	0	0	0	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+ai4fooddb	AI4FoodDB	Exposure	B	0	0	0	0	0	0	0	0	0	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+forestfoodkg	ForestFoodKG	Knowledge graph	A	0	0	0	0	0	0	0	0	0	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population; per-record provenance
+toxdp2	ToxDP2 (Toxicity of Dietary Polyphenols Prediction)	Assertion store	A	0	0	0	0	0	0	0	0	0	shared food identifier; resolvable compound identifier; quantified amount with units; dose; direction; study type; population; per-record provenance

@@ -1,0 +1,86 @@
+{
+ "key": "chemfont",
+ "name": "ChemFOnt",
+ "type": "Ontology",
+ "year": "2022",
+ "scope": "mixed",
+ "food_row": "ontology class",
+ "food_id": "none",
+ "components": [
+  "polyphenols",
+  "carotenoids",
+  "peptides",
+  "fibre / β-glucan",
+  "phytosterols",
+  "glucosinolates",
+  "fatty acids",
+  "alkaloids",
+  "terpenoids",
+  "organosulfur",
+  "vitamins / minerals"
+ ],
+ "amounts": "presence only",
+ "units": "none",
+ "cmp_ids": [
+  "PubChem",
+  "ChEBI",
+  "InChIKey",
+  "SMILES",
+  "CAS"
+ ],
+ "entities": [
+  "metabolites",
+  "plants",
+  "microbes",
+  "proteins",
+  "pathways",
+  "diseases",
+  "drugs",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "compound – targets – gene / protein",
+  "food or compound – associated with – disease",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "text-mined",
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "200 (2026-11-05)",
+ "formats": [
+  "CSV/TSV",
+  "SQL",
+  "OWL/RDF",
+  "SDF"
+ ],
+ "licence": "CC BY-NC 4.0",
+ "foods_n": "1349",
+ "foods_how": "exact",
+ "cmp_n": "341627",
+ "cmp_how": "exact",
+ "assoc_n": "10039294",
+ "assoc_how": "stated (sum of the six relation types on the site Statistics page: metabolite-protein 3,974,162, metabolite-GO 4,148,816, metabolite-pathway 944,861, protein-pathway 886,517, metabolite-cellular location 71,190, metabolite-tissue 13,748; confirmed 2026-11-09; the paper Table 1 gives 10,298,339 links to metabolites)",
+ "pub_n": "1678",
+ "pub_how": "stated",
+ "confidence": "medium",
+ "adopted_from": "inspector 02 (site statistics + file audit), inspector 01 file counts; paper for aggregate",
+ "validation_20261109": [
+  "assoc 10.3M paper -> 10.0M current site total; validator 2026-11-08 (Table2_3_최종_20261109.xlsx); site check 2026-11-09"
+ ],
+ "bioavail": "partial (dispositions and metabolites)",
+ "food_types": "whole foods; fermented; dishes / recipes; animal or marine; algae / fungi",
+ "version": "Version1.0;current Downloads SQL2023-03-09,OWL/CSV/Hierarchy2022-09-15,SDF2022-09-19,HTML2022-08-16. Biotin updated2022-09-13. Old ZIPs received2026-10-29;newZIP completion unverified.",
+ "tier": "A",
+ "route_cell": "Bulk",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200)"
+}

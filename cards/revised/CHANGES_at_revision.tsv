@@ -1,0 +1,380 @@
+key	field	old	new	reason
+ai4fooddb	cmp_ids	"[""none""]"	"[""not applicable""]"	R2-5: no compound records (stats t5f)
+ai4fooddb	edge	"[""nothing""]"	"[""not applicable""]"	R2-5: no associations exist (stats t5f)
+ai4fooddb	bioavail	null	"""yes (inter-individual response)"""	R1-M7 seventh axis (stats t5g)
+ai4fooddb	food_types	null	"""dishes / recipes"""	R1-M4 S5 (stats t2)
+ai4fooddb	version	null	"""master30d97a8 (2025-06-19); release v1.1.0 (2023-07-19);"""	R1-M4 S5 (stats t2)
+ai4fooddb	tier	null	"""B"""	R1-M2 content rule
+aodb	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+aodb	bioavail	null	"""?"""	R1-M7 seventh axis (stats t5g)
+aodb	food_types	null	"""?"""	R1-M4 S5 (stats t2)
+aodb	version	null	"""v1.0; Database Commons lists 2022; latest live update unverified"""	R1-M4 S5 (stats t2)
+aodb	tier	null	"""A"""	R1-M2 content rule
+basil-db	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+basil-db	food_types	null	"""whole foods; fermented; animal or marine; algae / fungi; packaged products"""	R1-M4 S5 (stats t2)
+basil-db	version	null	"""Website basil_v1/tagV1 released2025-11-18,commit0a44aaf(citation update). data_merged/bioactive_data:5804f24/2025-02-12; data/dosage:5a38a6c/2025-07-22; script CSV:4088beb/2025-03-05. Received file hashes kept separate; no same-version full KG assumption."""	R1-M4 S5 (stats t2)
+basil-db	tier	null	"""A"""	R1-M2 content rule
+biopep-uwm	edge	"[""effect size"", ""citation""]"	"[""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+biopep-uwm	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+biopep-uwm	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+biopep-uwm	food_types	null	"""animal or marine"""	R1-M4 S5 (stats t2)
+biopep-uwm	version	null	"""Home Last update: 2026-10-27. Current counters: bioactive5890/protein773/Virtual704, separate collections; individual cited years are not dataset versions."""	R1-M4 S5 (stats t2)
+biopep-uwm	tier	null	"""A"""	R1-M2 content rule
+biopepdb	edge	"[""effect size"", ""citation""]"	"[""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+biopepdb	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+biopepdb	food_types	null	"""whole foods; animal or marine"""	R1-M4 S5 (stats t2)
+biopepdb	version	null	"""Home Update News:2016-05-03 Release;2016-09-27 prediction/hydroxylation platform added. Current dataset version/last-update date not otherwise specified."""	R1-M4 S5 (stats t2)
+biopepdb	tier	null	"""A"""	R1-M2 content rule
+chemfont	bioavail	null	"""partial (dispositions and metabolites)"""	R1-M7 seventh axis (stats t5g)
+chemfont	food_types	null	"""whole foods; fermented; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+chemfont	version	null	"""Version1.0;current Downloads SQL2023-03-09,OWL/CSV/Hierarchy2022-09-15,SDF2022-09-19,HTML2022-08-16. Biotin updated2022-09-13. Old ZIPs received2026-10-29;newZIP completion unverified."""	R1-M4 S5 (stats t2)
+chemfont	tier	null	"""A"""	R1-M2 content rule
+dfbp	edge	"[""effect size"", ""citation""]"	"[""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+dfbp	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+dfbp	food_types	null	"""whole foods; animal or marine"""	R1-M4 S5 (stats t2)
+dfbp	version	null	"""v1.0 — Database Commons  2022-05-13 — 등록 정보 기준"""	R1-M4 S5 (stats t2)
+dfbp	tier	null	"""A"""	R1-M2 content rule
+dianat-db-v2	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+dianat-db-v2	food_types	null	"""whole foods; medicinal plants; animal or marine"""	R1-M4 S5 (stats t2)
+dianat-db-v2	version	null	"""v2; published 2025-11-24; dataset last update unknown"""	R1-M4 S5 (stats t2)
+dianat-db-v2	tier	null	"""A"""	R1-M2 content rule
+ebasis	cmp_ids	"[""none""]"	"[""?""]"	R2-5: not inspectable behind the login or no data file (stats t5f)
+ebasis	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+ebasis	food_types	null	"""whole foods; supplements; animal or marine"""	R1-M4 S5 (stats t2)
+ebasis	version	null	"""2017 publication; BACCHUS update 2012–2016; current DB update date unverified"""	R1-M4 S5 (stats t2)
+ebasis	tier	null	"""A"""	R1-M2 content rule
+epi-food-chemical-database	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+epi-food-chemical-database	food_types	null	"""whole foods; animal or marine; medicinal plants"""	R1-M4 S5 (stats t2)
+epi-food-chemical-database	version	null	"""GitHub main e7bff3b/2024-04-13;main CSV f79e257/2024-04-10;S1 be81e06 and S2 bd2dd45/2023-08-28;SAS_maps fce2a29/2023-09-13.No release/tag found in inspected UI.HTML export separately received."""	R1-M4 S5 (stats t2)
+epi-food-chemical-database	tier	null	"""A"""	R1-M2 content rule
+eplantlibra	cmp_ids	"[""none""]"	"[""?""]"	R2-5: not inspectable behind the login or no data file (stats t5f)
+eplantlibra	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+eplantlibra	food_types	null	"""whole foods; supplements; medicinal plants"""	R1-M4 S5 (stats t2)
+eplantlibra	version	null	"""Formal version and last DB update not verified; paper published 2016 (online 2015)"""	R1-M4 S5 (stats t2)
+eplantlibra	tier	null	"""A"""	R1-M2 content rule
+exposome-explorer-2-0	bioavail	null	"""yes (biomarkers, metabolites, concentrations)"""	R1-M7 seventh axis (stats t5g)
+exposome-explorer-2-0	food_types	null	"""whole foods; fermented; supplements; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+exposome-explorer-2-0	version	null	"""Manifest name Exposome-Explorer2.0;current official Releases4.0(October2025);all listed Downloads released2025-10-26.3.0historical page462microbialmetabolites vs currentStats/received457,not conflated."""	R1-M4 S5 (stats t2)
+exposome-explorer-2-0	tier	null	"""A"""	R1-M2 content rule
+farfood	amounts	"""quantified"""	"""not applicable"""	R1 minor: the released pair table holds similarity scores, no amount column in any held file (stats t5c)
+farfood	units	"""none in held files; FooDB relative concentration in app (units not stated)"""	"""none in the released files (FooDB concentrations are shown in the web application only)"""	R1 minor (stats t5c)
+farfood	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+farfood	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+farfood	pub_how	"""?"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+farfood	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+farfood	food_types	null	"""whole foods; fermented; animal or marine"""	R1-M4 S5 (stats t2)
+farfood	version	null	"""README VERSION1.0(CHEMBL35/FOODB1.0);main/README ea188c8 and rawdata d7c6336(2025-09-02);farfood.mlapp8801a97(2025-07-22);app Contents9b3a6dd(2025-09-02);0 tags/no published releases."""	R1-M4 S5 (stats t2)
+farfood	tier	null	"""A"""	R1-M2 content rule
+fermfoodb	edge	"[""effect size"", ""evidence type"", ""citation""]"	"[""evidence type"", ""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+fermfoodb	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+fermfoodb	food_types	null	"""fermented; whole foods; animal or marine"""	R1-M4 S5 (stats t2)
+fermfoodb	version	null	"""No explicit current release/version or last-updated date found on inspected Home/Help/record pages. Home cites2021 paper;not treated as current version."""	R1-M4 S5 (stats t2)
+fermfoodb	tier	null	"""A"""	R1-M2 content rule
+fideo	components	[]	"[""none""]"	R2-5: no food components, verified (stats t5f)
+fideo	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+fideo	food_types	null	"""whole foods; medicinal plants; fermented"""	R1-M4 S5 (stats t2)
+fideo	version	null	"""2023-12-18 (actual owl:versionInfo/versionIRI/date; BioPortal submission2024-01-08; live GitLab unverified)"""	R1-M4 S5 (stats t2)
+fideo	tier	null	"""A"""	R1-M2 content rule
+food4healthkg	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+food4healthkg	pub_how	"""?"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+food4healthkg	bioavail	null	"""partial (microbial metabolites)"""	R1-M7 seventh axis (stats t5g)
+food4healthkg	food_types	null	"""whole foods; fermented; fortified / enriched; packaged products; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+food4healthkg	version	null	"""Repository main eae4c21(2023-08-04); KG file9fd698d(2022-09-30); nutrition06e4ab8(2023-08-04); embedded FoodOn2021-09-15"""	R1-M4 S5 (stats t2)
+food4healthkg	tier	null	"""A"""	R1-M2 content rule
+foodatlas	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+foodatlas	food_types	null	"""whole foods; medicinal plants"""	R1-M4 S5 (stats t2)
+foodatlas	version	null	"""Bundle latest v4.15 (2026-10-30); GitHub main844e469 (2026-10-22); DB README5330fe6 (2026-06-04)"""	R1-M4 S5 (stats t2)
+foodatlas	tier	null	"""A"""	R1-M2 content rule
+foodb	bioavail	null	"""?"""	R1-M7 seventh axis (stats t5g)
+foodb	food_types	null	"""whole foods; fermented; packaged products; medicinal plants; animal or marine"""	R1-M4 S5 (stats t2)
+foodb	version	null	"""UI FooDB1.0; FDB000004 updated2026-09-19; bulk Pre-release1.0 April7 2020; spectra October13 2022"""	R1-M4 S5 (stats t2)
+foodb	tier	null	"""A"""	R1-M2 content rule
+foodmicrobionet-v4	cmp_ids	"[""none""]"	"[""not applicable""]"	R2-5: no compound records (stats t5f)
+foodmicrobionet-v4	components	"[""none""]"	"[""not applicable""]"	R2-5: the component axis is microbial taxa (stats t5f)
+foodmicrobionet-v4	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+foodmicrobionet-v4	food_types	null	"""whole foods; fermented; animal or marine"""	R1-M4 S5 (stats t2)
+foodmicrobionet-v4	version	null	"""Officialcurrent5.1.2; inspecteddata/specv4.2; Studies/Samples5f028d9(2022-09-01); specece7540(2022-12-18)"""	R1-M4 S5 (stats t2)
+foodmicrobionet-v4	tier	null	"""B"""	R1-M2 content rule
+foodmicrodb	cmp_ids	"[""none""]"	"[""not applicable""]"	R2-5: no compound records (stats t5f)
+foodmicrodb	components	"[""none""]"	"[""not applicable""]"	R2-5: the component axis is microbial taxa (stats t5f)
+foodmicrodb	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+foodmicrodb	food_types	null	"""whole foods; fermented; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+foodmicrodb	version	null	"""DB version/update not found yet; footer2023–2025 observed"""	R1-M4 S5 (stats t2)
+foodmicrodb	tier	null	"""B"""	R1-M2 content rule
+foodon	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+foodon	pub_how	"""?"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+foodon	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+foodon	food_types	null	"""whole foods; fermented; fortified / enriched; supplements; packaged products; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+foodon	version	null	"""baseOWL versionIRI2026-09-20/cd73540;versionInfo2026-02-02 and2026-09-20; synonymsTSV8d1d467/2024-07-12"""	R1-M4 S5 (stats t2)
+foodon	tier	null	"""B"""	R1-M2 content rule
+foodrugs	cmp_n	"""?"""	"""not applicable"""	R2-5: no compound entity (stats t5f)
+foodrugs	cmp_how	"""?"""	"""not applicable"""	R2-5
+foodrugs	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+foodrugs	food_types	null	"""whole foods; supplements"""	R1-M4 S5 (stats t2)
+foodrugs	version	null	"""ZenodoV4.0.0;created2023-07-28/modified2023-07-29;publicUI version not separately confirmed"""	R1-M4 S5 (stats t2)
+foodrugs	tier	null	"""A"""	R1-M2 content rule
+forestfoodkg	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+forestfoodkg	pub_how	"""?"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+forestfoodkg	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+forestfoodkg	food_types	null	"""whole foods; medicinal plants; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+forestfoodkg	version	null	"""README/main f3335e0; data files fef34eb —2025-10-14, current UI rechecked2026-11-03"""	R1-M4 S5 (stats t2)
+forestfoodkg	tier	null	"""A"""	R1-M2 content rule
+gena	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+gena	food_types	null	"""whole foods"""	R1-M4 S5 (stats t2)
+gena	version	null	"""README8ec01ed /ZIP9164d1a — May25 2023; current UI checked2026-11-03"""	R1-M4 S5 (stats t2)
+gena	tier	null	"""A"""	R1-M2 content rule
+idisk2-0	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+idisk2-0	food_types	null	"""supplements; packaged products; medicinal plants"""	R1-M4 S5 (stats t2)
+idisk2-0	version	null	"""iDISK2.0; repo/Relation f89abf0 and Entity255d2fb —2025-08-15; Drive files have mixed2024/2025 modified dates"""	R1-M4 S5 (stats t2)
+idisk2-0	tier	null	"""A"""	R1-M2 content rule
+imppat-3-0	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+imppat-3-0	pub_how	"""? (no publication table or per-row citation; site states >7,000 articles and >100 books as sources)"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+imppat-3-0	bioavail	null	"""partial (predicted ADMET, website only)"""	R1-M7 seventh axis (stats t5g)
+imppat-3-0	food_types	null	"""medicinal plants"""	R1-M4 S5 (stats t2)
+imppat-3-0	version	null	"""v3.0; home/footer/batch release30Sep2026, Statistics prose5Sep2026 — unresolved displayed-date difference"""	R1-M4 S5 (stats t2)
+imppat-3-0	tier	null	"""A"""	R1-M2 content rule
+interpad	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+interpad	food_types	null	"""medicinal plants"""	R1-M4 S5 (stats t2)
+interpad	version	null	"""2025 publication; database update date not verified"""	R1-M4 S5 (stats t2)
+interpad	tier	null	"""A"""	R1-M2 content rule
+iracema	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+iracema	components	[]	"[""not applicable""]"	R2-5 (stats t5f)
+iracema	foods_n	"""?"""	"""not applicable"""	R2-5: no food entity or food rows (stats t5f)
+iracema	foods_how	"""? (no food entity)"""	"""not applicable"""	R2-5
+iracema	excluded	null	"""no food entity: a database of synthetic compounds made by Brazilian laboratories with no food, plant or composition data"""	R1-M2, R2-2
+iracema	bioavail	null	"""partial (predicted ADME)"""	R1-M7 seventh axis (stats t5g)
+iracema	food_types	null	"""?"""	R1-M4 S5 (stats t2)
+iracema	version	null	"""2026 publication; DB update date not verified"""	R1-M4 S5 (stats t2)
+iracema	tier	null	"""excluded"""	R1-M2 content rule
+k-find-db-mfds	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+k-find-db-mfds	food_types	null	"""whole foods; fermented; supplements; packaged products; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+k-find-db-mfds	version	null	"""Home notice76th update2026-11-02; download versions processed2026-10-29(updated10-30)/dishes2026-08-28/supplements2026-06-23; source table updated2026-10-27; two current detail XLSX reference date2026-09-29; manualver2025"""	R1-M4 S5 (stats t2)
+k-find-db-mfds	tier	null	"""B"""	R1-M2 content rule
+kg-dfi	components	[]	"[""?""]"	R1 minor: compound classes are not encoded in the graph (stats t5d)
+kg-dfi	pub_n	"""?"""	"""none"""	R2-5: no publication entity, verified (stats t5f)
+kg-dfi	pub_how	"""?"""	"""exact (no publication entity or per-record citation in the data)"""	R2-5
+kg-dfi	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+kg-dfi	food_types	null	"""whole foods"""	R1-M4 S5 (stats t2)
+kg-dfi	version	null	"""GitHub main688991d/data1ed4c7d/code96cd2ac, Jul9 2026; Zenodo21275098 v1 published/modifiedJul9 2026. Reused CSV/mapping exactly match current published MD5."""	R1-M4 S5 (stats t2)
+kg-dfi	tier	null	"""A"""	R1-M2 content rule
+kg4nh	bioavail	null	"""partial (microbial metabolites)"""	R1-M7 seventh axis (stats t5g)
+kg4nh	food_types	null	"""whole foods; fermented; fortified / enriched; packaged products; dishes / recipes; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+kg4nh	version	null	"""GitHub main ee9cc9d (2023-06-27); foodkg_triply.zip a692868 (2023-02-13)"""	R1-M4 S5 (stats t2)
+kg4nh	tier	null	"""A"""	R1-M2 content rule
+mbpdb-milk-bioactive-peptide-database	edge	"[""effect size"", ""citation""]"	"[""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+mbpdb-milk-bioactive-peptide-database	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+mbpdb-milk-bioactive-peptide-database	food_types	null	"""fermented; animal or marine"""	R1-M4 S5 (stats t2)
+mbpdb-milk-bioactive-peptide-database	version	null	"""2026-09-22 (website)"""	R1-M4 S5 (stats t2)
+mbpdb-milk-bioactive-peptide-database	tier	null	"""A"""	R1-M2 content rule
+mfppdb	edge	"[""effect size"", ""citation""]"	"[""citation"", ""assay potency or activity label""]"	R1 minor: IC50/EC50 potencies or classifier labels recoded (stats t5b)
+mfppdb	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+mfppdb	food_types	null	"""?"""	R1-M4 S5 (stats t2)
+mfppdb	version	null	"""v1.0 (2023); last updated not verified"""	R1-M4 S5 (stats t2)
+mfppdb	tier	null	"""A"""	R1-M2 content rule
+nice-food-kg	pub_n	"""?"""	"""not applicable"""	R2-5 (stats t5f)
+nice-food-kg	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+nice-food-kg	food_types	null	"""whole foods; packaged products"""	R1-M4 S5 (stats t2)
+nice-food-kg	version	null	"""Zenodo18450818 v3, published2026-02-03; technical created/modified2026-02-08. Analysis main79fca6c/file3d1a8ca, Feb2 2026. NEVO-Online2023 8.0 / environmental2024."""	R1-M4 S5 (stats t2)
+nice-food-kg	tier	null	"""B"""	R1-M2 content rule
+nih-dietary-supplement-label-database-ds	food_id	"""none"""	"""GTIN (barcode), partial"""	R1 minor: DSLD upcSku on 10 of 12 sampled labels and 551 of 600 browse hits (stats t5a)
+nih-dietary-supplement-label-database-ds	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+nih-dietary-supplement-label-database-ds	food_types	null	"""supplements; packaged products"""	R1-M4 S5 (stats t2)
+nih-dietary-supplement-label-database-ds	version	null	"""API v9.5.0 (May 2026)"""	R1-M4 S5 (stats t2)
+nih-dietary-supplement-label-database-ds	tier	null	"""A"""	R1-M2 content rule
+nutrichem-2-0	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+nutrichem-2-0	food_types	null	"""whole foods; medicinal plants"""	R1-M4 S5 (stats t2)
+nutrichem-2-0	version	null	"""NutriChem 2.0 (2017); last updated not verified"""	R1-M4 S5 (stats t2)
+nutrichem-2-0	tier	null	"""A"""	R1-M2 content rule
+nutrigenomedb	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+nutrigenomedb	foods_n	"""?"""	"""not applicable"""	R2-5: no food entity or food rows (stats t5f)
+nutrigenomedb	foods_how	"""?"""	"""not applicable"""	R2-5
+nutrigenomedb	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+nutrigenomedb	food_types	null	"""fermented; fortified / enriched; animal or marine; algae / fungi"""	R1-M4 S5 (stats t2)
+nutrigenomedb	version	null	"""2019 publication; portal last updated not verified"""	R1-M4 S5 (stats t2)
+nutrigenomedb	tier	null	"""A"""	R1-M2 content rule
+open-food-facts	food_id	"""none"""	"""GTIN (barcode)"""	R1 minor: barcode is a shared identifier; every product row carries one (stats t5a)
+open-food-facts	bioavail	null	"""no"""	R1-M7 seventh axis (stats t5g)
+open-food-facts	food_types	null	"""packaged products"""	R1-M4 S5 (stats t2)
+open-food-facts	version	null	"""Continuously updated; export snapshot date varies"""	R1-M4 S5 (stats t2)
+open-food-facts	tier	null	"""B"""	R1-M2 content rule
+phenol-explorer-3-0	bioavail	null	"""yes (retention factors and metabolites)"""	R1-M7 seventh axis (stats t5g)
+phenol-explorer-3-0	food_types	null	"""whole foods; fermented"""	R1-M4 S5 (stats t2)
+phenol-explorer-3-0	version	null	"""3.0 (2013); current export version/date unverified"""	R1-M4 S5 (stats t2)
+phenol-explorer-3-0	tier	null	"""A"""	R1-M2 content rule
+phind	bioavail	null	"""partial (processing conditions)"""	R1-M7 seventh axis (stats t5g)
+phind	food_types	null	"""whole foods"""	R1-M4 S5 (stats t2)
+phind	version	null	"""2024 publication; DB version and last update not verified"""	R1-M4 S5 (stats t2)
+phind	tier	null	"""A"""	R1-M2 content rule
+phytofood	cmp_ids	"[""none""]"	"[""?""]"	R2-5: not inspectable behind the login or no data file (stats t5f)
+phytofood	entities	[]	"[""?""]"	R2-5: no data file (stats t5f)
+phytofood	bioavail	null	"""partial (yield factors)"""	R1-M7 seventh axis (stats t5g)
+phytofood	food_types	null	"""whole foods; dishes / recipes"""	R1-M4 S5 (stats t2)
+phytofood	version	null	"""2026-03-11 medRxiv v1; DB release/last update not verified"""	R1-M4 S5 (stats t2)
+phytofood	tier	null	"""A"""	R1-M2 content rule
+probio-ichnos	food_id	"""none"""	"""not applicable"""	R2-5: no food entity (stats t5f)
+probio-ichnos	cmp_ids	"[""none""]"	"[""not applicable""]"	R2-5: no compound records (stats t5f)
+probio-ichnos	bioavail	null	"""?"""	R1-M7 seventh axis (stats t5g)
+probio-ichnos	food_types	null	"""?"""	R1-M4 S5 (stats t2)
+probio-ichnos	version	null	"""2024 publication; GitHub JSON snapshot date/version not verified"""	R1-M4 S5 (stats t2)
+probio-ichnos	tier	null	"""A"""	R1-M2 content rule
+tbc2health	foods_n	"""?"""	"""not applicable"""	R2-5: no food entity or food rows (stats t5f)
+tbc2health	foods_how	"""?"""	"""not applicable"""	R2-5
+tbc2health	bioavail	null	"""partial (in vivo metabolites)"""	R1-M7 seventh axis (stats t5g)
+tbc2health	food_types	null	"""?"""	R1-M4 S5 (stats t2)
+tbc2health	version	null	"""2016 online publication; 2017 journal issue; database update unverified"""	R1-M4 S5 (stats t2)
+tbc2health	tier	null	"""A"""	R1-M2 content rule
+flavordb	tier	"""B"""	"""A"""	R1-M2 content rule
+foodkg	food_id	"""FoodOn; NDB number (USDA SR Legacy)"""	"""FoodOn, FDC"""	main session: one identifier scheme per cell, national codes named as such
+foodkg	access	"""GitHub (construction scripts; the built graph is not distributed because of the Recipe1M terms); API (public SPARQL endpoint documented on endpoint.html, 502 at every probe); bulk download (USDA layer only, a 456 MB nanopublication sample on Google Drive, obtained)"""	"""GitHub (construction scripts); the built graph is not distributed"""	main session: documented route first, scripted outcome in the probe column
+japan-foods-with-function-claims-database	food_id	"""none"""	"""none (register-assigned notification number only)"""	main session: one identifier scheme per cell, national codes named as such
+japan-foods-with-function-claims-database	access	"""bulk download (CSV export inside the web application; a browser session is required and the export is split into parts of about 12 MB)"""	"""web search only (the in-app CSV export needs a browser session)"""	main session: documented route first, scripted outcome in the probe column
+japan-foshu-permitted-product-list	food_id	"""none"""	"""none (register-assigned permit number only)"""	main session: one identifier scheme per cell, national codes named as such
+mfds-hff-functional-ingredients	food_id	"""none (MFDS recognition number 제YYYY-NN호 or Code item number 1-NN / 2-NN; name otherwise)"""	"""none (register-assigned recognition or Code item number only)"""	main session: one identifier scheme per cell, national codes named as such
+mfds-hff-functional-ingredients	access	"""bulk download (portal board XLS export, 661 ingredient pages); API key required (free; the documented sample key answers five rows and the total); web search only (portal pages)"""	"""bulk download (portal board XLS export); API key required"""	main session: documented route first, scripted outcome in the probe column
+mfds-hff-product-notifications	food_id	"""none (item report number 품목제조신고번호 and business license number)"""	"""none (register-assigned item report number only)"""	main session: one identifier scheme per cell, national codes named as such
+mfds-hff-product-notifications	access	"""API key required (free; the documented sample key answers five rows and the total); web search only (portal product search, whose search endpoint answered a script with a crawling-restricted page)"""	"""API key required; web search only"""	main session: documented route first, scripted outcome in the probe column
+peplab-platform	route_cell	null	"""Bulk"""	R1-M5
+peplab-platform	outcome_cell	null	"""200"""	R1-M5: all bulk files answered on 2026-11-30
+phydgi	edge	"[""citation"", ""effect size"", ""evidence type""]"	"[""citation"", ""evidence type"", ""assay potency or activity label""]"	main session: the three-level pharmacokinetic strength grade is a categorical label, not a measured effect size
+phydgi	bioavail	"""partial (the pharmacokinetic records are graded on the change in the area under the curve of the co-administered drug, which is drug exposure rather than the bioavailability of a food component; no metabolite, retention, processing or inter-individual response data located)"""	"""no"""	main session: a graded change in drug exposure is not bioavailability data of a food component
+phydgi	route_cell	null	"""None"""	R1-M5
+phydgi	outcome_cell	null	"""no URL"""	R1-M5: no public interface exists
+phytohub	tier	"""B"""	"""A"""	R1-M2 content rule
+toxdp2	route_cell	null	"""Query, stated"""	R1-M5
+toxdp2	outcome_cell	null	"""cert"""	R1-M5: documented address redirects to a host with a self-signed expired certificate on 2026-11-30
+usda-expanded-flavonoid-db-1-1	neg	"""yes"""	"""no"""	main session: a measured zero content is a measurement, not a negative result, as coded for Phenol-Explorer
+usda-flavonoid-db-3-3	neg	"""yes"""	"""no"""	main session: a measured zero content is a measurement, not a negative result, as coded for Phenol-Explorer
+usda-isoflavone-db-2-1	neg	"""yes"""	"""no"""	main session: a measured zero content is a measurement, not a negative result, as coded for Phenol-Explorer
+usda-proanthocyanidin-db-2-1	neg	"""yes"""	"""no"""	main session: a measured zero content is a measurement, not a negative result, as coded for Phenol-Explorer
+ai4fooddb	route_cell	null	"""Bulk, Repo"""	R1-M5: documented route (probes agent, summary.md)
+ai4fooddb	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+ai4fooddb	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+aodb	route_cell	null	"""Bulk, stated"""	R1-M5: documented route (probes agent, summary.md)
+aodb	outcome_cell	null	"""cert"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+aodb	live_status_20261130	null	"""certificate failure (tls_error; the host answers but its certificate does not verify)"""	R1-M5 (work/probes/summary.md)
+basil-db	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+basil-db	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+basil-db	live_status_20261130	null	"""reached (200) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+biopep-uwm	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+biopep-uwm	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+biopep-uwm	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+biopepdb	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+biopepdb	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+biopepdb	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+chemfont	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+chemfont	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+chemfont	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+dfbp	route_cell	null	"""Bulk, stated"""	R1-M5: documented route (probes agent, summary.md)
+dfbp	outcome_cell	null	"""no reply"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+dfbp	live_status_20261130	null	"""unreachable (timeout)"""	R1-M5 (work/probes/summary.md)
+dianat-db-v2	route_cell	null	"""None"""	R1-M5: documented route (probes agent, summary.md)
+dianat-db-v2	outcome_cell	null	"""no URL"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+dianat-db-v2	live_status_20261130	null	"""no address"""	R1-M5 (work/probes/summary.md)
+ebasis	route_cell	null	"""Login"""	R1-M5: documented route (probes agent, summary.md)
+ebasis	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+ebasis	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+epi-food-chemical-database	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+epi-food-chemical-database	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+epi-food-chemical-database	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+eplantlibra	route_cell	null	"""Login"""	R1-M5: documented route (probes agent, summary.md)
+eplantlibra	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+eplantlibra	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+exposome-explorer-2-0	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+exposome-explorer-2-0	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+exposome-explorer-2-0	live_status_20261130	null	"""reached (200) [documented route answered: documented-bulk 200]"""	R1-M5 (work/probes/summary.md)
+farfood	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+farfood	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+farfood	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+fermfoodb	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+fermfoodb	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+fermfoodb	live_status_20261130	null	"""reached (200) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+fideo	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+fideo	outcome_cell	null	"""no reply"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+fideo	live_status_20261130	null	"""unreachable (timeout) [alternative address answered: obofoundry-page 200]"""	R1-M5 (work/probes/summary.md)
+food4healthkg	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+food4healthkg	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+food4healthkg	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+foodatlas	route_cell	null	"""Key"""	R1-M5: documented route (probes agent, summary.md)
+foodatlas	outcome_cell	null	"""429"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodatlas	live_status_20261130	null	"""rate limited (429) by a bot-protection checkpoint [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+foodb	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+foodb	outcome_cell	null	"""blocked"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodb	live_status_20261130	null	"""blocked by bot protection (403, Cloudflare challenge page)"""	R1-M5 (work/probes/summary.md)
+foodmicrobionet-v4	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+foodmicrobionet-v4	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodmicrobionet-v4	live_status_20261130	null	"""reached (200) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+foodmicrodb	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+foodmicrodb	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodmicrodb	live_status_20261130	null	"""reached (200) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+foodon	route_cell	null	"""Bulk, Repo"""	R1-M5: documented route (probes agent, summary.md)
+foodon	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodon	live_status_20261130	null	"""reached (200) [documented route answered: documented-bulk 200; documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+foodrugs	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+foodrugs	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+foodrugs	live_status_20261130	null	"""reached (200) [documented route answered: zenodo-api 200]"""	R1-M5 (work/probes/summary.md)
+forestfoodkg	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+forestfoodkg	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+forestfoodkg	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+gena	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+gena	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+gena	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+idisk2-0	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+idisk2-0	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+idisk2-0	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200; documented-bulk 200; documented-bulk-2 200]"""	R1-M5 (work/probes/summary.md)
+imppat-3-0	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+imppat-3-0	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+imppat-3-0	live_status_20261130	null	"""reached (200) [documented route answered: documented-bulk 200; documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+interpad	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+interpad	outcome_cell	null	"""502"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+interpad	live_status_20261130	null	"""server error (502)"""	R1-M5 (work/probes/summary.md)
+iracema	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+iracema	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+iracema	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+k-find-db-mfds	route_cell	null	"""Bulk, Key"""	R1-M5: documented route (probes agent, summary.md)
+k-find-db-mfds	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+k-find-db-mfds	live_status_20261130	null	"""reached (200) [documented route answered: documented-bulk 200; api-info 200]"""	R1-M5 (work/probes/summary.md)
+kg-dfi	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+kg-dfi	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+kg-dfi	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200; documented-bulk 200; zenodo-api 200]"""	R1-M5 (work/probes/summary.md)
+kg4nh	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+kg4nh	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+kg4nh	live_status_20261130	null	"""reached (200) [documented route answered: github-api 200]"""	R1-M5 (work/probes/summary.md)
+mbpdb-milk-bioactive-peptide-database	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+mbpdb-milk-bioactive-peptide-database	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+mbpdb-milk-bioactive-peptide-database	live_status_20261130	null	"""reached (200) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+mfppdb	route_cell	null	"""Bulk, stated"""	R1-M5: documented route (probes agent, summary.md)
+mfppdb	outcome_cell	null	"""no reply"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+mfppdb	live_status_20261130	null	"""unreachable (timeout) [alternative address answered: port-80 200]"""	R1-M5 (work/probes/summary.md)
+nice-food-kg	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+nice-food-kg	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+nice-food-kg	live_status_20261130	null	"""reached (200) [documented route answered: zenodo-api 200; documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+nih-dietary-supplement-label-database-ds	route_cell	null	"""API, Bulk"""	R1-M5: documented route (probes agent, summary.md)
+nih-dietary-supplement-label-database-ds	outcome_cell	null	"""blocked, API 200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+nih-dietary-supplement-label-database-ds	live_status_20261130	null	"""blocked by bot protection (403, Cloudflare challenge page) [documented route answered: api-version 200; api-label 200]"""	R1-M5 (work/probes/summary.md)
+nutrichem-2-0	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+nutrichem-2-0	outcome_cell	null	"""no reply"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+nutrichem-2-0	live_status_20261130	null	"""unreachable (timeout)"""	R1-M5 (work/probes/summary.md)
+nutrigenomedb	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+nutrigenomedb	outcome_cell	null	"""cert"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+nutrigenomedb	live_status_20261130	null	"""certificate failure (tls_error; the host answers but its certificate does not verify) [documented route answered: alt-http 200; documented-repo 200; github-api 200"""	R1-M5 (work/probes/summary.md)
+open-food-facts	route_cell	null	"""Bulk, API"""	R1-M5: documented route (probes agent, summary.md)
+open-food-facts	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+open-food-facts	live_status_20261130	null	"""reached (200) [documented route answered: data-page 200; csv-export 200; api-example 200]"""	R1-M5 (work/probes/summary.md)
+phenol-explorer-3-0	route_cell	null	"""Bulk"""	R1-M5: documented route (probes agent, summary.md)
+phenol-explorer-3-0	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+phenol-explorer-3-0	live_status_20261130	null	"""reached (200) [documented route answered: documented-bulk 200]"""	R1-M5 (work/probes/summary.md)
+phind	route_cell	null	"""Query"""	R1-M5: documented route (probes agent, summary.md)
+phind	outcome_cell	null	"""200"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+phind	live_status_20261130	null	"""reached (200)"""	R1-M5 (work/probes/summary.md)
+phytofood	route_cell	null	"""Request"""	R1-M5: documented route (probes agent, summary.md)
+phytofood	outcome_cell	null	"""no URL"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+phytofood	live_status_20261130	null	"""no address"""	R1-M5 (work/probes/summary.md)
+probio-ichnos	route_cell	null	"""Repo"""	R1-M5: documented route (probes agent, summary.md)
+probio-ichnos	outcome_cell	null	"""303"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+probio-ichnos	live_status_20261130	null	"""reached (303) [documented route answered: documented-repo 200; github-api 200]"""	R1-M5 (work/probes/summary.md)
+tbc2health	route_cell	null	"""Bulk, stated"""	R1-M5: documented route (probes agent, summary.md)
+tbc2health	outcome_cell	null	"""503"""	R1-M5: probe outcome of 2026-11-30, three passes (probes agent)
+tbc2health	live_status_20261130	null	"""server error (503)"""	R1-M5 (work/probes/summary.md)
+phytohub	access	"""web search only"""	"""broken (query interface when the host answers; HTTP 522 on every address on 2026-11-30)"""	R1-M5: unavailable at the time of access
+phytohub	route_cell	null	"""Query"""	R1-M5
+phytohub	outcome_cell	null	"""522"""	R1-M5

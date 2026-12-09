@@ -1,0 +1,178 @@
+{
+ "key": "eu-register-of-nutrition-and-health-claims",
+ "name": "EU Register of nutrition and health claims (European Commission)",
+ "type": "Regulatory register",
+ "year": "2007",
+ "scope": "evidence-gated",
+ "food_row": "mixed",
+ "food_id": "name only",
+ "components": [
+  "vitamins / minerals",
+  "fatty acids",
+  "fibre / β-glucan",
+  "phytosterols",
+  "polyphenols",
+  "live strains",
+  "carotenoids",
+  "peptides",
+  "alkaloids",
+  "organosulfur",
+  "glucosinolates"
+ ],
+ "amounts": "mixed",
+ "units": "conditions of use are free text; on the 269 authorised claims the unit tokens are g (98), mg (54), kcal (9), µg (6), ml (4), kJ (2), phrased per day (53 claims), per portion or serving (28), per 100 g or 100 ml (9) or as a percentage of energy or of a reference intake (16)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "diseases",
+  "populations",
+  "publications"
+ ],
+ "assoc": [
+  "food or compound – associated with – disease",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "dose",
+  "amount",
+  "population",
+  "direction",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "yes",
+ "access": "bulk download; API",
+ "live_status": "HTTP 200 for the portal page https://ec.europa.eu/food/food-feed-portal/screen/health-claims/eu-register and for the documented download URL on api.datalake.sante.service.ec.europa.eu (2026-11-30); the legacy address ec.europa.eu/food/safety/labelling_nutrition/claims/register/public/ answered 429",
+ "formats": [
+  "JSON",
+  "CSV/TSV"
+ ],
+ "licence": "CC BY 4.0 (licence of the data.europa.eu distributions; Commission reuse policy, Decision 2011/833/EU, legal notice)",
+ "foods_n": "approx. 270",
+ "foods_how": "exact (274 of the 1,229 distinct nutrient_subst_food_no_html values match a food-word list, eu_register_download.json, 2026-11-30; the field mixes nutrients, substances, foods and food categories, so the split is rule-dependent)",
+ "cmp_n": "1229",
+ "cmp_how": "exact (distinct nutrient_subst_food_no_html over the 2,337 distinct claims, eu_register_download.json, 2026-11-30; 1,219 after lower-casing and trimming; foods and food categories included)",
+ "assoc_n": "2337",
+ "assoc_how": "exact (distinct policy_item_id, one per claim, eu_register_download.json, 2026-11-30; the file has 3,342 rows because 382 claims repeat once per EFSA opinion, legal act or reason; 269 authorised, 2,067 non-authorised, 1 revoked; Art.13(1) 2,070, Art.13(5) 162, Art.14(1)(a) 46, Art.14(1)(b) 59)",
+ "pub_n": "620",
+ "pub_how": "exact (distinct efsa_question values, i.e. EFSA opinion references, eu_register_download.json, 2026-11-30; 664 distinct opinion URLs; every one of the 2,337 claims carries an EFSA reference)",
+ "confidence": "high",
+ "adopted_from": "revision inspection by one annotator (agent eu-japan-registers, 2026-11-30); no second inspector, no reconciliation",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "fortified or enriched",
+  "supplements",
+  "packaged products",
+  "medicinal plants",
+  "animal or marine",
+  "algae or fungi"
+ ],
+ "version": "download of 2026-11-30 (download-eu-register, api-version v2.0); dataset record issued 2015-08-18 and modified 2024-08-13 on data.europa.eu; the register itself is amended whenever a Commission regulation on claims is adopted and carries no release name",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:19:59Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/screen/health-claims/eu-register",
+   "status": "200",
+   "note": "EU Register landing page (Angular SPA)"
+  },
+  {
+   "date": "2026-11-30T04:25:28Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/api/health_claims/get_list_of_claims",
+   "status": "200",
+   "note": "JSON list the SPA loads on opening the register (config.modules.core.base='/api' + '/health_claims/get_list_of_claims')"
+  },
+  {
+   "date": "2026-11-30T04:25:29Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/api/health_claims/get_list_of_individual_auth_claims",
+   "status": "200",
+   "note": "JSON list of individually authorised claims (Art 13.5 / 14)"
+  },
+  {
+   "date": "2026-11-30T04:25:30Z",
+   "url": "https://commission.europa.eu/legal-notice_en",
+   "status": "200",
+   "note": "EC legal notice (reuse policy)"
+  },
+  {
+   "date": "2026-11-30T04:28:38Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/assets/env-json-config.json",
+   "status": "200",
+   "note": "runtime config of the SPA (envDynamicConfig uri in main bundle)"
+  },
+  {
+   "date": "2026-11-30T04:30:52Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/backend/api/health_claims/get_list_of_claims",
+   "status": "404",
+   "note": "JSON list loaded by the SPA on opening the register (base from assets/env-json-config.json)"
+  },
+  {
+   "date": "2026-11-30T04:30:53Z",
+   "url": "https://ec.europa.eu/food/food-feed-portal/backend/api/health_claims/get_list_of_individual_auth_claims",
+   "status": "404",
+   "note": "JSON list of individually authorised claims"
+  },
+  {
+   "date": "2026-11-30T04:33:00Z",
+   "url": "https://data.europa.eu/api/hub/search/search?q=nutrition%20and%20health%20claims%20register&limit=10",
+   "status": "200",
+   "note": "EU Open Data Portal search for the register as a dataset"
+  },
+  {
+   "date": "2026-11-30T04:33:02Z",
+   "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims_en",
+   "status": "200",
+   "note": "Commission page describing the register"
+  },
+  {
+   "date": "2026-11-30T04:33:03Z",
+   "url": "https://ec.europa.eu/food/safety/labelling_nutrition/claims/register/public/?event=register.home",
+   "status": "429",
+   "note": "legacy register address (final URL https://food.ec.europa.eu/safety/labelling_nutrition/claims/register/public/)"
+  },
+  {
+   "date": "2026-11-30T04:34:00Z",
+   "url": "https://data.europa.eu/api/hub/search/datasets/u3yjqnr7wx2gjkbqmajsya",
+   "status": "200",
+   "note": "EU Open Data Portal metadata of the register dataset"
+  },
+  {
+   "date": "2026-11-30T04:34:01Z",
+   "url": "https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims/eu-register-health-claims_en",
+   "status": "200",
+   "note": "Commission documentation page of the EU Register"
+  },
+  {
+   "date": "2026-11-30T04:34:03Z",
+   "url": "https://developer.datalake.sante.service.ec.europa.eu/api-details#api=8124d916-1200-4ca9-94a5-e3d78f6fce57&operation=fe5575e7-3aad-4cec-a197-a050240b2378",
+   "status": "200",
+   "note": "SANTE Data Lake developer portal, API details page for the register"
+  },
+  {
+   "date": "2026-11-30T04:34:31Z",
+   "url": "https://api.datalake.sante.service.ec.europa.eu/health-claims/download-eu-register?format=json&api-version=v2.0",
+   "status": "200",
+   "note": "documented download URL of the register dataset (data.europa.eu distribution 'EU Register of Health Claims')"
+  },
+  {
+   "date": "2026-11-30T04:34:35Z",
+   "url": "https://api.datalake.sante.service.ec.europa.eu/health-claims/download-eu-register?format=csv&api-version=v2.0",
+   "status": "200",
+   "note": "same download URL, CSV variant named in the dataset description"
+  }
+ ],
+ "quantified_conditions": "exact: 256 of 269 authorised claims carry a condition of use with a number and a unit or dose phrase (regex over condition_of_use, count_eu.py, 2026-11-30); 2,065 of 2,068 non-authorised or revoked claims carry a reason for non-authorisation instead",
+ "nutrition_claims": "the data.europa.eu description lists permitted nutrition claims, but the download holds health claims only (claim_type values are Art.13(1), Art.13(5), Art.14(1)(a), Art.14(1)(b)); nutrition claims are the Annex of Regulation (EC) No 1924/2006 and were not counted",
+ "describing_paper": "no describing paper for the register as a database; cite the portal page (accessed 2026-11-30) and the data.europa.eu dataset record u3yjqnr7wx2gjkbqmajsya. Analyses that use the register and were verified on Crossref: de Boer A. Fifteen years of regulating nutrition and health claims in Europe: the past, the present and the future. Nutrients 2021;13(5):1725, doi 10.3390/nu13051725; Verhagen H, van Loveren H. Status of nutrition and health claims in Europe by mid 2015. Trends Food Sci Technol 2016;56:39-45, doi 10.1016/j.tifs.2016.07.005",
+ "not_retrieved_because": "the register has no describing paper of the database kind; the two verified analyses carry neither a resource term (database, resource, atlas, knowledge base) nor the phrase functional food in title or abstract (de Boer abstract checked on OpenAlex and Crossref; Verhagen has no indexed abstract), and neither DOI is among the 2,199 raw records of the 2026-10-10 sweep (oa_raw.json, epmc_raw.json, epmc_raw2.json). The 18 records of that sweep containing the string health claim are eBASIS papers and insurance-claims databases",
+ "draft_sentence": "In the EU Register of nutrition and health claims one record is a claim about a nutrient, substance, food or food category that entered after an EFSA opinion and a Commission decision, and it carries the claim wording, a condition of use that usually states a daily amount, any restriction on the target population, the EFSA opinion reference and the regulation, so that it is the only surveyed resource that keeps a rejected claim beside the accepted ones with the reason for rejection.",
+ "added_at_revision": true
+}

@@ -1,0 +1,187 @@
+{
+ "key": "usda-flavonoid-db-3-3",
+ "name": "USDA Database for the Flavonoid Content of Selected Foods, Release 3.3",
+ "type": "Composition",
+ "year": "2018",
+ "scope": "compositional, no functional-food concept",
+ "food_row": "generic food",
+ "food_id": "FDC (NDB number; 284 of 512 resolve in SR Legacy, 223 are temporary 99 or 97 numbers)",
+ "components": [
+  "polyphenols"
+ ],
+ "amounts": "quantified",
+ "units": "mg/100 g edible portion, fresh weight, as aglycone; tea as a 1 g per 100 mL infusion; individual values also kept in the units reported by the source (mg/100 g, mg/kg, mg/L, µg/g)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP 200 (2026-11-30, https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/); Flav_R03-3.accdb HTTP 200, 11,505,664 bytes (2026-11-30)",
+ "formats": [
+  "Access (.accdb)"
+ ],
+ "licence": "CC0 1.0 Universal on the Ag Data Commons record 10.15482/USDA.ADC/1529181 (Figshare API, 2026-11-30); no license statement on the ARS page or in the documentation PDF",
+ "foods_n": "512",
+ "foods_how": "exact (FOOD_DES, distinct NDB_No, Flav_R03-3.accdb, 2026-11-30; the ARS page and the documentation summary state 506 and the format section states 512, the six extra foods are the 2018 cranberry and raspberry additions)",
+ "cmp_n": "26",
+ "cmp_how": "exact (NUTR_DEF rows, Flav_R03-3.accdb, 2026-11-30; 25 carry values, theaflavin-3-gallate has none)",
+ "assoc_n": "3641",
+ "assoc_how": "exact (FLAV_DAT rows, each a distinct food x compound pair, Flav_R03-3.accdb, 2026-11-30; 24,130 individual measurements in FLAV_IND)",
+ "pub_n": "307",
+ "pub_how": "exact (distinct DataSrc ID in FLAV_IND, Flav_R03-3.accdb, 2026-11-30; the PDF lists 308 numbered sources; DATA_SRC did not parse)",
+ "confidence": "high",
+ "adopted_from": "revision inspection of the held files (one annotator)",
+ "food_types": [
+  "whole foods",
+  "fermented",
+  "packaged products",
+  "dishes",
+  "algae or fungi"
+ ],
+ "version": "Release 3.3 (March 2018)",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:17:53Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/",
+   "status": "200",
+   "note": "MAFCL landing page"
+  },
+  {
+   "date": "2026-11-30T04:17:55Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/flavonoids/",
+   "status": "200",
+   "note": "MAFCL flavonoids page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:17:56Z",
+   "url": "https://fdc.nal.usda.gov/download-datasets",
+   "status": "200",
+   "note": "FDC download page"
+  },
+  {
+   "date": "2026-11-30T04:17:58Z",
+   "url": "https://data.nal.usda.gov/",
+   "status": "200",
+   "note": "Ag Data Commons old host -> final URL https://www.nal.usda.gov/services/agdatacommons"
+  },
+  {
+   "date": "2026-11-30T04:18:02Z",
+   "url": "https://agdatacommons.nal.usda.gov/",
+   "status": "202",
+   "note": "Ag Data Commons new host"
+  },
+  {
+   "date": "2026-11-30T04:18:56Z",
+   "url": "https://agdatacommons.nal.usda.gov/search?q=flavonoid%20content%20selected%20foods",
+   "status": "202",
+   "note": "ADC search page"
+  },
+  {
+   "date": "2026-11-30T04:20:15Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/database-resources/",
+   "status": "200",
+   "note": "MAFCL Database Resources page"
+  },
+  {
+   "date": "2026-11-30T04:20:17Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavones/",
+   "status": "404",
+   "note": "MAFCL isoflavones page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:19Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidins/",
+   "status": "404",
+   "note": "MAFCL proanthocyanidins page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:20Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/special-interest-databases/",
+   "status": "404",
+   "note": "MAFCL special-interest page (guessed)"
+  },
+  {
+   "date": "2026-11-30T04:20:22Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf",
+   "status": "200",
+   "note": "Flavonoid 3.3 documentation PDF"
+  },
+  {
+   "date": "2026-11-30T04:20:25Z",
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav_R03-3.accdb",
+   "status": "200",
+   "note": "Flavonoid 3.3 Access database"
+  },
+  {
+   "date": "2026-11-30T04:22:31Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/isoflavone/",
+   "status": "200",
+   "note": "MAFCL Isoflavones page"
+  },
+  {
+   "date": "2026-11-30T04:22:32Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/proanthocyanidin/",
+   "status": "200",
+   "note": "MAFCL Pro-anthocyanidins page"
+  },
+  {
+   "date": "2026-11-30T04:34:45Z",
+   "url": "http://www.ars.usda.gov/nutrientdata/flav",
+   "status": "200",
+   "note": "legacy NDL address cited in the 3.3 and PA 2.1 documentation -> final URL https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-appli"
+  },
+  {
+   "date": "2026-11-30T04:34:49Z",
+   "url": "https://data.nal.usda.gov/dataset/usda-database-isoflavone-content-selected-foods-release-21-november-2015",
+   "status": "202",
+   "note": "DataCite URL of the isoflavone 2.1 dataset DOI (old ADC host) -> final URL https://agdatacommons.nal.usda.gov/articles/USDA_Database_for_the_Isoflavone_Content_of_Selected_Foods_Release_2_0/25060"
+  },
+  {
+   "date": "2026-11-30T04:34:51Z",
+   "url": "https://doi.org/10.15482/USDA.ADC/1529181",
+   "status": "202",
+   "note": "DOI resolver for the flavonoid 3.3 dataset DOI -> final URL https://agdatacommons.nal.usda.gov/articles/USDA_Database_for_the_Flavonoid_Content_of_Selected_Foods_Release_3_1_May_20"
+  },
+  {
+   "date": "2026-11-30T04:34:53Z",
+   "url": "https://agdatacommons.nal.usda.gov/articles/dataset/USDA_Database_for_the_Flavonoid_Content_of_Selected_Foods_Release_3_1_May_2014_/24659802",
+   "status": "202",
+   "note": "ADC landing page of the flavonoid 3.3 record"
+  },
+  {
+   "date": "2026-11-30T04:34:54Z",
+   "url": "https://www.datalumos.org/datalumos/project/250204/version/V1/view",
+   "status": "403",
+   "note": "DataLumos (ICPSR) mirror of flavonoid 3.3"
+  },
+  {
+   "date": "2026-11-30T04:36:35Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/glucosinolates/",
+   "status": "200",
+   "note": "MAFCL Glucosinolates page (neighboring special-interest database, not among the resources suggested to us)"
+  }
+ ],
+ "dataset_doi": "10.15482/USDA.ADC/1529181 (DataCite verified 2026-11-30; Release 3.2 is 10.15482/USDA.ADC/1324465)",
+ "describing_paper": "no describing paper for Release 3.3; cite the documentation report (Haytowitz DB, Wu X, Bhagwat S. USDA Database for the Flavonoid Content of Selected Foods, Release 3.3. USDA ARS Nutrient Data Laboratory, March 2018, https://www.ars.usda.gov/ARSUserFiles/80400535/Data/Flav/Flav3.3.pdf, accessed 2026-11-30) and the dataset DOI. Related articles verified in Crossref 2026-11-30: Bhagwat S et al. 2013, USDA develops a database for flavonoids to assess dietary intakes, Procedia Food Sci 2:81-86, 10.1016/j.profoo.2013.04.013; Harnly JM et al. 2006, Flavonoid content of U.S. fruits, vegetables, and nuts, J Agric Food Chem 54:9966-9977, 10.1021/jf061478a (the USDA analytical source study)",
+ "retrieval_20261010": "Retrieved but not carried forward. The Europe PMC query (TITLE:flavonoid AND TITLE:database) of the 2026-10-10 sweep returned Bhagwat et al. 2015 (10.1017/S0007114515001580) and Sebastian et al. 2015 (10.3945/jn.115.213025) on its first page (survey/search_2026-10-10/epmc_raw.json), and the OpenAlex sweep returned the 2024 review of the USDA and NIH-ODS special-interest databases (Heydorn et al., 10.1016/j.cdnut.2024.102872, oa_raw.json), but none of these titles entered the title-screening lists t1 to t3. The selected-foods releases themselves have no journal article, only documentation reports and Ag Data Commons dataset records whose titles carry the compound class and the word Database but none of the sweep's functional food, bioactive or phytochemical terms.",
+ "description_sentence": "The USDA Database for the Flavonoid Content of Selected Foods holds a weighted mean content of one of 26 flavonoid aglycones in a generic food keyed to a Nutrient Databank number, compiled by hand from published analytical studies that were scored for quality, and it is the only composition resource here that ships every underlying individual measurement with its reported unit and conversion factors beside the aggregated value.",
+ "added_at_revision": true
+}

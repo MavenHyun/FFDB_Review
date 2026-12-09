@@ -1,0 +1,36 @@
+# iDISK2.0 — verified card
+- type: Supplement (a supplement knowledge graph; prior kept)
+- scope stance: modified or formulated only (dietary-supplement products and ingredient concepts)
+- food row granularity: branded product (DSP rows; ingredient concepts DSI are a second row type)
+- food identifier: none (iDISK_ID; UMLS CUI on DSI/disease/drug/symptom)
+- component classes: vitamins / minerals, fatty acids, live strains, polyphenols, fibre / β-glucan, peptides (domain of the 7,876 DSI concepts — botanicals, vitamins, minerals, oils, probiotics, fibres, amino acids; per-class membership not verified, data not held)
+- amounts: presence only (has_ingredient carries no quantity; mg / billion CFU occur only inside product-name strings)
+- units: none as fields
+- compound identifiers: none (UMLS CUI only)
+- other entities: diseases (172), drugs (214), plants and microbes as DSI subtypes; signs/symptoms (392) not in the form's list
+- associations: food – contains – compound (DSP has_ingredient DSI), food or compound – associated with – disease (DSI is_effective_for), food – interacts with – drug (DSI interacts_with); plus DSI has_adverse_reaction symptom (not a form type)
+- edge qualifiers: nothing of the listed kinds — each row has a source-database tag {DSLD, LNHPD, MSKCC} and free-text Source Description; the Effectiveness Rating / Interaction Rating columns are documented but empty in the public release (NMCD withheld)
+- source of records: aggregated from other databases (DSLD, LNHPD, MSKCC), product labels (DSLD-derived DSP–DSI), text-mined (LLM extraction of disease/drug entities from MSKCC sentences, per paper)
+- evidence-type field: no
+- negative results recorded: no (adverse reactions are not negative results; no null-finding field)
+- access: bulk download via two Google Drive folders linked from the GitHub READMEs (browser needed); the repository itself holds READMEs and LICENSE only; live probe https://github.com/houyurain/iDISK2.0 → HTTP/2 200 (2026-11-05)
+- formats: CSV/TSV
+- licence: Apache-2.0 (repository LICENSE); no separate data licence; upstream DSLD is CC0, LNHPD/MSKCC terms unverified; NMCD content excluded for licensing
+- counts (data not held here; both students independently downloaded the Drive CSVs and agree):
+  - products: 163,806 DSP (exact, 01 and 02 concordant; = README and paper)
+  - ingredients: 7,876 DSI (exact, both; = README; paper says 8,091 — paper describes the 7-type graph incl. NMCD)
+  - other entities: drugs 214, diseases 172, symptoms 424 (01) vs 392 (README) → total 172,492 (01) vs 172,460 (README) vs 174,317 (paper, 7 types)
+  - associations: 319,766 (exact, both: has_ingredient 317,062 + has_adverse_reaction 1,342 + is_effective_for 827 + interacts_with 535). README table says 319,700 (1,274 / 828 / 536) — its 1,274 looks stale: the paper's Table 1 also gives has_adverse_reaction 1,342. Paper total 334,265 includes DSI–TC 4,435 and DSI–SOC 2,598 that are not released. Adopted 319,766.
+  - publications: 0 (no citation field)
+- disagreements resolved:
+  - access: 01=bulk download | 02=GitHub → bulk download (Drive) via GitHub README
+  - foods list: 01=supplements, packaged | 02=+fermented, medicinal, animal, algae → supplements, packaged products, medicinal plants (botanical DSIs); rest unverified
+  - components: 01=vit/min, fatty acids | 02=all 12 → six domain-evident classes, flagged
+  - amounts: 01=presence only | 02=mixed → presence only
+  - units: 01=none | 02=mg/CFU in names → none as fields
+  - entities: 01=nutrients, diseases, drugs | 02=+plants, microbes, proteins → diseases, drugs, plants, microbes
+  - source: 01=+text-mined | 02=without → include text-mined (paper: LLM extraction)
+  - neg: 01=? | 02=yes → no
+  - s_other: 01=810 (drugs+diseases+symptoms) | 02=product/ingredient rows → both kept, distinct totals given
+- confidence: medium (two concordant independent counts, but the files are not in our holdings and the README's own numbers disagree with them)
+- notes: Three different totals in circulation (paper 174,317 / 334,265; README 172,460 / 319,700; files 172,492 / 319,766). The public artefact is not the evaluated artefact (NMCD ratings withheld), so the rating columns are empty. Both students equally close on counts; 01 closer on fields (02 over-ticked components and neg).

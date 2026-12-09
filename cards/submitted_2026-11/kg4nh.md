@@ -1,0 +1,38 @@
+# KG4NH — verified card
+
+- type: Knowledge graph (prior confirmed; RDF export from GraphDB plus text-mined nutrient–disease relations and a QA benchmark; not held locally, paper not held — reconciled from the two inspections, the abstract-only reading card fu2025, and the sister resource Food4healthKG)
+- scope stance: includes plain foods (FoodData Central foods, generic and branded, linked through nutrients, gut-microbial metabolites and diseases; no functional-food gate)
+- food row granularity: generic food (FDC food record, as in Food4healthKG)
+- food identifier: FDC (FDC source IDs with FoodOn category classes; 01 ticked FoodOn, 02 ticked FDC — the sister archive uses `fdc_id` as the food key and FoodOn only for categories)
+- component classes: carotenoids, fibre / β-glucan, phytosterols, fatty acids, vitamins / minerals (the FDC nutrient list, as verified in the sister graph's 211 nutrient names; no polyphenols)
+- amounts: mixed (quantified FDC food–nutrient weights; text-mined nutrient–disease relations are qualitative)
+- units: FDC units (G, MG, UG, IU, KCAL, kJ) per 100 g implied — 01 reports "g / 100 g food"; not independently seen
+- compound identifiers: none from the form list (KEGG compound IDs per 01; MeSH/SNOMED for diseases)
+- other entities: nutrients, metabolites (KEGG / gut-microbial), microbes, diseases; publications unconfirmed (01 ticked; the RE results may carry PMIDs but neither inspector showed one)
+- associations: food – contains – compound; food or compound – associated with – disease (27,873 text-mined nutrient–disease relations, stated per 01)
+- edge qualifiers: amount (food–nutrient). Direction ticked by 02 without evidence — recorded as "?". No per-edge confidence score or provenance PMID confirmed.
+- source of records: aggregated from other databases (FDC, FoodOn, KEGG, MENDA, DMDA, SNOMED CT, NCBI Taxonomy — per 01), text-mined (relation extraction over 230,573 PubMed titles/abstracts 2012–2022, RE precision 0.92 / recall 0.81 / F1 0.86 per abstract)
+- evidence-type field (in vitro/animal/human stored as a field): ?
+- negative results recorded: no — the training corpus's "unrelated" label (705 sentences vs 513 "related") is a classifier label, not a null finding (01's reading, adopted)
+- access: GitHub (`https://github.com/ccszbd/KG4NH`: `foodkg_triply.zip` ~24 MB, `RE-results/results-whole.nt`, `textmining_mapping.nt`, `data/train.json`, `test.json`, `benchmark data.xlsx`; `dev.json` is 0 bytes; no login). Live probe → HTTP/2 200 on 2026-11-05.
+- formats: OWL/RDF (TriG, JSON-LD, N-Triples), JSON (JSON Lines train/test), CSV/TSV (RE-results per 01), XLSX (QA benchmark)
+- licence: not stated (no LICENSE file; both inspectors)
+- counts:
+  - foods: ? (01: the 7,437,819 entities cannot be split into foods; 02 counted only targeted food–nutrient–weight statements)
+  - compounds: ?
+  - associations/triples: 255,017,496 RDF triples, 154 relation types (stated; paper per 01 — not verifiable here). 01 line counts: `results-whole.nt` 31,988 lines, `textmining_mapping.nt` 388 lines (exact as lines, not validated triples). Adopted 255,017,496 stated. Unit: RDF triples including ontology imports; the text-mined layer is ~27,873 relations.
+  - entities: 7,437,819 (stated; paper per 01)
+  - publications: ? (230,573 abstracts is the corpus, not cited publications)
+- disagreements resolved:
+  - formats: 01=OWL/RDF, CSV/TSV, JSON, XLSX | 02=JSON, OWL/RDF, XLSX → adopted 01 (01 inspected ZIP members and the RE-results folder, which 02 did not list)
+  - foods coverage: 01=whole foods | 02=seven categories → adopted FDC-wide (generic and branded), as in the sister graph
+  - food_id: 01=FoodOn | 02=FDC → adopted FDC (FoodOn for categories), by analogy with Food4healthKG's `fdc_id`-keyed `Food_Nutrient` graph
+  - components: 01=vitamins/minerals, fibre, carotenoids | 02=adds phytosterols, fatty acids → adopted 02's five (consistent with FDC nutrient names in the sister CSV)
+  - amounts: 01=mixed | 02=quantified → adopted mixed (nutrient–disease layer is qualitative)
+  - entities: 01=nutrients, metabolites, microbes, diseases, publications | 02=same minus publications → adopted 02; publications flagged "?"
+  - edge: 01=amount | 02=amount, direction → adopted amount; direction "?"
+  - source: 01=text-mined, aggregated | 02=aggregated, computationally predicted → adopted text-mined, aggregated (the RE layer is the paper's core contribution; "predicted" would refer to reasoner inference, unconfirmed)
+  - counts: 01=255,017,496 stated | 02=no totals → adopted 01
+  - version: 01=unverified | 02=main ee9cc9d 2023-06-27, zip a692868 2023-02-13 → adopted 02
+- confidence: low (nothing held; paper abstract-only; all statistics second-hand from inspector 01)
+- notes: The archive `foodkg_triply.zip` (~23.97 MB, 11 RDF files: 9 JSON-LD + 2 TriG) has the same name, size and member structure as Food4healthKG's archive (24 MB, 2022-04-19), so KG4NH very likely wraps the Food4healthKG base graph plus the text-mined layer and QA benchmark; count the two resources as one base graph if the review tallies triples. Venue/DOI mismatch flagged in the reading card (ICMHI vs IEEE JBHI DOI) — catalog gives IEEE JBHI 2025.

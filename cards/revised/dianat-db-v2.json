@@ -1,0 +1,61 @@
+{
+ "key": "dianat-db-v2",
+ "name": "DiaNat-DB-v2",
+ "type": "Assertion store",
+ "year": "2025",
+ "scope": "evidence-gated",
+ "food_row": "not applicable",
+ "food_id": "name only",
+ "components": [
+  "polyphenols",
+  "alkaloids",
+  "terpenoids",
+  "fatty acids"
+ ],
+ "amounts": "presence only",
+ "units": "none",
+ "cmp_ids": [
+  "SMILES"
+ ],
+ "entities": [
+  "plants",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "broken (SI PDF holds no compound table; no website)",
+ "live_status": "no URL to probe (2026-11-05)",
+ "formats": [
+  "none"
+ ],
+ "licence": "not stated for the dataset (article CC BY 4.0; Figshare SI PDF labelled CC BY-NC 4.0 per inspector 02, unverified)",
+ "foods_n": "?",
+ "foods_how": "?",
+ "cmp_n": "654",
+ "cmp_how": "stated (paper Results; 318 new, 30 food-derived)",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "?",
+ "pub_how": "?",
+ "confidence": "low",
+ "adopted_from": "01 for content, 02 for availability; paper re-read",
+ "bioavail": "no",
+ "food_types": "whole foods; medicinal plants; animal or marine",
+ "version": "v2; published 2025-11-24; dataset last update unknown",
+ "tier": "A",
+ "route_cell": "None",
+ "outcome_cell": "no URL",
+ "live_status_20261130": "no address"
+}

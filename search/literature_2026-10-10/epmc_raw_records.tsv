@@ -1,0 +1,603 @@
+pmid	doi	title	year	journal
+28745361	10.1039/c7fo00402h	In silico genotoxicity of coumarins: application of the Phenol-Explorer food database to functional food science.	2017	Food & function
+20041770	10.1089/jmf.2009.1036	Development of a database for government-funded health/functional food research.	2009	Journal of medicinal food
+15630286	10.1002/biof.5520220144	Food safety and epidemiology: new database of functional food factors.	2004	BioFactors (Oxford, England)
+15630306	10.1002/biof.5520220165	The construction of web database server-client system for functional food factors.	2004	BioFactors (Oxford, England)
+40804424	10.1186/s13326-025-00336-3	BASIL DB: bioactive semantic integration and linking database.	2025	Journal of biomedical semantics
+35552640	10.1093/bioinformatics/btac323	DFBP: a comprehensive database of food-derived bioactive peptides for peptidomics research.	2022	Bioinformatics (Oxford, England)
+33898816	10.1016/j.heliyon.2021.e06668	FermFooDb: A database of bioactive peptides derived from fermented foods.	2021	Heliyon
+28333085	10.3390/nu9040320	eBASIS (Bioactive Substances in Food Information Systems) and Bioactive Intakes: Major Updates of the Bioactive Compound Composition and Beneficial Bioeffects Database and the Development of a Probabilistic Model to Assess Intakes in Europe.	2017	Nutrients
+26433297	10.1016/j.foodchem.2015.03.126	ePlantLIBRA: A composition and biological activity database for bioactive compounds in plant food supplements.	2016	Food chemistry
+25352728	10.6026/97320630010592	Seed Pro-Nutra Care: A tool for characterization of seed storage proteins and database of bioactive peptides having potential health benefits.	2014	Bioinformation
+	10.1111/j.1467-3010.2007.00649.x	Development of EuroFIR-BASIS - a composition and biological effects database for plant-based bioactive compounds	2008	Nutrition Bulletin.
+41033032	10.1016/j.foodchem.2025.146548	Identification of antioxidant peptides from a bioactive peptide database PWDB of walnut family protein hydrolysates.	2025	Food chemistry
+28490127	10.1016/j.foodchem.2017.04.056	Milk bioactive peptide database: A comprehensive database of milk protein-derived bioactive peptides and novel visualization.	2017	Food chemistry
+18707150	10.1021/pr800037n	The construction of a bioactive peptide database in Metazoa.	2008	Journal of proteome research
+18727559	10.1093/jaoac/91.4.965	BIOPEP database and other programs for processing bioactive peptide sequences.	2008	Journal of AOAC International
+	10.64898/2026.06.15.732344	Sanjeevani: A manually curated anti-cancerous phytochemical database integrated with tools	2026	
+	10.64898/2026.03.10.26348068	Development and application of a Phytochemical Food Database (PhytoFooD) to assess the intake of dietary plant bioactives	2026	
+40644888	10.1016/j.compbiomed.2025.110760	A systemic investigation of the phytochemical space in polyherbal formulations of India: A curated database.	2025	Computers in biology and medicine
+40487401	10.3389/fphar.2025.1569127	Psychoactive Plant Database: a phytochemical resource for neurological drug discovery.	2025	Frontiers in pharmacology
+42389379	10.3389/fchem.2026.1848728	An integrated annotation strategy for the phytochemical characterization of Xie-Bai-San decoction based on UPLC-Q Exactive Orbitrap HRMS, multi-database screening, and feature-based molecular networking.	2026	Frontiers in chemistry
+38250527	10.6026/973206300191217	Data insights from a Moroccan phytochemical database (MPDB) derived from aromatic & medicinal plants.	2023	Bioinformation
+37427029	10.5114/bta.2023.127203	Identification of anti-cyanobacterial leads targeting carbonic anhydrase from phytochemical database using <i>in silico</i> approach.	2023	Biotechnologia
+32835615	10.1080/07391102.2020.1810777	A database of integrated molecular and phytochemical interactions of the foxm1 pathway for lung cancer.	2022	Journal of biomolecular structure & dynamics
+	10.21203/rs.3.rs-3919655/v1	Discovery of potential protein tyrosine phosphatase non-receptor type 2 inhibitors from phytochemical database through structure- based high-throughput virtual screening and machine learning Discovery of protein tyrosine phosphatase non-receptor type 2 inhibitors	2024	
+37011006	10.1080/07391102.2023.2187231	Comparative anti-Diabetic potential of phytocompounds from Dr. Duke's phytochemical and ethnobotanical database and standard antidiabetic drugs against diabetes hyperglycemic target proteins: an &lt;i&gt;in silico&lt;/i&gt; validation.	2023	Journal of biomolecular structure & dynamics
+24391364	10.6026/97320630009993	MAPS Database: Medicinal plant Activities, Phytochemical and Structural Database.	2013	Bioinformation
+42323936	10.1016/j.jmgm.2026.109495	In silico identification of DNMT1 inhibitors from the PlantCyc database through computational approach to assess the anti-cancer potential of nutraceutical compounds in breast cancer.	2026	Journal of molecular graphics & modelling
+	10.21203/rs.3.rs-11073271/v1	Development of Saudi Food Composition Database (SFCD)	2026	
+42739083	10.3390/nu18172910	Nutritional Variation Among Foods Included in an Ecuadorian Food Composition Database Using Multivariate Analysis.	2026	Nutrients
+	10.21203/rs.3.rs-9437605/v1	Saudi Food Composition Database: Food Identification and Food Matching	2026	
+42386241	10.1016/j.ajcnut.2026.101357	Letter to the Editor: Nitrate and nitrite food composition database: an update and extensive deep dive.	2026	The American journal of clinical nutrition
+42386248	10.1016/j.ajcnut.2026.101358	"Reply to Wu et al.: ""Nitrate and nitrite food composition database: an update and extensive deep dive""."	2026	The American journal of clinical nutrition
+		Nutrient profile-based food categorization and group-wise missing data imputation for commercial food composition database	2026	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Development of a country-specific food composition database for Sri Lanka	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+40318878	10.1016/j.ajcnut.2025.01.031	Nitrate and nitrite food composition database: an update and extensive deep dive.	2025	The American journal of clinical nutrition
+40491953	10.1016/j.cdnut.2025.107450	Corrigendum to 'Development of an Indian Food Composition Database' [Current Developments in Nutrition 8 (2024) 103790].	2025	Current developments in nutrition
+39071807	10.1016/j.cdnut.2024.103790	Development of an Indian Food Composition Database.	2024	Current developments in nutrition
+		"Foods ""sources of"" or ""high in"" vitamins and minerals: fortified or natural? Use of the Greek Branded Food Composition Database (HelTH)"	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		An updated picture of the food supply in Spain using the branded food composition database TABULA™	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Development of an updated, comprehensive food composition database for Australian-grown horticultural commodities	2025	Food Chemistry
+39332377	10.1016/j.foodchem.2024.141398	Development of an updated, comprehensive food composition database for Australian-grown horticultural commodities.	2025	Food chemistry
+40318881	10.1016/j.ajcnut.2025.03.007	A new era in understanding dietary nitrate and nitrite: comprehensive food composition database could enable evidence-based recommendations.	2025	The American journal of clinical nutrition
+39940322	10.3390/nu17030464	Application of Global Warming Potential Star (GWP*) Values to the AUSNUT 2011-13 Food Composition Database: Creation of the &lt;i&gt;GWP*-AUSNUT 2011-13 Database&lt;/i&gt;.	2025	Nutrients
+		Development of a food composition database for the estimation of dietary S-methyl cysteine sulfoxide from vegetables	2024	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+38574826	10.4178/epih.e2024042	Nutrition survey methods and food composition database update of the Korean Genome and Epidemiology Study.	2024	Epidemiology and health
+		Classifying sources of low- and no-calorie sweeteners within the Canadian food composition database	2024	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Observed mixed dishes recipes collected from Cambodian women differ in ingredients and nutritional composition from standard recipes from a South-East Asian food composition database	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Comparison of the nutritional composition of supermarket plant-based meat and dairy alternatives with the Australian Food Composition Database	2024	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+38754474	10.4178/epih.e2024050	Expansion of a food composition database for the food frequency questionnaire in the Korean Genome and Epidemiology Study (KoGES): a comprehensive database of dietary antioxidants and total antioxidant capacity.	2024	Epidemiology and health
+37157848	10.1017/s0007114523001101	Expansion of an Australian food composition database to estimate plant and animal intakes.	2023	The British journal of nutrition
+		Current use of food composition database and dietary analysis software in Saudi Arabia: A review study	2023	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		NutriPersona: Conception of a computational tool for elaboration of personalized menu from a Brazilian food composition database	2023	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+35892800	10.3390/foods11152215	Development of a Canadian Food Composition Database of Gluten-Free Products.	2022	Foods (Basel, Switzerland)
+34959759	10.3390/nu13124206	"Development of an Unified Food Composition Database for the European Project ""Stance4Health""."	2021	Nutrients
+38611295	10.3390/foods13070988	Development of a Reverse-Yield Factor Database Disaggregating Japanese Composite Foods into Raw Primary Commodity Ingredients Based on the Standard Tables of Food Composition in Japan.	2024	Foods (Basel, Switzerland)
+		Measuring the anthocyanin content of the Australian fruit and vegetables for the development of a food composition database	2022	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+37196798	10.1016/j.fct.2023.113843	Development of a food composition database of different food contaminants CONT11 and estimation of dietary exposure in children of southern Spain.	2023	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+37041813	10.1007/s10068-022-01223-8	Validation of the AOAC method for analyzing fatty acids in meat by-products for the Korean Food Composition Database.	2023	Food science and biotechnology
+35753259	10.1016/j.foodchem.2022.133411	A food composition database for assessing nitrate intake from plant-based foods.	2022	Food chemistry
+37513600	10.3390/nu15143183	Integration of USDA Food Classification System and Food Composition Database for Image-Based Dietary Assessment among Individuals Using Insulin.	2023	Nutrients
+35011104	10.3390/nu14010230	"Labelling Assessment of Greek ""Quality Label"" Prepacked Cheeses as the Basis for a Branded Food Composition Database."	2022	Nutrients
+34792849	10.1002/mnfr.202100272	Development of a Food Composition Database for Assessing Nitrate and Nitrite Intake from Animal-based Foods.	2022	Molecular nutrition & food research
+35187026	10.3389/fnut.2021.825050	Development of the Food Label Information Program: A Comprehensive Canadian Branded Food Composition Database.	2021	Frontiers in nutrition
+33036314	10.3390/molecules25194567	Recent Techniques in Nutrient Analysis for Food Composition Database.	2020	Molecules (Basel, Switzerland)
+36235823	10.3390/nu14194171	The Update of the Italian Food Composition Database of Gluten-Free Products and Its Application in Food-Based Dietary Guidelines Menus.	2022	Nutrients
+		Automation of the Updated Food Label Information Program (FLIP 2020): A Comprehensive Canadian Branded Grocery and Restaurant Food Composition Database	2022	Current developments in nutrition
+33843552	10.1017/s1368980021001397	Developing an online food composition database for an Indigenous population in south-western Uganda.	2021	Public health nutrition
+32784763	10.3390/nu12082369	Updated Food Composition Database for Cereal-Based Gluten Free Products in Spain: Is Reformulation Moving on?	2020	Nutrients
+34069005	10.3390/nu13051668	The Design and Development of a Food Composition Database for an Electronic Tool to Assess Food Intake in New Caledonian Families.	2021	Nutrients
+	10.1016/j.jfca.2019.01.013	Food composition database reliability in calculations of diet offers	2019	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+33503573	10.1016/j.foodchem.2021.129010	Development of the Hellenic Food Thesaurus (HelTH), a branded food composition database: Aims, design and preliminary findings.	2021	Food chemistry
+33152865	10.1016/j.foodchem.2020.128063	Quantification of dicarbonyl compounds in commonly consumed foods and drinks; presentation of a food composition database for dicarbonyls.	2021	Food chemistry
+32725838	10.1111/jhn.12790	Exploring dietary changes in an interdisciplinary intervention trial: Application of a dietary guidelines food composition database.	2021	Journal of human nutrition and dietetics : the official journal of the British Dietetic Association
+33919767	10.3390/foods10040851	A New Food Composition Database of Lactose-Free Products Commercialized in Spain: Differences in Nutritional Composition as Compared to Traditional Products.	2021	Foods (Basel, Switzerland)
+		Comparison of Food Composition Databases from Two Popular Commercial Nutrition Apps with a Research Food and Nutrient Database	2020	Current developments in nutrition
+31057213	10.1016/j.jfca.2019.01.023	Development of the FAO/INFOODS/IZINCG Global Food Composition Database for Phytate.	2019	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+31896376	10.1017/s1368980019003550	Validity of a dish composition database for estimating protein, sodium and potassium intakes against 24 h urinary excretion: comparison with a standard food composition database.	2020	Public health nutrition
+35063663	10.1016/j.jand.2022.01.010	US Department of Agriculture Food Composition Databases, the Food and Nutrient Database for Dietary Studies 2013-2014, and the National Nutrient Database for Standard Reference Version 28 Yield Significantly Different Nutrient Totals of Food Items from Eight Midwestern Food Pantry Inventories.	2022	Journal of the Academy of Nutrition and Dietetics
+33199123	10.1016/j.foodchem.2020.128578	"Corrigendum to ""Quantification of dicarbonyl compounds in commonly consumed foods and drinks; presentation of a food composition database for dicarbonyls"" [Food Chemistry, 339 (2020) 128063]."	2021	Food chemistry
+32535317	10.1016/j.foodchem.2020.127231	Methodological approaches to compile and validate a food composition database for methyl-group carriers in the European Prospective Investigation into Cancer and Nutrition (EPIC) study.	2020	Food chemistry
+		12th IFDC 2017 Special Issue –Challenges facing the establishment and management of a national food composition database in Argentina	2019	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+30037013	10.3390/nu10070930	New Iodine Food Composition Database and Updated Calculations of Iodine Intake among Norwegians.	2018	Nutrients
+30309012	10.3390/nu10101474	Estimation of Starch and Sugar Intake in a Japanese Population Based on a Newly Developed Food Composition Database.	2018	Nutrients
+29230079	10.1016/j.jfca.2017.07.024	Development of a food composition database to monitor changes in packaged foods and beverages.	2017	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+28720939	10.1007/s13197-017-2615-7	Cholesterol analysis of Korean eat-out foods for national food composition database.	2017	Journal of food science and technology
+		12th IFDC Special Issue – Prioritizing commonly consumed traditional dishes of southeast Nigeria for comprehensive analyses and inclusion in food composition database	2019	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+26554836	10.1371/journal.pone.0142137	Food Composition Database Format and Structure: A User Focused Approach.	2015	PloS one
+31207923	10.3390/nu11061342	Procedure to Estimate Added and Free Sugars in Food Items from the Swedish Food Composition Database Used in the National Dietary Survey Riksmaten Adolescents 2016-17.	2019	Nutrients
+	10.1016/j.jfca.2015.11.008	Development of a food composition database to study complementary feeding: An Italian experience	2016	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+23601397	10.1016/j.foodchem.2013.01.005	The Slovenian food composition database.	2013	Food chemistry
+26598875	10.3177/jnsv.61.s25	Food Composition Tables of Japan and the Nutrient Table/Database.	2015	Journal of nutritional science and vitaminology
+	10.1016/j.jfca.2014.12.002	Compilation of mineral data: Feasibility of updating the food composition database	2015	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.1016/j.jfca.2017.04.001	First stage development of an Australian anthocyanin food composition database for dietary studies – A systematic process and its challenges	2017	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+26508456	10.1038/ejcn.2015.186	Assigning glycemic index to foods in a recent Australian food composition database.	2016	European journal of clinical nutrition
+27527214	10.3390/nu8080480	Development of a New Branded UK Food Composition Database for an Online Dietary Assessment Tool.	2016	Nutrients
+28867079	10.1016/j.foodchem.2016.12.066	The New Zealand Food Composition Database: A useful tool for assessing New Zealanders' nutrient intake.	2018	Food chemistry
+		Some Mineral Intakes of Koreans Estimated Using Food Composition Database and Real-time Food Analysis Data in Total Diet Study Were Comparable (P10-106-19)	2019	Current developments in nutrition
+	10.1016/j.jfca.2016.06.007	Mineral content of Pakistani foods: An update of food composition database of Pakistan through indirect method	2016	Subtropical Plant Science
+	10.1016/j.jfca.2014.07.002	Computer-generated vegan menus: The importance of food composition database choice	2015	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+23601403	10.1016/j.foodchem.2013.01.095	The new on-line Czech Food Composition Database.	2013	Food chemistry
+29931234	10.1093/ajcn/nqy098	A new food-composition database for 437 polyphenols in 19,899 raw and prepared foods used to estimate polyphenol intakes in adults from 10 European countries.	2018	The American journal of clinical nutrition
+23601391	10.1016/j.foodchem.2012.10.065	Progress with a global branded food composition database.	2013	Food chemistry
+26389952	10.3390/nu7095373	Standardization of the Food Composition Database Used in the Latin American Nutrition and Health Study (ELANS).	2015	Nutrients
+	10.1016/j.jfca.2014.06.002	Methodology for assigning appropriate glycaemic index values to an Australian food composition database	2015	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+23601383	10.1016/j.foodchem.2012.08.049	FAO/INFOODS food composition database for biodiversity.	2013	Food chemistry
+26433301	10.1016/j.foodchem.2014.06.046	Voluntary fortification with folic acid in Spain: An updated food composition database.	2016	Food chemistry
+	10.1016/j.jfca.2014.11.008	Nutrient profile of black coffee consumed in Serbia: Filling a gap in the food composition database	2015	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.1016/j.jfca.2014.02.007	The Slovak national food composition database: New management system DaRiS	2014	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+30344196	10.2188/jea.je20180036	Association of Free Sugar Intake Estimated Using a Newly-Developed Food Composition Database With Lifestyles and Parental Characteristics Among Japanese Children Aged 3-6 Years: DONGuRI Study.	2019	Journal of epidemiology
+	10.1016/j.jfca.2015.11.002	Reliability of a systematic methodology to estimate added sugars content of foods when applied to a recent Australian food composition database	2016	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+25277084	10.1017/s0007114514002761	Application of the British Food Standards Agency nutrient profiling system in a French food composition database.	2014	The British journal of nutrition
+	10.1016/j.jfca.2011.01.015	Development of an on-line Irish food composition database for nutrients	2011	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+26433298	10.1016/j.foodchem.2015.01.051	Impact of dietary fiber energy on the calculation of food total energy value in the Brazilian Food Composition Database.	2016	Food chemistry
+21045851	10.1038/ejcn.2010.211	Portuguese food composition database quality management system.	2010	European journal of clinical nutrition
+21045853	10.1038/ejcn.2010.213	Full value documentation in the Czech Food Composition Database.	2010	European journal of clinical nutrition
+	10.1111/j.1467-3010.2011.01898.x	Establishing a food composition database for Turkey based on European standards	2011	Nutrition Bulletin.
+		Pilot study to develop a food composition database for a southern region of Ecuador	2011	
+		Food Composition Table of Nepalese diets: an initiative towards the food database	2011	
+		Nutrient composition of pork – updated data for the Czech Database of Food Composition	2011	
+22481900	10.3402/fnr.v56i0.5449	Updated folate data in the Dutch Food Composition Database and implications for intake estimates.	2012	Food & nutrition research
+	10.1016/j.foodchem.2008.07.087	Spanish food composition database: A challenge for a consensus	2009	Food chemistry
+		Full value documentation in the Czech Food Composition Database	2009	
+	10.1016/j.jfca.2009.02.001	New information on carbohydrates in the Brazilian Food Composition Database	2009	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.1111/j.1747-0080.2010.01393.x	Which Australian food composition database should I use	2010	Nutrition & Dietetics
+21045852	10.1038/ejcn.2010.212	Harmonised information exchange between decentralised food composition database systems.	2010	European journal of clinical nutrition
+	10.1016/j.jfca.2010.09.002	Management of food composition database harmonized with EuroFIR criteria using a web application	2011	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+22058606	10.1016/j.jfca.2011.01.012	Food composition database harmonization for between-country comparisons of nutrient data in the TEDDY Study.	2011	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+42323077	10.1016/j.fct.2026.116225	Disproportionality analysis of dietary supplement adverse events in the FDA CAERS database, 2004-2025.	2026	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+	10.22541/au.177383914.49860394/v1	Disproportionality Analysis of Dietary Supplement Adverse Events in the FDA CAERS Database, 2004--2025	2026	
+39812795	10.1007/s00216-024-05664-4	A new database to guide reference material selection for dietary supplement and nutrition science.	2025	Analytical and bioanalytical chemistry
+39758135	10.1200/oa-24-00062	Validation and Utility of Drug-Nutrient Interaction and Dietary Supplement Mechanistic Activity in the Natural Medicines Database.	2024	JCO oncology advances
+39007096	10.1016/j.phanu.2024.100377	Opportunities and challenges in using NIH's Dietary Supplement Label Database for research on non-nutrient ingredients: Use case for ingredients in honeybee products.	2024	PharmaNutrition
+		Modernization of the National Institutes of Health Dietary Supplement Label Database	2022	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+35939305	10.1001/jamaneurol.2022.2184	Levodopa Content of Mucuna pruriens Supplements in the NIH Dietary Supplement Label Database.	2022	JAMA neurology
+		Sampling Plan for a Study of Cranberry Dietary Supplements (DS) for the Dietary Supplement Ingredient Database (DSID)	2022	Current developments in nutrition
+34366563	10.1016/j.jfca.2021.104058	Modernization of the National Institutes of Health Dietary Supplement Label Database.	2021	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+30774152	10.1097/nt.0000000000000295	Using the Dietary Supplement Label Database to Identify Potentially Harmful Dietary Supplement Ingredients.	2018	Nutrition today
+31892267	10.3390/nu12010089	Development of Dietary Supplement Label Database in Italy: Focus of FoodEx2 Coding.	2019	Nutrients
+31249427	10.1093/jn/nxy082	The Dietary Supplement Label Database: Recent Developments and Applications.	2018	The Journal of nutrition
+30274144	10.3390/ijms19102955	The Development of a Database for Herbal and Dietary Supplement Induced Liver Toxicity.	2018	International journal of molecular sciences
+31505677	10.1093/jn/nxy092	Dietary Supplement Ingredient Database (DSID) and the Application of Analytically Based Estimates of Ingredient Amount to Intake Calculations.	2018	The Journal of nutrition
+		How Accurate Is the Labeled Content of Prescription Prenatal Multivitamin/mineral (MVM)? -an Analytical Pilot Study for the Dietary Supplement Ingredient Database (DSID) (OR14-08-19)	2019	Current developments in nutrition
+24928780	10.1016/j.jand.2014.04.015	A free new dietary supplement label database for registered dietitian nutritionists.	2014	Journal of the Academy of Nutrition and Dietetics
+25817236	10.1111/1750-3841.12838	Feasibility of including green tea products for an analytically verified dietary supplement database.	2015	Journal of food science
+27974309	10.3945/ajcn.116.134544	Analytical ingredient content and variability of adult multivitamin/mineral products: national estimates for the Dietary Supplement Ingredient Database.	2017	The American journal of clinical nutrition
+24473529	10.1001/jamapediatrics.2013.4187	Market analysis of vitamin supplementation in infants and children: evidence from the dietary supplement label database.	2014	JAMA pediatrics
+	10.1016/j.jfca.2008.02.009	Revised Finnish dietary supplement database	2008	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+24307755	10.1016/j.jfca.2007.07.009	Dietary supplement ingredient database (DSID): Preliminary USDA studies on the composition of adult multivitamin/mineral supplements.	2008	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+32266396	10.1093/ajcn/nqz278	Corrigendum to Andrews KW, Roseland JM, Gusev PA, Palachuvattil J, Dang PT, Savarala S, Han F, Pehrsson PR, Douglass LW, Dwyer JT, Betz JM, Saldanha LG, Bailey RL. Analytical ingredient content and variability of adult multivitamin/mineral products: national estimates for the Dietary Supplement Ingredient Database. Am J Clin Nutr. 2017 Feb;105(2):526-539. doi: 10.3945/ajcn.116.134544. Epub 2016 Dec 14.	2020	The American journal of clinical nutrition
+		Dietary supplement ingredient database (DSID): Preliminary USDA studies on the composition of adult multivitamin/mineral supplements	2008	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Progress in development of an integrated dietary supplement ingredient database at the NIH Office of Dietary Supplements	2006	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+25309034	10.1016/j.jfca.2005.09.001	Progress in development of an integrated dietary supplement ingredient database at the NIH Office of Dietary Supplements.	2006	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+9489185	10.1111/j.1467-842x.1997.tb01783.x	Development of a dietary supplement database.	1997	Australian and New Zealand journal of public health
+15987867	10.1093/jn/135.7.1796	Computer access to research on dietary supplements: a database of federally funded dietary supplement research.	2005	The Journal of nutrition
+42614428	10.34133/csbj.0205	KG-DFI: A Prediction of Drug-Food Interactions Based on Knowledge Graph Embedding.	2026	Computational and structural biotechnology journal
+		Knowledge graph and large language model synergy for food safety: Approaches and perspectives	2026	Trends in Food Science & Technology.
+	10.12688/f1000research.179045.2	An Ontology‑Guided Drug–Herb–Food Interaction Checker with Mechanism‑Based Knowledge Graph Reasoning and Condition‑Aware Interpretation	2026	
+41464893	10.3390/foods14244186	ForestFoodKG: A Structured Dataset and Knowledge Graph for Forest Food Taxonomy and Nutrition.	2025	Foods (Basel, Switzerland)
+	10.12688/f1000research.179045.1	An Ontology‑Guided Drug–Herb–Food Interaction Checker with Mechanism‑Based Knowledge Graph Reasoning and Condition‑Aware Interpretation	2026	
+38998649	10.3390/foods13132144	Nutrition-Related Knowledge Graph Neural Network for Food Recommendation.	2024	Foods (Basel, Switzerland)
+38089711	10.3389/frai.2023.1319844	Editorial: Knowledge graph technologies: the next Frontier of the food, agriculture, and water domains.	2023	Frontiers in artificial intelligence
+37238897	10.3390/foods12102079	Health-Aware Food Recommendation Based on Knowledge Graph and Multi-Task Learning.	2023	Foods (Basel, Switzerland)
+33733228	10.3389/frai.2020.621766	Identifying Ingredient Substitutions Using a Knowledge Graph of Food.	2020	Frontiers in artificial intelligence
+38039180	10.1109/jbhi.2023.3338356	KG4NH: A Comprehensive Knowledge Graph for Question Answering in Dietary Nutrition and Human Health.	2025	IEEE journal of biomedical and health informatics
+37532000	10.1016/j.jbi.2023.104460	GENA: A knowledge graph for nutrition and mental health.	2023	Journal of biomedical informatics
+38643701	10.1016/j.ijmedinf.2024.105461	Predicting nutrition and environmental factors associated with female reproductive disorders using a knowledge graph and random forests.	2024	International journal of medical informatics
+41726530		Adaptive Constraint Relaxation in Personalized Nutrition Recommendations: An LLM-Driven Knowledge Graph Retrieval Approach.	2024	AMIA ... Annual Symposium proceedings. AMIA Symposium
+	10.1101/2023.07.14.23292679	Predicting nutrition and environmental factors associated with female reproductive disorders using a knowledge graph and random forests	2023	
+41726470		From Food to Clinic: Mapping FoodOn to the UMLS to Enable Nutritional Decision Support.	2024	AMIA ... Annual Symposium proceedings. AMIA Symposium
+31304272	10.1038/s41538-018-0032-6	FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration.	2018	NPJ science of food
+33733222	10.3389/frai.2020.584784	Using Word Embeddings to Learn a Better Food Ontology.	2020	Frontiers in artificial intelligence
+30502161	10.1016/j.foodchem.2018.10.118	ISO-FOOD ontology: A formal representation of the knowledge within the domain of isotopes for food science.	2019	Food chemistry
+31207407	10.1016/j.ijfoodmicro.2019.108249	Advancing integration of data on food microbiome studies: FoodMicrobionet 3.1, a major upgrade of the FoodMicrobionet database.	2019	International journal of food microbiology
+		The Metabolome of Food Knowledge Database: Development of a Nutrition Database to Support Precision Nutrition	2022	Current developments in nutrition
+42251328	10.1186/s12909-026-09509-9	Food-drug interactions knowledge and clinical competence among registered dietitians.	2026	BMC medical education
+42828430	10.1002/ncp.70184	Effects of food-drug interaction-oriented nutritional education on quality of life in Parkinson's disease: A pilot quasi-experimental study.	2026	Nutrition in clinical practice : official publication of the American Society for Parenteral and Enteral Nutrition
+		Factors associated with knowledge, attitudes, and practices regarding food-drug interactions and drug-nutrient interactions among clinical nutrition specialists in Saudi Arabia		Frontiers in public health
+42124949	10.3389/fphar.2026.1786007	Food-drug interactions of novel drugs used in cardiologic and diabetic patients - a PRISMA scoping review.	2026	Frontiers in pharmacology
+41168732	10.1186/s12909-025-08130-6	Determination of food-drug interaction knowledge levels of pharmacists and senior pharmacy students.	2025	BMC medical education
+41799916	10.1039/d6ra00237d	Sesamin exhibits potential food-drug interactions through the inhibition of cytochrome P450s and human UDP-glucuronosyltransferases &lt;i&gt;in vitro&lt;/i&gt;.	2026	RSC advances
+40597950	10.1186/s12909-025-07518-8	Assessment of food-drug interaction knowledge among Turkish healthcare professionals.	2025	BMC medical education
+40691564	10.1186/s12909-025-07697-4	Correction: Assessment of food-drug interaction knowledge among Turkish healthcare professionals.	2025	BMC medical education
+40732257	10.3390/ph18070967	Food-Drug Interactions: Effect of Propolis on the Pharmacokinetics of Enrofloxacin and Its Active Metabolite Ciprofloxacin in Rabbits.	2025	Pharmaceuticals (Basel, Switzerland)
+40318386	10.1016/j.molpha.2025.100035	Non-nutritive sweeteners in food-drug interactions: An overview of current evidence.	2025	Molecular pharmacology
+39806868	10.1111/jhn.70010	South African Dietitians' Knowledge and Perceptions of Food-Drug Interactions and Factors Affecting It.	2025	Journal of human nutrition and dietetics : the official journal of the British Dietetic Association
+39125306	10.3390/nu16152425	Knowledge of Food-Drug Interactions among Medical University Students.	2024	Nutrients
+39585098	10.3390/pharmacy12060172	Evaluating Pharmacists' Knowledge of Food-Drug Interactions in Croatia: Identifying Gaps and Opportunities.	2024	Pharmacy (Basel, Switzerland)
+40402984	10.1371/journal.pone.0323793	Food-drug interactions: Modelling knowledge and attitude among healthcare professionals at the Ho Teaching Hospital.	2025	PloS one
+39697543	10.3389/fphar.2024.1467805	Impact of fresh grape juice on the pharmacokinetics of omeprazole: results of a food-drug interaction study.	2024	Frontiers in pharmacology
+38992909	10.1002/prp2.1245	Food-drug interactions risk management: An emergent piece of pharmacovigilance systems.	2024	Pharmacology research & perspectives
+	10.21203/rs.3.rs-7276642/v1	Knowledge Attitude and Practice to awards Food Drug Interaction Among Health Care Providers at Public Primary Hospitals of Southern Ethiopia	2025	
+41390994	10.1016/j.compbiolchem.2025.108739	Fortified tofu red banana peel as a nutritional modulator: Computational and molecular insights into food-drug interactions and genetic targets in autism spectrum disorder.	2026	Computational biology and chemistry
+39456737	10.3390/ijms252010955	Predicting Food-Drug Interactions between Piperine and CYP3A4 Substrate Drugs Using PBPK Modeling.	2024	International journal of molecular sciences
+38376657	10.1007/s13318-024-00881-9	Pharmacokinetics of Dasatinib in Rats: a Potential Food-Drug Interaction with Naringenin.	2024	European journal of drug metabolism and pharmacokinetics
+41610731	10.1016/j.fct.2026.115971	"Corrigendum to ""Food-drug interaction: Anabolic steroids aggravate hepatic lipotoxicity and nonalcoholic fatty liver disease induced by trans fatty acids"" [Food Chem. Toxicol. 116 Part B (June 2018) Pages 360-368]."	2026	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+37276060	10.4088/pcc.22br03378	The Ofttimes Overlooked Food-Drug Interactions in Psychopharmacotherapy.	2023	The primary care companion for CNS disorders
+37951712	10.1093/database/baad075	FooDrugs: a comprehensive food-drug interactions database with text documents and transcriptional data.	2023	Database : the journal of biological databases and curation
+38438913	10.1186/s13326-024-00302-5	Enriching the FIDEO ontology with food-drug interactions from online knowledge sources.	2024	Journal of biomedical semantics
+38413392	10.3923/pjbs.2024.1.7	Physiological, Anatomical and Physicochemical Characteristics of Children Affecting Food-Drug Interaction-Review.	2024	Pakistan journal of biological sciences : PJBS
+38991042	10.1371/journal.pone.0304974	Knowledge, attitude and practice (KAP) on food-drug interaction (FDI) among pharmacists working in government health facilities in Sabah, Malaysia.	2024	PloS one
+37856928	10.1016/j.dmpk.2023.100518	Analysis of the interplay of physiological response to food intake and drug properties in food-drug interactions.	2023	Drug metabolism and pharmacokinetics
+35921950	10.1016/j.cbi.2022.110070	Potential food-drug interaction risk of thymoquinone with warfarin.	2022	Chemico-biological interactions
+36805824	10.1016/j.dmpk.2023.100491	Novel food drug interaction mechanism involving acyclovir, chitosan and endogenous mucus.	2023	Drug metabolism and pharmacokinetics
+33374399	10.3390/foods10010033	Food-Drug Interactions with Fruit Juices.	2020	Foods (Basel, Switzerland)
+34042744	10.3233/shti210159	Visualizing Food-Drug Interactions in the Thériaque Database.	2021	Studies in health technology and informatics
+35955630	10.3390/ijms23158498	Computer-Aided (In Silico) Modeling of Cytochrome P450-Mediated Food-Drug Interactions (FDI).	2022	International journal of molecular sciences
+37172331	10.1016/j.biopha.2023.114823	Design and statistics of pharmacokinetic drug-drug, herb-drug, and food-drug interaction studies in oncology patients.	2023	Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie
+35868516	10.1016/j.tiv.2022.105447	Phloretin exhibits potential food-drug interactions by inhibiting human UDP-glucuronosyltransferases in vitro.	2022	Toxicology in vitro : an international journal published in association with BIBRA
+35058561	10.1038/s41598-022-05132-y	A novel graph mining approach to predict and evaluate food-drug interactions.	2022	Scientific reports
+	10.21203/rs.3.rs-613772/v2	FDMine: a graph mining approach to predict and evaluate food-drug interactions	2022	
+34881402	10.1007/s13318-021-00739-4	In Vitro and In Vivo Assessment of Atemoya Fruit (Annona atemoya) for Food-Drug Interactions.	2022	European journal of drug metabolism and pharmacokinetics
+37521669	10.1021/acsomega.3c03100	Taming Food-Drug Interaction Risk: Potential Inhibitory Effects of Citrus Juices on Cytochrome Liver Enzymes Can Safeguard the Liver from Overdose Paracetamol-Induced Hepatotoxicity.	2023	ACS omega
+32555684	10.1371/journal.pone.0234779	Food-drug interactions: Knowledge among pharmacists in Jordan.	2020	PloS one
+33266221	10.3390/ijms21239127	In Silico Food-Drug Interaction: A Case Study of Eluxadoline and Fatty Meal.	2020	International journal of molecular sciences
+33576513	10.1111/bcp.14771	Population pharmacokinetic analysis of RO5459072, a low water-soluble drug exhibiting complex food-drug interactions.	2021	British journal of clinical pharmacology
+36493603	10.1016/j.esmoop.2022.100650	Cytochrome P-450-mediated herb and food-drug interactions can be identified in cancer patients through patient self-reporting with a tablet application: results of a prospective observational study.	2022	ESMO open
+31618937	10.3390/nu11102473	Food-Drug Interaction between the Adlay Bran Oil and Drugs in Rats.	2019	Nutrients
+30458907	10.4140/tcp.n.2018.649.	Clinically Significant Food-Drug Interactions.	2018	The Consultant pharmacist : the journal of the American Society of Consultant Pharmacists
+32359502	10.1016/s1470-2045(20)30069-3	Clinical implications of food-drug interactions with small-molecule kinase inhibitors.	2020	The Lancet. Oncology
+33233356	10.3390/pharmaceutics12111123	Insights into the Binding of Dietary Phenolic Compounds to Human Serum Albumin and Food-Drug Interactions.	2020	Pharmaceutics
+		Relieving the tension in hypertension: Food–drug interactions and anti‐hypertensive mechanisms of food bioactive compounds	2021	Journal of food biochemistry
+32713008	10.1002/bab.1993	Chimeric cytochrome P450 3A4 used for in vitro prediction of food-drug interactions.	2020	Biotechnology and applied biochemistry
+34575495	10.3390/pharmaceutics13091419	Comprehensive Investigation of Stereoselective Food Drug Interaction Potential of Resveratrol on Nine P450 and Six UGT Isoforms in Human Liver Microsomes.	2021	Pharmaceutics
+32187570	10.1016/j.foodchem.2020.126578	Nobiletin, sinensetin, and tangeretin are the main perpetrators in clementines provoking food-drug interactions in vitro.	2020	Food chemistry
+32537763	10.1111/jfbc.13317	Relieving the tension in hypertension: Food-drug interactions and anti-hypertensive mechanisms of food bioactive compounds.	2021	Journal of food biochemistry
+30974173	10.1016/j.ejps.2019.04.003	The mechanisms of pharmacokinetic food-drug interactions - A perspective from the UNGAP group.	2019	European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences
+32446839	10.1016/j.tiv.2020.104890	Piceatannol exhibits potential food-drug interactions through the inhibition of human UDP-glucuronosyltransferase (UGT) in Vitro.	2020	Toxicology in vitro : an international journal published in association with BIBRA
+30295676	10.21307/ane-2018-017	Role of food‑drug interactions in neurological and psychological diseases.	2018	Acta neurobiologiae experimentalis
+31927919	10.1021/acs.jafc.9b06529	Effect of Natural Phenolics on Pharmacokinetic Modulation of Bedaquiline in Rat to Assess the Likelihood of Potential Food-Drug Interaction.	2020	Journal of agricultural and food chemistry
+29076109	10.1007/s40265-017-0832-z	A Review of Food-Drug Interactions on Oral Drug Absorption.	2017	Drugs
+32661908	10.1007/s13318-020-00634-4	Potential Risk of Food-Drug Interactions: Citrus Polymethoxyflavones and Flavanones as Inhibitors of the Organic Anion Transporting Polypeptides (OATP) 1B1, 1B3, and 2B1.	2020	European journal of drug metabolism and pharmacokinetics
+29721737	10.1007/s11096-018-0640-x	Evaluation of community pharmacists' knowledge and awareness of food-drug interactions in Palestine.	2018	International journal of clinical pharmacy
+30309450	10.5414/cp203273	Effect of purple grape juice on the pharmacokinetics of digoxin: Results of a food-drug interaction study .	2019	International journal of clinical pharmacology and therapeutics
+26482404	10.1016/j.yrtph.2015.10.009	Adverse food-drug interactions.	2015	Regulatory toxicology and pharmacology : RTP
+30648588	10.1016/j.jfda.2018.06.002	Effect of sinapic acid on aripiprazole pharmacokinetics in rats: Possible food drug interaction.	2019	Journal of food and drug analysis
+29791108		[FOOD - DRUG INTERACTIONS: TYPES AND MECHANISMS.]	2016	Eksperimental'naia i klinicheskaia farmakologiia
+26795834	10.1097/01.npr.0000476374.12244.0a	Food-drug interactions: Putting evidence into practice.	2016	The Nurse practitioner
+29703387	10.1016/j.jfda.2018.01.009	Food-drug interactions precipitated by fruit juices other than grapefruit juice: An update review.	2018	Journal of food and drug analysis
+22043389	10.5001/omj.2011.21	Food-drug interactions.	2011	Oman medical journal
+29513896	10.1002/jcph.1088	Core Entrustable Professional Activities in Clinical Pharmacology: Pearls for Clinical Practice: Drug-Drug and Food-Drug Interactions.	2018	Journal of clinical pharmacology
+28892755	10.1016/j.jphotobiol.2017.08.037	Studies on the competitive binding of cleviprex and flavonoids to plasma protein by multi-spectroscopic methods: A prediction of food-drug interaction.	2017	Journal of photochemistry and photobiology. B, Biology
+29704577	10.1016/j.fct.2018.04.056	Food-drug interaction: Anabolic steroids aggravate hepatic lipotoxicity and nonalcoholic fatty liver disease induced by trans fatty acids.	2018	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+26352940	10.1371/journal.pone.0136618	Paracetamol as a Post Prandial Marker for Gastric Emptying, A Food-Drug Interaction on Absorption.	2015	PloS one
+28374530	10.1002/bio.3291	Binding of fluphenazine with human serum albumin in the presence of rutin and quercetin: An evaluation of food-drug interaction by spectroscopic techniques.	2017	Luminescence : the journal of biological and chemical luminescence
+23773634	10.1111/1756-185x.12069	Potential food-drug interactions in patients with rheumatoid arthritis.	2013	International journal of rheumatic diseases
+24618639	10.1038/srep04362	Soybean greatly reduces valproic acid plasma concentrations: a food-drug interaction study.	2014	Scientific reports
+20566446		Studies of food drug interactions.	2010	Pakistan journal of pharmaceutical sciences
+22884524	10.1016/j.pharmthera.2012.08.001	Mechanisms underlying food-drug interactions: inhibition of intestinal metabolism and transport.	2012	Pharmacology & therapeutics
+21682192		Food-drug interactions: grapefruit juice.	2011	Revista medico-chirurgicala a Societatii de Medici si Naturalisti din Iasi
+22566187	10.1002/ptr.4724	Evaluation of food-drug interaction of guava leaf tea.	2013	Phytotherapy research : PTR
+22420520	10.3928/00989134-20120307-04	Potential food-drug interactions in long-term care.	2012	Journal of gerontological nursing
+26276738	10.7399/fh.2015.39.4.8883	[Oral chemotherapy: food-drug interactions].	2015	Farmacia hospitalaria : organo oficial de expresion cientifica de la Sociedad Espanola de Farmacia Hospitalaria
+22668071	10.3109/00498254.2012.693220	Food-drug interactions: effect of capsaicin on the pharmacokinetics of galantamine in rats.	2012	Xenobiotica; the fate of foreign compounds in biological systems
+23157216	10.1080/21551197.2012.729902	Polypharmacy and food-drug interactions among older persons: a review.	2012	Journal of nutrition in gerontology and geriatrics
+22123127	10.2133/dmpk.dmpk-11-rg-105	Food-drug interaction of tacrolimus with pomelo, ginger, and turmeric juice in rats.	2012	Drug metabolism and pharmacokinetics
+23220613	10.1016/j.fct.2012.11.045	Food-drug interactions: effect of capsaicin on the pharmacokinetics of simvastatin and its active metabolite in rats.	2013	Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association
+21797170	10.2533/chimia.2011.411	Bioreduction-mediated food-drug interactions: opportunities for oncology nutrition.	2011	Chimia
+21039758	10.1111/j.1365-2125.2010.03722.x	Fruit juice inhibition of uptake transport: a new type of food-drug interaction.	2010	British journal of clinical pharmacology
+16337049	10.1016/j.ijcard.2004.12.083	Food-drug interactions.	2006	International journal of cardiology
+	10.1016/j.foodres.2011.08.021	Cytochrome P450 inhibitory potential of selected Indian spices — possible food drug interaction	2012	Food research international (Ottawa, Ont.)
+	10.1016/j.idairyj.2013.03.005	Dipeptidyl peptidase IV inhibitory properties of a whey protein hydrolysate: Influence of fractionation, stability to simulated gastrointestinal digestion and food–drug interaction	2013	International dairy journal
+23750707	10.1021/mp400179v	Ion pairing with bile salts modulates intestinal permeability and contributes to food-drug interaction of BCS class III compound trospium chloride.	2013	Molecular pharmaceutics
+12093316	10.2165/00003495-200262100-00005	Food-drug interactions.	2002	Drugs
+22877817	10.1016/j.bcp.2012.07.027	Potential for food-drug interactions by dietary phenolic acids on human organic anion transporters 1 (SLC22A6), 3 (SLC22A8), and 4 (SLC22A11).	2012	Biochemical pharmacology
+20528412	10.1586/14737167.7.4.315	Food-drug interactions could lower required dose of anticancer drug.	2007	Expert review of pharmacoeconomics & outcomes research
+21697612	10.2133/dmpk.dmpk-11-rg-020	Inhibitory effect of caffeic acid on human organic anion transporters hOAT1 and hOAT3: a novel candidate for food-drug interaction.	2011	Drug metabolism and pharmacokinetics
+20053516	10.1016/j.jpba.2009.12.003	In vitro food-drug interaction study: Which milk component has a decreasing effect on the bioavailability of ciprofloxacin?	2010	Journal of pharmaceutical and biomedical analysis
+18579105	10.1016/j.cbi.2008.05.033	Food-drug interaction of (-)-epigallocatechin-3-gallate on the pharmacokinetics of irinotecan and the metabolite SN-38.	2008	Chemico-biological interactions
+20492299	10.1111/j.1750-3841.2010.01542.x	Effect of piperine, a major component of black pepper, on the intestinal absorption of fexofenadine and its implication on food-drug interaction.	2010	Journal of food science
+22715076	10.1024/1661-8157/a000978	[Clinically important food-drug interactions: what the practitioner needs to know].	2012	Praxis
+15761758	10.1007/s00228-004-0846-9	Food-drug interactions in the summary of product characteristics of proprietary medicinal products.	2005	European journal of clinical pharmacology
+15090899	10.1097/00075197-200401000-00005	Prevention of food-drug interactions with special emphasis on older adults.	2004	Current opinion in clinical nutrition and metabolic care
+		Orally administrable pharmaceutical compositions and methods for preventing food-drug interaction	2004	
+15663291	10.1515/dmdi.2004.20.4.195	Food-drug interactions via human cytochrome P450 3A (CYP3A).	2004	Drug metabolism and drug interactions
+41323824	10.1002/fsn3.71251	Food-Herb Dual-Function in Astragali Radix-Poria-Rheum: Network Pharmacology and Database Mining for Diabetic Kidney Disease Mechanisms Exploration.	2025	Food science & nutrition
+40329977	10.1016/j.jpha.2024.101066	A tailored database combining reference compound-derived metabolite, metabolism platform and chemical characteristic of Chinese herb followed by activity screening: Application to Magnoliae Officinalis Cortex.	2025	Journal of pharmaceutical analysis
+21473396		Drug-herb interaction: database of medicinal plants of the Caribbean, their indications, toxicities and possible interactions with conventional medication.	2010	The West Indian medical journal
+	10.21203/rs.3.rs-5665767/v1	PFDB: Polyphenol Family Database	2024	
+38247521	10.3390/antiox13010097	PhInd-Database on Polyphenol Content in Agri-Food By-Products and Waste: Features of the Database.	2024	Antioxidants (Basel, Switzerland)
+39043067	10.1016/j.foodchem.2024.140474	PhInd database - Polyphenol content in Agri-food by-products and trends in extraction technologies: A critical review.	2024	Food chemistry
+37299389	10.3390/nu15112426	Systematic Review of the Literature to Inform the Development of a South African Dietary Polyphenol Composition Database.	2023	Nutrients
+26310602	10.1002/mnfr.201500435	Systematic analysis of the polyphenol metabolome using the Phenol-Explorer database.	2016	Molecular nutrition & food research
+24123832	10.1002/mnfr.201300411	Prediction of the wine polyphenol metabolic space: an application of the Phenol-Explorer database.	2014	Molecular nutrition & food research
+30576604	10.1021/acs.jafc.8b06157	Construction and Application of a Database for a Five-Dimensional Identification of Natural Compounds in Garcinia Species by Means of UPLC-ESI-TWIMS-TOF-MS: Introducing Gas Phase Polyphenol Conformer Drift Time Distribution Intensity Ratios.	2019	Journal of agricultural and food chemistry
+20428313	10.1093/database/bap024	Phenol-Explorer: an online comprehensive database on polyphenol contents in foods.	2010	Database : the journal of biological databases and curation
+		Phenol-Explorer - a new comprehensive database for polyphenol content in foods	2009	
+24103452	10.1093/database/bat070	Phenol-Explorer 3.0: a major update of the Phenol-Explorer database to incorporate data on the effects of food processing on polyphenol content.	2013	Database : the journal of biological databases and curation
+22879444	10.1093/database/bas031	Phenol-Explorer 2.0: a major update of the Phenol-Explorer database integrating data on polyphenol metabolism and pharmacokinetics in humans and experimental animals.	2012	Database : the journal of biological databases and curation
+39058934	10.1021/acs.jafc.4c05716	"Correction to ""FAPD: An Astringency Threshold and Astringency Type Prediction Database for Flavonoid Compounds Based on Machine Learning""."	2024	Journal of agricultural and food chemistry
+	10.1101/2024.01.25.577142	Comparative transcriptome database for  <i>Camellia sinensis</i>  reveals genes important for flavonoid synthesis in tea plants	2024	
+		Updating USDA’s flavonoid database to estimate intakes in What We Eat in America, NHANES 2017–2018	2023	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+36825752	10.1021/acs.jafc.2c08822	FAPD: An Astringency Threshold and Astringency Type Prediction Database for Flavonoid Compounds Based on Machine Learning.	2023	Journal of agricultural and food chemistry
+33612606	10.3177/jnsv.66.s251	Flavonoid Database Based on Indonesian Foods.	2020	Journal of nutritional science and vitaminology
+34898846	10.1016/j.jfca.2021.104124	Application of the Database of Flavonoid Values for USDA Food Codes 2007-2010 in Assessing Intake Differences Between the Healthy Aging in Neighborhoods of Diversity across the Life Span (HANDLS) Study and What We Eat in America (WWEIA), NHANES.	2021	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+		Application of the Database of Flavonoid Values for USDA Food Codes 2007–2010 in Assessing Intake Differences Between the Healthy Aging in Neighborhoods of Diversity across the Life Span (HANDLS) Study and What We Eat in America (WWEIA), NHANES	2021	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+25948787	10.3945/jn.115.213025	A New Database Facilitates Characterization of Flavonoid Intake, Sources, and Positive Associations with Diet Quality among US Adults.	2015	The Journal of nutrition
+26119062	10.1017/s0007114515001580	Process of formulating USDA's Expanded Flavonoid Database for the Assessment of Dietary intakes: a new tool for epidemiological research.	2015	The British journal of nutrition
+	10.1016/j.jfca.2010.09.004	Brazilian flavonoid database: Application of quality evaluation system	2011	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+18822113	10.1186/1756-0381-1-7	Search extension transforms Wiki into a relational system: a case for flavonoid metabolite database.	2008	BioData mining
+		Flavonoid database: an antioxidant showcase	2003	Agricultural research
+	10.1006/jfca.2000.0926	An informatics approach to flavonoid database development	2000	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+17176218	10.1207/s15327914nc5601_8	Construction of a flavonoid database for assessing intake in a population-based sample of women on Long Island, New York.	2006	Nutrition and cancer
+26202586	10.1002/mnfr.201500182	Virtual screening of a milk peptide database for the identification of food-derived antimicrobial peptides.	2015	Molecular nutrition & food research
+39458265	10.3390/microorganisms12101955	Probio-Ichnos: A Database of Microorganisms with In Vitro Probiotic Properties.	2024	Microorganisms
+39741953	10.20517/mrr.2024.11	Comparative genome analysis of microbial strains marketed for probiotic interventions: an extension of the Integrated Probiotic Database.	2024	Microbiome research reports
+37819042	10.1093/nar/gkad813	MAMI: a comprehensive database of mother-infant microbiome and probiotic resources.	2024	Nucleic acids research
+40093880	10.3389/fnut.2025.1495633	Association of probiotic supplementation and cardiovascular risk profiles of patients with coronary artery disease-a cross-sectional analysis of the NHANES database between 1999-2019.	2025	Frontiers in nutrition
+35962763	10.1093/database/baac064	ProbResist: a database for drug-resistant probiotic bacteria.	2022	Database : the journal of biological databases and curation
+37733795	10.1371/journal.pone.0291864	Prevalence and influencing factors of probiotic usage among colorectal cancer patients in China: A national database study.	2023	PloS one
+38045645	10.20517/mrr.2021.13	The Integrated Probiotic Database: a genomic compendium of bifidobacterial health-promoting strains.	2022	Microbiome research reports
+33642554	10.1248/bpb.b20-00214	Probiotic Prescription Status of Pediatric Patients with Otitis Media Receiving Oral Amoxicillin or Amoxicillin/Clavulanate from April 2016 to March 2017 Using a Japanese Health Insurance Claims Database.	2021	Biological & pharmaceutical bulletin
+41030838	10.1002/fsn3.71021	Foodomics in Diabetes Management: A New Approach.	2025	Food science & nutrition
+42450488	10.3390/foods15132370	Integrated Foodomics Reveals Gut Microbiota-Metabolite-Gene Interactions Associated with the Immunoprotective Effects of Ganoderma lucidum Polysaccharide Peptide.	2026	Foods (Basel, Switzerland)
+41041135	10.3389/fnut.2025.1662767	The role of Food Science and Foodomics in the implementation of One-Health.	2025	Frontiers in nutrition
+41559079	10.1038/s41538-025-00680-9	A unified knowledge graph linking foodomics to chemical-disease networks and flavor profiles.	2026	NPJ science of food
+41596263	10.3390/ijms27020611	"Special Issue ""Modern Analytical Strategies for Foodomics: From Nutritional Value to Food Security""."	2026	International journal of molecular sciences
+41644564	10.1038/s41538-026-00731-9	Integrated foodomics and network pharmacology reveal functional food potential in tatsoi microgreens and baby greens.	2026	NPJ science of food
+		Foodomics: Links to cognition and AD markers of disease	2024	Alzheimer's & dementia : the journal of the Alzheimer's Association
+		Foodomics approaches: New insights in phenolic compounds analysis	2025	Food Research International.
+40709902	10.1039/d5fo00451a	Application of Foodomics within the field of colorectal cancer prevention, diagnosis and treatment.	2025	Food & function
+40263832	10.1016/j.foodres.2025.116168	Foodomics approaches: New insights in phenolic compounds analysis.	2025	Food research international (Ottawa, Ont.)
+41027346	10.1016/j.nutres.2025.09.003	Comparing apples to apples: Evaluating foodomics in precision nutrition research featuring the influence of polyphenols on the gut microbiome.	2025	Nutrition research (New York, N.Y.)
+		Next-generation foodomics: Integrated multi-omics approaches for structural and functional profiling of plant-based proteins and polyphenols	2025	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+41623972	10.1016/j.fochx.2026.103539	Metabolic and oxidative mechanisms underlying flavor differences in yak meat across seasonal grazing-housing regimes: Evidence from integrated foodomics.	2026	Food chemistry: X
+		Definition and strategy of intelligent foodomics for diagnosis and identification of hazards and pathogens in food-borne diseases	2025	Trends in Food Science & Technology.
+		Oilomics: An important branch of foodomics dealing with oil science and technology	2024	Food research international (Ottawa, Ont.)
+39470108	10.1002/elps.202400222	"Special issue on ""Foodomics and Advanced Food Analysis,"" Autumn 2024."	2025	Electrophoresis
+39483356	10.1016/j.fochx.2024.101872	Foodomics: A sustainable approach for the specific nutrition and diets for human health.	2024	Food chemistry: X
+40870801	10.3390/foods14162889	Revisiting Spectrophotometric Methods in the FoodOmics Era: The Influence of Phytochemicals in the Quantification of Soluble Sugars in Plant-Based Beverages, Drinks, and Extracts.	2025	Foods (Basel, Switzerland)
+39796305	10.3390/foods14010015	Foodomics as a Tool for Evaluating Food Authenticity and Safety from Field to Table: A Review.	2024	Foods (Basel, Switzerland)
+		Integrating mass defect filtering and targeted molecular networking for foodomics research: A case study of Magnolia officinalis cortex	2025	Food Research International.
+		Foodomics: A lever to avoid the Darwinian boomerang of malnutrition and compromised nutritional value in the rapidly emerging green food transition	2025	Trends in Food Science & Technology.
+40306811	10.1016/j.foodres.2025.116441	Integrating mass defect filtering and targeted molecular networking for foodomics research: A case study of Magnolia officinalis cortex.	2025	Food research international (Ottawa, Ont.)
+41752935	10.3390/life16020299	Foodomics of Rice Grains in Astrobiology: Spaceflight-Induced Modulation of Aroma, Texture, and Protein Digestibility in Thai Landrace Rice (466HM) Aboard the Shijian-19 (SJ-19) Low Earth Orbit Mission.	2026	Life (Basel, Switzerland)
+39186890	10.1016/j.foodchem.2024.140954	Comprehensive foodomics analysis reveals key lipids affect aroma generation in beef.	2024	Food chemistry
+40606403	10.1016/j.crfs.2025.101117	Foodomics insights into refining effects on noni seed oil: Chemical parameters, phytochemicals, lipid profile, volatile compounds, and anti-inflammatory activity.	2025	Current research in food science
+		Application of foodomics technologies in the study of peanut quality: A review	2024	Trends in Food Science & Technology.
+38772304	10.1016/j.foodchem.2024.139545	Untargeted foodomics for authenticating the organic farming of water spinach (Ipomoea aquatica).	2024	Food chemistry
+39176041	10.1016/j.fochx.2024.101699	A comprehensive foodomics analysis of rambutan seed oils: Focusing on the physicochemical parameters, lipid concomitants and lipid profiles.	2024	Food chemistry: X
+39142126	10.1016/j.talanta.2024.126641	A multilevel LC-HRMS and NMR correlation workflow towards foodomics advancement: Application in table olives.	2024	Talanta
+	10.21203/rs.3.rs-4940682/v1	Exploring the Effects of Delphinidin Treatment on Browning Processes in 3T3-L1 Preadipocyte Cells: A Foodomics Approach	2024	
+37803609	10.1016/j.foodres.2023.113301	Oilomics: An important branch of foodomics dealing with oil science and technology.	2023	Food research international (Ottawa, Ont.)
+		Foodomics: futuristic omic strategies to assess the impact of food nutrients on human health and gut microbiome	2024	International journal of food science & technology
+36200525	10.1002/elps.202270114	Foodomics: Surfing the (analytical) wave.	2022	Electrophoresis
+38428078	10.1016/j.foodchem.2024.138852	MS based foodomics: An edge tool integrated metabolomics and proteomics for food science.	2024	Food chemistry
+38653050	10.1016/j.foodchem.2024.139379	Foodomics uncovers functional and volatile metabolite dynamics in red raspberry chewable tablet optimized processing.	2024	Food chemistry
+38544783	10.1016/j.fochms.2024.100199	Foodomics-based metabolites profiling of the Greek yogurt incorporated with unripened papaya peel powder.	2024	Food chemistry. Molecular sciences
+		Preventing mislabeling of organic white button mushrooms (Agaricus bisporus) combining NMR-based foodomics, statistical, and machine learning approach	2024	Food Research International.
+37107501	10.3390/foods12081707	The Study of Yak Colostrum Nutritional Content Based on Foodomics.	2023	Foods (Basel, Switzerland)
+39643374	10.1016/j.foodres.2024.115366	Preventing mislabeling of organic white button mushrooms (Agaricus bisporus) combining NMR-based foodomics, statistical, and machine learning approach.	2024	Food research international (Ottawa, Ont.)
+35676875	10.1002/mrc.5274	Multiscale food structures and foodomics.	2022	Magnetic resonance in chemistry : MRC
+38385875	10.1093/bib/bbae046	Multiple and Optimal Screening Subset: a method selecting global characteristic congeners for robust foodomics analysis.	2024	Briefings in bioinformatics
+36942870	10.1097/mco.0000000000000906	NMR foodomics in the assessment of diet and effects beyond nutrients.	2023	Current opinion in clinical nutrition and metabolic care
+		Exploring oat lipid profile and changes in volatile profile of oats upon cooking into porridge using a foodomics approach	2024	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+		Advancement of foodomics techniques for honey botanical origins authentication: Past decade (2013-2023) and future perspectives	2024	Trends in Food Science & Technology.
+35563961	10.3390/foods11091238	Foodomics: Current and Future Perspectives in Food Analysis.	2022	Foods (Basel, Switzerland)
+34813295	10.1021/acs.analchem.1c04678	Foodomics: Analytical Opportunities and Challenges.	2022	Analytical chemistry
+	10.20944/preprints202308.1750.v1	Foodomics-based Approaches Shed Light on the Potential Protective Effects of Polyphenols in Inflammatory Bowel Disease	2023	
+37834065	10.3390/ijms241914619	Foodomics-Based Approaches Shed Light on the Potential Protective Effects of Polyphenols in Inflammatory Bowel Disease.	2023	International journal of molecular sciences
+37576063	10.1002/fsn3.3434	Metabolomics: A suitable foodomics approach to the geographical origin traceability of Ethiopian Arabica specialty coffees.	2023	Food science & nutrition
+36691616	10.1016/j.isci.2022.105917	A wide foodomics approach coupled with metagenomics elucidates the environmental signature of potatoes.	2023	iScience
+36382382	10.1002/mnfr.202200508	Foodomics Reveals Anti-Obesity Properties of Cannabinoids from Hemp Oil.	2023	Molecular nutrition & food research
+37603373	10.1002/elps.202300126	Capillary electromigration methods for food analysis and Foodomics: Advances and applications in the period March 2021 to March 2023.	2024	Electrophoresis
+35592635	10.3389/fnut.2022.874312	Foodomics: A Data-Driven Approach to Revolutionize Nutrition and Sustainable Diets.	2022	Frontiers in nutrition
+34906919	10.1016/j.jpba.2021.114527	NMR-based foodomics of common tubers and roots.	2022	Journal of pharmaceutical and biomedical analysis
+34628626	10.1007/978-3-030-77252-9_3	The Role of Chromatographic and Electromigration Techniques in Foodomics.	2021	Advances in experimental medicine and biology
+34980727	10.1248/cpb.c21-00765	A Review on the Foodomics Based on Liquid Chromatography Mass Spectrometry.	2022	Chemical & pharmaceutical bulletin
+32690172	10.1016/j.clnesp.2020.05.017	Foodomics and COVID-19.	2020	Clinical nutrition ESPEN
+37269692	10.1016/j.ultsonch.2023.106459	Foodomics revealed the effects of ultrasonic extraction on the composition and nutrition of cactus fruit (Opuntia ficus-indica) seed oil.	2023	Ultrasonics sonochemistry
+35053924	10.3390/foods11020191	Characterization of the Flavor Precursors and Flavor Fingerprints in Grazing Lambs by Foodomics.	2022	Foods (Basel, Switzerland)
+		Foodomics Analysis of a Mediterranean Diet Reveals Food-Specific Compounds That Are Detected in Human Plasma	2022	Current developments in nutrition
+		FoodOmics as a promising strategy to study the effects of sourdough on human health and nutrition, as well as product quality and safety; back to the future	2023	Trends in Food Science & Technology.
+	10.1101/2022.10.12.511727	A wide foodomics approach coupled with metagenomics elucidates the environmental signature of Protected Geographical Indication potatoes	2022	
+	10.1016/j.tifs.2020.11.028	Foodomics: A new approach in food quality and safety	2021	Trends in Food Science & Technology.
+		Emerging LC-MS/MS-based molecular networking strategy facilitates foodomics to assess the function, safety, and quality of foods: recent trends and future perspectives	2023	Trends in Food Science & Technology.
+34354102	10.1038/s41598-021-94464-2	Investigation of diets associated with dilated cardiomyopathy in dogs using foodomics analysis.	2021	Scientific reports
+34681440	10.3390/foods10102391	Determination of the Personal Nutritional Status of Elderly Populations Based on Basic Foodomics Elements.	2021	Foods (Basel, Switzerland)
+	10.1007/s00217-020-03634-5	Foodomics in bee product research: a systematic literature review	2021	European food research & technology.
+	10.1007/s00217-021-03781-3	Foodomics technology: promising analytical methods of functional activities of plant polyphenols	2021	European food research & technology.
+34276660	10.3389/fimmu.2021.671150	Understanding the Gastrointestinal Protective Effects of Polyphenols using Foodomics-Based Approaches.	2021	Frontiers in immunology
+34073686	10.3390/foods10061173	A Milk Foodomics Investigation into the Effect of <i>Pseudomonas fluorescens</i> Growth under Cold Chain Conditions.	2021	Foods (Basel, Switzerland)
+35174523	10.1002/mrc.5257	The NMR added value to the green foodomics perspective: Advances by machine learning to the holistic view on food and nutrition.	2022	Magnetic resonance in chemistry : MRC
+34441579	10.3390/foods10081803	Diving Deep into the Data: A Review of Deep Learning Approaches and Potential Applications in Foodomics.	2021	Foods (Basel, Switzerland)
+		Untargeted foodomics reveals molecular mechanism of magnetic field effect on Feng-flavor Baijiu ageing	2021	Food research international (Ottawa, Ont.)
+34577363	10.3390/s21186156	Full Workflows for the Analysis of Gas Chromatography-Ion Mobility Spectrometry in Foodomics: Application to the Analysis of Iberian Ham Aroma.	2021	Sensors (Basel, Switzerland)
+33052596	10.1002/elps.202070106	"Special issue on ""Foodomics and Advanced Food Analysis"", Autumn 2020."	2020	Electrophoresis
+33840324	10.1080/10408398.2021.1910482	Can be marine bioactive peptides (MBAs) lead the future of foodomics for human health?	2022	Critical reviews in food science and nutrition
+	10.1016/j.tifs.2020.10.045	Mass spectrometry-based lipidomics as a powerful platform in foodomics research	2020	Trends in Food Science & Technology.
+34600683	10.1016/j.foodres.2021.110681	Untargeted foodomics reveals molecular mechanism of magnetic field effect on Feng-flavor Baijiu ageing.	2021	Food research international (Ottawa, Ont.)
+34473359	10.1002/elps.202100201	Capillary electromigration methods for food analysis and Foodomics: Advances and applications in the period February 2019-February 2021.	2022	Electrophoresis
+		Foodomics in wheat flour reveals phenolic profile of different genotypes and technological qualities	2021	Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire
+32156385	10.1016/j.foodres.2019.108938	Foodomics evaluation of the anti-proliferative potential of Passiflora mollissima seeds.	2020	Food research international (Ottawa, Ont.)
+31917573	10.1021/acs.jafc.9b06819	Foodomics Revealed the Effects of Extract Methods on the Composition and Nutrition of Peanut Oil.	2020	Journal of agricultural and food chemistry
+31493799	10.1016/j.aca.2019.07.036	Two-dimensional liquid chromatography approaches in Foodomics - A review.	2019	Analytica chimica acta
+29966044	10.1002/elps.201870106	Advanced food analysis, foodome and foodomics.	2018	Electrophoresis
+29089845	10.17113/ftb.55.03.17.5044	Foodomics and Food Safety: Where We Are.	2017	Food technology and biotechnology
+35400103	10.3389/fvets.2022.837229	Goat Milk Foodomics. Dietary Supplementation of Sunflower Oil and Rapeseed Oil Modify Milk Amino Acid and Organic Acid Profiles in Dairy Goats.	2022	Frontiers in veterinary science
+34891091	10.1016/j.foodchem.2021.131764	Characterisation of key odorants causing honey aroma in Feng-flavour Baijiu during the 17-year ageing process by multivariate analysis combined with foodomics.	2022	Food chemistry
+32950142	10.1016/j.fm.2020.103606	FoodOmics as a new frontier to reveal microbial community and metabolic processes occurring on table olives fermentation.	2020	Food microbiology
+35400399	10.1016/j.foodres.2022.111107	Foodomics for agroecology: Differentiation of volatile profile in mint (Mentha × gracilis Sole) from permaculture, organic and conventional agricultural systems using HS-SPME/GC-MS.	2022	Food research international (Ottawa, Ont.)
+32469210	10.1021/acs.jafc.0c02222	Discrimination of Milk from Different Animal Species by a Foodomics Approach Based on High-Resolution Mass Spectrometry.	2020	Journal of agricultural and food chemistry
+	10.1016/j.foodres.2016.09.033	HR-MAS and NMR towards Foodomics	2016	Food research international (Ottawa, Ont.)
+29271263	10.1080/14789450.2018.1421072	Foodomics for human health: current status and perspectives.	2018	Expert review of proteomics
+28868614	10.1111/nyas.13425	Resveratrol in the foodomics era: 1:25,000.	2017	Annals of the New York Academy of Sciences
+32800143	10.1016/j.aca.2020.06.016	Untargeted foodomics strategy using high-resolution mass spectrometry reveals potential indicators for fish freshness.	2020	Analytica chimica acta
+33787240	10.1021/acs.jafc.1c01009	Discovery of Spoilage Markers for Chicken Eggs Using Liquid Chromatography-High Resolution Mass Spectrometry-Based Untargeted and Targeted Foodomics.	2021	Journal of agricultural and food chemistry
+34091169	10.1016/j.foodchem.2021.130194	New vacuum cooking techniques with extra-virgin olive oil show a better phytochemical profile than traditional cooking methods: A foodomics study.	2021	Food chemistry
+32035316	10.1016/j.foodchem.2020.126308	Foodomics analysis of natural aging and gamma irradiation maturation in Chinese distilled Baijiu by UPLC-Orbitrap-MS/MS.	2020	Food chemistry
+27645749	10.1007/978-1-4939-6403-1_22	Capillary Electrophoresis in Food and Foodomics.	2016	Methods in molecular biology (Clifton, N.J.)
+30599953	10.1016/j.foodres.2018.11.021	Monitoring molecular composition and digestibility of ripened bresaola through a combined foodomics approach.	2019	Food research international (Ottawa, Ont.)
+26799681	10.1002/elps.201500494	Foodomics imaging by mass spectrometry and magnetic resonance.	2016	Electrophoresis
+41277987	10.1016/j.mex.2025.103691	Cleaning and using FooDB: a method for extracting compound information and applying FooDB in dietary cohort studies.	2025	MethodsX
+		Coupling food compounds data from FooDB and Phenol‐Explorer to the Dutch food coding system NEVO: towards a novel approach to studying the role of food in health and disease	2023	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+35757242	10.3389/fnut.2022.880770	Assessing Adherence to Healthy Dietary Habits Through the Urinary Food Metabolome: Results From a European Two-Center Study.	2022	Frontiers in nutrition
+24760973	10.3945/ajcn.113.076133	The food metabolome: a window over dietary exposure.	2014	The American journal of clinical nutrition
+39388982	10.1016/j.eplepsyres.2024.107455	Epidemiology and real-world management of childhood epilepsy in Japan: A descriptive study using a health claim database.	2024	Epilepsy research
+35744040	10.3390/medicina58060777	Risk of Spine Surgery in Patients with Rheumatoid Arthritis: A Secondary Cohort Analysis of a Nationwide, Population-Based Health Claim Database.	2022	Medicina (Kaunas, Lithuania)
+33689942	10.1016/j.ijporl.2021.110663	Risk of dental malocclusion in children with upper respiratory tract disorders: A case-control study of a nationwide, population-based health claim database.	2021	International journal of pediatric otorhinolaryngology
+29601366	10.1097/ico.0000000000001595	Risk of Anterior Segment Complications Associated With the Live Herpes Zoster Vaccine: Evidence From a Health-Claim Database.	2018	Cornea
+40761501	10.29219/fnr.v69.10986	Association between low-carbohydrate diet and chronic kidney disease in population with gestational diabetes mellitus history: based on the National Health and Nutrition Examination Survey database.	2025	Food & nutrition research
+	10.21203/rs.3.rs-4327299/v1	Analysis of Global Disease Burden and Global Health Inequality Trends Related to Cardiovascular Diseases Associated with Low-Fiber Diet: Based on the 1990-2019 GBD Database	2024	
+32249111	10.1016/j.clnu.2020.03.014	The impact of protein diet on bone density in people with/without chronic kidney disease: An analysis of the National Health and Nutrition Examination Survey database.	2020	Clinical nutrition (Edinburgh, Scotland)
+8149770	10.1016/0197-2456(94)90027-2	Features of the nutrient database and analysis system for the Modification of Diet in Renal Disease Study.	1994	Controlled clinical trials
+38428081	10.1016/j.foodchem.2024.138683	Intelligent chemical profiling of 73 edible flowers by liquid chromatography-high resolution mass spectrometry combined with HRMS database and their authentication based on large-scale fingerprints.	2024	Food chemistry
+34681544	10.3390/foods10102496	In Silico Screening of a Bile Acid Micelle Disruption Peptide for Oral Consumptions from Edible Peptide Database.	2021	Foods (Basel, Switzerland)
+29478551	10.1016/j.foodchem.2018.01.125	Establishment of a spectral database for classification of edible oils using matrix-assisted laser desorption/ionization mass spectrometry.	2018	Food chemistry
+22715305	10.6026/97320630008489	MEIMAN: Database exploring Medicinal and Edible insects of Manipur.	2012	Bioinformation
+39033693	10.1016/j.nutres.2024.06.003	The relative validity of nutrition assessment methods for estimating infant carotenoid intake differs by assessment tool, nutrient database, and milk carotenoid adjustment method.	2024	Nutrition research (New York, N.Y.)
+33919309	10.3390/foods10050912	European Database of Carotenoid Levels in Foods. Factors Affecting Carotenoid Content.	2021	Foods (Basel, Switzerland)
+33957770	10.1024/0300-9831/a000707	Japanese carotenoid database with α- and β-carotene, β-cryptoxanthin, lutein, zeaxanthin, lycopene, and fucoxanthin and intake in adult women.	2023	International journal for vitamin and nutrition research. Internationale Zeitschrift fur Vitamin- und Ernahrungsforschung. Journal international de vitaminologie et de nutrition
+29614229	10.1021/acs.jafc.7b06148	Comprehensive Database of Carotenoid Contents in Ibero-American Foods. A Valuable Tool in the Context of Functional Foods and the Establishment of Recommended Intakes of Bioactives.	2018	Journal of agricultural and food chemistry
+	10.1016/j.jfca.2012.10.005	Carotenoid database of commonly eaten Swiss vegetables and their estimated contribution to carotenoid intake	2013	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.1016/j.jfca.2008.04.001	Updated Brazilian database on food carotenoids: Factors affecting carotenoid composition	2008	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.1006/jfca.2000.0909	Development of an Austrian carotenoid database	2000	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+11348565	10.1079/bjn2000284	A European carotenoid database to assess carotenoid intakes and its use in a five-country comparative study.	2001	The British journal of nutrition
+	10.1006/jfca.1999.0827	Carotenoid content of U.S. foods: an update of the database	1999	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+8379507	10.1093/ajcn/58.4.519	The correlation between two dietary assessments of carotenoid intake and plasma carotenoid concentrations: application of a carotenoid food-composition database.	1993	The American journal of clinical nutrition
+9568782		Associations of plasma carotenoid concentrations and dietary intake of specific carotenoids in samples of two prospective cohort studies using a new carotenoid database.	1998	Cancer epidemiology, biomarkers & prevention : a publication of the American Association for Cancer Research, cosponsored by the American Society of Preventive Oncology
+8440830	10.1016/0002-8223(93)91559-9	The development and application of a carotenoid database for fruits, vegetables, and selected multicomponent foods.	1993	Journal of the American Dietetic Association
+8030600	10.1093/ajcn/60.2.223	Relationship between dietary intake and plasma concentrations of carotenoids in premenopausal women: application of the USDA-NCI carotenoid food-composition database.	1994	The American journal of clinical nutrition
+		Relationship between dietary intake and plasma concentrations of carotenoids in premenopausal women: application of the USDA-NCI carotenoid food-composition database	1994	American journal of clinical nutrition AJN
+34458665	10.1093/cdn/nzab102	Current Knowledge and Challenges on the Development of a Dietary Glucosinolate Database in the United States.	2021	Current developments in nutrition
+	10.1016/j.jfca.2017.07.014	Challenges of developing a valid dietary glucosinolate database	2017	Subtropical Plant Science
+42347690	10.1177/00912174261465150	Dietary Fiber Intake and Depression in Heart Failure Patients: A Cross-Sectional Study From NHANES Database.	2026	International journal of psychiatry in medicine
+39501545	10.1002/brb3.70123	Association Between Dietary Fiber Intake and Sleep Disorders: Based on the NHANES Database.	2024	Brain and behavior
+40667433	10.3389/fnut.2025.1624173	Inverse association between dietary fiber intake and gallstone disease in U.S. adults: a cross-sectional study from the NHANES database.	2025	Frontiers in nutrition
+40276135	10.3389/fcvm.2024.1406511	Association between dietary fiber intake and all-cause and CVD-caused mortality among heart failure survivors: a cohort study from the NHANES database.	2024	Frontiers in cardiovascular medicine
+38167155	10.1186/s12937-023-00894-1	Association of early dietary fiber intake and mortality in septic patients with mechanical ventilation based on MIMIC IV 2.1 database: a cohort study.	2024	Nutrition journal
+35756250	10.3389/fpsyg.2022.818471	Dietary Fiber and WHO Food Categories Extension for the Food-Pics_Extended Database.	2022	Frontiers in psychology
+38442136	10.15326/jcopdf.2023.0457	Association Between Dietary Fiber Intake and Prevalence of Chronic Obstructive Pulmonary Disease in a Middle-Aged and Elderly Population: a Study Based on the National Health and Nutrition Examination Survey Database.	2024	Chronic obstructive pulmonary diseases (Miami, Fla.)
+37892509	10.3390/nu15204434	Adequate Intake of Dietary Fiber May Relieve the Detrimental Impact of Blood Lead on Dyslipidemia among US Adults: A Study of Data from the National Health and Nutrition Examination Survey Database.	2023	Nutrients
+	10.1016/j.jfca.2007.07.008	Analytical dietary fiber database for the National Health and Nutrition Survey in Korea	2008	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+9336561	10.1016/s0002-8223(97)00275-7	Database and quick methods of assessing typical dietary fiber intakes using data for 228 commonly consumed foods.	1997	Journal of the American Dietetic Association
+31123286	10.1038/s41598-019-44227-x	AICD: an integrated anti-inflammatory compounds database for drug discovery.	2019	Scientific reports
+10399353	10.1002/(sici)1521-3803(19990601)43:3<190::aid-food190>3.0.co;2-a	Database of biologically active peptide sequences.	1999	Die Nahrung
+36399452	10.1093/nar/gkac1008	SuperNatural 3.0-a database of natural products and natural product-based derivatives.	2023	Nucleic acids research
+37208372	10.1038/s41597-023-02207-x	67 million natural product-like compound database generated via molecular language processing.	2023	Scientific data
+34373503	10.1038/s41598-021-95461-1	Machine learning screening of bile acid-binding peptides in a peptide database derived from food proteins.	2021	Scientific reports
+34012066	10.1038/s41598-021-90164-z	Prediction of population behavior of Listeria monocytogenes in food using machine learning and a microbial growth and survival database.	2021	Scientific reports
+	10.1016/j.jfca.2021.103857	Application of machine learning for estimating label nutrients using USDA Global Branded Food Products Database, (BFPD)	2021	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+	10.21203/rs.3.rs-209326/v1	Machine Learning Screening of Bile Acid-Binding Peptides in APeptide Database Derived From Food Proteins	2021	
+31847188	10.3390/nu11123045	Nutrient Estimation from 24-Hour Food Recalls Using Machine Learning and Database Mapping: A Case Study with Lactose.	2019	Nutrients
+21437033	10.1007/s12263-010-0190-x	Answering biological questions: querying a systems biology database for nutrigenomics.	2011	Genes & nutrition
+16197571	10.1079/bjn20051536	A nutrigenomics database--integrated repository for publications and associated microarray data in nutrigenomics research.	2005	The British journal of nutrition
+32961649	10.3390/molecules22091571	Chemoinformatic Database Building and in Silico Hit-Identification of Potential Multi-Targeting Bioactive Compounds Extracted from Mushroom Species.	2017	Molecules (Basel, Switzerland)
+36235188	10.3390/molecules27196651	The Development and Application of a HPTLC-Derived Database for the Identification of Phenolics in Honey.	2022	Molecules (Basel, Switzerland)
+26724099	10.1016/j.chroma.2015.11.075	Hybrid quadrupole-orbitrap mass spectrometry analysis with accurate-mass database and parallel reaction monitoring for high-throughput screening and quantification of multi-xenobiotics in honey.	2016	Journal of chromatography. A
+14963821		New genomic resources for the honey bee(Apis mellifera L.): development of a deep-coverage BAC library and a preliminary STC database.	2002	Genetics and molecular research : GMR
+42357690	10.3390/v18060679	VIP-DB: A Comprehensive Database of Virus-Insect-Plant Relationships.	2026	Viruses
+38200056	10.1038/s41597-023-02731-w	A bite force database of 654 insect species.	2024	Scientific data
+	10.1101/2022.01.21.477193	A bite force database of 654 insect species	2022	
+33797755	10.1002/ecy.3354	InsectChange: a global database of temporal changes in insect and arachnid assemblages.	2021	Ecology
+41417931	10.1177/02601060251408541	Accuracy of polyphenol content information in berries: A comparative analysis of ChatGPT and Phenol-Explorer.	2025	Nutrition and health
+33744235	10.1016/j.jand.2021.02.010	Considerations for Use of the Phenol-Explorer Database to Estimate Dietary (Poly)phenol Intake.	2021	Journal of the Academy of Nutrition and Dietetics
+35445059	10.3389/fnut.2022.873774	Comparison of Flavonoid Intake Assessment Methods Using USDA and Phenol Explorer Databases: Subcohort Diet, Cancer and Health-Next Generations-MAX Study.	2022	Frontiers in nutrition
+	10.1016/j.jfca.2019.01.015	Estimation of dietary flavonoid intake of the Brazilian population: A comparison between the USDA and Phenol-Explorer databases	2019	Journal of food composition and analysis : an official publication of the United Nations University, International Network of Food Data Systems
+25338821	10.1002/mnfr.201400494	Effects of food processing on polyphenol contents: a systematic analysis using Phenol-Explorer data.	2015	Molecular nutrition & food research
+21045839	10.1038/ejcn.2010.221	Identification of the 100 richest dietary sources of polyphenols: an application of the Phenol-Explorer database.	2010	European journal of clinical nutrition
+20302342	10.1021/jf100128b	Systematic analysis of the content of 502 polyphenols in 452 foods and beverages: an application of the phenol-explorer database.	2010	Journal of agricultural and food chemistry
+31125995	10.1111/jam.14333	Virtual screening for quorum-sensing inhibitors of Pseudomonas fluorescens P07 from a food-derived compound database.	2019	Journal of applied microbiology
+28281694	10.1038/srep44201	Identification of the Beer Component Hordenine as Food-Derived Dopamine D2 Receptor Agonist by Virtual Screening a 3D Compound Database.	2017	Scientific reports
+40869081	10.3390/ijms26167762	Eggplant (&lt;i&gt;Solanum&lt;/i&gt; spp.) Fruits Dietary Polyphenols Upregulate the Expression of Glucose Transporter Protein in Palmitate-Induced Diabetic Cell Line C2C12.	2025	International journal of molecular sciences
+37098781	10.1080/07391102.2023.2203258	Discovery of novel inhibitors for &lt;i&gt;Pseudomonas aeruginosa&lt;/i&gt; lipase enzyme from &lt;i&gt;in silico&lt;/i&gt; and &lt;i&gt;in vitro&lt;/i&gt; studies.	2024	Journal of biomolecular structure & dynamics
+36959600	10.1186/s12906-023-03915-y	Centipeda minima active components and mechanisms in lung cancer.	2023	BMC complementary medicine and therapies
+	10.26434/chemrxiv.7277354.v2	Drug Analogs from Fragment Based Long Short-Term Memory Generative Neural Networks	2019	
+30908913	10.1021/acs.jcim.8b00902	Drug Analogs from Fragment-Based Long Short-Term Memory Generative Neural Networks.	2019	Journal of chemical information and modeling
+31976001	10.1155/2019/7870424	Network Pharmacology-Based Investigation into the Mechanisms of Quyushengxin Formula for the Treatment of Ulcerative Colitis.	2019	Evidence-based complementary and alternative medicine : eCAM
+25431035	10.1002/pca.2538	Simultaneous UHPLC/DAD/(+/-)HESI-MS/MS analysis of phenolic acids and nepetalactones in methanol extracts of Nepeta species: a possible application in chemotaxonomic studies.	2015	Phytochemical analysis : PCA
+16604520	10.1002/jms.1032	Comparison of CID spectra of singly charged polypeptide antibiotic precursor ions obtained by positive-ion vacuum MALDI IT/RTOF and TOF/RTOF, AP-MALDI-IT and ESI-IT mass spectrometry.	2006	Journal of mass spectrometry : JMS
+42259150	10.1016/j.jmgm.2026.109476	Milk-derived bioactive peptides as prospective ERK2 inhibitors: A computational screening strategy toward anticancer therapeutics.	2026	Journal of molecular graphics & modelling
+41218320	10.1016/j.foodchem.2025.147027	Rational screening of anti-E. coli peptides via GAT-MD integration leveraging foodborne antimicrobial sequence features.	2025	Food chemistry
+37504497	10.1080/10408398.2023.2240396	Bioactive milk peptides: an updated comprehensive overview and database.	2024	Critical reviews in food science and nutrition
+37836453	10.3390/nu15194169	Fingerprinting of Proteases, Protease Inhibitors and Indigenous Peptides in Human Milk.	2023	Nutrients
+34482238	10.1016/j.foodchem.2021.130834	A complete workflow for discovering small bioactive peptides in foods by LC-MS/MS: A case study on almonds.	2022	Food chemistry
+34443691	10.3390/molecules26165100	Donkey Milk Fermentation by <i>Lactococcus lactis</i> subsp. <i>cremoris</i> and <i>Lactobacillus rhamnosus</i> Affects the Antiviral and Antibacterial Milk Properties.	2021	Molecules (Basel, Switzerland)
+32180951	10.1002/fsn3.1423	Novel dipeptidyl peptidase-IV and angiotensin-I-converting enzyme inhibitory peptides released from quinoa protein by in silico proteolysis.	2020	Food science & nutrition
+34601601	10.1093/jn/nxab350	Peptides Derived from In Vitro and In Vivo Digestion of Human Milk Are Immunomodulatory in THP-1 Human Macrophages.	2022	The Journal of nutrition
+30845637	10.3390/foods8030091	Effect of Casein Hydrolysates on Intestinal Cell Migration and Their Peptide Profiles by LC-ESI/MS/MS.	2019	Foods (Basel, Switzerland)
+31304276	10.1038/s41538-019-0037-9	Peptidomic and glycomic profiling of commercial dairy products: identification, quantification and potential bioactivities.	2019	NPJ science of food
+30496293	10.1371/journal.pone.0208204	Release of functional peptides from mother's milk and fortifier proteins in the premature infant stomach.	2018	PloS one
+15177914	10.1016/j.regpep.2004.03.002	BioPD: a web-based information center for bioactive peptides.	2004	Regulatory peptides
+40834920	10.1016/j.jconrel.2025.114135	Strategies of tea polyphenol-mediated delivery systems based on Mannich reaction for precision nutrition.	2025	Journal of controlled release : official journal of the Controlled Release Society
+42703751	10.1039/d6fo03815h	Food bioactives and extracellular vesicles: a narrative review.	2026	Food & function
+40285448	10.1111/1541-4337.70183	Protein-Pectin Delivery Carriers for Food Bioactive Ingredients: Preparation, Release Mechanism, and Application.	2025	Comprehensive reviews in food science and food safety
+		Application of QSRR models for predicting the retention times of plant food bioactive compounds	2025	Journal of Chromatography A
+		Strategies of tea polyphenol-mediated delivery systems based on Mannich reaction for precision nutrition	2025	Journal of Controlled Release
+40651059	10.1016/j.chroma.2025.466194	Application of QSRR models for predicting the retention times of plant food bioactive compounds.	2025	Journal of chromatography. A
+42436039	10.1016/bs.afnr.2026.03.009	Fermentation of plant-based foods: Microbial consortia and their impacts on composition, sensory quality, and health benefits of food products.	2026	Advances in food and nutrition research
+39757837	10.1080/10408398.2024.2448768	Exploring the health benefits of food bioactive compounds from a perspective of NLRP3 inflammasome activation: an insight review.	2025	Critical reviews in food science and nutrition
+		Potato protein-carboxymethyl chitosan bigels: a novel system for dual delivery of lipophilic and hydrophilic compounds	2026	Food Hydrocolloids.
+42382700	10.1002/exp.20250098	Silencing SGO2 by Oxamic Acid Dissociates Glycolysis and BRCA1-Mediated DNA Repair to Improve the Chemosensitivity of Lung Adenocarcinoma.	2026	Exploration (Beijing, China)
+41533751	10.1093/nutrit/nuaf292	Effects of Food Bioactive Compounds on Oxidative Stress and the Antioxidant Defense System in Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials.	2026	Nutrition reviews
+41956689	10.1016/j.foodres.2026.119036	Co-assembled quercetin-proanthocyanidin nanoparticles for improved stability and flavor properties.	2026	Food research international (Ottawa, Ont.)
+	10.64898/2026.05.05.723100	Cross-Dataset Transcriptomic Analysis Identifies Oxidative Stress–Inflammation Gene Networks Modulated by Nutrigenomic Interventions in Parkinson’s Disease	2026	
+42020445	10.1038/s41538-026-00857-w	Effects of different carbohydrates as drying aids on the properties of fish oil powders.	2026	NPJ science of food
+39268750	10.1039/d4fo02572e	Zein and gum arabic nanoparticles: potential enhancers of immunomodulatory functional activity of selenium-containing peptides.	2024	Food & function
+39796391	10.3390/foods14010102	Naringenin, a Food Bioactive Compound, Reduces Oncostatin M Through Blockade of PI3K/Akt/NF-κB Signal Pathway in Neutrophil-like Differentiated HL-60 Cells.	2025	Foods (Basel, Switzerland)
+40957113	10.1016/j.foodchem.2025.146327	CHAPS-involved chitooligosaccharide glycosylation of ferritin cage for encapsulation of bioactive molecule by a mild process.	2025	Food chemistry
+		Cyclodextrin-based metal-organic frameworks as microreactors: Purification and stabilization of food bioactive compounds in Confined Spaces	2024	Trends in Food Science & Technology.
+41882160	10.1007/s00784-026-06828-5	The potential of bioactive compounds in functional foods for caries disease prevention an updated scoping review of clinical studies.	2026	Clinical oral investigations
+40213333	10.1016/j.fochx.2025.102401	Tailored anthocyanin delivery through modulating -COOH groups in pH-responsive peptide gels.	2025	Food chemistry: X
+40282754	10.3390/foods14081352	A Review of Food Bioactives That Can Modulate miRNA Profiles for Management of Colorectal Cancer.	2025	Foods (Basel, Switzerland)
+		Milk fat globules—A natural carrier for exogenous lipophilic bioactives	2025	Food Research International.
+	10.20944/preprints202410.0208.v1	The Efficacy of Food Bioactive Compounds in The Treatment of Non-Alcoholic Fatty Liver Disease: A Systematic Review and Meta-Analysis	2024	
+40834596	10.1016/j.psj.2025.105699	Research note: Phosphoproteomic analysis of macrophage immunity stimulated by egg white glycopeptide.	2025	Poultry science
+		Salvianolic acid B influences the ferritin function in iron(II)/iron(III) transformation and iron chelation	2025	Journal of the science of food and agriculture.
+40790633	10.1016/j.foodres.2025.116891	Milk fat globules-A natural carrier for exogenous lipophilic bioactives.	2025	Food research international (Ottawa, Ont.)
+		Hyaluronic acid-based nanodelivery systems for food bioactive compounds	2023	Trends in Food Science & Technology.
+		Advanced targeted curcumin delivery using biodegradable hierarchical microspheres with calcium pectinate matrix and hyaluronic acid moieties for enhancing colitis amelioration	2025	Carbohydrate Polymers.
+		Promotion of White Fat Browning by Food-Derived Bioactive Compounds and Adipose Tissue-Specific Targeting Strategies	2025	Trends in Food Science & Technology.
+41141268	10.3389/fnut.2025.1650347	Plant-based bioactives and oxidative stress in reproduction: anti-inflammatory and metabolic protection mechanisms.	2025	Frontiers in nutrition
+38845255	10.1016/j.ijbiomac.2024.132623	Shellac-based delivery systems for food bioactive compounds.	2024	International journal of biological macromolecules
+39612834	10.1016/j.foodchem.2024.142161	Black rice bioactive with multifunctional health promotional activities: A special reference to wound healing activity with polyhydroxybutyrate composite.	2025	Food chemistry
+39863742	10.1007/s12035-025-04705-y	Versatility of Caenorhabditis elegans as a Model Organism for Evaluating Foodborne Neurotoxins and Food Bioactive Compounds in Nutritional Neuroscience.	2025	Molecular neurobiology
+40114707	10.1016/j.omtn.2024.102439	Therapeutic potential and microRNA regulating properties of phytochemicals in Alzheimer's disease.	2025	Molecular therapy. Nucleic acids
+39725641	10.1002/jsfa.14106	Salvianolic acid B influences the ferritin function in iron(II)/iron(III) transformation and iron chelation.	2025	Journal of the science of food and agriculture
+39914962	10.1016/j.carbpol.2025.123273	Advanced targeted curcumin delivery using biodegradable hierarchical microspheres with calcium pectinate matrix and hyaluronic acid moieties for enhancing colitis amelioration.	2025	Carbohydrate polymers
+36537225	10.1039/d2fo02520e	Updating the <i>status quo</i> on the extraction of bioactive compounds in agro-products using a two-pot multivariate design. A comprehensive review.	2023	Food & function
+40212376	10.7717/peerj.19100	&lt;i&gt;In silico&lt;/i&gt; detection of dysregulated genes and molecular pathways in Alzheimer's disease as basis for food restoring approach.	2025	PeerJ
+40235530	10.3389/fphar.2025.1563561	Gallic acid mitigates high-fat and high-carbohydrate diet-induced steatohepatitis by modulating the IRF6/PPARγ signaling pathway.	2025	Frontiers in pharmacology
+34946759	10.3390/molecules26247678	Advances in Research on Food Bioactive Molecules and Health.	2021	Molecules (Basel, Switzerland)
+		Research Note: Phosphoproteomic analysis of macrophage immunity stimulated by egg white glycopeptide	2025	Poultry Science
+38460630	10.1016/j.ijbiomac.2024.130704	Vitexin-rhamnoside encapsulated with zein-pectin nanoparticles relieved high-fat diet induced lipid metabolism disorders in mice by altering the gut microbiota.	2024	International journal of biological macromolecules
+		Preparation, identification, and applications of protein hydrolysates from blue foods by-products	2024	Trends in Food Science & Technology.
+33475060	10.2174/1567201818999210120203904	A Review on Exploring Better Safety Prospects in Managing Cancer using Liposomal Combinations of Food Bioactive Compounds and Anticancer Drugs: Combisomes.	2021	Current drug delivery
+36369694	10.1080/10408398.2022.2131729	Plant based food bioactives: A boon or bane for neurological disorders.	2024	Critical reviews in food science and nutrition
+	10.1016/j.tifs.2021.05.036	Co-crystallization in sucrose: A promising method for encapsulation of food bioactive components	2022	Trends in Food Science & Technology.
+33569994	10.1080/10408398.2021.1883545	Proteins from leguminous plants: from structure, property to the function in encapsulation/binding and delivery of bioactive compounds.	2022	Critical reviews in food science and nutrition
+40647269	10.3390/nu17132164	Twelve-Week Curcumin Supplementation Improves Glucose Homeostasis and Gut Health in Prediabetic Older Adults: A Pilot, Double-Blind, Placebo-Controlled Trial.	2025	Nutrients
+39197710	10.1016/j.arr.2024.102466	Deciphering the microbial map and its implications in the therapeutics of neurodegenerative disorder.	2024	Ageing research reviews
+35203539	10.3390/biomedicines10020330	Gel-Forming of Self-Assembling Peptides Functionalized with Food Bioactive Motifs Modulate DPP-IV and ACE Inhibitory Activity in Human Intestinal Caco-2 Cells.	2022	Biomedicines
+37851533	10.1021/acs.jafc.3c04412	Human Milk Oligosaccharides: A Critical Review on Structure, Preparation, Their Potential as a Food Bioactive Component, and Future Perspectives.	2023	Journal of agricultural and food chemistry
+38305460	10.1039/d3fo05319a	Orally administered dual-targeted astaxanthin nanoparticles as novel dietary supplements for alleviating hepatocyte oxidative stress.	2024	Food & function
+40221194	10.1016/j.aca.2025.343947	Multiscale workflow for the profiling and identification of urinary food bioactives metabolites Part I: Optimizing urine extraction.	2025	Analytica chimica acta
+34668321	10.1111/1541-4337.12851	Advances in smart delivery of food bioactive compounds using stimuli-responsive carriers: Responsive mechanism, contemporary challenges, and prospects.	2021	Comprehensive reviews in food science and food safety
+39499862	10.1530/rep-24-0186	IMPACT OF REAL-LIFE ENVIRONMENTAL EXPOSURES ON REPRODUCTION: Phthalate exposure and reproductive effects in rodents: a model for approaches on the protective role of natural products.	2025	Reproduction (Cambridge, England)
+35200516	10.3390/gels8020135	Maillard-Type Protein-Polysaccharide Conjugates and Electrostatic Protein-Polysaccharide Complexes as Delivery Vehicles for Food Bioactive Ingredients: Formation, Types, and Applications.	2022	Gels (Basel, Switzerland)
+		Advances in machine learning screening of food bioactive compounds	2024	Trends in Food Science & Technology.
+		Non-food bioactive forest product liriodenine: Sources, chemistry, and bioactivities	2022	Industrial Crops & Products.
+		Current trends and perspectives on bioaccessibility and bioavailability of food bioactive peptides: in vitro and ex vivo studies	2022	Journal of the science of food and agriculture.
+37238767	10.3390/foods12101949	Current Technologies and Uses for Fruit and Vegetable Wastes in a Sustainable System: A Review.	2023	Foods (Basel, Switzerland)
+38100610	10.1021/acs.jafc.3c07938	Metabolism of Two Mogroside Isomers, Mogroside III and Mogroside IIIE, in Normal and Drug-Metabolizing Enzyme-Induced Rats.	2023	Journal of agricultural and food chemistry
+		Vitamin C and β-carotene co-loaded in marine and egg nanoliposomes	2023	Journal of Food Engineering.
+35716022	10.1002/jsfa.12077	Current trends and perspectives on bioaccessibility and bioavailability of food bioactive peptides: in vitro and ex vivo studies.	2022	Journal of the science of food and agriculture
+	10.20944/preprints202109.0475.v1	Antiproliferative Activity of Stokesia laevis Ethanolic Extract in Combination with Several Food-Related Bioactive Compounds; In Vitro (CaCO2) And in Silico Docking (TNKS1) Studies	2021	
+		Construction of dual-compartmental micro-droplet via shrimp ferritin nanocages stabilized Pickering emulsions for co-encapsulation of hydrophobic/hydrophilic bioactive compounds	2022	Food Hydrocolloids.
+34596328	10.1111/1541-4337.12840	Alginate-based delivery systems for food bioactive ingredients: An overview of recent advances and future trends.	2021	Comprehensive reviews in food science and food safety
+37128923	10.1161/atvbaha.122.318332	Molecular Interaction Networks and Cardiovascular Disease Risk: The Role of Food Bioactive Small Molecules.	2023	Arteriosclerosis, thrombosis, and vascular biology
+33872868	10.1016/j.foodchem.2021.129757	Data sharing in PredRet for accurate prediction of retention time: Application to plant food bioactive compounds.	2021	Food chemistry
+		Natural pH and temperature-sensitive hydrogel-emulsion carriers for Co-delivery of hydrophobic and hydrophilic bioactive ingredients in the gastrointestinal tract	2023	Food Hydrocolloids.
+36606470	10.1080/10408398.2022.2163223	Membrane distillation assisting food production processes of thermally sensitive food liquid items: a review.	2024	Critical reviews in food science and nutrition
+37455133	10.1631/jzus.b2310001	Special issue: molecular nutrition and chronic diseases.	2023	Journal of Zhejiang University. Science. B
+37508348	10.3390/biology12070917	Bioactive Peptides and Protein Hydrolysates as Lipoxygenase Inhibitors.	2023	Biology
+		Recent advances in the preparation, characterization, and food application of starch-based hydrogels	2022	Carbohydrate Polymers.
+	10.1016/j.tifs.2019.08.002	Metabolomics as a tool to study the mechanism of action of bioactive protein hydrolysates and peptides: A review of current literature	2019	Trends in Food Science & Technology.
+37686226	10.3390/ijms241713420	Application of Molecular Dynamics Simulations to Determine Interactions between Canary Seed (<i>Phalaris canariensis</i> L.) Bioactive Peptides and Skin-Aging Enzymes.	2023	International journal of molecular sciences
+36278757	10.3390/jox12040020	Antiviral and Anti-Inflammatory Plant-Derived Bioactive Compounds and Their Potential Use in the Treatment of COVID-19-Related Pathologies.	2022	Journal of xenobiotics
+	10.20944/preprints202306.0441.v1	Bioactive Peptides and Protein Hydrolysates as Lipoxygenase Inhibitors	2023	
+36610226	10.1016/j.foodchem.2022.135326	How cyclodextrin encapsulation improves molecular stability of apple polyphenols phloretin, phlorizin, and ferulic acid: Atomistic insights through structural chemistry.	2023	Food chemistry
+37000562	10.1039/d2fo04116b	Engineering probiotics-derived membrane vesicles for encapsulating fucoxanthin: evaluation of stability, bioavailability, and biosafety.	2023	Food & function
+33003506	10.3390/molecules25194479	Current Evidence on the Bioavailability of Food Bioactive Peptides.	2020	Molecules (Basel, Switzerland)
+		Formation of ferritin-agaro oligosaccharide-epigallocatechin gallate nanoparticle induced by CHAPS and partitioned by the ferritin shell with enhanced delivery efficiency	2023	Food Hydrocolloids.
+36360151	10.3390/foods11213536	Fabrication and Characterization of Eco-Friendly Polyelectrolyte Bilayer Films Based on Chitosan and Different Types of Edible Citrus Pectin.	2022	Foods (Basel, Switzerland)
+35698350	10.1016/j.carbpol.2022.119624	Recent advances in the preparation, characterization, and food application of starch-based hydrogels.	2022	Carbohydrate polymers
+35963111	10.1016/j.foodchem.2022.133680	The construction of self-protective ferritin nanocage to cross dynamic gastrointestinal barriers with improved delivery efficiency.	2022	Food chemistry
+38257041	10.3390/polym16020242	<i>Aloe vera</i>/Chitosan-Based Edible Film with Enhanced Antioxidant, Antimicrobial, Thermal, and Barrier Properties for Sustainable Food Preservation.	2024	Polymers
+35793510	10.1021/acs.jafc.2c02326	Paradigm Shift in Phytochemicals Research: Evolution from Antioxidant Capacity to Anti-Inflammatory Effect and to Roles in Gut Health and Metabolic Syndrome.	2022	Journal of agricultural and food chemistry
+		Cooking with extra-virgin olive oil: A mixture of food components to prevent oxidation and degradation	2022	Trends in Food Science & Technology.
+35158271	10.1016/j.foodchem.2022.132411	A critical review on approaches to regulate the release rate of bioactive compounds from biopolymeric matrices.	2022	Food chemistry
+		Non-food bioactive natural forest products as insecticide candidates: Preparation, biological evaluation and molecular docking studies of novel N-(1,3-thiazol-2- yl)carboxamides fused (+)-nootkatone from Chamaecyparis nootkatensis [D. Don] Spach	2020	Industrial Crops & Products.
+37236732	10.1016/bs.afnr.2022.10.002	Nutricosmetics: A new frontier in bioactive peptides' research toward skin aging.	2023	Advances in food and nutrition research
+		Acaricidal and insecticidal efficacy of new esters derivatives of a natural coumarin osthole	2022	Industrial Crops & Products.
+		Food bioactive small molecule databases: Deep boosting for the study of food molecular behaviors	2021	Innovative Food Science and Emerging Technologies.
+35072455	10.1021/acs.jafc.1c05012	Current Advances in Multifunctional Nanocarriers Based on Marine Polysaccharides for Colon Delivery of Food Polyphenols.	2022	Journal of agricultural and food chemistry
+		Pea proteins as emerging biopolymers for the emulsification and encapsulation of food bioactives	2022	Food Hydrocolloids.
+36900433	10.3390/foods12050916	The Use of Some Polyphenols in the Modulation of Muscle Damage and Inflammation Induced by Physical Exercise: A Review.	2023	Foods (Basel, Switzerland)
+31284242	10.1016/j.foodchem.2019.125097	Fabrication, structure, and function evaluation of the ferritin based nano-carrier for food bioactive compounds.	2019	Food chemistry
+35472365	10.1016/j.ijbiomac.2022.04.147	Biogenetic nanocarriers with enhanced pH stability formed by zein and selectively depolymerized mushroom hyperbranched β-glucans.	2022	International journal of biological macromolecules
+35269912	10.3390/ijms23052764	Natural Compounds for Counteracting Nonalcoholic Fatty Liver Disease (NAFLD): Advantages and Limitations of the Suggested Candidates.	2022	International journal of molecular sciences
+		A multifunctional CeO2@SiO2-PEG nanoparticle carrier for delivery of food derived proanthocyanidin and curcumin as effective antioxidant, neuroprotective and anticancer agent	2022	Food research international (Ottawa, Ont.)
+	10.1016/j.tifs.2019.04.004	Starch-based nanocarriers as cutting-edge natural cargos for nutraceutical delivery	2019	Trends in Food Science & Technology.
+35363307	10.1093/database/baac021	https://invertebratefungi.org/: an expert-curated web-based platform for the identification and classification of invertebrate-associated fungi and fungus-like organisms.	2022	Database : the journal of biological databases and curation

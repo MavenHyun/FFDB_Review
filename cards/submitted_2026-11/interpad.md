@@ -1,0 +1,30 @@
+# InterPAD — verified card
+
+- type: Interaction (manually curated phytochemical–anticancer-drug synergy/antagonism records)
+- scope stance: modified or formulated only, in effect — medicinal plants and isolated phytochemicals combined with anticancer drugs; dietary foods appear only incidentally (the 680 "source plants" are medicinal herbs)
+- food row granularity: plant species (680 medicinal plants with taxonomy, part used, habitat, TCM nature; the interaction row itself is phytochemical × drug)
+- food identifier: name only (Latin name + kingdom–species classification; no NCBI taxon ID described)
+- component classes: polyphenols (curcumin, EGCG, baicalin), alkaloids, terpenoids (artesunate, ginsenosides), organosulfur and polysaccharides also appear (ginseng polysaccharide) — 331 phytochemicals
+- amounts: presence only (plant → phytochemical source link; no content values)
+- units: none for composition; treatment doses/concentrations appear inside curated experimental descriptions (paper notes preclinical doses as a limitation), not as a standard field
+- compound identifiers: SMILES, InChI, InChIKey, CAS, ChEMBL, ChEBI (all listed in the paper's compound record), PubChem (cross-link), TTD, HERB, KEGG IDs; SDF 2D/3D downloads
+- other entities: drugs (244 anticancer drugs, DrugBank/DDInter cross-links), plants (680), diseases (74 ICD-11 cancer types), genes/proteins (619 regulatory molecules: UniProt, NCBI Gene, Pfam, TCDB), pathways (613 KEGG), cell lines (479, Cellosaurus), model organisms (4), clinical trials (72 ClinicalTrials.gov), publications (1,020)
+- associations: food – interacts with – drug (phytochemical–drug, 1,055; synergistic or antagonistic); food – contains – compound (plant → phytochemical); compound – targets – gene/protein (regulatory molecules per interaction); food or compound – associated with – disease (cancer type per interaction); assertion – cited in – publication
+- edge qualifiers: direction (synergistic: enhance efficacy / reverse resistance / reduce toxicity; antagonistic: reduce efficacy / increase toxicity), evidence type (in vitro cell line / in vivo model / registered clinical trial, recorded per interaction with technique), citation (reference per interaction), model system (cell line, organism). No dose field, effect size, p-value or population. Predicted-vs-measured flag: not applicable — no predicted entries; every record is a curated experimental or clinical report
+- source of records: curated from literature (9 PhD students, groups of three, tripartite cross-validation; >20,000 PubMed articles screened to 983 experimental interactions + 72 from ClinicalTrials.gov); aggregated from other databases for compound/plant metadata (MedChemExpress, HERB, ETCM, TCMBank, SymMap, Chinese Pharmacopoeia)
+- evidence-type field (in vitro/animal/human stored as a field): yes (in vitro / in vivo results and clinical-trial registrations are separate per-interaction sections)
+- negative results recorded: ? — antagonistic interactions (48) are recorded as directional effects, but null/no-effect findings are not described and the keyword strategy (synergy/antagonism) excludes them
+- access: broken at probe — web search only by design (query UI; SDF structure downloads; no bulk export or API described); live probe `https://bddg.hznu.edu.cn/interpad/` → HTTP/1.1 502 Bad Gateway on 2026-11-05 (also 502 on 2026-11-04 and in our earlier datasets pass; timeout for inspector 01; "broken" for inspector 02 on 2026-10-29)
+- formats: SDF (compound structures only); no table export described
+- licence: not stated (article CC BY-NC-ND 4.0)
+- counts (all stated, Zhang et al. 2025):
+  - foods: 680 medicinal plants (stated)
+  - compounds: 331 phytochemicals (stated)
+  - associations: 1,055 phytochemical–drug interactions (stated; 760 enhance efficacy, 93 reverse resistance, 82 reduce toxicity, 41 reduce efficacy, 7 increase toxicity = 983 experimental, plus 72 clinical-trial-linked)
+  - publications: 1,020 source articles (stated)
+  - drugs: 244 (stated)
+- disagreements resolved:
+  - access: 01=? | 02=broken → adopted broken (502 on three separate dates); web search only when up
+  - all other fields: inspector 02 filed access and schema_doc only; inspector 01's form adopted after checking the paper, with these edits: food_id ?→name only; edge adds model system; neg ?→? kept with explanation; formats ?→SDF
+- confidence: medium for content (paper describes the per-entry schema in detail), low for availability (application down on every probe)
+- notes: Reachable host, failing application (502 rather than connection refusal) on 2026-11-04 and 2026-11-05. This is the measured-evidence counterpart to FARFOOD and KG-DFI: small, fully curated, with evidence tier, model system and direction per entry — the richest edge schema in this batch — but herb-centric, cancer-only, web-only and currently down. No inter-annotator statistic is reported.

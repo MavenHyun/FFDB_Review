@@ -1,0 +1,49 @@
+{
+ "key": "probio-ichnos",
+ "name": "Probio-Ichnos",
+ "type": "Assertion store",
+ "year": "2024",
+ "scope": "evidence-gated",
+ "food_row": "strain",
+ "food_id": "none",
+ "components": [
+  "live strains"
+ ],
+ "amounts": "presence only",
+ "units": "none — qualitative Yes / No / None (not tested) / Ambiguous (✔ ✗ ∅ ? on the site); N = number of citing articles per strain",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "microbes",
+  "publications"
+ ],
+ "assoc": [
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "direction",
+  "citation"
+ ],
+ "source": [
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "yes",
+ "access": "GitHub",
+ "live_status": "HTTP/2 303 (Streamlit redirect; reachable)",
+ "formats": [
+  "JSON"
+ ],
+ "licence": "MIT (GitHub repository, 01); article CC BY",
+ "foods_n": "not applicable",
+ "foods_how": "not applicable",
+ "cmp_n": "11165",
+ "cmp_how": "exact",
+ "assoc_n": "12962",
+ "assoc_how": "exact",
+ "pub_n": "2255",
+ "pub_how": "exact",
+ "confidence": "medium",
+ "adopted_from": "01 for exact counts and access; 02 for the app's stated totals"
+}

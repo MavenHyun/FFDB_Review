@@ -1,0 +1,38 @@
+# FIDEO — verified card
+- type: Ontology (the interaction family's ontology: every interaction is a reified OWL class, 0 individuals)
+- scope stance: includes plain foods (grapefruit, garlic, alcoholic beverage) plus medicinal herbs; drug-safety framing, no functional-benefit concept
+- food row granularity: ontology class
+- food identifier: FoodOn (111 FOODON_ classes as interaction participants) + DRON for 26 herbs + 1 FIDEO-native (Hypericum perforatum)
+- component classes: none (no food components; the 655 ChEBI classes are drugs, e.g. CHEBI_421707 as `has input`)
+- amounts: not applicable
+- units: none
+- compound identifiers: ChEBI (drug side; 654 ChEBI + 67 DRON drug fillers)
+- other entities: drugs (721 distinct input fillers; plus an ATC-style drug-class tree inside the 2,676 native classes), plants (26 DRON herbs + Hypericum). "Information source for interaction" classes (885) are DrugBank/Hedrine records, not publications.
+- associations: food – interacts with – drug (1,702 FDI classes, each `equivalentClass` FIDEO_00000006 ⊓ `has participant` some FOOD ⊓ `has input` some DRUG); assertion – cited in – source (885 info-source classes linked by `is about`, 1,896 axioms) — sources are database entries, not papers
+- edge qualifiers: citation (source record only). No direction, mechanism (FIDEO_00000004 "FDI Mechanism" exists but 0 FDI classes use it), severity, dose or population.
+- source of records: aggregated from other databases (DrugBank 5.0 Food-Interactions text, manually annotated; Hedrine structured records)
+- evidence-type field: no
+- negative results recorded: no (paper: only "proven" interactions; non-interaction sentences excluded)
+- access: bulk download (OBO PURL; held file is the 2023-12-18 release = BioPortal submission); repository is GitLab (gitub.u-bordeaux.fr/erias/fideo), which timed out for inspector 01 and for the reading-card check; live probe http://purl.obolibrary.org/obo/fideo.owl → HTTP/1.1 302 Found (2026-11-05)
+- formats: OWL/RDF (inspector 02's CSV/TSV is a BioPortal export, not a release format)
+- licence: CC0 1.0 (`dcterms:license http://creativecommons.org/publicdomain/zero/1.0/` in the OWL header)
+- counts:
+  - classes: **3,543 named classes** (exact; sort -u on held fideo.owl 2023-12-18): 2,676 FIDEO-native, 655 ChEBI, 111 FoodOn, 93 DRON, 8 BFO/OBI/IAO; 0 deprecated; 0 individuals; 12 object properties (all imported). Native 2,676 = 1,702 FDI + 885 info-source + 89 structural/drug-class terms.
+  - foods: 138 distinct `has participant` fillers (exact: 111 FOODON + 26 DRON + 1 FIDEO) = paper's "138 foods and herbs"
+  - compounds (drugs): 721 distinct `has input` fillers (exact: 654 CHEBI + 67 DRON) = paper's 721
+  - associations: 1,702 FDI classes (exact; = paper); 1,687 distinct food–drug pairs (15 duplicate pairs); 885 info-source classes
+  - publications: 0 publication entities (885 sources are DrugBank/Hedrine records: 662 + 223 per paper)
+- disagreements resolved:
+  - access: 01=GitHub | 02=bulk download → bulk download via OBO PURL (repo is GitLab, unreachable; 01 downloaded an obsolete v1.0.0 file from a GitHub mirror)
+  - formats: 01=OWL | 02=OWL+CSV → OWL/RDF
+  - food_row: 01=? | 02=ontology class → ontology class
+  - foods list: 01=whole, medicinal, supplements | 02=7 categories → whole foods, medicinal plants, fermented (alcoholic beverage); 02's fortified/dishes/animal not evidenced
+  - components: 01=— | 02=vitamins, alkaloids → none (ChEBI classes are drugs)
+  - amounts: 01=? | 02=presence only → not applicable
+  - entities: 01=drugs | 02=plants, drugs → plants, drugs
+  - s_other: 01=721 stated | 02=3,543 classes exact → 3,543 classes / 721 drugs / 138 foods (held file; both numbers correct)
+  - s_assoc: 01=1,702 stated | 02=1,702 exact / 1,687 pairs → 1,702 exact (reproduced)
+  - neg: 01=no | 02=? → no (paper)
+  - version: 01="downloaded v1.0.0, 118 classes" | 02=2023-12-18 → 2023-12-18 (held)
+- confidence: high
+- notes: Paper (2024) figures reproduce exactly from the held 2023-12-18 OWL — rare in this batch. Entities doc's verdict stands: a vocabulary with a reification pattern, not a populated interaction store; no instance-level data. Inspector 01 parsed the wrong file (v1.0.0, 118 classes) and labelled the paper's counts "stated" when they are verifiable; inspector 02 was closer on every count and on access.

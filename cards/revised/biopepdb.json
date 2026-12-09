@@ -1,0 +1,63 @@
+{
+ "key": "biopepdb",
+ "name": "BioPepDB",
+ "type": "Bioactive peptide",
+ "year": "2018",
+ "scope": "evidence-gated",
+ "food_row": "peptide sequence",
+ "food_id": "name only",
+ "components": [
+  "peptides"
+ ],
+ "amounts": "presence only",
+ "units": "none verified (no concentration or potency column seen by either student)",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "proteins",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "citation",
+  "assay potency or activity label"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "web search only",
+ "live_status": "HTTP/1.1 302 Found (redirect; reachable)",
+ "formats": [
+  "FASTA"
+ ],
+ "licence": "'All rights reserved by Ming Chen's Lab' (site footer, 02); no dataset licence",
+ "foods_n": "?",
+ "foods_how": "?",
+ "cmp_n": "4807",
+ "cmp_how": "stated",
+ "assoc_n": "?",
+ "assoc_how": "?",
+ "pub_n": "?",
+ "pub_how": "?",
+ "confidence": "medium",
+ "adopted_from": "01 for counts, 02 for licence",
+ "validation_20261109": [
+  "evidence and negatives no; FASTA per source (confirmed 2026-11-09); validator 2026-11-08 (Table2_3_최종_20261109.xlsx)",
+  "effect size NOT added: entries carry no IC50, EC50 or concentration field (checked 2026-11-09), and eff marks an assay potency elsewhere in the table",
+  "effect size added as in the validator's final sheet (Category, a function field, coded eff as for FermFooDb and MBPDB), author decision 2026-11-09 (\"Prioritize the student's excel files\"); supersedes the note above"
+ ],
+ "bioavail": "no",
+ "food_types": "whole foods; animal or marine",
+ "version": "Home Update News:2016-05-03 Release;2016-09-27 prediction/hydroxylation platform added. Current dataset version/last-update date not otherwise specified.",
+ "tier": "A",
+ "route_cell": "Query",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200)"
+}

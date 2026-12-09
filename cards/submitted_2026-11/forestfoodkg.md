@@ -1,0 +1,39 @@
+# ForestFoodKG — verified card
+
+- type: Knowledge graph (prior confirmed; a curated CSV dataset of 1,191 forest-food records plus a Neo4j graph released as bare (EntityA, EntityB, Relation) triples)
+- scope stance: compositional, no functional-food concept (taxonomy plus qualitative nutrient mentions for wild/forest foods; no health or effect layer)
+- food row granularity: generic food (one record per named forest food with kingdom→species columns; some names repeat across parts/preparations)
+- food identifier: name only (English and Chinese name strings; species name in a column, no NCBI taxon ID)
+- component classes: all thirteen except live strains and postbiotics appear as free-text mentions in `forest_foods_contains.csv` (polyphenols 399 strings, terpenoids 245, fibre 285, fatty acids 169, alkaloids 136, phytosterols/sterols 108, carotenoids 44, peptides 6, glucosinolates 3, organosulfur 3, vitamins/minerals 1,829)
+- amounts: presence only (edges are bare triples; 15–76 of 1,191 narrative records contain figures such as "Protein 13.2g" or "12 mg of Vitamin C per 100 g", never as a numeric column)
+- units: none structured; in free text %, g, mg, µg per 100 g
+- compound identifiers: none
+- other entities: nutrients (as mention strings), plants (taxa at seven ranks, 1,882 distinct taxon strings; animal and fungal taxa too)
+- associations: food – contains – compound (7,776); food – belongs to – taxon (7,488; not a form type)
+- edge qualifiers: nothing (no amount, citation, confidence, direction or provenance on any edge; the paper describes expert review of extracted relations but records no per-edge trace)
+- source of records: text-mined (BERT-BiLSTM NER + regex/keyword RE over the "nutritional components" text), curated from literature (records manually verified; relations reviewed by three experts — no error rate); underlying text crawled from Chinese botanical/forestry sites and USDA
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: no
+- access: GitHub (CSV/XLSX in `code_dataset_KG/dataset/`, plus the same tree as `code_dataset_KG.rar`; no login). Live probe `https://github.com/dadadaray/FTAND` → HTTP/2 200 on 2026-11-05.
+- formats: CSV/TSV (English), XLSX (Chinese `含有关系.xlsx`, `属于关系.xlsx`)
+- licence: not stated (no LICENSE file in the repository; article CC BY 4.0, MDPI)
+- counts (English relation data, data-file commit fef34eb 2025-10-14; `csv.DictReader`):
+  - foods: 1,191 records / 1,073 distinct non-blank `name` strings (exact; `forest_foods.csv`); 1,050 distinct food strings occur as EntityA in `_contains.csv`
+  - compounds: 2,978 distinct EntityB strings in `_contains.csv` (exact) — component *mentions*, not compounds: "etc." (199), "minerals." (51), "Rich in protein" (42) and whole clauses are among them
+  - associations: 15,264 unique triples (exact; `forest_foods_relations.csv` = 7,776 `contains` + 7,488 `belongs to`, verified to be exactly the concatenation of the two per-relation files — do not add them to it). Paper: 4,492 entities / 14,130 relations (stated) — the released files are a later, larger cut.
+  - entities: 5,281 distinct strings over EntityA ∪ EntityB (exact)
+  - publications: ? (none referenced in the data)
+- disagreements resolved:
+  - formats: 01=CSV/TSV, XLSX | 02=CSV/TSV → adopted CSV/TSV, XLSX (Chinese folder holds XLSX relation files)
+  - licence: 01=not specified | 02=not found → agree: not stated
+  - food_row: 01=generic food | 02=? → adopted generic food
+  - amounts: 01=mixed | 02=mixed → adopted presence only for the edges; the "mixed" reading refers to sporadic numbers inside the narrative column, recorded in notes
+  - units: 01=%, mg, µg | 02=g/100g, mg/100g, % → both correct as free-text sightings; merged
+  - entities: 01=nutrients, plants | 02=nutrients, plants, proteins → adopted nutrients, plants ("protein" is a nutrient mention, not a protein entity)
+  - edge: 01=nothing | 02=(blank) → adopted nothing
+  - source: 01=curated, text-mined, aggregated | 02=text-mined → adopted text-mined, curated from literature (manual verification and expert review are documented; USDA data are an input to the text, not aggregated as records)
+  - ev_field/neg: 01=no/no | 02=?/? → adopted no/no
+  - s_foods: 01=1,073 exact | 02=1,191 rows / 1,073 names → both reproduced; 1,191 records, 1,073 names
+  - s_assoc: 01=15,264 exact | 02=15,264 exact → reproduced
+- confidence: high (all data held and recounted; paper held as JATS XML)
+- notes: Paper-vs-data drift: 4,492 entities / 14,130 relations in the paper against 5,281 / 15,264 in the repository. The "contains" objects are NER spans from Chinese-to-English text, so 2,978 is an upper bound on anything resembling a compound list, and 199 edges point at "etc.". Chinese and English files are translations of the same records — never sum them. No per-rank CSVs are needed for counting; `_relations.csv` already carries everything.

@@ -1,0 +1,166 @@
+{
+ "key": "toxdp2",
+ "name": "ToxDP2 (Toxicity of Dietary Polyphenols Prediction)",
+ "type": "Assertion store",
+ "year": "2022",
+ "scope": "mixed",
+ "food_row": "not applicable",
+ "food_id": "none",
+ "components": [
+  "polyphenols"
+ ],
+ "amounts": "not applicable",
+ "units": "? (the endpoint units could not be read: the article is closed access and the host did not answer; third-party descriptions name organ toxicity, mutagenicity, carcinogenicity, developmental toxicity and skin sensitization endpoints together with predicted absorption, distribution, metabolism and excretion properties, which are categorical or probability-valued rather than food-content amounts)",
+ "cmp_ids": [
+  "?"
+ ],
+ "entities": [
+  "?"
+ ],
+ "assoc": [
+  "food or compound – associated with – disease"
+ ],
+ "edge": [
+  "?"
+ ],
+ "source": [
+  "curated from literature",
+  "computationally predicted"
+ ],
+ "ev_field": "?",
+ "neg": "?",
+ "access": "broken",
+ "live_status": "unavailable at the time of access (2026-11-30). The documented address http://ctf.iitrindia.org/toxdpp/ answers HTTP 301 to the institute root http://ctf.iitr.res.in/, which redirects again to https://ctf.iitr.res.in/ where the TLS handshake fails on a self-signed certificate (curl error 60); https on the documented host refuses the connection on port 443. A certificate inspection of ctf.iitr.res.in shows the default hosting-panel certificate (C=CH, L=Schaffhausen, O=Plesk, CN=Plesk), self-signed and expired, which is what a decommissioned or unconfigured host serves rather than a running database. No page of the interface was ever captured by the Internet Archive: the 37 captures under /toxdpp/ are style sheets, scripts and images from 14 to 16 June 2022, and the host root answered 301 when crawled on 2024-04-26.",
+ "formats": [
+  "?"
+ ],
+ "licence": "not stated (closed-access article in Food Chemistry with Elsevier text-and-data-mining terms in the Crossref record; the abstract calls the resource a web server and says nothing about reuse; no licence page reachable)",
+ "foods_n": "not applicable",
+ "foods_how": "not applicable (no food records; the unit of a record is a dietary polyphenol, and no per-compound food-source field could be established because the host did not answer and the article is paywalled)",
+ "cmp_n": "415",
+ "cmp_how": "stated (paper abstract, verified in the PubMed record 34788962 fetched 2026-11-30 and in the Europe PMC entry; a 2024 review of polyphenols and metabolism describes it as more than four hundred dietary polyphenols in four major classes, namely stilbenes, lignans, phenolic acids and flavonoids)",
+ "assoc_n": "25792",
+ "assoc_how": "stated (paper abstract: 25,792 collected and predicted data points over the 415 compounds and 15 subclasses; these are compound by endpoint data points, not curated assertions with provenance, and the collected and predicted shares are not reported)",
+ "pub_n": "?",
+ "pub_how": "? (the word collected implies literature sources for part of the data points, but no count and no per-record citation field could be established)",
+ "confidence": "low",
+ "adopted_from": "revision inspection of the paper abstract (Crossref, PubMed, Europe PMC), three third-party full texts that describe the resource (PMC11502541, PMC11435302, PMC10812704), the Internet Archive index of the host, and the live probes of 2026-11-30; no record of the resource itself was seen",
+ "food_types": [
+  "?"
+ ],
+ "version": "? (the paper calls the database dynamic and web-based; no version string or release date is visible because the host did not answer; the published content is 415 compounds in 15 subclasses with 25,792 data points, 2022)",
+ "bioavail": "partial (predicted absorption, distribution, metabolism and excretion properties per the 2024 review that describes the resource, obtained with validated prediction tools; no measured kinetics, no metabolite records, no processing or retention factors and no inter-individual response data established)",
+ "tier": "A",
+ "tier_note": "A because the records are about food-derived substances (polyphenols selected for their dietary occurrence) and carry health-effect assertions, which is the functional dimension in the plan's rule; the scope stance is not the compositional one. The food entity itself could not be established, so the row should carry the not-applicable food columns and the low-confidence flag wherever headline statistics are reported without low-confidence entries.",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": {
+  "doi": "10.1016/j.foodchem.2021.131350",
+  "title": "ToxDP2 Database: Toxicity prediction of dietary polyphenols",
+  "venue": "Food Chemistry",
+  "year": 2022,
+  "volume": "370",
+  "pages": "131350",
+  "first_author": "Sinha M",
+  "authors": "Sinha M, Sachan DK, Bhattacharya R, Singh P, Parthasarathi R",
+  "pmid": "34788962",
+  "verified": "Crossref api.crossref.org/works/10.1016/j.foodchem.2021.131350 fetched 2026-11-30: title, venue, volume 370, article number 131350, issue date 2022-02 and the five authors match; PubMed efetch for 34788962 returns the same title with the keywords Food safety, Phytochemicals, Plant bioactive compounds, Polyphenols, Structure-function relationship and Toxicity; Europe PMC holds the same record; OpenAlex W3204856337 carries the same DOI with open-access status closed",
+  "note": "closed access; the full text was not read. The database address is not in the abstract and was recovered from a third-party full text: Polyphenols and metabolism: from present knowledge to future challenges, J Physiol Biochem 2024, PMC11502541, states that the database is freely available at http://ctf.iitrindia.org/toxdpp/"
+ },
+ "stated_counts": {
+  "paper abstract (Crossref, PubMed, Europe PMC)": "415 dietary polyphenolic compounds, distributed into 15 subclasses with 25,792 collected and predicted data points",
+  "PMC11502541, 2024 review": "more than four hundred dietary polyphenols in four major classes (stilbenes, lignans, phenolic acids, flavonoids), with absorption, distribution, metabolism, excretion and toxicological properties such as organ toxicity, mutagenicity, carcinogenicity, developmental toxicity and skin sensitization obtained with validated prediction tools",
+  "PMC11435302, 2024": "comprehensive data on 415 dietary polyphenols that may have toxicological effects",
+  "Internet Archive index, 2026-11-30": "37 captures under ctf.iitrindia.org/toxdpp/, all style sheets, scripts and images, 14 to 16 June 2022; no interface page"
+ },
+ "retrieval_note": "retrieved by the 2026-10-10 sweep and entered as one of the 34 candidates: the paper is record 601 of oa_raw.json and the re-run of the 24 sweep queries on 2026-11-30 returns it at rank 4 of the first page for 'polyphenol database' (2,633 hits); its title is in t1.json; v1.json shows the Europe PMC verification matching the exact title with the correct DOI, so unlike PhytoHub, PHYDGI and PepLab this candidate was fully verified. No reason is logged for dropping it. The two features that distinguish it from the 30 included candidates are that the data layer is safety rather than benefit and that the describing paper is closed access, neither of which is part of the criterion.",
+ "sentence": "ToxDP2 holds one record per dietary polyphenol, assembled from the literature and from validated prediction tools, with absorption and metabolism properties and toxicity endpoints such as organ toxicity, mutagenicity and carcinogenicity attached to each compound, and it frames the health layer as a safety assessment rather than a benefit claim~\\cite{sinha2022}.",
+ "probe": [
+  {
+   "date": "2026-11-30T05:17:04Z",
+   "url": "https://doi.org/10.1016/j.foodchem.2021.131350",
+   "status": "200",
+   "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0308814621023566",
+   "note": "DOI resolves to the publisher link hub; the article itself is closed access"
+  },
+  {
+   "date": "2026-11-30T05:24:12Z",
+   "url": "http://ctf.iitrindia.org/toxdpp/",
+   "status": "301",
+   "final_url": "https://ctf.iitr.res.in/",
+   "note": "documented address from PMC11502541; 301 to the institute root (nginx), then the TLS handshake fails"
+  },
+  {
+   "date": "2026-11-30T05:24:15Z",
+   "url": "http://ctf.iitrindia.org/",
+   "status": "301",
+   "final_url": "https://ctf.iitr.res.in/",
+   "note": "host root, same redirect"
+  },
+  {
+   "date": "2026-11-30T05:24:18Z",
+   "url": "https://ctf.iitrindia.org/toxdpp/",
+   "status": "000",
+   "final_url": "https://ctf.iitrindia.org/toxdpp/",
+   "note": "connection refused on port 443"
+  },
+  {
+   "date": "2026-11-30T05:25:23Z",
+   "url": "https://ctf.iitr.res.in/",
+   "status": "000",
+   "final_url": "https://ctf.iitr.res.in/",
+   "note": "TLS failure, self-signed certificate (curl error 60)"
+  },
+  {
+   "date": "2026-11-30T05:25:24Z",
+   "url": "https://ctf.iitr.res.in/toxdpp/",
+   "status": "000",
+   "final_url": "https://ctf.iitr.res.in/toxdpp/",
+   "note": "TLS failure, self-signed certificate"
+  },
+  {
+   "date": "2026-11-30T05:25:26Z",
+   "url": "http://ctf.iitr.res.in/toxdpp/",
+   "status": "301",
+   "final_url": "https://ctf.iitr.res.in/toxdpp/",
+   "note": "301 to https (Microsoft-IIS/10.0), where the handshake fails"
+  },
+  {
+   "date": "2026-11-30T05:25:27Z",
+   "url": "https://www.iitr.res.in/",
+   "status": "000",
+   "final_url": "https://www.iitr.res.in/",
+   "note": "institute site, same TLS failure from this network"
+  },
+  {
+   "date": "2026-11-30T05:31:05Z",
+   "url": "https://web.archive.org/cdx/search/cdx?url=ctf.iitrindia.org/toxdpp&matchType=prefix",
+   "status": "200",
+   "final_url": "https://web.archive.org/cdx/search/cdx?url=ctf.iitrindia.org/toxdpp&matchType=prefix",
+   "note": "Internet Archive index: 37 captures, all assets, 2022-06-14 to 2022-06-16; no interface page to inspect"
+  },
+  {
+   "date": "2026-11-30T05:54:51Z",
+   "url": "https://archive.org/wayback/available?url=http://ctf.iitrindia.org/toxdpp/",
+   "status": "200",
+   "final_url": "https://archive.org/wayback/available?url=http://ctf.iitrindia.org/toxdpp/",
+   "note": "Internet Archive availability API returns archived_snapshots {} , that is no capture of the interface at any date"
+  },
+  {
+   "date": "2026-11-30T05:55:58Z",
+   "url": "openssl s_client ctf.iitr.res.in:443",
+   "status": "n/a (TLS inspection)",
+   "final_url": "ctf.iitr.res.in:443",
+   "note": "certificate chain of depth 0 only: C=CH, L=Schaffhausen, O=Plesk, CN=Plesk, self-signed (verify error 18) and expired (verify error 10); the default hosting-panel certificate"
+  },
+  {
+   "date": "2026-11-30T05:53:30Z",
+   "url": "https://www.re3data.org/api/beta/repositories?query=ToxDP2",
+   "status": "200",
+   "final_url": "https://www.re3data.org/api/beta/repositories?query=ToxDP2",
+   "note": "re3data holds no entry for this resource (empty repository list)"
+  }
+ ],
+ "added_at_revision": true,
+ "route_cell": "Query, stated",
+ "outcome_cell": "cert"
+}

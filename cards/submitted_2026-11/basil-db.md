@@ -1,0 +1,40 @@
+# BASIL DB — verified card
+
+- type: Assertion store (the paper frames it as a knowledge graph, but the distributed artefact is one literature assertion per row: PMID × bioactive × health effects, plus a bioactive–condition weight table; audit prior kept)
+- scope stance: evidence-gated (only bioactives with PubMed RCT evidence; macronutrients excluded; foods enter only through FooDB composition of those bioactives)
+- food row granularity: generic food (FooDB food names on the website food file; no food table in the held repo)
+- food identifier: none (FooDB-derived names and internal food_id strings; no FoodOn/FoodEx2/FDC/NCBI)
+- component classes: polyphenols, carotenoids, fatty acids, alkaloids, terpenoids, organosulfur, vitamins / minerals (bioactive names in `Bioactive` column, e.g. quercetin, lutein, DHA, ephedrine, artemisinin, allicin, carnitine); note ChEMBL-sourced "bioactives" include drugs (vinblastine, ephedrine)
+- amounts: quantified for food–compound (mg/100 g averaged from FooDB, per paper; website layer, not in held CSV); presence/weight only for compound–condition
+- units: mg/100 g (composition, paper); dose strings free text in `dosage_information.json`, e.g. "DHA (1.4 g/day)", "1000 mg/day L-carnitine", "0.2 mg kg-1 bolus"; `population` = participant count (integer)
+- compound identifiers: none in held `BASIL_final.csv` (name only); InChIKey, SMILES, CAS reported by both inspectors in the website compound file (171 compounds) — not held, not verified here
+- other entities: diseases (health effects → UMLS CUI via MetaMap), populations (UMLS CUI), publications (PMID), drugs (ChEMBL-sourced bioactives blur into drugs)
+- associations: food – contains – compound (website composition layer); compound – associated with – disease (held CSV rows and `weights_v1.json`); assertion – cited in – publication (one PMID per row); food – associated with – disease only derived (indirect through compounds, per paper)
+- edge qualifiers: citation (PMID, 100 % of rows), population (free-text + UMLS; 47,050/50,532 rows), participant number (44,021 rows), dose (11,107 dose strings in `dosage_information.json`), bias score (RobotReviewer risk-of-bias, numeric), weight (bespoke, `weights_v1.json`), direction only via "Unsuccessful Effects" column; no effect size, no p-value. Predicted-vs-measured flag: no (all rows are LLM-extracted from RCT abstracts; `Effect Source` 1–7 codes compound involvement, not evidence tier or prediction status)
+- source of records: text-mined (GPT-4 Turbo + MetaMap + RobotReviewer over PubMed RCT abstracts); aggregated from other databases (FooDB, Phenol-Explorer, ChEMBL for compounds and composition)
+- evidence-type field (in vitro/animal/human stored as a field): no — all evidence is RCT abstracts by construction; no design-tier column
+- negative results recorded: yes — `Unsuccessful Effects` populated in 3,526 of 50,532 rows (exact)
+- access: GitHub (data CSV + JSON in `basil-db/script`), plus web UI; live probe `https://basil-db.github.io/info.html` → HTTP/2 200 on 2026-11-05
+- formats: CSV/TSV (BASIL_final.csv), JSON (weights_v1.json, dosage_information.json)
+- licence: not stated (no LICENSE file in the repo; paper gives none for data; inspector 02 saw "educational and research use only" on the About page; article CC BY-NC-ND 4.0)
+- counts:
+  - foods: 4,197 (stated; paper p. 8). Inspector 02 counted 1,020 raw food_id strings / 4,316 raw food_name strings across 41,574 website composition rows (exact, website JSON, not held). Adopt 4,197 stated; note food_id ≠ food_name cardinality.
+  - compounds: 440 (exact; distinct `Bioactive` in held BASIL_final.csv) vs 433 (stated, paper; website research view per inspector 02). Adopt 440 exact for the CSV, 433 for the published graph; the 7-name gap is unnormalised spellings in the script CSV.
+  - associations: 50,532 (exact; rows = distinct (PMID, Bioactive) pairs in BASIL_final.csv — verified identical) and 37,861 bioactive–condition weighted edges (exact; `weights_v1.json`). Inspector 02's 30,940 website pairs are the website's smaller research file. Adopt 50,532 assertion rows / 37,861 weighted edges.
+  - publications: 40,296 (exact; distinct PMID in BASIL_final.csv; equals the paper's stated figure). The Conclusion's "more than 43,000" is an internal inconsistency.
+- disagreements resolved:
+  - access: 01=GitHub | 02=bulk download → adopted GitHub (data lives in a GitHub repo; also served through the GitHub-pages UI)
+  - formats: 01=CSV,JSON | 02=CSV → adopted CSV/TSV + JSON (weights_v1.json and dosage_information.json are JSON in the repo)
+  - foods covered: 01 adds medicinal plants | 02 adds fortified, dishes → adopted whole/fermented/animal/algae/packaged as FooDB generic foods; neither extra verified
+  - components: 02 adds fibre, phytosterols, glucosinolates, peptides → adopted 01's seven plus glucosinolates (glucoraphanin row cited by 02); peptides not seen
+  - entities: 02 adds nutrients, plants, proteins, biomarkers, drugs → adopted diseases, populations, publications, drugs (ChEMBL drugs present); proteins/biomarkers not in the held schema
+  - assoc: 02 adds assertion–cited–publication → adopted (one PMID per row is the defining feature)
+  - edge: 02 adds direction → adopted partially (only as the Unsuccessful Effects split; no signed effect)
+  - s_foods: 01=4,197 stated | 02=1,020/4,316 exact (website) → adopted 4,197 stated (held data has no food table)
+  - s_cmp: 01=433 stated | 02=171/172/433/440 by file → adopted 440 exact (held CSV) with 433 stated
+  - s_assoc: 01=? | 02=50,532 (CSV) / 30,940 (website) → adopted 50,532 exact
+  - s_pub: 01=40,296 stated | 02=40,296 exact (CSV) / 25,378 (website) → adopted 40,296 exact
+  - ev_field: 01=? | 02=no → adopted no
+  - licence: 01="not specified" | 02="educational and research use only" → adopted not stated (no licence instrument; About-page phrase recorded)
+- confidence: high (held CSV fully counted; paper figures reproduced)
+- notes: The GitHub CSV (50,532 rows, 40,296 PMIDs) is larger than the website research file inspector 02 received (30,940 pairs, 25,378 PMIDs) — two versions circulate (script CSV commit 2025-03-05 vs website tagV1 2025-11-18 per inspector 02). Rows are per PMID × bioactive, so 50,532 is a document-level count, not unique compound–condition pairs (those are 37,861 in weights_v1.json). Composition and compound identifiers exist only in the website JSON layer, not in the repo. `Effect Source` is a 1–7 involvement code (single compound / combination / derivative …), easily mistaken for an evidence-type field.

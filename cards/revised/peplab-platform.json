@@ -1,0 +1,204 @@
+{
+ "key": "peplab-platform",
+ "name": "PepLab Platform (PepLab, Peptides Laboratory)",
+ "type": "Bioactive peptide",
+ "year": "2023",
+ "scope": "evidence-gated",
+ "food_row": "peptide sequence",
+ "food_id": "name only",
+ "components": [
+  "peptides"
+ ],
+ "amounts": "presence only",
+ "units": "no food-content units; IC50 in µM (assay potency, 303 of 2,784 records), molecular weight in Da, isoelectric point in pH, and the dimensionless hydrophobicity (GRAVY), aliphatic and Boman indices",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "plants",
+  "microbes",
+  "proteins",
+  "publications"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "assay potency or activity label",
+  "citation"
+ ],
+ "source": [
+  "curated from literature",
+  "aggregated from other databases",
+  "computationally predicted"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download",
+ "live_status": "HTTP 200 throughout 2026-11-30 (05:24 to 05:55 UTC): landing page, browse, search, statistics, about, downloads, submit, the 16 per-activity CSV and 16 FASTA files, the 7 source listings, the activity and length listings, 537 record pages and sitemap.xml (2,786 entries); http://pep-lab.info/ answers 301 to https://www.pep-lab.info/; robots.txt answers 200 with no Disallow and names the sitemap; the Internet Archive's latest capture of the landing page is 2025-11-11 with status 200",
+ "formats": [
+  "CSV/TSV",
+  "FASTA"
+ ],
+ "licence": "not stated as a licence; the site footer reads © pep-lab.info. All Rights Reserved. and the guessed paths /terms, /license, /privacy and /help all answer 404; the describing article is CC BY 4.0, which covers the article only",
+ "foods_n": "282",
+ "foods_how": "exact (distinct Organism strings on the 434 cards that carry one, of the 437 records that appear in the seven Browse by Source listings, read 2026-11-30; 278 after case folding). The strings are free text that may name a food (Egg white, Soybean, Manchego cheese), a precursor protein or fragment (Bovine kappa casein fr. 42-49), a process fraction (Tuna cooking juice, whey protein hydrolysate) or a species that is not a food (Conus radiatus, Bombina orientalis), so the number of distinct foods is lower than 282. A seeded random sample of 100 of the 2,347 records outside the source listings carried no organism at all, so the food layer covers 437 of 2,784 records, that is 16 percent.",
+ "cmp_n": "2784",
+ "cmp_how": "exact (2,784 rows across the 16 per-activity CSV files downloaded 2026-11-30, equal to 2,784 distinct PepLab identifiers, 2,784 FASTA entries and 2,784 record pages in sitemap.xml, and equal to the figure the Browse page states; 2,755 distinct sequence strings, because 26 sequences appear in two records, 9 of them within the same activity class, although the paper states that the database does not allow an existing sequence to be recorded). The paper states 2,764 as of 4 December 2022.",
+ "assoc_n": "2784",
+ "assoc_how": "exact (peptide by main-activity pairs, counted as the one row per record in the 16 download files, the same counting rule as FermFooDb; the activity is a field of the record, not an edge to a named target, and the Other activities field adds at least 21 further labels on the 437 cards read). The food side is 434 organism by peptide links (exact, the cards read on 2026-11-30).",
+ "pub_n": "approx. 7",
+ "pub_how": "exact for the 537 record pages read (437 source-assigned plus a seeded random sample of 100 of the remaining 2,347), approx. for the database: only 8 of those 537 cards carry a References block, naming 5 distinct PubMed identifiers, one book, one journal article and one chemical-vendor page; the paper documents References and Databases cross-reference as card sections, but no card read carried a cross-reference block and 98 percent carried no reference",
+ "confidence": "high",
+ "adopted_from": "revision inspection of the live site on 2026-11-30 (16 CSV and 16 FASTA bulk files counted with a script, sitemap, browse, search, statistics, about, downloads and submit pages, 537 record pages crawled with a 0.25 s delay) and of the describing paper read from an Internet Archive capture of the publisher's HTML",
+ "food_types": [
+  "whole foods",
+  "animal or marine",
+  "fermented",
+  "algae or fungi",
+  "medicinal plants"
+ ],
+ "version": "no release number. The paper reports 2,764 records on 4 December 2022 and says the database is updated daily; the site reported 2,784 records on 2026-11-30 and every one of the 2,786 sitemap entries carries lastmod 2025-11-01, which is the best available date for the current content; the site's news items record the start of the project, the addition of 236 peptides and the addition of the analysis module without years",
+ "bioavail": "no (the only per-record numbers are computed physicochemical descriptors; no metabolite, absorption, kinetic, processing, retention or inter-individual response data, and the digestive stability of a peptide is not recorded)",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "describing_paper": {
+  "doi": "10.3390/app13020961",
+  "title": "PepLab Platform: Database and Software Tools for Analysis of Food-Derived Bioactive Peptides",
+  "venue": "Applied Sciences",
+  "year": 2023,
+  "volume": "13",
+  "issue": "2",
+  "pages": "961",
+  "first_author": "Terziyski Z",
+  "authors": "Terziyski Z, Terziyska M, Deseva I, Hadzhikoleva S, Krastanov A, Mihaylova D, Hadzhikolev E",
+  "verified": "Crossref api.crossref.org/works/10.3390/app13020961 fetched 2026-11-30: title, venue, volume 13, page 961, issue date 2023-01-10, the seven authors and the CC BY 4.0 licence all match, and the Crossref abstract carries the 2,764-record figure; OpenAlex W4315647386 holds the same DOI as gold open access; Europe PMC has no record (hitCount 0 for the DOI and for TITLE:PepLab), because Applied Sciences is not indexed there",
+  "note": "the article names the resource address as www.pep-lab.info, accessed on 4 December 2022; the full text was read from the Internet Archive capture of 2023-01-21 because the publisher answered 403 to a script"
+ },
+ "stated_counts": {
+  "paper abstract and section 2": "2,764 unique peptide sequences as of 4 December 2022, in sixteen classes by biological activity (fifteen activities plus a multifunctional class) and seven classes by source",
+  "site Browse page, 2026-11-30": "2,784 peptides, 16 biological activities, 7 groups of organisms, with per-class counts that sum exactly to 2,784",
+  "site Browse by Source, 2026-11-30": "Animal 96, Human 50, Marine 90, Microorganisms 15, Milk 96, Plant 77, Synthetic 13, that is 437 records with a source group",
+  "site About page": "PepLab is a database of food-derived peptides including analysis and prediction tools, financed by the Science fund of the University of Food Technology, Plovdiv"
+ },
+ "retrieval_note": "retrieved by the 2026-10-10 sweep and entered as one of the 34 candidates: the paper is record 100 of oa_raw.json and the re-run of the 24 sweep queries on 2026-11-30 returns it at rank 3 of the first page for 'bioactive peptide database food' (426 hits) and rank 6 for 'food bioactive database' (2,410 hits), so two independent queries place it on the first page. Its title is in t2.json and among the t3 reformulations. The Europe PMC verification then failed through no fault of the resource: v2.json records the query on its exact title with an empty hit list and candidate_map.json carries verified_doi null, because Europe PMC does not index Applied Sciences. build.py nevertheless entered it with the correct DOI. The resource meets the criterion, so the drop was not a scope decision.",
+ "sentence": "PepLab holds one record per food-derived bioactive peptide sequence, taken from the literature and checked against protein and peptide databases, with a biological activity class, a source organism for about a sixth of the records and a panel of physicochemical descriptors computed by its own tool, and it serves its whole content as one table and one sequence file per activity class while fewer than one record in forty names the study behind its activity label~\\cite{terziyski2023}.",
+ "probe": [
+  {
+   "date": "2026-11-30T05:24:06Z",
+   "url": "http://www.pep-lab.info/",
+   "status": "200",
+   "final_url": "http://www.pep-lab.info/",
+   "note": "landing page over plain http"
+  },
+  {
+   "date": "2026-11-30T05:24:08Z",
+   "url": "https://www.pep-lab.info/",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/",
+   "note": "landing page, the address the paper gives"
+  },
+  {
+   "date": "2026-11-30T05:24:10Z",
+   "url": "http://pep-lab.info/",
+   "status": "301",
+   "final_url": "https://www.pep-lab.info/",
+   "note": "bare host redirects to the www host"
+  },
+  {
+   "date": "2026-11-30T05:30:24Z",
+   "url": "https://www.pep-lab.info/statistics",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/statistics",
+   "note": "statistics page, per-activity descriptor distributions"
+  },
+  {
+   "date": "2026-11-30T05:30:26Z",
+   "url": "https://www.pep-lab.info/about",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/about",
+   "note": "about page, team and funder"
+  },
+  {
+   "date": "2026-11-30T05:30:27Z",
+   "url": "https://www.pep-lab.info/downloads",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/downloads",
+   "note": "downloads page listing 16 CSV and 16 FASTA files"
+  },
+  {
+   "date": "2026-11-30T05:30:29Z",
+   "url": "https://www.pep-lab.info/browse",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/browse",
+   "note": "browse page stating 2,784 peptides, 16 activities, 7 source groups"
+  },
+  {
+   "date": "2026-11-30T05:31:40Z",
+   "url": "https://www.pep-lab.info/PepLab_ACE_inhibitor.csv (and 31 further bulk files)",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/PepLab_ACE_inhibitor.csv",
+   "note": "all 16 CSV and 16 FASTA files downloaded, 2,784 rows and 2,784 FASTA entries in total"
+  },
+  {
+   "date": "2026-11-30T05:35:51Z",
+   "url": "https://www.pep-lab.info/search",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/search",
+   "note": "search page with the parameters PepLab ID, Sequence, Length, Activity and Organism"
+  },
+  {
+   "date": "2026-11-30T05:35:52Z",
+   "url": "https://www.pep-lab.info/submit",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/submit",
+   "note": "submission form, sequence and publication title required"
+  },
+  {
+   "date": "2026-11-30T05:36:58Z",
+   "url": "https://www.pep-lab.info/Milk-source-peptides (and the 6 other source listings)",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/Milk-source-peptides",
+   "note": "the seven source listings, 437 records in total"
+  },
+  {
+   "date": "2026-11-30T05:37:13Z",
+   "url": "https://www.pep-lab.info/ACE_inhibitor-peptide-103.html (and 536 further record pages)",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/ACE_inhibitor-peptide-103.html",
+   "note": "537 peptide cards crawled with a 0.25 s delay between requests, 2026-11-30 05:43 to 05:56 UTC"
+  },
+  {
+   "date": "2026-11-30T05:39:50Z",
+   "url": "https://www.pep-lab.info/robots.txt",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/robots.txt",
+   "note": "no Disallow, names the sitemap"
+  },
+  {
+   "date": "2026-11-30T05:49:52Z",
+   "url": "https://www.pep-lab.info/sitemap.xml",
+   "status": "200",
+   "final_url": "https://www.pep-lab.info/sitemap.xml",
+   "note": "2,786 entries, of which 2,784 record pages, all with lastmod 2025-11-01"
+  },
+  {
+   "date": "2026-11-30T05:54:49Z",
+   "url": "https://archive.org/wayback/available?url=https://www.pep-lab.info/",
+   "status": "200",
+   "final_url": "https://archive.org/wayback/available?url=https://www.pep-lab.info/",
+   "note": "Internet Archive availability: closest capture 2025-11-11, status 200"
+  },
+  {
+   "date": "2026-11-30T05:53:29Z",
+   "url": "https://www.re3data.org/api/beta/repositories?query=PepLab",
+   "status": "200",
+   "final_url": "https://www.re3data.org/api/beta/repositories?query=PepLab",
+   "note": "re3data holds no entry for this resource (empty repository list)"
+  }
+ ],
+ "added_at_revision": true,
+ "route_cell": "Bulk",
+ "outcome_cell": "200"
+}

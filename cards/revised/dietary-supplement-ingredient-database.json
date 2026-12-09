@@ -1,0 +1,132 @@
+{
+ "key": "dietary-supplement-ingredient-database",
+ "name": "Dietary Supplement Ingredient Database (DSID)",
+ "type": "Supplement",
+ "year": "2018",
+ "scope": "modified or formulated only",
+ "food_row": "branded product",
+ "food_id": "national code",
+ "components": [
+  "vitamins / minerals",
+  "fatty acids",
+  "alkaloids"
+ ],
+ "amounts": "quantified",
+ "units": "percent difference from the label claim as predicted mean with SE and 95% CI, converted to label units per serving (e.g. µg folic acid per serving) by the calculators",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients"
+ ],
+ "assoc": [
+  "food – contains – compound"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "wet-lab",
+  "product labels"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "bulk download (documented: Data Files page with DSID-4 release tables in XLSX, XLS, Access and SAS, plus PDF documentation); web calculators",
+ "live_status": "HTTP 403 (Cloudflare managed challenge 'Just a moment...') for https://dsid.od.nih.gov/ and every documented path including /data-files and /dsid_database/DSID4CombinedDataFiles.xlsx, 2026-11-30 04:17 to 04:24 UTC; Wayback snapshot of the landing page 2026-07-23 reachable, footer v4.1.1 (January 2026)",
+ "formats": [
+  "XLSX"
+ ],
+ "licence": "? (US federal work; no licence statement seen on the archived landing page; the data-files page could not be read)",
+ "foods_n": "approx. 500",
+ "foods_how": "stated (sum of per-study product counts in Andrews 2017 and 2018: 109 adult MVM-1, 64 to 124 each for children's, prenatal and adult MVM-2, 84 omega-3, 32 green tea, which gives 417 to 597; no total is stated and the files were not opened)",
+ "cmp_n": "approx. 25",
+ "cmp_how": "stated (distinct ingredients named across the DSID-4 studies: 18 vitamins and minerals in adult MVM-1, vitamin D, vitamin A and chromium added in MVM-2, ALA, EPA and DHA in omega-3, caffeine in the green tea pilot; 3 to 22 ingredients per product category per Andrews 2018)",
+ "assoc_n": "?",
+ "assoc_how": "? (one regression estimate per product category x ingredient, 3 to 22 ingredients in each of six categories per Andrews 2018; files not opened)",
+ "pub_n": "?",
+ "pub_how": "? (files not inspected; the describing papers describe laboratory estimates with no per-record literature citation, so 0 is expected)",
+ "confidence": "low",
+ "adopted_from": "revision inspection: describing papers Andrews 2017 (AJCN) and Andrews 2018 (J Nutr) read in full on PMC, archived landing page (Wayback 2026-07-23), Wayback CDX index of the release files; live host 403, data files not opened",
+ "food_types": [
+  "supplements"
+ ],
+ "version": "DSID-4 (2017) per Andrews 2018; site footer v4.1.1 (January 2026) on the Wayback snapshot of 2026-07-23; first release 2009",
+ "bioavail": "no",
+ "tier": "A",
+ "inspected_by": "revision, one annotator, 2026-11-30",
+ "probe": [
+  {
+   "date": "2026-11-30T04:17:37Z",
+   "url": "https://dsid.od.nih.gov/",
+   "status": "403",
+   "note": "Cloudflare managed challenge page, text/html 5,395 B"
+  },
+  {
+   "date": "2026-11-30T04:17:37Z",
+   "url": "https://dsid.od.nih.gov/index.php",
+   "status": "403",
+   "note": "same challenge"
+  },
+  {
+   "date": "2026-11-30T04:18:47Z",
+   "url": "https://dsid.od.nih.gov/Downloads.php",
+   "status": "403",
+   "note": "guessed path; also /downloads.php, /Downloads, /Conversion/Documentation.php, /Calculators.php, /Aboutus.php, /robots.txt, two guessed zip names, all 403 between 04:18:47 and 04:18:52"
+  },
+  {
+   "date": "2026-11-30T04:22:32Z",
+   "url": "https://dsid.od.nih.gov/data-files",
+   "status": "403",
+   "note": "documented Data Files route (link on the archived landing page); /release-history, /studies, /publications also 403 at 04:22:32 to 04:22:33"
+  },
+  {
+   "date": "2026-11-30T04:24:32Z",
+   "url": "https://dsid.od.nih.gov/dsid_database/DSID4CombinedDataFiles.xlsx",
+   "status": "403",
+   "note": "documented release file (Wayback index shows it served 200 on 2023-10-23); Table1_DSID4.xlsx, the DSID4 Data Files Documentation PDF and Appendix A also 403 at 04:24:34 to 04:24:35"
+  },
+  {
+   "date": "2026-11-30T04:20:57Z",
+   "url": "https://ods.od.nih.gov/Research/Dietary_Supplement_Ingredient_Database.aspx",
+   "status": "403",
+   "note": "NIH ODS host blocks the client as well; /Research/DSID.aspx 403 at 04:20:58"
+  },
+  {
+   "date": "2026-11-30T04:20:59Z",
+   "url": "https://www.ars.usda.gov/northeast-area/beltsville-md-bhnrc/beltsville-human-nutrition-research-center/methods-and-application-of-food-composition-laboratory/mafcl-site-pages/dietary-supplement-ingredient-database/",
+   "status": "404",
+   "note": "guessed USDA ARS page"
+  },
+  {
+   "date": "2026-11-30T04:24:36Z",
+   "url": "https://api.ods.od.nih.gov/dsld/v9/version",
+   "status": "200",
+   "note": "the sister DSLD API answers this client, so the 403 is host-specific bot protection"
+  },
+  {
+   "date": "2026-11-30T04:18:52Z",
+   "url": "https://archive.org/wayback/available?url=dsid.od.nih.gov/",
+   "status": "200",
+   "note": "closest snapshot 2026-07-23 13:50:55, status 200; /Downloads.php has no snapshot"
+  },
+  {
+   "date": "2026-11-30T04:20:50Z",
+   "url": "http://web.archive.org/web/20260723135055id_/https://dsid.od.nih.gov/",
+   "status": "200",
+   "note": "archived landing page, Next.js app; menu Data Files, Release History, Studies (MVM, Omega-3, Botanical), Calculators (adult, children's, prenatal MVM, omega-3); footer v4.1.1 ( January 2026 ); pages are client rendered ('Loading...')"
+  },
+  {
+   "date": "2026-11-30T04:21:30Z",
+   "url": "https://web.archive.org/cdx/search/cdx?url=dsid.od.nih.gov&matchType=prefix",
+   "status": "200",
+   "note": "298 captures; /dsid_database/ holds DSID4CombinedDataFiles.xlsx and .accdb, Table1 to Table8_DSID4.xlsx and .sas7bdat, AppendixA ingredients and units .xls, AppendixB product categories .xls, documentation and study summary PDFs (captures 2020-08 to 2023-10); retrieval of these archived files was refused by the sandbox permission policy and not retried"
+  },
+  {
+   "date": "2026-11-30T04:32:05Z",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6857613/",
+   "status": "200",
+   "note": "Andrews 2018 J Nutr full text; PMC5267296 (Andrews 2017 AJCN) 200 at 04:32:06"
+  }
+ ],
+ "added_at_revision": true
+}

@@ -1,0 +1,69 @@
+{
+ "key": "kg4nh",
+ "name": "KG4NH",
+ "type": "Knowledge graph",
+ "year": "2025",
+ "scope": "includes plain foods",
+ "food_row": "generic food",
+ "food_id": "FDC",
+ "components": [
+  "carotenoids",
+  "fibre / β-glucan",
+  "phytosterols",
+  "fatty acids",
+  "vitamins / minerals"
+ ],
+ "amounts": "mixed",
+ "units": "FDC units (G, MG, UG, IU, KCAL, kJ) per 100 g implied; not independently seen",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "nutrients",
+  "metabolites",
+  "microbes",
+  "diseases"
+ ],
+ "assoc": [
+  "food – contains – compound",
+  "food or compound – associated with – disease"
+ ],
+ "edge": [
+  "amount"
+ ],
+ "source": [
+  "text-mined",
+  "aggregated from other databases"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "GitHub",
+ "live_status": "HTTP/2 200 on https://github.com/ccszbd/KG4NH (2026-11-05)",
+ "formats": [
+  "OWL/RDF",
+  "JSON",
+  "CSV/TSV",
+  "XLSX"
+ ],
+ "licence": "not stated",
+ "foods_n": "34250",
+ "foods_how": "exact (distinct FDC food ids in foodkg_triply.zip; 49,693 Chinese food-classification nodes separate; reproduced 2026-11-09 from the identical archive held for Food4healthKG)",
+ "cmp_n": "6685",
+ "cmp_how": "exact (KEGG compounds in KEGG_Compound.jsonld of foodkg_triply.zip, 230 FDC nutrient ids mapped to KEGG; reproduced 2026-11-09)",
+ "assoc_n": "255017496",
+ "assoc_how": "stated (paper per inspector 01; RDF triples incl. imports; text-mined layer ~27,873 relations)",
+ "pub_n": "?",
+ "pub_how": "? (230,573 abstracts is the corpus, not cited publications)",
+ "confidence": "low",
+ "adopted_from": "inspector 01 for statistics and formats; inspector 02 for version and food identifier; sister resource Food4healthKG for schema",
+ "validation_20261109": [
+  "foods and compounds counted from the RDF archive; evidence type no; validator 2026-11-08 (Table2_3_최종_20261109.xlsx)"
+ ],
+ "bioavail": "partial (microbial metabolites)",
+ "food_types": "whole foods; fermented; fortified / enriched; packaged products; dishes / recipes; animal or marine; algae / fungi",
+ "version": "GitHub main ee9cc9d (2023-06-27); foodkg_triply.zip a692868 (2023-02-13)",
+ "tier": "A",
+ "route_cell": "Repo",
+ "outcome_cell": "200",
+ "live_status_20261130": "reached (200) [documented route answered: github-api 200]"
+}

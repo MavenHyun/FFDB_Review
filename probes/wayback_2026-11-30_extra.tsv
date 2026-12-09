@@ -1,0 +1,15 @@
+resource	nov_status	url	timestamp	api	http_status	snapshot_timestamp	snapshot_status	snapshot_url	note
+S3 FoodIE evaluation data	unreachable	http://cs.ijs.si/repository/FoodIE/FoodIE%20datasets.zip	2026-11-30T13:43:58+09:00	availability	200				no snapshot
+S3 FoodIE evaluation data	unreachable	cs.ijs.si	2026-11-30T13:44:00+09:00	cdx	200	20260712091229	200	https://web.archive.org/web/20260712091229/https://cs.ijs.si/	original=https://cs.ijs.si/ mimetype=text/html
+S3 FoodIE evaluation data	unreachable	cs.ijs.si	2026-11-30T13:44:00+09:00	cdx	200	20260724091215	301	https://web.archive.org/web/20260724091215/http://cs.ijs.si/	original=http://cs.ijs.si/ mimetype=text/html
+S3 FoodIE evaluation data	unreachable	cs.ijs.si	2026-11-30T13:44:00+09:00	cdx	200	20260724091216	200	https://web.archive.org/web/20260724091216/https://cs.ijs.si/	original=https://cs.ijs.si/ mimetype=text/html
+S3 SciFoodNER model	unreachable	https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	2026-11-30T13:44:03+09:00	availability	200	20240910190810	200	http://web.archive.org/web/20240910190810/https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	
+S3 SciFoodNER model	unreachable	portal.ijs.si	2026-11-30T13:44:07+09:00	cdx	200	20251010120607	307	https://web.archive.org/web/20251010120607/https://portal.ijs.si/	original=https://portal.ijs.si/ mimetype=text/html
+S3 SciFoodNER model	unreachable	portal.ijs.si	2026-11-30T13:44:07+09:00	cdx	200	20260119023736	307	https://web.archive.org/web/20260119023736/https://portal.ijs.si/	original=https://portal.ijs.si/ mimetype=text/html
+S3 SciFoodNER model	unreachable	portal.ijs.si	2026-11-30T13:44:07+09:00	cdx	200	20260504195708	307	https://web.archive.org/web/20260504195708/https://portal.ijs.si/	original=https://portal.ijs.si/ mimetype=text/html
+FooDB	blocked	https://foodb.ca/downloads	2026-11-30T13:44:09+09:00	availability	200	20260717202825	200	http://web.archive.org/web/20260717202825/https://foodb.ca/downloads	
+FooDB	blocked	foodb.ca	2026-11-30T13:44:12+09:00	cdx	200	20260923120309	301	https://web.archive.org/web/20260923120309/http://foodb.ca/	original=http://foodb.ca/ mimetype=text/html
+FooDB	blocked	foodb.ca	2026-11-30T13:44:12+09:00	cdx	200	20260926034523	403	https://web.archive.org/web/20260926034523/http://foodb.ca/	original=http://foodb.ca/ mimetype=text/html
+FooDB	blocked	foodb.ca	2026-11-30T13:44:12+09:00	cdx	200	20260929143228	403	https://web.archive.org/web/20260929143228/http://foodb.ca/	original=http://foodb.ca/ mimetype=text/html
+AI4FoodDB	reached	https://bidalab.eps.uam.es/static/AI4FoodDB/AI4FoodDB.zip	2026-11-30T13:44:14+09:00	availability	200				no snapshot
+ChemFOnt	reached	https://www.chemfont.ca/downloads	2026-11-30T13:44:19+09:00	availability	200				no snapshot

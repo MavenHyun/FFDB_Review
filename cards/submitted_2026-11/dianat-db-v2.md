@@ -1,0 +1,33 @@
+# DiaNat-DB-v2 — verified card
+
+- type: Assertion store (audit prior "Composition" corrected: the unit of record is a compound with an antidiabetic-activity assertion, a source food/plant and a DOI; no concentrations are stored)
+- scope stance: evidence-gated (inclusion requires in vivo or in vitro antidiabetic activity reported for the pure compound; extracts and mixtures excluded — paper, Data Collection)
+- food row granularity: not applicable (no food rows; "primary food sources" is a free-text attribute of each food-derived compound, and plant-derived rows carry plant name, botanical family, traditional use and geographic origin)
+- food identifier: name only
+- component classes: polyphenols, alkaloids, terpenoids, fatty acids (paper: glycosides, alkaloids, polyphenols; dairy- and marine-lipid aliphatic chemotypes; curcumin, hesperidin named)
+- amounts: presence only (compound occurs in a food/plant; the recorded field list in Methods has no quantity)
+- units: none
+- compound identifiers: SMILES (curated, chiral-specific); FooDB ID cross-reference "if available"; ChEMBL was a source but a stored ChEMBL ID is not stated
+- other entities: plants (plant name, family), publications (DOI per compound); disease is fixed (diabetes) and expressed as an activity type: diabetes-related complications / antidiabetic / antihyperglycemic / hypoglycemic
+- associations: food – contains – compound (presence); food or compound – associated with – disease (antidiabetic activity type); assertion – cited in – publication
+- edge qualifiers: citation (DOI); activity type label (not a form qualifier); no dose, direction, effect size or p-value
+- source of records: curated from literature (PubMed, SciFinder, Scopus, ScienceDirect) and aggregated from other databases (ChEMBL v30 keyword search, filtered to natural origin and literature-validated); the underlying activities are wet-lab but the database itself holds citations, not assay values
+- evidence-type field: no (in vivo/in vitro evidence is the inclusion gate; the enumerated recorded fields do not include it — table itself not held, so medium certainty)
+- negative results recorded: no (by construction every entry is an active)
+- access: broken in practice — the paper says "DiaNat-DB-v2 is freely accessible as Supporting Information (PDF)", but the only SI file, ao5c09685_si_001.pdf (20 pages), holds Figures S1–S5 and Tables S1–S2 (descriptor statistics, scaffold entropy), not the compound table; the PMC package adds 12 figure images. No website, no repository. Live probe: no URL to probe (2026-11-05)
+- formats: none (PDF only)
+- licence: not stated for the dataset (article CC BY 4.0; inspector 02 reports the ACS Figshare SI item labelled CC BY-NC 4.0 — unverified here)
+- counts:
+  - foods ? (food sources described only as frequencies: milk most frequent, then broccoli, citrus, grape, egg, fish; no total)
+  - compounds 654 (stated; Results "Database Update and Composition Analysis": 654 natural-product-derived compounds, 318 newly added, of which 30 food-derived)
+  - associations ? (no table obtainable)
+  - publications ? (DOIs per compound; no total given)
+  - Both inspectors agree on 654 stated; our measurement of <local>/ffdb/datasets/dianat2_supplementary.zip confirms 13 files (8 JPG, 4 GIF, 1 PDF) and no molecule table. Adopted 654 stated.
+- disagreements resolved:
+  - access: 01=? | 02=web search only → adopted broken/no route (there is no search interface either; the published route carries no data)
+  - licence: 01="not independently verified" | 02="CC BY-NC 4.0 (Figshare PDF only)" → adopted "not stated for the dataset", citing 02's Figshare label as unverified
+  - amounts: 01=? | 02=? → adopted presence only (the Methods enumerate the stored fields; none is a quantity)
+  - food_row/food_id: 01=? | 02=? → adopted not applicable / name only (same basis)
+  - components, entities, assoc, source: 01=filled | 02=blank → adopted 01 plus fatty acids (paper) and the disease-type association
+- confidence: low (no row of the database was seen by anyone; everything rests on the paper's description)
+- notes: Paper-vs-data mismatch: the Data Availability statement promises the database as SI, but the SI is aggregate statistics only — the compound table appears to be unreachable from any public location. Local paper: <local>/ffdb/papers/dianat2.xml.

@@ -1,0 +1,30 @@
+# PhytoFooD — verified card
+
+- type: Composition (audit prior Composition confirmed; a food × phytochemical concentration table)
+- scope stance: compositional, no functional-food concept (plain plant-based foods and composite dishes with plant ingredients; 15 food categories)
+- food row granularity: generic food (BDA-matched food items, e.g. "Espresso coffee, decaffeinated", "Instant coffee, powder" in Table 2; dishes included via yield factors)
+- food identifier: name only (foods matched to the Italian BDA reference list by name and macronutrient similarity; FoodEx2 L7 is used only to map consumption data for the intake application, not reported as a stored key)
+- component classes: polyphenols, carotenoids, terpenoids, alkaloids, glucosinolates, organosulfur (paper: four PhytoHub families — (poly)phenols, terpenoids, N-containing compounds, miscellaneous; classes/subclasses in Table S1)
+- amounts: quantified
+- units: mg/100 g food (mean, SD, min, max, median, CV %, robustness index 1–3 per food–compound pair; intake expressed in mg/day)
+- compound identifiers: ? (no data file; paper mentions only PhytoHub classification, no PubChem/ChEBI/InChIKey)
+- other entities: none verifiable beyond food and compound (the >330 source articles and 13 source databases are cited in the Methods; whether a citation is stored per record is not shown — Table 2 has no reference column)
+- associations: food – contains – compound
+- edge qualifiers: amount (plus variability statistics and a robustness index; citation per value not verified)
+- source of records: curated from literature; aggregated from other databases (Phenol-Explorer, eBASIS, USDA FDC, Dr Duke's, PhyFoodComp, Ciqual, Frida, Fineli, Japan STFC, CoFID and others — 13 named)
+- evidence-type field: no (not applicable to a composition table; the per-pair field set in Table 2 has none)
+- negative results recorded: no (not applicable; absence of a value is missing data, not a zero)
+- access: none of the form's routes — no website, no repository, no deposit; the medRxiv PDF carries no data-availability section (inspector 01 reports the medRxiv HTML page saying "available upon reasonable request"). Live probe: no URL to probe (2026-11-05)
+- formats: none offered (paper describes internal Excel "archives" and overview tables)
+- licence: not stated
+- counts:
+  - foods 1,410 (stated; preprint Results 3.1, line 183 of the PDF text: "1,067 phytochemicals in 1,410 foods, the latter belonging to 15 food categories")
+  - compounds 1,067 (stated; same sentence)
+  - associations 41,130 mean concentration values (stated; same paragraph — one mean per food–compound combination, so this approximates distinct pairs but is not verified as such)
+  - publications >330 original articles plus 13 databases (stated; Results 3.1 line 185)
+  - Inspector 01 reports the same four figures, all "stated"; inspector 02 left every count blank. Adopted the stated figures; nothing can be counted because no data file exists.
+- disagreements resolved:
+  - access: 01=? | 02=? → adopted "none / on request" (no public route exists; "?" understates what is known)
+  - every other field: 01=filled from the paper | 02=blank → adopted 01's values after checking each against the PDF; corrected `entities` (01 ticked plants and publications — foods are plant-based foods, not plant species, and per-record citation is unverified) and `ev_field`/`neg` (01 "?" → "no, not applicable")
+- confidence: medium (structure and counts are clear from the paper; nothing is verifiable against data)
+- notes: medRxiv preprint posted 2026-03-11, not peer reviewed — flag if cited. ~68 % of food–compound values have robustness index 1 (fewer than three data points), so most entries rest on one or two measurements. The intake analysis for 22 European countries is an application of the database, not stored content. Local copy: <local>/ffdb/papers/phytofood.pdf.

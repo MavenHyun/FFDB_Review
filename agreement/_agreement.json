@@ -1,0 +1,105 @@
+{
+ "definition": "Agreement = identical normalised value (lower-cased string; set equality for tick lists; same leading number for counts) where BOTH inspectors gave a non-blank, non-? answer. Denominator = resources with such a pair.",
+ "fields": {
+  "access": {
+   "compared": 38,
+   "agree": 17
+  },
+  "schema_doc": {
+   "compared": 20,
+   "agree": 20
+  },
+  "food_row": {
+   "compared": 6,
+   "agree": 5
+  },
+  "food_id": {
+   "compared": 11,
+   "agree": 9
+  },
+  "amounts": {
+   "compared": 16,
+   "agree": 11
+  },
+  "ev_field": {
+   "compared": 8,
+   "agree": 8
+  },
+  "neg": {
+   "compared": 3,
+   "agree": 2
+  },
+  "formats": {
+   "compared": 30,
+   "agree": 15
+  },
+  "foods": {
+   "compared": 28,
+   "agree": 3
+  },
+  "components": {
+   "compared": 27,
+   "agree": 11
+  },
+  "cmp_ids": {
+   "compared": 13,
+   "agree": 7
+  },
+  "entities": {
+   "compared": 32,
+   "agree": 8
+  },
+  "edge": {
+   "compared": 25,
+   "agree": 10
+  },
+  "assoc": {
+   "compared": 30,
+   "agree": 15
+  },
+  "source": {
+   "compared": 32,
+   "agree": 14
+  },
+  "licence_family": {
+   "compared": 13,
+   "agree": 12
+  },
+  "s_foods": {
+   "compared": 11,
+   "agree": 4,
+   "within_10pct": 6
+  },
+  "s_cmp": {
+   "compared": 11,
+   "agree": 4,
+   "within_10pct": 5
+  },
+  "s_assoc": {
+   "compared": 13,
+   "agree": 5,
+   "within_10pct": 6
+  },
+  "s_other": {
+   "compared": 14,
+   "agree": 1,
+   "within_10pct": 3
+  },
+  "s_pub": {
+   "compared": 6,
+   "agree": 0,
+   "within_10pct": 2
+  }
+ },
+ "inspector_02_thin": [
+  "AODB",
+  "DiaNat-DB-v2",
+  "eBASIS",
+  "ePlantLIBRA",
+  "InterPAD",
+  "IRACEMA",
+  "NutriChem 2.0",
+  "PhytoFooD"
+ ],
+ "inspector_01_thin": []
+}

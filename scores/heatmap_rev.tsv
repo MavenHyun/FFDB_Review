@@ -1,0 +1,61 @@
+key	name	type	score_of_8	stance	food_types	food_row	food_id	components	amounts	units	compound_ids	other_entities	associations	edge_qualifiers	source_provenance	evidence_type_field	negatives	access	format	version	bioavailability
+exposome-explorer-2-0	Exposome-Explorer 2.0	Exposure	7	1	1	1	0.5	1	1	1	1	1	1	1	1	1	1	1	1	1	1
+foodatlas	FoodAtlas	Knowledge graph	6	1	1	1	1	1	0.5	1	1	1	1	1	1	0.5	1	0.5	1	1	0
+basil-db	BASIL DB	Assertion store	6	1	1	1	0	1	0.5	1	1	1	1	1	0.5	0	1	1	1	0.5	0
+eu-register-of-nutrition-and-health-claims	EU Register of nutrition and health claims (European Commission)	Regulatory register	5	1	1	1	0.5	1	0.5	1	0	1	1	1	1	0	1	1	1	1	0
+mfds-hff-functional-ingredients	MFDS Health Functional Food functional ingredient register (건강기능식품 기능성 원료)	Regulatory register	5	1	1	1	0	1	1	1	0	1	1	1	1	0.5	0	1	1	1	0
+phytohub	PhytoHub	Exposure	5	1	1	1	0.5	1	0	0	1	1	1	1	0.5	0.5	0	0	0	1	1
+dr-dukes-phytochemical-ethnobotanical	Dr. Duke's Phytochemical and Ethnobotanical Databases	Composition	4	1	1	1	0.5	1	0.5	1	1	1	1	1	1	0	0	1	1	0.5	0
+foodb	FooDB	Composition	4	1	1	1	1	1	0.5	1	1	1	1	0.5	1	0	0	1	1	0.5	0
+japan-foods-with-function-claims-database	Japan Foods with Function Claims notification database (Consumer Affairs Agency, 機能性表示食品の届出情報検索)	Regulatory register	4	1	1	1	0	1	1	1	0	1	1	1	1	1	0	0.5	1	0.5	0
+eplantlibra	ePlantLIBRA	Supplement	4	1	1	1	0.5	1	1	0	0	1	1	1	1	0.5	1	0.5	0	0.5	0
+foodrugs	FooDrugs	Interaction	4	1	1	1	0.5	1	0	0.5	0	1	1	1	0.5	0.5	0	1	1	1	0
+mfds-hff-product-notifications	MFDS Health Functional Food product notification register (건강기능식품 품목제조신고)	Regulatory register	4	1	1	1	0	1	0.5	1	0	1	1	1	1	0	0	0.5	1	0.5	0
+interpad	InterPAD	Interaction	4	1	0.5	1	0.5	1	0	0	1	1	1	1	1	1	0	0	0.5	0.5	0
+tbc2health	TBC2health	Assertion store	4	1	0	1	0.5	1	0	0	1	1	1	1	1	0.5	0	0	0.5	0.5	0.5
+food4healthkg	Food4healthKG	Knowledge graph	3	1	1	1	1	1	1	1	0	1	1	1	1	0	0	1	1	1	0.5
+phenol-explorer-3-0	Phenol-Explorer 3.0	Composition	3	1	1	1	0.5	1	1	1	1	0.5	0.5	0.5	1	0	0	1	1	1	1
+foodkg	FoodKG	Knowledge graph	3	0.5	1	1	1	1	1	1	1	0.5	0.5	0.5	1	0	0	1	1	0.5	0
+nice-food-kg	NICE-Food KG	Knowledge graph	3	0.5	1	1	1	1	0.5	1	1	0.5	0.5	0.5	1	0	0	1	1	1	0
+usda-flavonoid-db-3-3	USDA Database for the Flavonoid Content of Selected Foods, Release 3.3	Composition	3	1	1	1	1	1	1	1	0	0.5	0.5	0.5	1	0	0	1	1	1	0
+usda-isoflavone-db-2-1	USDA Database for the Isoflavone Content of Selected Foods, Release 2.1	Composition	3	1	1	1	1	1	1	1	0	0.5	0.5	0.5	1	0	0	1	1	1	0
+usda-proanthocyanidin-db-2-1	USDA Database for the Proanthocyanidin Content of Selected Foods, Release 2.1	Composition	3	1	1	1	1	1	1	1	0	0.5	0.5	0.5	1	0	0	1	1	1	0
+about-herbs	About Herbs, Botanicals and Other Products (MSKCC)	Supplement	3	1	1	1	0.5	1	0	0	0	1	1	1	1	0.5	1	0.5	0	0.5	0.5
+ebasis	eBASIS	Composition	3	1	1	1	0.5	1	1	1	0	0.5	0.5	0.5	1	0.5	0	0.5	1	0.5	0
+foodmicrobionet-v4	FoodMicrobionet v4	Microbiome	3	0.5	1	1	1	0	1	1	0	0.5	1	0.5	1	0	0	1	1	1	0
+fideo	FIDEO	Ontology	3	1	1	1	1	0	0	0	1	0.5	1	0.5	1	0	0	1	1	1	0
+nutrichem-2-0	NutriChem 2.0	Assertion store	3	1	1	1	1	1	0	0	1	1	1	0.5	0.5	0	0	0	0	0.5	0
+kg4nh	KG4NH	Knowledge graph	2	1	1	1	1	1	0.5	1	0	1	1	0.5	0.5	0	0	1	1	1	0.5
+nih-dietary-supplement-label-database-ds	NIH Dietary Supplement Label Database (DSLD)	Supplement	2	1	1	1	1	1	0.5	1	0	1	0.5	0.5	1	0	0	1	1	1	0
+usda-expanded-flavonoid-db-1-1	USDA Expanded Flavonoid Database for the Assessment of Dietary Intakes, Release 1.1	Composition	2	1	1	1	1	1	1	1	0	0	0.5	0.5	1	0	0	1	1	1	0.5
+dietary-supplement-ingredient-database	Dietary Supplement Ingredient Database (DSID)	Supplement	2	1	0.5	1	1	1	1	1	0	0.5	0.5	0.5	1	0	0	1	1	0.5	0
+fermfoodb	FermFooDb	Bioactive peptide	2	1	1	0.5	0.5	1	0	0.5	0	1	0.5	1	1	1	0	1	1	0.5	0
+japan-foshu-permitted-product-list	Japan FOSHU permitted product list (Consumer Affairs Agency, 特定保健用食品許可(承認)品目一覧)	Regulatory register	2	1	1	1	0	1	0.5	1	0	0.5	1	1	1	0	0	1	1	0.5	0
+chemfont	ChemFOnt	Ontology	2	1	1	1	0	1	0	0	1	1	1	0.5	0.5	0	0	1	1	0.5	0.5
+epi-food-chemical-database	Epi Food Chemical Database	Assertion store	2	1	1	0	0.5	1	0	0	1	1	1	0.5	1	0	0	1	1	1	0
+foodon	FoodOn	Ontology	2	0.5	1	1	1	1	0	0	1	1	0.5	0	1	0	0	1	1	1	0
+nutrigenomedb	NutriGenomeDB	Assertion store	2	1	1	0	0	1	0	0.5	0	1	1	1	1	0	1	1	1	0.5	0
+phind	PhInd	Composition	2	1	0.5	1	0.5	1	1	1	0	0.5	0.5	0.5	1	0	0	0.5	1	0.5	0.5
+dfbp	DFBP	Bioactive peptide	2	1	1	0.5	0.5	1	0	0.5	1	1	1	1	1	0	0	0	0	1	0
+kg-dfi	KG-DFI	Interaction	2	1	0.5	1	0	0	0	0	1	1	1	1	1	0	0	1	1	1	0
+open-food-facts	Open Food Facts	Product label	2	0.5	0.5	1	1	1	0.5	1	0	0.5	0.5	0.5	1	0	0	1	1	0.5	0
+foodmicrodb	FoodMicroDB	Microbiome	2	0.5	1	1	0.5	0	1	1	0	0.5	1	0.5	1	0	0	0.5	1	0.5	0
+probio-ichnos	Probio-Ichnos	Assertion store	2	1	0	0.5	0	1	0	0	0	0.5	0.5	1	1	0	1	1	1	0.5	0
+biopep-uwm	BIOPEP-UWM	Bioactive peptide	2	1	0.5	0.5	0	1	0	0.5	1	0.5	1	1	0.5	0	0	0.5	0	0.5	0
+phydgi	PHYDGI (PHYtotherapy DruG Interaction)	Interaction	2	1	1	1	0.5	0	0	0	0	1	1	1	1	0.5	0	0	0	0.5	0
+dianat-db-v2	DiaNat-DB-v2	Assertion store	2	1	1	0	0.5	1	0	0	1	0.5	1	0.5	1	0	0	0	0	0.5	0
+aodb	AODB	Assertion store	2	1	0	0	0	1	0	0	1	0.5	0.5	0.5	1	0	0	0	0	0.5	0
+imppat-3-0	IMPPAT 3.0	Assertion store	1	1	0.5	1	0.5	1	0	0	1	1	1	0	1	0	0	1	1	1	0.5
+mbpdb-milk-bioactive-peptide-database	MBPDB (Milk Bioactive Peptide Database)	Bioactive peptide	1	1	1	0.5	0.5	1	0	0.5	0	0.5	1	1	1	0	0	1	1	1	0
+k-find-db-mfds	K-FIND / 식품영양성분 통합 DB (MFDS)	Composition	1	0.5	1	1	0	1	1	1	0	0.5	0.5	0.5	1	0	0	1	1	0.5	0
+flavordb	FlavorDB (FlavorDB2)	Composition	1	1	1	1	0.5	1	0	0	1	0.5	0.5	0	1	0	0	0.5	1	0.5	0.5
+gena	GENA	Knowledge graph	1	1	0.5	1	0.5	1	0	0	0	1	1	0.5	0.5	0	0	1	1	1	0
+peplab-platform	PepLab Platform (PepLab, Peptides Laboratory)	Bioactive peptide	1	1	1	0.5	0.5	1	0	0	0	1	0.5	1	0.5	0	0	1	1	0.5	0
+phytofood	PhytoFooD	Composition	1	1	1	1	0.5	1	1	1	0	0	0.5	0.5	1	0	0	0	0	0.5	0.5
+farfood	FARFOOD	Interaction	1	1	1	0	0	1	0	0	1	0.5	1	0	0.5	0	0	1	1	1	0
+biopepdb	BioPepDB	Bioactive peptide	1	1	1	0.5	0.5	1	0	0	0	0.5	0.5	1	1	0	0	0.5	0.5	0.5	0
+mfppdb	MFPPDB	Bioactive peptide	1	1	0	1	0.5	1	0	0	0	0.5	0.5	1	0.5	0	0	0	1	0.5	0
+idisk2-0	iDISK2.0	Supplement	0	1	1	1	0	1	0	0	0	1	1	0	0.5	0	0	1	1	1	0
+ai4fooddb	AI4FoodDB	Exposure	0	0.5	0.5	1	0.5	0	0	0.5	0	0.5	0	0	1	0	0	1	1	1	1
+forestfoodkg	ForestFoodKG	Knowledge graph	0	1	1	1	0.5	1	0	0	0	0.5	0.5	0	0	0	0	1	1	1	0
+toxdp2	ToxDP2 (Toxicity of Dietary Polyphenols Prediction)	Assertion store	0	1	0.5	0	0	1	0	0.5	0	0	1	0	0.5	0	0	0	0	0.5	0.5

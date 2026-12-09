@@ -1,0 +1,39 @@
+# FARFOOD — verified card
+
+- type: Interaction (predicted food compound–drug "potential interactions" by structural similarity; FooDB × ChEMBL)
+- scope stance: compositional, no functional-food concept — the unit is a FooDB compound; foods enter only as FooDB "food sources" displayed inside the MATLAB app
+- food row granularity: not applicable in the shipped raw data (compound rows only); within the app, generic food (FooDB food sources with concentration "if known")
+- food identifier: none (FooDB food names inside the app; no food file in the repo)
+- component classes: not encoded; the 70,477-compound FooDB list spans polyphenols (Cyanidin ×135 names, Quercetin ×117), carotenoids (Lutein), phytosterols (Sitosterol ×22), glucosinolates (Glucoraphanin), fatty acids (Linoleic), alkaloids (Caffeine, Capsaicin), terpenoids (Limonene), organosulfur (Allicin), vitamins (Tocopherol, Ascorbate), peptides (16 "peptide" names) — name probes on compound_smiles.txt
+- amounts: mixed per paper ("relative concentration, if known" from FooDB, shown in the app); not present in the shipped raw files
+- units: none in held files; app shows FooDB concentration values (units not stated in paper)
+- compound identifiers: SMILES (third column of compound_smiles.txt, mislabelled `cas_number`), FooDB public_id (FDB######); ChEMBL IDs for drugs inside the binary fingerprint index `drug_structures_chembl.fs` (not extractable as text — 0 readable CHEMBL strings)
+- other entities: drugs (10,650 ChEMBL 35 approved/late-stage molecules, stated), proteins (ChEMBL drug targets shown in app; used for two docking case studies)
+- associations: food – interacts with – drug (compound ≈ drug structural similarity, Tanimoto ≥ 0.7; predicted); food – contains – compound (FooDB sources, app only)
+- edge qualifiers: nothing from the form's list — each edge carries only a Tanimoto coefficient (similarity, not effect). Predicted-vs-measured flag: no — every entry is predicted; the two docking-examined pairs and three patient surveys are not marked in the data
+- source of records: computationally predicted (Open Babel FP2 fingerprint + Tanimoto ≥ 0.7, `script1.pl`); aggregated from other databases (FooDB 1.0, ChEMBL 35)
+- evidence-type field (in vitro/animal/human stored as a field): no
+- negative results recorded: no
+- access: GitHub (raw data + MATLAB app source; `data_tesis8.mat`, which the README says the app needs, is absent from the repo); live probe `https://github.com/angelcroman/farfood` → HTTP/2 200 on 2026-11-05. No web server exists.
+- formats: CSV/TSV (tab-delimited compound_smiles.txt, 8.7 MB), binary Open Babel fastsearch index (.fs), MATLAB .mlapp/.app; the 657,219-edge table is not shipped — `script1.pl` regenerates it by running `babel` per compound
+- licence: not stated (no LICENSE file in repo root; README silent; article CC BY-NC-ND 4.0)
+- counts:
+  - foods: ? (no food table shipped; FooDB food sources only inside the app's .mat, which is missing)
+  - compounds: 70,477 (exact; non-empty rows with unique FooDB public_id in compound_smiles.txt; equals the paper's N = 70,477). The file has 85,078 physical data lines, 14,601 of them entirely empty — our earlier datasets/entities doc reported 85,078 and should be read as a line count, not a compound count. 70,413 rows carry a SMILES; 64 are blank.
+  - associations: 657,219 potential compound–drug pairs at Tanimoto ≥ 0.7 (stated, paper p. 5; not shipped; regenerable only by running the Perl/Open Babel pipeline, ~750 M comparisons)
+  - publications: ? (no publication entity or citation field exists; nothing per edge)
+  - drugs: 10,650 (stated; fingerprint index is binary)
+- disagreements resolved:
+  - access: 01=GitHub (01's note says "bulk download") | 02=GitHub → adopted GitHub
+  - schema_doc: 01=no | 02=? → adopted no (README is three lines; column header `cas_number` holds SMILES)
+  - food_row: 01=? | 02=? → adopted not applicable (compound rows)
+  - components: 01=polyphenols, peptides | 02=all 11 → adopted "not encoded"; name probes support 02's breadth, but no class field exists
+  - amounts: 01=mixed | 02=? → adopted mixed per paper, absent from held files
+  - cmp_ids: 01=SMILES, ChEMBL | 02=SMILES → adopted SMILES (+ FooDB ID); ChEMBL only inside the binary index
+  - entities: 01=drugs, proteins | 02=nutrients, drugs → adopted drugs, proteins (targets are in the app/paper; "nutrients" has no separate entity)
+  - assoc: 01=food–contains–compound | 02=— → adopted food–interacts–drug (the database's purpose, missed by both) + food–contains–compound (app)
+  - edge: 01=amount | 02=— → adopted nothing (Tanimoto only; concentration is a compound–food attribute in the app, not an edge qualifier of the interaction)
+  - s_cmp: 01=70,477 exact | 02=70,477 exact (85,078 lines incl. 14,601 empty) → agree; adopted 70,477
+  - licence: 01=not verified | 02=not stated → adopted not stated
+- confidence: medium (compound file fully counted; the interaction table itself is not distributed, so the 657,219 figure cannot be checked without running the pipeline)
+- notes: The "database" is a 3-file raw folder plus a desktop app whose data file (`data_tesis8.mat`) is not in the repository, so the user-facing table is effectively unavailable in open form. Column header `cas_number` contains SMILES. Two of the three case-study "food compounds" (hydroxybupropion, oxypurinol) are drug metabolites present in FooDB. No provenance, evidence, direction or effect information exists anywhere; the resource is a similarity screen, not an interaction record.

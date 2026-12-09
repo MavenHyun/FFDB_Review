@@ -1,0 +1,52 @@
+{
+ "key": "foodmicrobionet-v4",
+ "name": "FoodMicrobionet v4",
+ "type": "Microbiome",
+ "year": "2022",
+ "scope": "includes plain foods",
+ "food_row": "ontology class",
+ "food_id": "FoodEx2",
+ "components": [
+  "none"
+ ],
+ "amounts": "quantified",
+ "units": "relative abundance (% of reads) as edge `weight`; n_reads per sample",
+ "cmp_ids": [
+  "none"
+ ],
+ "entities": [
+  "microbes",
+  "publications"
+ ],
+ "assoc": [
+  "food – hosts – microbe",
+  "assertion – cited in – publication"
+ ],
+ "edge": [
+  "amount",
+  "citation"
+ ],
+ "source": [
+  "aggregated from other databases",
+  "curated from literature"
+ ],
+ "ev_field": "no",
+ "neg": "no",
+ "access": "GitHub",
+ "live_status": "HTTP/1.1 200 OK",
+ "formats": [
+  "XLSX",
+  "CSV/TSV"
+ ],
+ "licence": "MIT (repository LICENSE, Parente 2021–2022; the paper states data and software are under MIT)",
+ "foods_n": "224",
+ "foods_how": "exact",
+ "cmp_n": "19281",
+ "cmp_how": "exact",
+ "assoc_n": "1598866",
+ "assoc_how": "exact",
+ "pub_n": "299",
+ "pub_how": "exact",
+ "confidence": "high",
+ "adopted_from": "our own counts on the held repository; both students' version-specific counts verified"
+}

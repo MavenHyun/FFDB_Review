@@ -1,0 +1,45 @@
+# Phenol-Explorer 3.0 — verified card
+
+- type: Composition (audit prior kept)
+- scope stance: compositional, no functional-food concept (plain foods and beverages; polyphenol content values plus a processing/retention-factor module and a web-only metabolism module)
+- food row granularity: generic food (e.g. food 531 `Beer [Alcohol free]`; 459 rows in `foods.csv`, each with food_group/food_subgroup and, for 416/459, a scientific name + botanical family as text attributes)
+- food identifier: name only (internal integer `id`; no FoodOn/FoodEx2/FDC/NCBI column in any held table)
+- component classes: polyphenols (5 classes / subclasses in `compounds-classification.csv`, 751 class-membership rows)
+- amounts: quantified (mean, min, max, sd, n, N per food×compound aggregate)
+- units: `mg/100 g fresh weight` (6,185 rows), `mg/100 ml` (1,298) / `mg/100 mL` (1), `mg/100 g dry weight` (2); retention factors and yield factors are dimensionless (paper, processing module, not in the held composition export)
+- compound identifiers: PubChem (283/501 compounds), CAS (193/501), ChEBI (109/501, bare integer), SMILES (492 rows in `compounds-structures.csv`). No InChIKey in any held file (grep over all seven CSV exports: zero hits); inspector 02's InChIKey tick not reproduced.
+- other entities: metabolites (372 in `metabolites.csv`, 371 with SMILES), publications (1,308 in `publications.csv`); plants appear only as a text attribute of foods (`food_source_scientific_name`), not as an entity table
+- associations: food – contains – compound (composition export); assertion – cited in – publication (`publication_ids` populated on 100 % of composition rows, `pubmed_ids` on 73 %); compound – metabolised to – metabolite only implicitly (`compounds.aglycones` filled on 501/501, but the compound and metabolite tables are separate id spaces with no explicit precursor→metabolite edge table in the exports)
+- edge qualifiers: amount, citation (composition rows also carry `experimental_method_group` — 5 analytical methods — `n`, `N`, `nb_of_publications`). Dose and population exist only in the website's metabolism module (pharmacokinetic intervention studies, per inspector 02 and the 3.0 paper's ">200 dietary intervention studies"); that module is not part of the held bulk exports, so dose/population/evidence type are NOT adopted as edge qualifiers of the composition data.
+- source of records: curated from literature (values are wet-lab measurements extracted by hand from peer-reviewed papers; paper Methods). Inspector 02's "computationally predicted" and "aggregated from other databases" are not supported by the paper or the files.
+- evidence-type field (in vitro/animal/human stored as a field): no — composition rows carry an analytical-method field, not a study-type field; the metabolism module is human-only by design (no discriminating field needed)
+- negative results recorded: no (not a concept for composition values; the composition export has no null/absence flag beyond the `mean` value itself)
+- access: bulk download (`http://phenol-explorer.eu/downloads`; 15 zipped CSV/XLS/XLSX exports held under `<local>/ffdb/datasets/phenol-explorer/`). Live probe 2026-11-05: `HTTP/1.1 200 OK` (plain http; inspector 01's HTTPS certificate error is a TLS-config problem, not a dead host)
+- formats: CSV/TSV, XLSX (plus .xls twins of each table). SDF (inspector 02) not held and not verified.
+- licence: not stated in the data files or the 2013 paper (article itself CC BY 3.0). Inspector 02 quotes website terms — "freely available; commercial use or re-distribution requires explicit permission of the authors and acknowledgment of Phenol-Explorer and the original publications" — which could not be checked with the single HEAD probe; recorded as reported, unverified.
+- counts:
+  - foods: 459 (exact; `foods.csv`, our measurement and this re-count). 458 distinct food labels in `composition-data.xlsx` (exact; one food has no composition row). Inspector 02's site statistics also say 458 (composition) / 459 (food list) — the 458/459 "discrepancy" is simply a food with no content value. Processing module: >100 foods (stated; paper), 155 foods (stated; site, 02).
+  - compounds: 501 (exact; `compounds.csv`); 508 distinct compound labels in the composition export (exact) — the surplus are aggregate labels (e.g. totals) that are not compound records. Processing module: 161 polyphenols/groups (stated; paper).
+  - associations: 7,486 composition rows / 7,036 distinct food×compound pairs (exact; `composition-data.xlsx`, Sheet1 A1:Q7487; a pair recurs when measured by more than one analytical method). Site statistics (stated, 02): 38,063 collected content values (the underlying per-publication values, not shipped), 4,296 retention factors, 424 intervention studies. Paper (stated): 4,626 published retention factors aggregated to 1,253.
+  - publications: 1,308 (exact; `publications.csv`; no PMID/DOI column, only an `abbreviation` like `AABY 2007`). 637 distinct publication ids are cited from composition rows (exact; matches the site's "637 publications (Food Composition)" quoted by 02); 293 distinct PMIDs appear in `pubmed_ids` (exact; matches inspector 01). Processing 129 and metabolism 221 publications (stated; paper/site).
+  - Adopted: 459 foods / 501 compounds / 7,036 pairs (7,486 rows) / 1,308 publications, all exact from the held `/current/` exports. The held export is the site's "Version 3.6" release (zip timestamps 2016-12-10/11; latest `updated_at` 2016-06-02), not the 2013 3.0 snapshot — version drift against the paper is expected and small.
+- disagreements resolved:
+  - access: 01=bulk download | 02=web search only → adopted bulk download (we hold the 15 exports from `/downloads`; 02's own notes cite the Downloads page)
+  - formats: 01=XLSX, CSV/TSV | 02=CSV/TSV, XLSX, SDF → adopted CSV/TSV, XLSX (no SDF held or verified)
+  - licence: 01=not verified (article CC BY 3.0) | 02=site terms, non-commercial with permission for commercial use → adopted "not stated" in files/paper, 02's site text recorded as unverified
+  - food_row: 01=blank | 02=generic food → adopted generic food (files)
+  - food_id: 01=blank | 02=? → adopted name only (files)
+  - amounts: 01=quantified | 02=mixed → adopted quantified (every composition row has `mean`; 02's "mixed" conflates pharmacokinetic headers from the web metabolism module)
+  - cmp_ids: 01=PubChem, ChEBI, CAS, SMILES | 02=PubChem, CAS, SMILES, InChIKey → adopted 01 (ChEBI column present in `compounds.csv`; no InChIKey anywhere)
+  - entities: 01=publications, metabolites | 02=metabolites, plants, publications, populations → adopted 01 (+ note that plant names are an attribute)
+  - assoc: 01=food–contains–compound | 02=+metabolised-to, +cited-in → adopted food–contains–compound and cited-in-publication; metabolised-to only implicit
+  - edge: 01=amount, citation | 02=amount, dose, evidence type, population, citation → adopted amount, citation (dose/population belong to the web metabolism module, not the composition data)
+  - source: 01=curated from literature | 02=wet-lab, curated, predicted, aggregated → adopted curated from literature
+  - ev_field: 01=? | 02=yes → adopted no (no such column in any export)
+  - s_foods: 01=458 exact (composition) | 02=458/459 stated → adopted 459 exact (`foods.csv`), 458 with composition
+  - s_cmp: 01=508 exact (composition labels) | 02="01" stated (garbled, presumably 501) → adopted 501 exact (`compounds.csv`), 508 labels in composition
+  - s_assoc: 01=blank | 02=38,063 content values stated → adopted 7,036 pairs / 7,486 rows exact; 02's figure is a different unit of record
+  - s_pub: 01=293 PMIDs exact | 02=637/129/221 stated → adopted 1,308 exact (`publications.csv`); 637 cited from composition, 293 with PMID
+  - version: 01=unverified | 02=Version 3.6, 2016-12-10 → adopted 3.6 / 2016-12-10 (zip timestamps agree)
+- confidence: high
+- notes: Inspector 01's HTTPS failure and "LMDB content" observation describe a TLS/virtual-host misconfiguration on the server; plain HTTP serves the site and the downloads. `publications.csv` is Latin-1 encoded (UTF-8 readers fail on it). The 3.0 paper's numbers (>100 foods, 161 compounds, 129 publications, 4,626→1,253 retention factors) describe only the processing module and must not be reported as whole-database totals. Inspector 01's third-party GitHub retention-factor file (1,213 rows, SWi1/FooDB_polyphenol_analysis) is a later-version derivative and was not used.

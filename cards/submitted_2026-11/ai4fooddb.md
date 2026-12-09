@@ -1,0 +1,35 @@
+# AI4FoodDB — verified card
+
+- type: Exposure (audit prior kept as the nearest category; strictly a human-cohort phenotype database: anthropometrics, clinical biomarkers, wearables, questionnaires, food images and gut-microbiome samples from a one-month weight-loss intervention)
+- scope stance: includes plain foods (food appears only as photographed meals labelled by category / subcategory / cooking style; no functional-food concept)
+- food row granularity: dish (one food image per eating occasion, each with several label rows, e.g. Fast Food / Burgers; Vegetables and Fruits / Potatoes / Fried)
+- food identifier: name only (FoodNExtDB category vocabulary)
+- component classes: none in the held data (the paper describes >180 nutrient-intake variables computed from food diaries with the proprietary DIAL software; they are not in the repository, and the zip audited by inspector 01 was not checked for them)
+- amounts: not applicable (no food composition; diet prescription in kcal)
+- units: clinical units in column names — 10^3/µL, 10^6/µL, g/dL, %, fL, pg, mmol/mol, µUI/mL, mg/dL, µmol/L, UI/mL, µg/mL; kcal for the intervention diet; kg, cm for anthropometrics
+- compound identifiers: none
+- other entities: biomarkers (41 clinical analytes in DS4_Biomarkers/biomarkers.csv: haematology, HbA1c, insulin, HOMA, lipids, homocysteine, CRP, immunoglobulins, TNF-α, adiponectin), populations (participants with `age`, `sex`, `group`, intervention kcal); microbes only externally (DS5: ENA project PRJEB87701, 183 runs per inspector 01); disease history in DS2 health.csv
+- associations: none of the form's seven types (per-participant longitudinal records, no typed edges)
+- edge qualifiers: nothing (participant-level records carry sex, age and visit code, which is population context rather than an edge qualifier)
+- source of records: wet-lab (clinical laboratory measurements) together with wearable-sensor streams and self-report questionnaires, which the form has no box for
+- evidence-type field: no (not applicable; everything is one human intervention)
+- negative results recorded: no (not applicable)
+- access: bulk download (AI4FoodDB.zip from bidalab.eps.uam.es, linked in the README; inspector 01 downloaded it: 1,511 files, 1,502 CSVs, 100 participant IDs) plus GitHub (repository with the documentation and a one-participant sample, A4F_10021). Live probe of https://github.com/AI4Food/AI4FoodDB on 2026-11-05: HTTP/2 200. DS3 images are a separate zip; DS5 sequences are at ENA
+- formats: CSV/TSV (plus JPG images; raw sequencing at ENA)
+- licence: CC BY-NC-ND 4.0 (LICENSE.md in the repository), with a README clause restricting use to research and forbidding commercial inclusion in any form; article CC BY 4.0
+- counts:
+  - foods ? (food images with category labels; no food list; the repository sample holds one image with 10 label rows from 3 labellers)
+  - compounds not applicable (0 in held data)
+  - associations not applicable
+  - publications not applicable (two citing papers requested; no reference table)
+  - other: 100 participants (stated in paper and README; inspector 01 counted 100 unique participant IDs across the 1,502 CSVs of the official zip — exact for the zip; the repository clone at <local>/ffdb/repos/ai4fooddb/datasets holds 1 participant, which is what our measurement doc recorded). Adopted 100 (exact per inspector 01's zip audit) with the note that the public repository sample is 1.
+- disagreements resolved:
+  - access: 01=bulk download | 02=GitHub → adopted both (the full data is a zip on a lab server, the repo is docs plus sample)
+  - foods ticked: 01=whole foods, dishes | 02=dishes → adopted dishes (photographed meals), with whole foods only as label subcategories
+  - food_id: 01=? | 02=name only → adopted name only
+  - amounts: 01=? | 02=presence only → adopted not applicable (a food label on an image is not a component amount)
+  - s_other: 01=100 participants exact (zip) | 02=100 stated (README) → adopted 100 exact per 01
+  - version: 01=unknown | 02=release v1.1.0 (2023-07-19), master 30d97a8 (2025-06-19) → adopted 02 (matches `git log` in the clone)
+  - licence: both CC BY-NC-ND 4.0 → agreed, confirmed in LICENSE.md
+- confidence: medium (repository verified; the full zip was seen only by inspector 01)
+- notes: The only resource in the collection with a typed `sex` column, but on one participant in the public repository and 100 in the zip. The README says the remaining files will be released progressively, so the repository is a moving target (DS5 added 2025). Not a food-composition or food–compound resource in any sense; it belongs in the review as the phenotype side of precision nutrition, not as a functional-food database.

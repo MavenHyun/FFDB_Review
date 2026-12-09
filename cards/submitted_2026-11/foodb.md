@@ -1,0 +1,40 @@
+# FooDB — verified card
+
+- type: Composition (audit prior kept)
+- scope stance: compositional, no functional-food concept (plain foods, beverages, some processed/branded items and plants; per-food compound contents with status quantified/detected/expected/predicted)
+- food row granularity: generic food (FooDB `foods` records with `public_id` such as `FDB000004`; inspector 02 saw a food record updated 2026-09-19)
+- food identifier: ? (FooDB's own `public_id`; whether the documented `foods` table's taxonomy columns are populated could not be checked — host returns 403 to this network; neither student saw a taxon id)
+- component classes: polyphenols, fatty acids, vitamins / minerals (union of the two students' ticks). FooDB's compound space is comprehensive (~70,000–84,000 compounds, all chemical classes), so most of the 13 classes are almost certainly present, but only these three were seen by an inspector; others "?".
+- amounts: mixed (per-content rows carry min/max/average with a status of quantified, detected, expected or predicted — inspector 01 from the schema page, 02 from food pages)
+- units: mg/100 g (both students); other units per source database not harmonised (01)
+- compound identifiers: PubChem, InChIKey, SMILES, CAS, ChEBI (inspector 01, from compound pages; 02 saw InChIKey, SMILES, CAS). Third-party confirmation: FARFOOD ships 85,078 FooDB `public_id` + SMILES rows (our measurement).
+- other entities: nutrients (separate `nutrients` table), publications (`contents.citation`); proteins and pathways ticked by 01 only — not verifiable from here, recorded as unverified
+- associations: food – contains – compound (the `contents` table, `source_type` compound|nutrient); assertion – cited in – publication (per-content citation / `citation_type`); compound – targets – gene/protein ticked by 01 only — unverified, not adopted
+- edge qualifiers: amount, citation (contents rows: orig_content, orig_min/max, orig_unit, citation, standard_content, status)
+- source of records: aggregated from other databases (USDA, DTU/Frida, Phenol-Explorer, Duke — both students), curated from literature, computationally predicted (the "predicted"/"expected" content statuses — 02, and 01's notes)
+- evidence-type field (in vitro/animal/human stored as a field): ? (composition resource; no such field documented)
+- negative results recorded: ? (status "expected"/"predicted" vs "quantified" is a confidence tier, not an absence record)
+- access: bulk download (documented at `https://foodb.ca/downloads`: CSV, XML, JSON, MySQL dump, pre-release 1.0 dated 2020-04-07, CSV archive ≈952 MB; spectra 2022-10-13). BUT the host answers `HTTP/2 403` to this network — live probe 2026-11-05 on `https://foodb.ca/`: `HTTP/2 403`; the same 403 blocked inspector 01's download on 2026-11-01 and our October fetch. From a browser the site and downloads work (inspector 02 browsed foods/compounds on 2026-11-03). Classified: bulk download, with the 403 recorded; "web search only" (both students) was a consequence of the block, not the documented route.
+- formats: CSV/TSV, JSON, SQL (plus XML; SDF per inspector 02, unverified)
+- licence: CC BY-NC 4.0 (both students; "commercial use and redistribution require explicit permission of the authors" — inspector 02). Not verifiable from this host; adopted as the two independent readings agree.
+- counts (all second-hand; nothing counted by us):
+  - foods: 2,001 (stated; "Browse Foods: 1–25 of 2001" on 2026-11-03, inspector 02). Inspector 01's 9,461 "foods" attributed to Vos et al. 2025 (MethodsX, 2020 extract) is not adopted: it is inconsistent with every other FooDB-derived figure (KG-DFI documents 894 FooDB foods; the 2020 CSV `Food.csv` is widely reported at ~1,000 rows) and most likely counts food–compound records or a different table.
+  - compounds: 83,962 (stated; "Browse Compounds: 1–25 of 83962", all statuses, inspector 02). Third-party exact: 85,078 FooDB `public_id`s with SMILES in FARFOOD's `compound_smiles.txt` (our measurement; version unknown). Inspector 01's 10,898 (Vos 2025) is a filtered 2020 subset, not the database total. Adopted headline: 83,962 stated (live site), with 85,078 third-party exact as the only measured figure.
+  - associations: ? (content rows not countable without the archive; KG-DFI documents 98,603 FooDB food–compound triples after its own filtering, third-party)
+  - publications: ?
+- disagreements resolved:
+  - access: 01=web search only | 02=web search only → adopted bulk download with 403 noted (documented downloads exist; the block is network-specific)
+  - formats: 01=CSV/TSV, JSON, SQL | 02=+SDF → adopted CSV/TSV, JSON, SQL (+XML); SDF unverified
+  - licence: 01=CC BY-NC 4.0 | 02=CC BY-NC 4.0 → agree
+  - foods coverage: 01=whole, animal/marine, packaged, medicinal plants | 02=whole, fermented → adopted union
+  - food_row: 01=? | 02=generic food → adopted generic food
+  - components: 01=polyphenols, fatty acids, vitamins/minerals | 02=polyphenols, vitamins/minerals → adopted union
+  - cmp_ids: 01=PubChem, InChIKey, SMILES, CAS, ChEBI | 02=InChIKey, SMILES, CAS → adopted 01 (superset; FooDB compound cards list all of these)
+  - entities: 01=nutrients, proteins, publications, pathways | 02=nutrients, plants → adopted nutrients, publications; proteins/pathways/plants unverified
+  - assoc: 01=contains, cited-in, targets | 02=contains → adopted contains, cited-in (citation column documented in the schema)
+  - source: 01=curated, aggregated | 02=curated, predicted, aggregated → adopted all three
+  - s_foods: 01=9,461 stated (Vos 2025) | 02=2,001 stated (site) → adopted 2,001 (see above)
+  - s_cmp: 01=10,898 stated (Vos 2025) | 02=83,962 stated (site) → adopted 83,962 (+85,078 third-party exact)
+  - version: 01=pre-release 1.0, 2020-04-07 archive | 02=UI 1.0, record updated 2026-09-19, bulk 2020-04-07 → adopted: live site is continuously updated; bulk archive frozen at 2020-04-07 (version drift between web and bulk)
+- confidence: low
+- notes: No FooDB paper exists in the catalog (free web resource; year/DOI blank). The 403 is specific to this host/network and user agent class, not a dead site. Every count here is either a site pagination figure or a third-party file; the review must label FooDB figures as such. The 2020 bulk archive and the 2026 live site are different versions, which explains part of the 10,898 vs 83,962 gap, but not all of it (Vos et al. filtered to records usable for quantification).

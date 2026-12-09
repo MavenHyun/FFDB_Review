@@ -1,0 +1,32 @@
+# AODB — verified card
+
+- type: Assertion store (audit prior "Composition" corrected: AODB stores antioxidant small molecules, peptides and proteins with their assay results and literature source; there is no food entity and no food composition)
+- scope stance: evidence-gated (entries are molecules with reported antioxidant activity; no food or functional-food concept)
+- food row granularity: not applicable
+- food identifier: none
+- component classes: peptides (1,480 stated); small-molecule classes not verifiable from held evidence (polyphenols, carotenoids and vitamins are near-certain members of a 56,666-molecule antioxidant set but could not be confirmed — paper not held, host down)
+- amounts: not applicable (activity values, not food amounts)
+- units: ? (assay units such as IC50 reported per inspector 01's reading of the paper; not seen)
+- compound identifiers: PubChem, ChEMBL, SMILES (stated by the paper per inspector 01; not verified on the site)
+- other entities: proteins (998 stated), publications; peptides as records
+- associations: assertion – cited in – publication; the core assertion (molecule – has antioxidant activity by assay) is not one of the form's seven types
+- edge qualifiers: citation; assay method (not a form qualifier); no dose/direction/effect size verifiable
+- source of records: wet-lab (assay results), curated from literature, aggregated from other databases (PubChem, ChEMBL, DFBP, BIOPEP-UWM, MBPDB, UniProt — per inspector 01)
+- evidence-type field: ? (all entries are presumably in vitro assays; whether a field exists is unverifiable)
+- negative results recorded: ?
+- access: broken. Live probe of https://aodb.idruglab.cn/ on 2026-11-05 returned no HTTP response (connection failure); our earlier measurement recorded the host as unreachable; both inspectors recorded "broken / no response". Catalog paper access is closed (no local copy)
+- formats: ? (paper reportedly offers download for non-commercial use; unverifiable)
+- licence: not stated (paper text per inspector 01: data free for non-commercial use; Data Availability: on request)
+- counts:
+  - foods not applicable
+  - compounds 56,666 small molecules (stated; Deng et al. 2023 abstract/Table 1 per inspector 01), plus 1,480 peptides and 998 proteins = 59,144 antioxidant entries
+  - associations ? 
+  - publications ?
+  - Inspector 02 gave no counts ("No DB count"). Adopted 01's stated figures with the caveat that the paper is not held locally and could not be re-read.
+- disagreements resolved:
+  - access: 01=broken | 02=broken → agreed; live probe confirms
+  - licence: 01="noncommercial use (not stated)" | 02=blank → adopted "not stated", with 01's reading recorded
+  - cmp_ids/entities/assoc/source: 01=filled from paper | 02=blank → adopted 01, flagged as unverified
+  - ev_field/neg: 01=blank | 02=? → adopted ?
+- confidence: low (paper not held, host dead, every value second-hand)
+- notes: Dead host is itself a finding — a 2023 Food Chemistry database with a 1.0 release listed on Database Commons (2022) is unreachable two to three years later. Nothing can be counted until the host returns or the paper is obtained via institution.
