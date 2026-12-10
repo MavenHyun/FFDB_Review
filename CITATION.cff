@@ -1,6 +1,19 @@
 cff-version: 1.2.0
 message: "If you use these files, please cite the article below and this deposit."
 type: dataset
+doi: 10.5281/zenodo.25033249
+version: v1.0.0
+date-released: 2026-12-10
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25033249
+    description: "All versions of this deposit (resolves to the latest one)."
+  - type: doi
+    value: 10.5281/zenodo.25033250
+    description: "Release v1.0.0 of 10 December 2026, the version cited by the second revision of the manuscript."
+  - type: url
+    value: "https://github.com/MavenHyun/FFDB_Review/releases/tag/v1.0.0"
+    description: "Release v1.0.0 on GitHub."
 title: "Data deposit for the review \"Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications\" (Journal of Nutrition and Health, manuscript JNH-26-0046)"
 authors:
   - family-names: Gim

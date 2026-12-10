@@ -1,6 +1,8 @@
 # Data deposit: survey of functional food databases (JNH-26-0046, revisions 1 and 2)
 
-Survey records behind the review "Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications" (Gim M, Mo Y, Choi D, Park D; Journal of Nutrition and Health, manuscript JNH-26-0046, under review). Our own files only; third-party database exports are not included (each card records where and when they were obtained).
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25033249.svg)](https://doi.org/10.5281/zenodo.25033249)
+
+Survey records behind the review "Towards AI-driven precision nutrition: a comprehensive review of functional food databases and their applications" (Gim M, Mo Y, Choi D, Park D; Journal of Nutrition and Health, manuscript JNH-26-0046, under review), archived on Zenodo at https://doi.org/10.5281/zenodo.25033249. Our own files only; third-party database exports are not included (each card records where and when they were obtained).
 
 - `cards/submitted_2026-11/` the 43 reconciled cards of the submitted survey (JSON + Markdown with per-field provenance)
 - `cards/revised/` the revised card of every resource (JSON), the Markdown cards of the resources added at revision, and
@@ -49,5 +51,8 @@ strings of the search scripts.
 
 ## License and citation
 
-Released under the Creative Commons Attribution 4.0 International license (`LICENSE`). Please cite the article named above
-and this deposit (`CITATION.cff`; `.zenodo.json` carries the same metadata for archiving releases on Zenodo).
+Released under the Creative Commons Attribution 4.0 International license (`LICENSE`). Every release of this repository
+is archived on Zenodo. The DOI 10.5281/zenodo.25033249 (https://doi.org/10.5281/zenodo.25033249) covers all versions and
+resolves to the latest one. The second revision of the manuscript cites release v1.0.0 of 10 December 2026, archived as
+https://doi.org/10.5281/zenodo.25033250 (Zenodo record 25033250). Please cite the article named above and this deposit
+(`CITATION.cff`, and `.zenodo.json` carries the metadata that Zenodo reads at each release).
