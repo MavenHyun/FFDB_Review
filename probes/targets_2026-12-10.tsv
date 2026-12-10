@@ -1,0 +1,41 @@
+resource	role	variant	url	source	nov_status
+AODB	landing	primary	https://aodb.idruglab.cn/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+AODB	landing	alt-http	http://aodb.idruglab.cn/	alternative of the landing address	unreachable
+AODB	landing	parent-host	https://idruglab.cn/	parent host of aodb.idruglab.cn (liveness check)	unreachable
+AODB	landing	parent-host-www	https://www.idruglab.cn/	parent host of aodb.idruglab.cn (liveness check)	unreachable
+DFBP	landing	primary	http://www.cqudfbp.net/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+DFBP	landing	alt-https	https://www.cqudfbp.net/	alternative of the landing address	unreachable
+DFBP	landing	alt-nowww	http://cqudfbp.net/	alternative of the landing address	unreachable
+DFBP	landing	alt-nowww-https	https://cqudfbp.net/	alternative of the landing address	unreachable
+FIDEO	landing	primary	http://purl.obolibrary.org/obo/fideo.owl	db_list.json u (address probed 5 to 9 November 2026)	reached
+FIDEO	repo	documented-repo	https://gitub.u-bordeaux.fr/erias/fideo/	card fideo.md line 16; classified.json repo (GitLab, timed out in November)	reached
+InterPAD	landing	primary	https://bddg.hznu.edu.cn/interpad/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+InterPAD	landing	alt-http	http://bddg.hznu.edu.cn/interpad/	alternative of the landing address	unreachable
+InterPAD	landing	host-root	https://bddg.hznu.edu.cn/	host root of the landing address (liveness check)	unreachable
+MFPPDB	landing	primary	http://124.223.195.214:9188/mfppdb/index	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+MFPPDB	landing	alt-https	https://124.223.195.214:9188/mfppdb/index	alternative of the landing address	unreachable
+MFPPDB	landing	host-root	http://124.223.195.214:9188/	root of the landing host and port	unreachable
+MFPPDB	landing	port-80	http://124.223.195.214/	same host on port 80	unreachable
+NutriChem 2.0	landing	primary	http://sbb.hku.hk/services/NutriChem-2.0/	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+NutriChem 2.0	landing	alt-https	https://sbb.hku.hk/services/NutriChem-2.0/	alternative of the landing address	unreachable
+NutriChem 2.0	landing	host-root	http://sbb.hku.hk/	root of the landing host (liveness check)	unreachable
+NutriChem 2.0	landing	relocation	https://services.healthtech.dtu.dk/services/NutriChem-2.0/	DTU CBS services moved to services.healthtech.dtu.dk/services/<Name>/ (task brief)	unreachable
+NutriChem 2.0	landing	relocation-1.0	https://services.healthtech.dtu.dk/services/NutriChem-1.0/	DTU relocation pattern applied to the 1.0 release	unreachable
+NutriChem 2.0	landing	relocation-cbs	http://www.cbs.dtu.dk/services/NutriChem-1.0/	former CBS address of NutriChem 1.0 (candidate, background knowledge)	unreachable
+NutriGenomeDB	landing	primary	https://nutrigenomedb.org	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+NutriGenomeDB	landing	alt-http	http://nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	landing	alt-www	https://www.nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	landing	alt-www-http	http://www.nutrigenomedb.org	alternative of the landing address	unreachable
+NutriGenomeDB	repo	documented-repo	https://github.com/rmartin84/NutriGenomeDB	card nutrigenomedb.json live_status (200 on 2026-11-09)	unreachable
+TBC2health	landing	primary	http://camellia.ahau.edu.cn/TBC2health	db_list.json u (address probed 5 to 9 November 2026)	unreachable
+TBC2health	landing	alt-https	https://camellia.ahau.edu.cn/TBC2health	alternative of the landing address	unreachable
+TBC2health	landing	host-root	http://camellia.ahau.edu.cn/	root of the landing host (liveness check)	unreachable
+S3 FoodNER web interface	landing	primary	http://foodviz.env4health.finki.ukim.mk/	ai4ffdb/cards/stojanov2021.md line 22 (no response 2026-11-04)	unreachable
+S3 FoodNER web interface	landing	alt-https	https://foodviz.env4health.finki.ukim.mk/	scheme alternative	unreachable
+S3 FoodNER web interface	repo	documented-repo	https://github.com/ds4food/FoodNer	ai4ffdb/cards/stojanov2021.md line 22 (200 on 2026-11-04)	unreachable
+S3 SciFoodNER model	data	primary	https://portal.ijs.si/nextcloud/s/C3jCDq84TBoE8gY	ai4ffdb/cards/cenikj2022.md line 22 (Nextcloud share; no response 2026-11-04)	unreachable
+S3 SciFoodNER model	landing	host-root	https://portal.ijs.si/	root of the share host (liveness check)	unreachable
+S3 SciFoodNER model	repo	documented-repo	https://github.com/gjorgjinac/SciFoodNER	ai4ffdb/cards/cenikj2022.md line 22 (200 on 2026-11-04)	unreachable
+S3 PeptideRanker web server	landing	primary	http://bioware.ucd.ie/	ai4ffdb/pred/cards/mooney2012.md line 29 (empty reply 2026-11-08)	unreachable
+S3 PeptideRanker web server	landing	alt-https	https://bioware.ucd.ie/	scheme alternative	unreachable
+S3 PeptideRanker web server	landing	relocation-candidate	http://distilldeep.ucd.ie/PeptideRanker/	candidate address from background knowledge (unverified); recorded only as a tried address	unreachable

@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these files, please cite the article below and this deposit."
 type: dataset
 doi: 10.5281/zenodo.25033249
-version: v1.0.1
+version: v1.0.2
 date-released: 2026-12-10
 identifiers:
   - type: doi
@@ -13,7 +13,7 @@ identifiers:
     description: "Release v1.0.0 of 10 December 2026, the first archived version."
   - type: doi
     value: 10.5281/zenodo.25037721
-    description: "Release v1.0.1 of 10 December 2026, the deposit as resubmitted with the second revision of the manuscript (browser check record added)."
+    description: "Release v1.0.1 of 10 December 2026 (browser check from the university network added)."
   - type: url
     value: "https://github.com/MavenHyun/FFDB_Review/releases"
     description: "The releases on GitHub, each archived on Zenodo."

@@ -1,12 +1,14 @@
 # Browser checklist for a manual check from a second network
 
-The scripted probes of 5 to 9 November and 30 November 2026 (`probe_*.tsv`) were made from one university network. A check
-in an ordinary browser from a second network was planned as a complement. On 10 December 2026 the eleven addresses that had
-failed the scripted probes (items 4 to 6, 8 to 12 and 20 to 22 below) were opened in an ordinary browser, but from the
-university campus network, the network of the probes, so this was not the second-network check. `browser_check_2026-12-10.tsv`
-records the outcome (only NutriGenomeDB loaded, over plain HTTP, as in the probes), and the article states that the check from
-a second network was not made. The table is the planned protocol for that check: open each address in a browser on another
-network (home broadband or mobile data), record the date, the time and what is shown.
+The scripted probes of 5 to 9 November and 30 November 2026 (`probe_*.tsv`) were made from one university network. On
+10 December 2026 the eleven addresses that had failed them (items 4 to 6, 8 to 12 and 20 to 22 below) were opened in an
+ordinary browser, first from the university campus network (`browser_check_2026-12-10.tsv`) and then from mobile data, a
+network outside the university (`browser_check_2026-12-10_mobile.tsv`). From both, only NutriGenomeDB loaded, over plain HTTP,
+except that the FIDEO ontology file, which had timed out on 30 November, was shown from the mobile network, and a scripted pass
+from the university network shortly after 17:00 KST the same day (`probe_2026-12-10.tsv`, targets in `targets_2026-12-10.tsv`) retrieved
+it as well, so its outage had ended. The table below is the protocol of the manual check: open each address in a browser on
+another network (home broadband or mobile data), record the date, the time and what is shown. The other twelve items, hosts
+that answered the scripted probes, were not re-checked in a browser.
 
 | # | Resource | Click | Look for |
 |---|---|---|---|

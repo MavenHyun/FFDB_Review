@@ -52,5 +52,6 @@
  "tier": "A",
  "route_cell": "Bulk",
  "outcome_cell": "no reply",
- "live_status_20261130": "unreachable (timeout) [alternative address answered: obofoundry-page 200]"
+ "live_status_20261130": "unreachable (timeout) [alternative address answered: obofoundry-page 200]",
+ "live_status_20261210": "reached (200) on 10 December 2026, shortly after 17:00 KST: the PURL redirected to https://gitub.u-bordeaux.fr/erias/fideo/-/raw/master/fideo.owl and the ontology file (3,229,407 bytes) was retrieved by a scripted pass from the university network (probe_2026-12-10.tsv); a browser on a mobile network outside the university showed the file the same day (browser_check_2026-12-10_mobile.tsv), while a browser on the university campus network earlier that day did not load it (browser_check_2026-12-10.tsv)"
 }

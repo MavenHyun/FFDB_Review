@@ -11,10 +11,11 @@ Survey records behind the review "Towards AI-driven precision nutrition: a compr
 - `forms/` the two annotators' completed forms (`inspector_01.json`, `inspector_02.json`), the form template, counting rules
 - `agreement/` per-field agreement (`S4_agreement.tsv`, named after its table number at revision 1, Supplementary Table S5 at revision 2; the script and the stored counts)
 - `probes/` every HTTP probe of 5 to 9 November and 30 November 2026 (TSV, one file per pass), target lists, Internet Archive,
-  certificate and name-resolution checks, `probe.py`, `browser_checklist.md`, the protocol of a manual check from a second
-  network (not carried out as such when the manuscript was revised in December 2026), and `browser_check_2026-12-10.tsv`, the
-  record of a browser check of the eleven failed addresses on 10 December 2026 from the university campus network (only
-  NutriGenomeDB loaded, over plain HTTP)
+  certificate and name-resolution checks, `probe.py`, `browser_checklist.md` (the protocol of the manual check), and the
+  checks of 10 December 2026 of the eleven addresses that had failed the probes: `browser_check_2026-12-10.tsv` (browser,
+  university campus network), `browser_check_2026-12-10_mobile.tsv` (browser, mobile data, a network outside the university)
+  and `probe_2026-12-10.tsv` (scripted pass from the university network, targets in `targets_2026-12-10.tsv`); only
+  NutriGenomeDB loaded, over plain HTTP, and FIDEO's ontology file, unreachable on 30 November, loaded again
 - `search/literature_2026-10-10/` the sweep scripts, the 150 queries with hit counts (`S1_queries.tsv`, Supplementary Table S2 at revision 2), the raw record lists
   (titles, identifiers, years), the candidate map and the flow numbers (`flow.json`)
 - `search/registries_2026-11-30/` the re3data, NAR Database Collection and Database Commons screens and the resources suggested to us at revision
@@ -56,7 +57,8 @@ strings of the search scripts.
 Released under the Creative Commons Attribution 4.0 International license (`LICENSE`). Every release of this repository
 is archived on Zenodo. The DOI 10.5281/zenodo.25033249 (https://doi.org/10.5281/zenodo.25033249) covers all versions and
 resolves to the latest one, and the second revision of the manuscript cites it. Release v1.0.0 of 10 December 2026 is archived
-as https://doi.org/10.5281/zenodo.25033250 (Zenodo record 25033250). Release v1.0.1 of the same day adds the record of the
-browser check and is the deposit as resubmitted with the second revision on 15 December 2026, archived as
-https://doi.org/10.5281/zenodo.25037721 (Zenodo record 25037721). Please cite the article named above and this deposit
+as https://doi.org/10.5281/zenodo.25033250 (Zenodo record 25033250). Release v1.0.1 of the same day added the record of a
+browser check from the university network (https://doi.org/10.5281/zenodo.25037721, Zenodo record 25037721). Release v1.0.2,
+also of 10 December 2026, adds the browser check from a mobile network and the scripted pass of that day and is the deposit
+as resubmitted with the second revision on 15 December 2026. Please cite the article named above and this deposit
 (`CITATION.cff`, and `.zenodo.json` carries the metadata that Zenodo reads at each release).
