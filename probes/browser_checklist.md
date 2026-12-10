@@ -1,9 +1,12 @@
 # Browser checklist for a manual check from a second network
 
 The scripted probes of 5 to 9 November and 30 November 2026 (`probe_*.tsv`) were made from one university network. A check
-in an ordinary browser from a second network was planned as a complement and had not been carried out when the manuscript was
-revised in December 2026, which the article states. The table is the planned protocol: open each address in a browser on
-another network (home broadband or mobile data), record the date, the time and what is shown.
+in an ordinary browser from a second network was planned as a complement. On 10 December 2026 the eleven addresses that had
+failed the scripted probes (items 4 to 6, 8 to 12 and 20 to 22 below) were opened in an ordinary browser, but from the
+university campus network, the network of the probes, so this was not the second-network check. `browser_check_2026-12-10.tsv`
+records the outcome (only NutriGenomeDB loaded, over plain HTTP, as in the probes), and the article states that the check from
+a second network was not made. The table is the planned protocol for that check: open each address in a browser on another
+network (home broadband or mobile data), record the date, the time and what is shown.
 
 | # | Resource | Click | Look for |
 |---|---|---|---|
