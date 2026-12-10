@@ -60,5 +60,6 @@ resolves to the latest one, and the second revision of the manuscript cites it. 
 as https://doi.org/10.5281/zenodo.25033250 (Zenodo record 25033250). Release v1.0.1 of the same day added the record of a
 browser check from the university network (https://doi.org/10.5281/zenodo.25037721, Zenodo record 25037721). Release v1.0.2,
 also of 10 December 2026, adds the browser check from a mobile network and the scripted pass of that day and is the deposit
-as resubmitted with the second revision on 15 December 2026. Please cite the article named above and this deposit
+as resubmitted with the second revision on 15 December 2026, archived as https://doi.org/10.5281/zenodo.25040019 (Zenodo record
+25040019). Please cite the article named above and this deposit
 (`CITATION.cff`, and `.zenodo.json` carries the metadata that Zenodo reads at each release).

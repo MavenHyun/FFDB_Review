@@ -14,6 +14,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25037721
     description: "Release v1.0.1 of 10 December 2026 (browser check from the university network added)."
+  - type: doi
+    value: 10.5281/zenodo.25040019
+    description: "Release v1.0.2 of 10 December 2026, the deposit as resubmitted with the second revision of the manuscript (second-network browser check and scripted pass of 10 December added)."
   - type: url
     value: "https://github.com/MavenHyun/FFDB_Review/releases"
     description: "The releases on GitHub, each archived on Zenodo."
